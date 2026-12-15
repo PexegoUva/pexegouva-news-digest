@@ -4,16 +4,20 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
-KIND="${1:?usage: publish.sh <news|metrics> [commit message]}"
+KIND="${1:?usage: publish.sh <news|metrics|all> [commit message]}"
 
 case "$KIND" in
   news)
-    FILE="index.html"
+    FILES=(index.html)
     DEFAULT_MSG="Daily WoW Forever news digest"
     ;;
   metrics)
-    FILE="metrics.html"
+    FILES=(metrics.html)
     DEFAULT_MSG="Daily WoW Forever metrics refresh"
+    ;;
+  all)
+    FILES=(index.html metrics.html)
+    DEFAULT_MSG="Daily WoW Forever digest refresh"
     ;;
   *)
     echo "unknown publish kind: $KIND" >&2
@@ -22,19 +26,28 @@ case "$KIND" in
 esac
 
 MSG="${2:-${DEFAULT_MSG} $(date '+%Y-%m-%d %H:%M %Z')}"
+BRANCH="update/${KIND}-$(date +%Y%m%d-%H%M%S)"
 
-if [ ! -f "$FILE" ]; then
-  echo "missing $FILE" >&2
+for file in "${FILES[@]}"; do
+  if [ ! -f "$file" ]; then
+    echo "missing $file" >&2
+    exit 1
+  fi
+done
+
+if [ "$(git rev-parse --abbrev-ref HEAD)" != "main" ]; then
+  echo "publish.sh must run from main. Current branch: $(git rev-parse --abbrev-ref HEAD)" >&2
   exit 1
 fi
 
-git add "$FILE"
+git add "${FILES[@]}"
 
 if git diff --cached --quiet; then
-  echo "No changes in $FILE; nothing to publish."
+  echo "No changes in ${FILES[*]}; nothing to publish."
   exit 0
 fi
 
+git checkout -B "$BRANCH"
 git commit -m "$MSG"
-git push origin main
-echo "Published $FILE to origin/main."
+git push -u origin "$BRANCH"
+echo "Pushed $BRANCH. GitHub Actions will open and merge the PR."

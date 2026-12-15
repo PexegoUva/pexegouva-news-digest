@@ -7,10 +7,11 @@ Daily **World of Warcraft: Forever** news and hourly server metrics, published a
 
 ## Stack
 
-- Plain static HTML/CSS (no build step, no external dependencies).
+- Plain static HTML/CSS plus a manifest and service worker, so Chrome can install it as a PWA.
 - Solarized Dark theme with an embedded WoW favicon.
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
-- Local OpenCode automations regenerate the pages and push directly to `main`.
+- Local OpenCode automations regenerate the pages and push an `update/*` branch.
+- GitHub Actions opens a PR for that branch and squash-merges it to `main`.
 - Git pushes use the `github-personal` SSH alias (PexegoUva), independent of the work identity on `github.com`.
 - GitHub Pages serves the site from `main` at `https://pexegouva.github.io/wow-forever-digest/`.
 
@@ -19,6 +20,7 @@ Daily **World of Warcraft: Forever** news and hourly server metrics, published a
 ```bash
 ./scripts/publish.sh news "Update daily news"
 ./scripts/publish.sh metrics "Refresh daily metrics"
+./scripts/publish.sh all "Update news and metrics"
 ```
 
-The script stages the changed page, commits it, and pushes `main`.
+The script stages the changed page(s), commits, and pushes an `update/*` branch. GitHub Actions then opens and merges the PR.
