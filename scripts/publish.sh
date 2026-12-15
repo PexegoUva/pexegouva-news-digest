@@ -9,7 +9,7 @@ KIND="${1:?usage: publish.sh <news|metrics|all> [commit message]}"
 case "$KIND" in
   news)
     FILES=(index.html)
-    DEFAULT_MSG="Daily WoW Forever news digest"
+    DEFAULT_MSG="Daily news digest update"
     ;;
   metrics)
     FILES=(metrics.html)
@@ -17,7 +17,7 @@ case "$KIND" in
     ;;
   all)
     FILES=(index.html metrics.html)
-    DEFAULT_MSG="Daily WoW Forever digest refresh"
+    DEFAULT_MSG="Daily news and metrics digest refresh"
     ;;
   *)
     echo "unknown publish kind: $KIND" >&2
