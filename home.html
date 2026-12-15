@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — PexegoUva News Digest</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#002b36">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<style>
+  :root {
+    --base03: #002b36;
+    --base02: #073642;
+    --base01: #586e75;
+    --base00: #657b83;
+    --base0: #839496;
+    --base1: #93a1a1;
+    --base2: #eee8d5;
+    --base3: #fdf6e3;
+    --yellow: #b58900;
+    --orange: #cb4b16;
+    --red: #dc322f;
+    --magenta: #d33682;
+    --violet: #6c71c4;
+    --blue: #268bd2;
+    --cyan: #2aa198;
+    --green: #859900;
+    --bg: var(--base03);
+    --bg-soft: var(--base02);
+    --card: var(--base02);
+    --border: var(--base01);
+    --text: var(--base2);
+    --muted: var(--base1);
+    --gold: var(--yellow);
+    --shadow: 0 18px 50px rgba(0, 0, 0, .35);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1100px 520px at 12% -8%, rgba(38, 139, 210, .10), transparent 62%),
+      radial-gradient(900px 460px at 92% 0%, rgba(181, 137, 0, .08), transparent 58%),
+      var(--base03);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--cyan); text-decoration-color: rgba(42, 161, 152, .45); text-underline-offset: 2px; }
+  a:hover { color: var(--base3); text-decoration-color: var(--base3); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 40px 22px 64px; }
+  .page-tabs {
+    display: inline-flex; flex-wrap: wrap; gap: 4px; margin-bottom: 18px; padding: 5px;
+    background: var(--base02); border: 1px solid var(--base01); border-radius: 12px;
+  }
+  .page-tabs a {
+    padding: 8px 18px; border-radius: 8px; text-decoration: none;
+    color: var(--base1); font-size: .88rem; font-weight: 700; border: 1px solid transparent;
+  }
+  .page-tabs a:hover { color: var(--base3); }
+  .page-tabs a.active { color: var(--cyan); background: var(--base03); border-color: rgba(42, 161, 152, .38); }
+  header.hero {
+    border: 1px solid rgba(42, 161, 152, .32);
+    background: linear-gradient(145deg, var(--base02), var(--base03));
+    border-radius: 22px;
+    padding: 36px 34px 30px;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+  header.hero::after {
+    content: "";
+    position: absolute;
+    inset: auto -70px -110px auto;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(108, 113, 196, .22), transparent 70%);
+    pointer-events: none;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--cyan); font-weight: 700; font-size: .76rem;
+    letter-spacing: .14em; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .eyebrow::before { content: "◆"; color: var(--yellow); }
+  h1 { margin: 0 0 10px; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.06; letter-spacing: -.03em; color: var(--base3); }
+  .subtitle { margin: 0; color: var(--muted); max-width: 760px; font-size: 1.06rem; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 11px; border-radius: 999px;
+    font-size: .78rem; font-weight: 700; letter-spacing: .02em;
+    border: 1px solid var(--border); background: rgba(7, 54, 66, .55); color: var(--muted);
+    white-space: nowrap;
+  }
+  .pill.official { color: var(--yellow); border-color: rgba(181, 137, 0, .5); background: rgba(181, 137, 0, .10); }
+  .pill.community { color: var(--violet); border-color: rgba(108, 113, 196, .55); background: rgba(108, 113, 196, .12); }
+  .home-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
+    margin-top: 34px; align-items: start;
+  }
+  .home-column {
+    border: 1px solid var(--base01); border-radius: 20px;
+    background: linear-gradient(160deg, rgba(7, 54, 66, .82), rgba(0, 43, 54, .86));
+    padding: 24px 22px 20px; box-shadow: var(--shadow);
+  }
+  .home-column.wow { border-color: rgba(42, 161, 152, .34); }
+  .home-column.gw { border-color: rgba(181, 137, 0, .38); }
+  .column-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
+  .section-kicker {
+    display: block; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--yellow); font-weight: 800; margin-bottom: 4px;
+  }
+  .home-column.wow .section-kicker { color: var(--cyan); }
+  h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.7rem); letter-spacing: -.02em; color: var(--base3); }
+  .column-sub { margin: 8px 0 0; color: var(--muted); font-size: .86rem; max-width: 520px; min-height: 1.3em; }
+  .column-link {
+    flex: 0 0 auto; text-decoration: none; font-size: .82rem; font-weight: 700;
+    padding: 7px 11px; border-radius: 9px; border: 1px solid var(--base01);
+    background: rgba(0, 43, 54, .55); color: var(--base1);
+  }
+  .column-link:hover { border-color: var(--cyan); color: var(--cyan); }
+  .news-list { display: grid; gap: 12px; margin-top: 18px; }
+  .news-item {
+    border: 1px solid var(--base01); border-left: 3px solid var(--cyan);
+    background: rgba(0, 43, 54, .48); border-radius: 14px;
+    padding: 14px 16px 13px;
+  }
+  .news-item.official-card { border-left-color: var(--yellow); }
+  .news-item.community-card { border-left-color: var(--violet); }
+  .news-item.competitive-card { border-left-color: var(--cyan); }
+  .news-item.rumor-card { border-left-color: var(--orange); }
+  .news-item.positive { border-left-color: var(--green); }
+  .news-item.negative { border-left-color: var(--red); }
+  .news-item h3 { margin: 0; font-size: 1rem; line-height: 1.34; letter-spacing: -.005em; color: var(--base2); }
+  .news-item h3 a { color: inherit; text-decoration: none; }
+  .news-item h3 a:hover { color: var(--cyan); }
+  .news-meta { margin-top: 5px; color: var(--muted); font-size: .78rem; }
+  .news-summary { margin: 8px 0 0; color: var(--base1); font-size: .86rem; line-height: 1.5; }
+  .news-rank {
+    display: inline-block; margin-right: 6px; color: var(--yellow);
+    font-size: .74rem; font-weight: 800; letter-spacing: .04em; vertical-align: 1px;
+  }
+  .loading, .load-error { margin: 0; padding: 14px 4px; color: var(--muted); font-size: .88rem; }
+  .load-error { color: var(--base1); }
+  .column-foot { margin-top: 16px; padding-top: 13px; border-top: 1px dashed rgba(88, 110, 117, .65); font-size: .84rem; }
+  footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
+  @media (max-width: 860px) {
+    .wrap { padding: 22px 14px 44px; }
+    header.hero { padding: 26px 20px; }
+    .home-grid { grid-template-columns: 1fr; }
+    .home-column { padding: 20px 16px 18px; }
+  }
+  @media print {
+    body { background: var(--base3); color: var(--base00); }
+    .wrap { max-width: none; padding: 0; }
+    header.hero, .home-column, .news-item { background: var(--base3); color: var(--base00); box-shadow: none; border-color: var(--base1); }
+    h1, h2, .news-item h3 { color: var(--base01); }
+    .subtitle, .column-sub, .news-meta, .news-summary, footer { color: var(--base00); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="page-tabs" aria-label="Digest sections">
+    <a class="active" href="home.html">Home</a>
+    <a href="index.html">WoW: Forever</a>
+    <a href="games-workshop.html">Games Workshop</a>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">PexegoUva News Digest · Home</div>
+    <h1>Today’s Top News</h1>
+    <p class="subtitle">Up to five top stories from each digest section, pulled straight from the latest <a href="index.html">WoW: Forever</a> and <a href="games-workshop.html">Games Workshop</a> pages.</p>
+    <div class="meta-row">
+      <span class="pill official">Top 5 per section</span>
+      <span class="pill">Synced from section pages</span>
+      <span class="pill">Updated with each daily digest</span>
+    </div>
+  </header>
+
+  <main class="home-grid">
+    <section class="home-column wow" id="wow-news" aria-labelledby="wow-news-title">
+      <div class="column-head">
+        <div>
+          <span class="section-kicker">Sub-section 01</span>
+          <h2 id="wow-news-title">WoW: Forever</h2>
+          <p class="column-sub">Loading latest WoW: Forever digest…</p>
+        </div>
+        <a class="column-link" href="index.html#team">All WoW news →</a>
+      </div>
+      <div class="news-list" aria-live="polite">
+        <p class="loading">Loading top stories…</p>
+      </div>
+      <div class="column-foot">
+        <a href="metrics.html">Open WoW Metrics →</a>
+      </div>
+    </section>
+
+    <section class="home-column gw" id="gw-news" aria-labelledby="gw-news-title">
+      <div class="column-head">
+        <div>
+          <span class="section-kicker">Sub-section 02</span>
+          <h2 id="gw-news-title">Games Workshop</h2>
+          <p class="column-sub">Loading latest Games Workshop digest…</p>
+        </div>
+        <a class="column-link" href="games-workshop.html">All Games Workshop news →</a>
+      </div>
+      <div class="news-list" aria-live="polite">
+        <p class="loading">Loading top stories…</p>
+      </div>
+      <div class="column-foot">
+        <a href="games-workshop.html#competitive-40k">Competitive 40k &amp; AoS →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    PexegoUva News Digest · Home · Top stories are read live from the section pages when this page opens.<br>
+    <a href="home.html">Home</a> · <a href="index.html">WoW News</a> · <a href="metrics.html">WoW Metrics</a> · <a href="games-workshop.html">Games Workshop</a><br>
+    Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+  </footer>
+</div>
+<script>
+const FEEDS = [
+  {
+    id: 'wow-news',
+    page: 'index.html',
+    empty: 'No WoW: Forever news stories found.',
+    select(doc) {
+      return Array.from(doc.querySelectorAll('#team .card'));
+    }
+  },
+  {
+    id: 'gw-news',
+    page: 'games-workshop.html',
+    empty: 'No Games Workshop news stories found.',
+    select(doc) {
+      return Array.from(doc.querySelectorAll('.card')).filter((card) =>
+        !card.closest('.competitive-section, #gw-community, #gw-deep-summary')
+      );
+    }
+  }
+];
+
+function cleanText(text) {
+  return (text || '').replace(/\s+/g, ' ').trim();
+}
+
+function truncate(text, max = 230) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const lastSpace = cut.lastIndexOf(' ');
+  const trimmed = (lastSpace > 120 ? cut.slice(0, lastSpace) : cut).replace(/[,.;:]+$/, '');
+  return trimmed + '…';
+}
+
+function cardTitle(card) {
+  const heading = card.querySelector('h4');
+  return heading ? cleanText(heading.textContent) : '';
+}
+
+function cardMeta(card) {
+  const date = card.querySelector('.source-date');
+  if (date && cleanText(date.textContent)) return cleanText(date.textContent);
+  const pill = card.querySelector('.pill');
+  return pill ? cleanText(pill.textContent) : '';
+}
+
+function cardSummary(card) {
+  for (const paragraph of card.querySelectorAll('p')) {
+    if (paragraph.classList.contains('small')) continue;
+    const text = cleanText(paragraph.textContent);
+    if (text) return truncate(text);
+  }
+  const listItem = card.querySelector('li');
+  if (listItem) {
+    const text = cleanText(listItem.textContent);
+    if (text) return truncate(text);
+  }
+  return '';
+}
+
+function cardUrl(card) {
+  for (const link of card.querySelectorAll('a[href]')) {
+    const href = link.getAttribute('href') || '';
+    if (/^https?:\/\//i.test(href)) return href;
+  }
+  return '';
+}
+
+function cardType(card) {
+  for (const type of ['official-card', 'community-card', 'competitive-card', 'rumor-card', 'positive', 'negative']) {
+    if (card.classList.contains(type)) return type;
+  }
+  return '';
+}
+
+function renderFeed(feed, doc) {
+  const column = document.getElementById(feed.id);
+  const list = column.querySelector('.news-list');
+  const sub = column.querySelector('.column-sub');
+  const subtitle = doc.querySelector('.hero .subtitle');
+  if (subtitle) sub.textContent = cleanText(subtitle.textContent);
+
+  const stories = feed.select(doc).filter((card) => cardTitle(card)).slice(0, 5);
+  list.replaceChildren();
+
+  if (!stories.length) {
+    const message = document.createElement('p');
+    message.className = 'load-error';
+    message.textContent = feed.empty;
+    list.append(message);
+    return;
+  }
+
+  stories.forEach((card, index) => {
+    const item = document.createElement('article');
+    item.className = `news-item ${cardType(card)}`.trim();
+
+    const heading = document.createElement('h3');
+    const rank = document.createElement('span');
+    rank.className = 'news-rank';
+    rank.textContent = String(index + 1).padStart(2, '0');
+    const titleLink = document.createElement('a');
+    const url = cardUrl(card);
+    if (url) {
+      titleLink.href = url;
+      titleLink.target = '_blank';
+      titleLink.rel = 'noopener noreferrer';
+    } else {
+      titleLink.href = feed.page;
+    }
+    titleLink.textContent = cardTitle(card);
+    heading.append(rank, titleLink);
+    item.append(heading);
+
+    const meta = cardMeta(card);
+    if (meta) {
+      const metaLine = document.createElement('div');
+      metaLine.className = 'news-meta';
+      metaLine.textContent = meta;
+      item.append(metaLine);
+    }
+
+    const summary = cardSummary(card);
+    if (summary) {
+      const summaryLine = document.createElement('p');
+      summaryLine.className = 'news-summary';
+      summaryLine.textContent = summary;
+      item.append(summaryLine);
+    }
+
+    list.append(item);
+  });
+}
+
+async function loadFeed(feed) {
+  const column = document.getElementById(feed.id);
+  try {
+    const response = await fetch(feed.page);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const html = await response.text();
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    renderFeed(feed, doc);
+  } catch (error) {
+    const list = column.querySelector('.news-list');
+    const message = document.createElement('p');
+    message.className = 'load-error';
+    message.textContent = `Could not load the latest stories from ${feed.page}. `;
+    const link = document.createElement('a');
+    link.href = feed.page;
+    link.textContent = 'Open the full section →';
+    message.append(link);
+    list.replaceChildren(message);
+  }
+}
+
+FEEDS.forEach(loadFeed);
+
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+}
+</script>
+</body>
+</html>
