@@ -27,6 +27,6 @@ jobs:
               --base main \
               --head "$BRANCH" \
               --title "Automated update: $BRANCH" \
-              --body "Automated update from the local WoW Forever digest refresh."
+              --body "Automated update from the local PexegoUva news digest refresh."
           fi
           gh pr merge "$BRANCH" --squash --delete-branch
