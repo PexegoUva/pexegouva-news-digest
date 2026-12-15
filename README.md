@@ -14,7 +14,7 @@ Daily **World of Warcraft: Forever** news and hourly server metrics, published a
 - GitHub Actions opens a PR for that branch and squash-merges it to `main`.
   Requires **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**.
 - Git pushes use the `github-personal` SSH alias (PexegoUva), independent of the work identity on `github.com`.
-- GitHub Pages serves the site from `main` at `https://pexegouva.github.io/wow-forever-digest/`.
+- GitHub Pages serves the site from `main` at `https://pexegouva.github.io/pexegouva-news-digest/`.
 
 ## Publishing manually
 
