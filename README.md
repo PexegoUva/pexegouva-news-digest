@@ -2,8 +2,9 @@
 
 Daily gaming news, community sentiment and competitive coverage, published as static HTML.
 
-The site has two independent sections, each with its own pages, navigation and automation:
+The site has a home page and two independent sections, each with its own pages, navigation and automation:
 
+- **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever and Games Workshop pages when opened.
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
 - **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
 
