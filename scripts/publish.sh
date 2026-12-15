@@ -4,20 +4,24 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
-KIND="${1:?usage: publish.sh <news|metrics|all> [commit message]}"
+KIND="${1:?usage: publish.sh <news|metrics|gw|all> [commit message]}"
 
 case "$KIND" in
   news)
     FILES=(index.html)
-    DEFAULT_MSG="Daily news digest update"
+    DEFAULT_MSG="Daily WoW Forever news digest"
     ;;
   metrics)
     FILES=(metrics.html)
     DEFAULT_MSG="Daily WoW Forever metrics refresh"
     ;;
+  gw)
+    FILES=(games-workshop.html)
+    DEFAULT_MSG="Daily Games Workshop digest"
+    ;;
   all)
-    FILES=(index.html metrics.html)
-    DEFAULT_MSG="Daily news and metrics digest refresh"
+    FILES=(index.html metrics.html games-workshop.html)
+    DEFAULT_MSG="Daily digest refresh"
     ;;
   *)
     echo "unknown publish kind: $KIND" >&2
