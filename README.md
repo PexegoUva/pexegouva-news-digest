@@ -5,7 +5,7 @@ Daily gaming news, community sentiment and competitive coverage, published as st
 The site has two independent sections, each with its own pages, navigation and automation:
 
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
-- **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 and Age of Sigmar.
+- **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
 
 ## Stack
 
@@ -14,7 +14,7 @@ The site has two independent sections, each with its own pages, navigation and a
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
 - Local OpenCode automations regenerate the sections and push `update/*` branches:
   - **Daily WoW Forever news digest** (14:00 CET) — owns `index.html` and `metrics.html`.
-  - **Daily Games Workshop news digest** (14:30 CET) — owns `games-workshop.html`, including competitive 40k and Age of Sigmar.
+  - **Daily Games Workshop news digest** (14:30 CET) — owns `games-workshop.html`, including competitive Age of Sigmar and the Ork / Black Templars 40k list guides.
 - GitHub Actions opens a PR for each `update/*` branch and squash-merges it to `main`.
   Requires **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**.
 - Git pushes use the `github-personal` SSH alias (PexegoUva), independent of the work identity on `github.com`.
