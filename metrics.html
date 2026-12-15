@@ -273,6 +273,18 @@
   }
   footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
   code { background: rgba(238, 232, 213, .08); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
+  .nav-stack { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
+  .nav-stack .page-tabs, .nav-stack .section-tabs { margin-bottom: 0; }
+  .section-tabs {
+    display: inline-flex; gap: 4px; padding: 4px;
+    background: rgba(7, 54, 66, .55); border: 1px solid var(--base01); border-radius: 10px;
+  }
+  .section-tabs a {
+    padding: 6px 12px; border-radius: 7px; text-decoration: none;
+    color: var(--base1); font-size: .8rem; font-weight: 700; border: 1px solid transparent;
+  }
+  .section-tabs a:hover { color: var(--base3); }
+  .section-tabs a.active { color: var(--yellow); background: var(--base03); border-color: rgba(181, 137, 0, .4); }
   @media (max-width: 780px) {
     .wrap { padding: 22px 14px 44px; }
     header.hero { padding: 26px 20px; }
@@ -302,11 +314,16 @@
 </head>
 <body>
 <div class="wrap">
-  <nav class="page-tabs" aria-label="Report pages">
-    <a href="index.html#wow">WoW: Forever</a>
-    <a href="index.html#games-workshop">Games Workshop</a>
-    <a class="active" href="metrics.html">Metrics</a>
-  </nav>
+  <div class="nav-stack">
+    <nav class="page-tabs" aria-label="Digest sections">
+      <a class="active" href="index.html">WoW: Forever</a>
+      <a href="games-workshop.html">Games Workshop</a>
+    </nav>
+    <nav class="section-tabs" aria-label="WoW: Forever pages">
+      <a href="index.html">WoW News</a>
+      <a class="active" href="metrics.html">WoW Metrics</a>
+    </nav>
+  </div>
 
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Azeroth Intelligence Briefing</div>
@@ -463,7 +480,7 @@
   </section>
 
   <footer>
-    PexegoUva News Digest · WoW: Forever Metrics · December 15, 2026 · <a href="index.html">Back to today’s digest</a><br>
+    PexegoUva News Digest · WoW: Forever Metrics · December 15, 2026 · <a href="index.html">Back to WoW News</a><br>
     Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
   </footer>
 </div>
