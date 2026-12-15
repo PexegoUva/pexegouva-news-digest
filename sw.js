@@ -1,4 +1,4 @@
-const CACHE = 'wow-forever-digest-v1';
+const CACHE = 'pexegouva-news-digest-v1';
 const APP_SHELL = [
   './',
   './index.html',
