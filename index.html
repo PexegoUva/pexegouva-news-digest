@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WoW: Forever Daily Digest — December 14, 2026</title>
+<title>PexegoUva News Digest — December 15, 2026</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#002b36">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -273,6 +273,21 @@
   }
   footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
   code { background: rgba(238, 232, 213, .08); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
+  .digest-part { margin-top: 48px; }
+  .digest-part + .digest-part { border-top: 2px solid rgba(42, 161, 152, .28); margin-top: 72px; padding-top: 30px; }
+  .part-banner {
+    border: 1px solid rgba(42, 161, 152, .28);
+    background: linear-gradient(145deg, var(--base02), var(--base03));
+    border-radius: 18px; padding: 26px 28px 24px; margin-bottom: 28px;
+  }
+  .part-banner.gw { border-color: rgba(181, 137, 0, .38); background: linear-gradient(145deg, rgba(181, 137, 0, .10), var(--base02) 55%, var(--base03)); }
+  .part-banner .eyebrow { margin-bottom: 8px; }
+  .part-banner h1 { font-size: clamp(1.7rem, 4vw, 2.45rem); margin-bottom: 8px; }
+  .game-head { margin: 38px 0 16px; }
+  .competitive-section { margin-top: 50px; padding-top: 6px; border-top: 1px solid rgba(88, 110, 117, .55); }
+  .card.competitive-card { border-left: 3px solid var(--cyan); }
+  .card.rumor-card { border-left: 3px solid var(--orange); }
+  .digest-part, .game-head, .competitive-section { scroll-margin-top: 18px; }
   @media (max-width: 780px) {
     .wrap { padding: 22px 14px 44px; }
     header.hero { padding: 26px 20px; }
@@ -286,6 +301,8 @@
     .bar-row { grid-template-columns: 64px 1fr 76px; gap: 8px; }
     .raid-row { grid-template-columns: 104px 1fr 112px; }
     .class-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .part-banner { padding: 20px 18px; }
+    .digest-part + .digest-part { margin-top: 52px; padding-top: 22px; }
   }
   @media print {
     body { background: var(--base3); color: var(--base00); }
@@ -303,28 +320,46 @@
 <body>
 <div class="wrap">
   <nav class="page-tabs" aria-label="Report pages">
-    <a class="active" href="index.html">News</a>
+    <a class="active" href="#wow">WoW: Forever</a>
+    <a href="#games-workshop">Games Workshop</a>
     <a href="metrics.html">Metrics</a>
   </nav>
 
   <header class="hero">
-    <div class="eyebrow">Azeroth Intelligence Briefing</div>
-    <h1>WoW: Forever Daily Digest</h1>
-    <p class="subtitle">December 14, 2026 · Covering Dec 12–14, with context from the Dec 9 raid launch.</p>
+    <div class="eyebrow">Daily Gaming Intelligence Briefing</div>
+    <h1>PexegoUva News Digest</h1>
+    <p class="subtitle">World of Warcraft: Forever and Games Workshop — official news, community sentiment and competitive play, refreshed daily.</p>
     <div class="meta-row">
       <span class="pill official">Official sources checked</span>
       <span class="pill community">Community &amp; press checked</span>
-      <span class="pill">Generated 2026-12-14</span>
+      <span class="pill">Updated daily</span>
     </div>
   </header>
 
   <nav class="toc" aria-label="Sections">
-    <a href="#summary">TL;DR</a>
-    <a href="#team">1. From the WoW: Forever Team</a>
-    <a href="#players">2. What the Player Base Thinks</a>
-    <a href="#deep-summary">Deep summary</a>
-    <a href="#sources">Sources &amp; method</a>
+    <a href="#wow">WoW: Forever</a>
+    <a href="#gw-40k">40k</a>
+    <a href="#gw-aos">Age of Sigmar</a>
+    <a href="#gw-old-world">The Old World</a>
+    <a href="#gw-blood-bowl">Blood Bowl</a>
+    <a href="#competitive-40k">Competitive 40k</a>
+    <a href="#competitive-aos">Competitive AoS</a>
+    <a href="#gw-community">GW sentiment</a>
+    <a href="#gw-sources">GW sources</a>
   </nav>
+
+  <!-- WOW_SECTION_START -->
+  <section id="wow" class="digest-part" aria-labelledby="wow-title">
+    <div class="part-banner">
+      <div class="eyebrow">Azeroth Intelligence Briefing</div>
+      <h1 id="wow-title">World of Warcraft: Forever</h1>
+      <p class="subtitle">December 14, 2026 · Covering Dec 12–14, with context from the Dec 9 raid launch.</p>
+      <div class="meta-row">
+        <span class="pill official">Official sources checked</span>
+        <span class="pill community">Community &amp; press checked</span>
+        <span class="pill">Generated 2026-12-14</span>
+      </div>
+    </div>
 
   <section id="summary" class="summary">
     <h2>TL;DR</h2>
@@ -592,9 +627,509 @@
   <section id="sources" class="note">
     <strong>Sources &amp; method.</strong> Official Blizzard news posts, forum blue posts, and the official World of Warcraft YouTube channel were treated as authoritative for patch notes, tuning, and developer statements. Community forums, Reddit, YouTube creators, guide sites, and press were used for sentiment and discovery coverage. Population and raid statistics come from the independent fan censuses DistillNote (census read Dec 11) and WoW Forever Progress (raid and roster data captured Dec 14); they count tracked characters and guilds, not official Blizzard totals. Video links open on YouTube; view counts are approximate at the time of the run. No datamined or unconfirmed claims are presented as official; community discoveries are labeled as such above. This page was generated by the “Daily WoW Forever news digest” automation.
   </section>
+  </section>
+  <!-- WOW_SECTION_END -->
+
+<!-- GAMES_WORKSHOP_SECTION_START -->
+<section id="games-workshop" class="digest-part" aria-labelledby="gw-title">
+  <div class="part-banner gw">
+    <div class="eyebrow">Games Workshop Intelligence Briefing</div>
+    <h1 id="gw-title">Games Workshop: Warhammer News</h1>
+    <p class="subtitle">December 15, 2026 · Covering Dec 1–15 across Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl.</p>
+    <div class="meta-row">
+      <span class="pill official">Official Warhammer Community checked</span>
+      <span class="pill community">Community &amp; press checked</span>
+      <span class="pill datamined">Rumors labeled separately</span>
+    </div>
+  </div>
+
+  <section id="gw-summary" class="summary">
+    <h2>Games Workshop TL;DR</h2>
+    <ul>
+      <li>Games Workshop closed 2026 with three major rules updates in one week: the <strong>Warhammer 40,000 December balance update</strong> on Dec 9, the <strong>Blood Bowl December FAQ</strong> on Dec 9, and fresh <strong>Age of Sigmar rules</strong> (Endless Spells on Dec 6, the Scorched Earth battle tactic on Dec 10) ahead of an AoS quarterly balance update expected the week of Dec 14.</li>
+      <li><strong>World Championships of Warhammer 2026 (Barcelona, Dec 3–6):</strong> Gustavo José Branco Varandas de Sousa won Warhammer 40,000 with Iron Hands in an all-Iron Hands final over John Lennon; Tomasz Mucha won Age of Sigmar with Sylvaneth after a 51–51 final against Pedromancer Lechado's Nighthaunt went to tiebreaks.</li>
+      <li><strong>40k's post-Worlds update</strong> raises the top Space Marine lists by 120–250 points, changes core rules for Command Points, Stealth, vehicle/monster movement and Emergency Disembark, and hands buffs to several xenos, Chaos and Imperial armies.</li>
+      <li><strong>The Old World</strong> got three free Battle March Armies of Infamy on Dec 12 (Dwarfs, Empire, Wood Elves) after Tomb Kings releases on Dec 5 and the Bretonnian Army Reinforcement reveal; <strong>Blood Bowl</strong> cut the Dwarf Deathroller's cost by 50,000, buffed Bretonnian positionals and trimmed Orc Big Un skill access.</li>
+      <li><strong>Secret Level Season 2</strong> will feature a Warhammer Age of Sigmar episode from Blur Studios in summer 2027. A redesigned AoS logo in the teaser has fuelled unconfirmed "Last World" / 5th edition rumours; GW has confirmed nothing about a reset.</li>
+    </ul>
+  </section>
+
+  <div class="section-head">
+    <span class="section-num">Games Workshop</span>
+    <h2>Official News &amp; Releases</h2>
+  </div>
+
+  <div class="section-head game-head">
+    <span class="section-num">Game 01</span>
+    <h2 id="gw-40k">Warhammer 40,000</h2>
+  </div>
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>December balance update lands: new core rules, faction packs and points</h4>
+      <span class="source-date">Warhammer Community · Dec 9</span>
+    </div>
+    <ul>
+      <li><strong>Core rules:</strong> the new <strong>Strategic Commander</strong> ability gives more Warlords bonus Command Points; <strong>Ignores Cover</strong> no longer bypasses the cover benefit of <strong>Stealth</strong> (some aura-based Stealth now only applies against shooting units more than 12" away); Monsters and Vehicles can move through friendly Monsters and Vehicles; Super-heavy Walkers can move through non-Titanic enemy models, and choosing Mobile on a roll of 1 deals D3 mortal wounds instead of causing Battle-shock; Emergency Disembark now places models within 3" where possible.</li>
+      <li><strong>Missions &amp; maps:</strong> fewer layouts use Dawn of War and Sweeping Engagement, and the Determined Acquisition mission (Disruption vs Take and Hold) was adjusted to rebalance the most- and least-taken Force Dispositions.</li>
+      <li><strong>Faction highlights:</strong> Space Marine units and characters go up in points after the World Championships; Imperial Knights datasheets were refreshed and Code Chivalric CP reduced by 1; Aeldari Wraithknights and Ynnari units get help, and Star Engines reverts to D6+1" bonus movement; Necron reanimation can now trigger in the Command phase and several units drop in points; Chaos Daemons basics drop 10 points, Fulgrim drops 25 to 315, and Chaos Space Marines Legionaries, Chosen and Warp Talons drop; Orks get a Grab It! clarification; Leagues of Votann's Kâhl rises and Ûthar the Destined falls.</li>
+      <li><strong>New rules hub:</strong> the <strong>Warhammer 40,000: Rules, Updates and Points</strong> site now hosts a monthly Update Log (v1.7), core rules, FAQs and faction points pages; the app was updated on iOS and Android.</li>
+    </ul>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/" target="_blank" rel="noopener noreferrer">Core rules preview — Dec 7</a> · <a href="https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/" target="_blank" rel="noopener noreferrer">Forces of the Imperium — Dec 8</a> · <a href="https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos/" target="_blank" rel="noopener noreferrer">Forces of Chaos — Dec 8</a> · <a href="https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/" target="_blank" rel="noopener noreferrer">Xenos armies — Dec 9</a> · <a href="https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site/" target="_blank" rel="noopener noreferrer">The Warhammer 40,000 Balance Update — Dec 9</a></p>
+  </div>
+
+  <div class="section-head game-head">
+    <span class="section-num">Game 02</span>
+    <h2 id="gw-aos">Warhammer Age of Sigmar</h2>
+  </div>
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Free Endless Spells update rewrites the universal manifestations</h4>
+      <span class="source-date">Warhammer Community · Dec 6</span>
+    </div>
+    <p>Day 6 of the Christmas Countdown delivered updated rules for the existing universal Endless Spells, plus three new artefacts. <strong>Chronomantic Cogs</strong> can now be moved by a nearby Wizard and its speed buff affects friendly and enemy units; <strong>Purple Sun of Shyish</strong> no longer drifts and instead hits the nearest unit — friend or foe — within 6"; <strong>Quicksilver Swords</strong> now also prevent Fight Through the Pain; and several spells interact with the season's fury and rage dice.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/qgljrhcp/christmas-countdown-6-an-endless-spells-update/" target="_blank" rel="noopener noreferrer">Christmas Countdown 6 — Dec 6</a> · <a href="https://spikeybits.com/free-endless-spells-rules-save-gws-christmas-countdown-for-aos/" target="_blank" rel="noopener noreferrer">Spikey Bits breakdown — Dec 6</a> (notes 17 of 18 spells changed; no new models and no matched-play points changes announced).</p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Scorched Earth battle tactic card released ahead of quarterly update</h4>
+      <span class="source-date">Warhammer Community · Dec 10</span>
+    </div>
+    <p>The free <strong>Scorched Earth</strong> battle tactic card introduces <strong>Set Ablaze</strong>: once per turn at the end of your turn, pick up to three friendly units that have not used an Attack ability that turn (no more than one set up that turn) and set a contested non-faction terrain feature or objective ablaze. Its three tactics — <strong>Smoulder</strong>, <strong>Ignite</strong> and <strong>Incinerate</strong> — are worth 5 victory points each. GW highlights mobile units such as Darkoath Fellriders and Kharadron Frigates.</p>
+    <p>GW said the card would join the AoS app alongside the quarterly balance update "on its way next week" (the week beginning Dec 14). At the time of this digest's capture, the quarterly balance update had not been published; no unannounced changes are presented here as official.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms/" target="_blank" rel="noopener noreferrer">Christmas Countdown 10 — Dec 10</a> · <a href="https://frontlinegaming.org/2026/12/10/warhammer-christmas-countdown-scorched-earth-battle-tactics-and-khazalite-holds-warcry-rules/" target="_blank" rel="noopener noreferrer">Frontline Gaming — Dec 10</a></p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Secret Level Season 2 features an Age of Sigmar episode</h4>
+      <span class="source-date">Warhammer Community · Dec 11</span>
+    </div>
+    <p>Prime Video's <em>Secret Level</em> returns in summer 2027 with an Age of Sigmar episode animated by Blur Studios. Warhammer Community says it stars a Hallowed Knights Prosecutor (Stormcast Eternals) facing a Chaos Champion in black-iron plate atop a Karkadrak (Slaves to Darkness). A new, stripped-back AoS logo appeared in the teaser, but GW did not say whether it signals a tabletop or edition change.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer/" target="_blank" rel="noopener noreferrer">Revealed! Secret Level Season Two teaser — Dec 11</a> · <a href="https://www.wargamer.com/warhammer-age-of-sigmar/secret-level-season-two" target="_blank" rel="noopener noreferrer">Wargamer — Dec 11</a></p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>More AoS-adjacent Christmas Countdown drops</h4>
+      <span class="source-date">Warhammer Community · Dec 2–13</span>
+    </div>
+    <p>Ogor Mawtribes (Dec 2) and Khazalite Holds (Dec 9) received free Warcry rules, and the AoS short story “The Traveller’s Tumbrel” arrived on Dec 13. The Christmas Countdown hub promises a daily treat through Dec 24 and an extra special reveal on Christmas Day.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/" target="_blank" rel="noopener noreferrer">The Christmas Countdown Hub</a> · <a href="https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry/" target="_blank" rel="noopener noreferrer">Ogor Mawtribes Warcry — Dec 2</a> · <a href="https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry/" target="_blank" rel="noopener noreferrer">Khazalite Holds Warcry — Dec 9</a></p>
+  </div>
+
+  <div class="card rumor-card">
+    <div class="card-head">
+      <h4>Rumor watch: “The Last World” and Age of Sigmar 5th edition</h4>
+      <span class="pill datamined">Unconfirmed rumor</span>
+    </div>
+    <p>Community rumours continue to claim that the Eight Realms could be merged into a single world for a future edition, fuelled by the redesigned logo in the Secret Level teaser. Games Workshop has <strong>not confirmed</strong> any AoS 5th edition reset, setting change or release date. Treat all such claims as speculation.</p>
+    <p class="small muted">Sources: <a href="https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/" target="_blank" rel="noopener noreferrer">Spikey Bits rumor roundup — updated Dec 12</a> · <a href="https://www.reddit.com/r/ageofsigmar/comments/1yi24it/" target="_blank" rel="noopener noreferrer">r/ageofsigmar logo discussion — Dec 11</a></p>
+  </div>
+
+  <div class="section-head game-head">
+    <span class="section-num">Game 03</span>
+    <h2 id="gw-old-world">Warhammer: The Old World</h2>
+  </div>
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Three free Battle March Armies of Infamy arrive</h4>
+      <span class="source-date">Warhammer Community · Dec 12</span>
+    </div>
+    <ul>
+      <li><strong>Dwarfen Mountain Holds — Guardians of the Underway:</strong> Ironbreakers, Miners and Flame Cannons. <strong>Collapse &amp; Burn</strong> lets you try once per game to destroy a Treasure Trove on a 3+; any unit (friend or foe) controlling it suffers D3 Strength 3 hits at AP -1.</li>
+      <li><strong>Empire — Witchfinders’ Crusade:</strong> Free Company Militia and Empire Road Wardens gain <strong>Hatred (all enemies)</strong> and <strong>Magic Resistance (-1)</strong> under <strong>Pious Fury</strong>.</li>
+      <li><strong>Wood Elf Realms — Kinbands of Fyr Darric:</strong> one Wardancer unit may buy Reserve Move for +1 point per model and one Shadowdancer may buy it for +10 points under <strong>Shimmering Quickness</strong>.</li>
+    </ul>
+    <p>The download requires <em>Forces of Fantasy</em>, is built for Battle March, and GW says more Armies of Infamy for the Ravening Hordes side are coming later in the Countdown.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world/" target="_blank" rel="noopener noreferrer">Christmas Countdown 12 — Dec 12</a> · <a href="https://frontlinegaming.org/2026/12/12/old-world-new-army-rules-three-free-armies-of-infamy-arrive-for-battle-march/" target="_blank" rel="noopener noreferrer">Frontline Gaming — Dec 12</a></p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Tomb Kings reinforcements and The Doom of Lord Carrard in stores</h4>
+      <span class="source-date">Warhammer Community · Nov 21 / in stores Dec 5</span>
+    </div>
+    <p>Four Tomb Kings of Khemri units returned as new plastic kits — Skeleton Warriors, Skeleton Archers, Skeleton Horsemen and Skeleton Chariots — alongside the Tomb Kings Battle March Army and <em>Arcane Journal: The Doom of Lord Carrard</em>. The journal follows a Bretonnian crusade into Nehekhara and adds Questing Host and dynasty options, lore and scenarios. Pre-orders opened Nov 21; independent retail listed a Dec 5 street date.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/oilx3yjc/saturday-pre-orders-undead-invasions-and-goblins-on-the-pitch/" target="_blank" rel="noopener noreferrer">Saturday Pre-orders — Nov 21</a> · <a href="https://spikeybits.com/new-tomb-kings-battle-march-army-blood-bowl-pre-orders-revealed" target="_blank" rel="noopener noreferrer">Spikey Bits release roundup — Dec 5</a></p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Bretonnian Army Reinforcement Set and The Sacking of Reaver’s Point revealed</h4>
+      <span class="source-date">Warhammer Community · Nov 23 / Dec 11</span>
+    </div>
+    <p>The Kingdom of Bretonnia: Knights of Bretonnia Army Reinforcement Set packs 22 new plastic miniatures: 6 Pegasus Knights and 16 Knights of the Realm (buildable as Knights Errant), with full command options. It arrives with <em>Arcane Journal: The Sacking of Reaver’s Point</em>, featuring new Bretonnian rules including an Army of Infamy, new lore and scenarios, and updated Chaos Dragon rules. No release date has been announced; Countdown Day 11 showed artwork on Dec 11 and said the journal is “available soon”.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/c89qfbhj/bretonnians-return-at-full-tilt-for-warhammer-the-old-world/" target="_blank" rel="noopener noreferrer">Model reveal — Nov 23</a> · <a href="https://www.warhammer-community.com/en-gb/articles/j4q9px8w/christmas-countdown-11-art-from-the-old-world/" target="_blank" rel="noopener noreferrer">Christmas Countdown 11 — Dec 11</a></p>
+  </div>
+
+  <div class="section-head game-head">
+    <span class="section-num">Game 04</span>
+    <h2 id="gw-blood-bowl">Blood Bowl</h2>
+  </div>
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>December FAQ and roster update: cheaper Deathrollers, stronger knights, trimmed Big Uns</h4>
+      <span class="source-date">Warhammer Community · Dec 9</span>
+    </div>
+    <ul>
+      <li><strong>Dwarfs:</strong> the Deathroller costs 50,000 less (now 120,000 per NuffleZone's comparison with the November Designer's Commentary) and remains a Secret Weapon.</li>
+      <li><strong>Orcs:</strong> Big Un Blockers lose Primary access to General skills, which become Secondary.</li>
+      <li><strong>Bretonnians:</strong> Grail Knights rise to Strength 4 and cost 100,000 (from 95,000); Knight Catchers gain Hit and Run and cost 90,000 (from 85,000).</li>
+      <li><strong>Skills &amp; clarifications:</strong> Bullseye was reworded while still improving Throw Team-mate; Steady Footing now works only during a player's own activation; Prayers to Nuffle cost 25,000 each as an inducement (0–3); Team Captain replacement and the Blitz/Grab interaction were clarified.</li>
+    </ul>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/" target="_blank" rel="noopener noreferrer">Blood Bowl December update — Dec 9</a> · <a href="https://nufflezone.com/en/blood-bowl-news-en/blood-bowl-december-update-deathroller-grail-knights/" target="_blank" rel="noopener noreferrer">NuffleZone rules summary — Dec 9</a> · <a href="https://www.belloflostsouls.net/2026/12/blood-bowl-december-update-brings-big-changes-for-dwarfs-brettonians.html" target="_blank" rel="noopener noreferrer">Bell of Lost Souls — Dec 9</a></p>
+  </div>
+
+  <div class="card official-card">
+    <div class="card-head">
+      <h4>Night Goblins join Blood Bowl with Ripper Bolgrot and Fungus the Loon</h4>
+      <span class="source-date">Warhammer Community · Nov 21 / in stores Dec 5</span>
+    </div>
+    <p>The Night Goblin team brings Squigs, dirty tricks and mushrooms to the pitch, supported by Star Players Ripper Bolgrot and Fungus the Loon, <em>Spike! Journal</em> Issue 23, a Night Goblin pitch, cards and dice. Pre-orders opened Nov 21 and the wave reached stores on Dec 5; GW also published Night Goblin designers' notes on Nov 19.</p>
+    <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/oilx3yjc/saturday-pre-orders-undead-invasions-and-goblins-on-the-pitch/" target="_blank" rel="noopener noreferrer">Saturday Pre-orders — Nov 21</a> · <a href="https://www.warhammer-community.com/en-gb/articles/cldbqvox/designers-notes-night-goblin-blood-bowl-team/" target="_blank" rel="noopener noreferrer">Designers’ notes — Nov 19</a> · <a href="https://spikeybits.com/new-tomb-kings-battle-march-army-blood-bowl-pre-orders-revealed" target="_blank" rel="noopener noreferrer">Spikey Bits release roundup — Dec 5</a></p>
+  </div>
+
+  <h3>Watch &amp; Listen on YouTube</h3>
+  <div class="video-grid">
+    <a class="video-card" href="https://www.youtube.com/watch?v=x72szq320cE" target="_blank" rel="noopener noreferrer">
+      <span class="play" aria-hidden="true"></span>
+      <span>
+        <span class="video-title">World Championships of Warhammer 2026 – Round-up</span>
+        <span class="video-meta">Warhammer (official) · Dec 6, 2026 · ~28K views</span>
+        <span class="video-why">Official recap of all four World Championship titles in Barcelona, including the 40k and AoS finals.</span>
+      </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=L-7b6q4fUSI" target="_blank" rel="noopener noreferrer">
+      <span class="play" aria-hidden="true"></span>
+      <span>
+        <span class="video-title">Warhammer 40,000 – Grand Finals – World Championships of Warhammer – Space Marines vs Space Marines</span>
+        <span class="video-meta">Warhammer (official) · Dec 6, 2026 · ~137K views</span>
+        <span class="video-why">Full official broadcast of Gustavo José Branco Varandas de Sousa vs John Lennon in the all-Iron Hands final.</span>
+      </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=Rvv1zjV9GvE" target="_blank" rel="noopener noreferrer">
+      <span class="play" aria-hidden="true"></span>
+      <span>
+        <span class="video-title">Secret Level Season 2 Teaser Trailer – Warhammer Age of Sigmar</span>
+        <span class="video-meta">Warhammer (official) · Dec 11, 2026 · ~729K views</span>
+        <span class="video-why">First official look at Blur Studios' Age of Sigmar episode, arriving summer 2027 on Prime Video.</span>
+      </span>
+    </a>
+    <a class="video-card" href="https://www.youtube.com/watch?v=bzLKWbXukLw" target="_blank" rel="noopener noreferrer">
+      <span class="play" aria-hidden="true"></span>
+      <span>
+        <span class="video-title">The HUGE Warhammer 40K Update – Faction Changes, Points + Rules Reviewed! Pt 1 – Xenos + Space Marines</span>
+        <span class="video-meta">Auspex Tactics · Dec 9, 2026 · ~64K views · Analysis/Opinion</span>
+        <span class="video-why">Chaptered, faction-by-faction walkthrough of the December 40k update matching the official previews.</span>
+      </span>
+    </a>
+  </div>
+  <p class="data-note"><strong>How videos are screened:</strong> same protocol as the WoW section — title and content are checked, primary sources preferred, fake leaks/rage-bait excluded, and official/reporting/analysis clearly labeled. View counts are approximate at capture time.</p>
+
+  <section id="competitive-40k" class="competitive-section">
+    <div class="section-head">
+      <span class="section-num">Competitive Play · 40,000</span>
+      <h2>Warhammer 40,000 Competitive Scene</h2>
+    </div>
+    <div class="grid two">
+      <div class="card competitive-card">
+        <div class="card-head">
+          <h4>Gustavo José Branco Varandas de Sousa wins the 2026 World Championship</h4>
+          <span class="source-date">WCW Barcelona · Dec 3–6</span>
+        </div>
+        <p>In a 1,002-player field, <strong>Gustavo José Branco Varandas de Sousa</strong> went 10-0 with Iron Hands (Medusa's Wrath + Phobos Shadow Force) and beat <strong>John Lennon</strong> 74-71 in an all-Iron Hands final. Nicolo Gili (Dark Angels) finished third and Nick Nanavati (Dark Angels) fourth. Space Marines/Dark Angels took every top-eight spot — five Iron Hands and three Dark Angels — and Space Marines held every place from first to twelfth according to Listhammer data cited by Wargamer.</p>
+        <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates/" target="_blank" rel="noopener noreferrer">Official live blog — Dec 6</a> · <a href="https://frontlinegaming.org/2026/12/06/worlds-2026-wrap-up-iron-hands-take-the-crown-in-barcelona/" target="_blank" rel="noopener noreferrer">Frontline Gaming wrap-up — Dec 6</a> · <a href="https://listhammer.info/wcw-2026" target="_blank" rel="noopener noreferrer">Listhammer results</a> · <a href="https://www.wargamer.com/warhammer-40k/world-championships-2026-space-marine-dominance" target="_blank" rel="noopener noreferrer">Wargamer — Dec 7</a></p>
+      </div>
+      <div class="card competitive-card">
+        <div class="card-head">
+          <h4>Meta snapshot: Space Marines skewed Worlds; pre-update field was otherwise tight</h4>
+          <span class="source-date">FLG Stats / community data · Dec 6–7</span>
+        </div>
+        <p>At Worlds, Space Marines won <strong>60.9%</strong> of their games against other factions. Before the update, FLG Stats tracked 58,585 games from 1,767 singles tournaments since Sep 30: Dark Angels led at 54.7%, Imperial Agents were lowest at 39.2%, and 24 of 28 armies sat between 45% and 55% — a healthy field that the Worlds result distorted. Community data cited by Wargamer says only eight of 28 factions finished the Worlds weekend at 50%+; vanilla Space Marines were 59% and Dark Angels 57%, with Orks at 54% and three event wins.</p>
+        <p class="small muted">Sources: <a href="https://store.frontlinegaming.org/blogs/news/flg-worlds-tracker-day-4-warhammer-40k" target="_blank" rel="noopener noreferrer">FLG Worlds Day 4 — Dec 6</a> · <a href="https://store.frontlinegaming.org/blogs/news/before-the-hammer-falls-40k-meta-before-the-december-balance-update" target="_blank" rel="noopener noreferrer">FLG pre-update meta — Dec 7</a> · <a href="https://www.wargamer.com/warhammer-40k/world-championships-2026-space-marine-dominance" target="_blank" rel="noopener noreferrer">Wargamer — Dec 7</a></p>
+      </div>
+    </div>
+    <div class="card competitive-card">
+      <div class="card-head">
+        <h4>What the December update changed for top-table lists</h4>
+        <span class="source-date">Wargamer / Warhammer Community · Dec 9</span>
+      </div>
+      <ul>
+        <li>Wargamer calculated that the champion's Iron Hands list rises by <strong>250 points</strong>, John Lennon's by <strong>210 points</strong>, and Nicolo Gili's Dark Angels list by <strong>120 points</strong> — forcing cuts of one or two units or enhancements.</li>
+        <li>Core-level shifts matter as much as points: wider access to <strong>Strategic Commander</strong> CP, Stealth keeping its cover bonus against Ignores Cover, Monsters/Vehicles moving through friendly Monsters/Vehicles, and fewer Dawn of War/Sweeping Engagement map layouts.</li>
+        <li><strong>Force Disposition watch:</strong> at Worlds, Take and Hold was the most popular disposition (36% of players), Purge the Foe 28%, Priority Assets 24%, Reconnaissance 9%, Disruption 3%; the Disruption-vs-Take-and-Hold mission Determined Acquisition was adjusted in response.</li>
+      </ul>
+      <p class="small muted">Sources: <a href="https://www.wargamer.com/warhammer-40k/balance-update-december-20266" target="_blank" rel="noopener noreferrer">Wargamer — Dec 9</a> · <a href="https://www.warhammer-community.com/en-gb/articles/sozb6fcs/warhammer-40000-stats-at-a-glance-world-championships-of-warhammer-2026/" target="_blank" rel="noopener noreferrer">GW Worlds stats — Nov 25</a> · <a href="https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week/" target="_blank" rel="noopener noreferrer">GW core rules preview — Dec 7</a></p>
+    </div>
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>Competitive reaction: core rules praised, Space Marine nerfs questioned</h4>
+        <span class="pill community">Split sentiment</span>
+      </div>
+      <p>Competitive players broadly welcomed the core-rule direction — especially Strategic Commander CP and the Stealth/Ignores Cover reversal — but many questioned whether the Space Marine points hikes go far enough after a Worlds top 12 full of Marines. Space Marine players counter that tuned lists now need 120–250 points of cuts, while some non-Marine players complain that struggling armies received too little help.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yfy5u4/" target="_blank" rel="noopener noreferrer">r/WarhammerCompetitive update thread — Dec 8–9</a> · <a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yf8fe5/" target="_blank" rel="noopener noreferrer">core rules thread — Dec 7</a> · <a href="https://www.reddit.com/r/Warhammer/comments/1ygodv9/" target="_blank" rel="noopener noreferrer">r/Warhammer summary thread — Dec 9</a></p>
+    </div>
+    <div class="card">
+      <div class="watch-next">
+        <h4>What to watch next — 40k competitive</h4>
+        <ul>
+          <li>FLG Stats planned a post-update comparison of every army's win rate around <strong>Dec 23</strong>; early December event data will be noisy.</li>
+          <li>Whether post-update majors still show Space Marines crowding top cuts, or whether Aeldari, Necrons, Chaos Daemons and others convert their buffs.</li>
+          <li>Whether the Medusa's Wrath detachment cost or mission/disposition rules see further adjustment after the first post-errata events.</li>
+          <li>The 2027 official calendar opens with the Warhammer Open: Palm Springs (Jan 15), Liverpool (Feb 19) and the first French Warhammer Open in Marseille (Feb 26–28, including a 40k Grand Tournament).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="competitive-aos" class="competitive-section">
+    <div class="section-head">
+      <span class="section-num">Competitive Play · Age of Sigmar</span>
+      <h2>Age of Sigmar Competitive Scene</h2>
+    </div>
+    <div class="grid two">
+      <div class="card competitive-card">
+        <div class="card-head">
+          <h4>Tomasz Mucha's Sylvaneth win the 2026 World Championship on tiebreaks</h4>
+          <span class="source-date">WCW Barcelona · Dec 3–6</span>
+        </div>
+        <p>In a 325-player field, <strong>Tomasz Mucha</strong> (Sylvaneth, Glade Defenders) went 7-0-1 on BCP and beat <strong>Pedromancer Lechado</strong>'s Nighthaunt in the final. The score finished <strong>51–51</strong> and Mucha took the title on tiebreaks; official coverage reported him beating Lechado, while BCP/Listhammer standings list Nicolas Tassone (Lumineth, 8-1) second and Lechado third. Tassone beat Antoine Picart (Soulblight Gravelords) 73-20 in the other final-round game.</p>
+        <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates/" target="_blank" rel="noopener noreferrer">Official live blog — Dec 6</a> · <a href="https://store.frontlinegaming.org/blogs/news/flg-worlds-tracker-day-4-age-of-sigmar" target="_blank" rel="noopener noreferrer">FLG Worlds Day 4 — Dec 6</a> · <a href="https://listhammer.info/wcw-2026-aos" target="_blank" rel="noopener noreferrer">Listhammer AoS results</a></p>
+      </div>
+      <div class="card competitive-card">
+        <div class="card-head">
+          <h4>Meta snapshot: Sylvaneth on top, Nighthaunt the Worlds surprise</h4>
+          <span class="source-date">FLG Stats · Dec 6–7</span>
+        </div>
+        <p>Sylvaneth were the most-played army at Worlds (38 players) and won 54.7% of their games; across 10,862 games at 371 tournaments since the Sep 23 battlescroll they lead FLG Stats at <strong>56.6%</strong> (up 3.7 points). Disciples of Tzeentch (55.1%), Kharadron Overlords (54.5%, +8.0), Idoneth Deepkin (54.4%) and Blades of Khorne (53.5%) follow. At the bottom: Sons of Behemat 38.4% (down 14.2), Hedonites of Slaanesh 43.2%, Flesh-eater Courts 44.6%, Stormcast Eternals 45.6% and Gloomspite Gitz 46.0%; Ossiarch Bonereapers rose 8.2 points to 46.9%.</p>
+        <p>Nighthaunt posted the best Worlds win rate at ~60.7% despite a ~50% season mark — a single-event spike worth watching, not yet proof of a broken faction. Idoneth (57.6–58.2%) and Lumineth (55.5%) also outperformed.</p>
+        <p class="small muted">Sources: <a href="https://store.frontlinegaming.org/blogs/news/season-2027-starts-now-age-of-sigmar-meta-after-worlds" target="_blank" rel="noopener noreferrer">FLG post-Worlds meta — Dec 7</a> · <a href="https://store.frontlinegaming.org/blogs/news/flg-worlds-tracker-day-4-age-of-sigmar" target="_blank" rel="noopener noreferrer">FLG Worlds Day 4 — Dec 6</a></p>
+      </div>
+    </div>
+    <div class="card competitive-card">
+      <div class="card-head">
+        <h4>Balance watch: quarterly Battlescroll due in the week of Dec 14</h4>
+        <span class="source-date">Warhammer Community · Dec 10</span>
+      </div>
+      <p>GW tied the Scorched Earth card to an AoS quarterly balance update "on its way next week". At capture time on Dec 15 the update's contents had not been published, so the only confirmed changes are the free Endless Spells and Scorched Earth rules. Players expect Sylvaneth and Nighthaunt to be discussed given the Worlds results, but any points or rules predictions are speculation until GW posts the Battlescroll.</p>
+      <p class="small muted">Sources: <a href="https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms/" target="_blank" rel="noopener noreferrer">GW Scorched Earth article — Dec 10</a> · <a href="https://www.reddit.com/r/ageofsigmar/comments/1yicbcj/" target="_blank" rel="noopener noreferrer">r/ageofsigmar Gotrek/WCW discussion — Dec 11</a></p>
+    </div>
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>Competitive reaction: top-table diversity is healthier than 40k, but Sylvaneth are everywhere</h4>
+        <span class="pill community">Mixed</span>
+      </div>
+      <p>AoS players are highlighting that four different armies reached the Worlds semi-finals and a dozen factions appeared in the top 20, contrasting that with 40k's all-Marine top eight. At the same time, Sylvaneth's popularity and Nighthaunt's Worlds win rate have people expecting balance attention in the upcoming Battlescroll; some also call Sylvaneth a strong but repetitive army to watch.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/ageofsigmar/comments/1yhgfjo/" target="_blank" rel="noopener noreferrer">r/ageofsigmar GGs stats thread — Dec 10</a> · <a href="https://plasticcraic.blog/2026/12/14/morning-woodelves-wcw-analysis/" target="_blank" rel="noopener noreferrer">Plastic Craic WCW analysis — Dec 14</a></p>
+    </div>
+    <div class="card">
+      <div class="watch-next">
+        <h4>What to watch next — AoS competitive</h4>
+        <ul>
+          <li>The quarterly Battlescroll and its first post-update tournament results, especially whether Sylvaneth and Nighthaunt are adjusted.</li>
+          <li>Whether Kharadron and Ossiarch continue their climbs and whether Sons of Behemat receive help after a 14-point drop.</li>
+          <li>How the free Endless Spells update and Scorched Earth affect list building once they enter the app and event packs.</li>
+          <li>Any official Age of Sigmar 5th edition announcement — ignore rumor-only claims until GW confirms.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gw-community">
+    <div class="section-head">
+      <span class="section-num">Games Workshop</span>
+      <h2>What the Player Base Thinks</h2>
+    </div>
+
+    <h3>Top Themes</h3>
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>40k: Space Marine nerfs are the headline, but the core rules are what players are debating</h4>
+        <span class="pill community">Split sentiment</span>
+      </div>
+      <p>Competitive threads praise Strategic Commander CP for every faction and the Stealth/Ignores Cover reversal, while arguing over whether the Space Marine points hikes go far enough after the World Championships. Marine players say their tuned lists just lost 120–250 points; critics say other factions are still an afterthought.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yfy5u4/" target="_blank" rel="noopener noreferrer">r/WarhammerCompetitive — Dec 8–9</a> · <a href="https://www.reddit.com/r/Warhammer/comments/1ygodv9/" target="_blank" rel="noopener noreferrer">r/Warhammer — Dec 9</a> · <a href="https://www.wargamer.com/warhammer-40k/balance-update-december-20266" target="_blank" rel="noopener noreferrer">Wargamer — Dec 9</a></p>
+    </div>
+
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>40k: Space Marine dominance at Worlds was the story of the weekend</h4>
+        <span class="pill bad">Frustration</span>
+      </div>
+      <p>Space Marines took the top 12 places and all four semi-final seats in Barcelona, prompting jokes that the event was a Space Marine championship and renewed calls for a heavier balance response. The post-update damage to the podium lists is the first test of whether the meta opens up.</p>
+      <p class="small muted">Sources: <a href="https://www.wargamer.com/warhammer-40k/world-championships-2026-space-marine-dominance" target="_blank" rel="noopener noreferrer">Wargamer — Dec 7</a> · <a href="https://spikeybits.com/world-championships-of-warhammer-army-lists-all-marine-top-8/" target="_blank" rel="noopener noreferrer">Spikey Bits top-eight army lists — Dec 9</a></p>
+    </div>
+
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>AoS: free Endless Spells and Scorched Earth lift a quiet Christmas Countdown</h4>
+        <span class="pill community">Mixed</span>
+      </div>
+      <p>AoS players welcomed updated warscrolls for existing Endless Spells and the free Scorched Earth tactic after several early Countdown days that were book extracts and fiction. Some still say the Countdown feels lighter on playable rules and less hyped than the old Grotmas format.</p>
+      <p class="small muted">Sources: <a href="https://spikeybits.com/free-endless-spells-rules-save-gws-christmas-countdown-for-aos/" target="_blank" rel="noopener noreferrer">Spikey Bits — Dec 6</a> · <a href="https://www.belloflostsouls.net/2026/12/gw-warhammer-christmas-countdown-2026-so-far-lots-of-fiction-few-rules.html" target="_blank" rel="noopener noreferrer">Bell of Lost Souls — Dec 10</a> · <a href="https://www.reddit.com/r/ageofsigmar/comments/1yb28pv/" target="_blank" rel="noopener noreferrer">r/ageofsigmar Countdown thread — Dec 2</a></p>
+    </div>
+
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>AoS: Secret Level excitement mixes with anxiety over “Last World” rumours</h4>
+        <span class="pill community">Mixed / rumor-driven</span>
+      </div>
+      <p>The Age of Sigmar Secret Level teaser and new logo are generating genuine excitement — and a lot of worry that the setting could be soft-reset into a darker single world for a 5th edition. Some players love the grittier art direction; others say they are waiting for GW to confirm anything before reacting. Nothing is official.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/ageofsigmar/comments/1yi24it/" target="_blank" rel="noopener noreferrer">r/ageofsigmar screen grabs — Dec 11</a> · <a href="https://www.reddit.com/r/ageofsigmar/comments/1yi1yhi/" target="_blank" rel="noopener noreferrer">r/ageofsigmar teaser thread — Dec 11</a> · <a href="https://holywizy.com/blog/warhammer-rumour-check-1-aos-last-world-seraphon-tetaxi-plastic-warhound/" target="_blank" rel="noopener noreferrer">Holywizy rumor check — Nov 17</a></p>
+    </div>
+
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>Old World: Armies of Infamy are welcome, but Battle March-only frustrates full-size players</h4>
+        <span class="pill community">Mixed</span>
+      </div>
+      <p>Old World players like the flavour of Guardians of the Underway, Witchfinders' Crusade and Kinbands of Fyr Darric, and the free download is popular. The recurring complaint is that they only work in Battle March, leaving standard 2,000-point games without these themed lists.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/WarhammerOldWorld/comments/1yj6yiu/" target="_blank" rel="noopener noreferrer">r/WarhammerOldWorld — Dec 12</a> · <a href="https://www.reddit.com/r/WarhammerFantasy/comments/1yj6x5e/" target="_blank" rel="noopener noreferrer">r/WarhammerFantasy — Dec 12</a> · <a href="https://frontlinegaming.org/2026/12/12/old-world-new-army-rules-three-free-armies-of-infamy-arrive-for-battle-march/" target="_blank" rel="noopener noreferrer">Frontline Gaming — Dec 12</a></p>
+    </div>
+
+    <div class="card community-card">
+      <div class="card-head">
+        <h4>Blood Bowl: Deathroller discounts and Bretonnian buffs excite coaches; Orc nerfs and app wishes draw grumbles</h4>
+        <span class="pill community">Positive / mixed</span>
+      </div>
+      <p>Dwarf coaches are delighted by the 50,000 discount on the Deathroller, and Bretonnian coaches see Grail Knights (ST4) and Hit and Run Catchers as a real tier jump. Orc players are less happy about losing Primary General skills on Big Uns, some Stunty fans worry about Bullseye/Steady Footing changes, and a recurring thread asks for an official roster-tracking app.</p>
+      <p class="small muted">Sources: <a href="https://www.reddit.com/r/bloodbowl/comments/1ygprct/" target="_blank" rel="noopener noreferrer">r/bloodbowl update thread — Dec 9</a> · <a href="https://www.reddit.com/r/bloodbowl/comments/1ygzctf/" target="_blank" rel="noopener noreferrer">r/bloodbowl tier discussion — Dec 9</a> · <a href="https://www.belloflostsouls.net/2026/12/blood-bowl-december-update-brings-big-changes-for-dwarfs-brettonians.html" target="_blank" rel="noopener noreferrer">Bell of Lost Souls — Dec 9</a></p>
+    </div>
+
+    <section id="gw-deep-summary" class="deep-summary" aria-labelledby="gw-deep-summary-title">
+      <h3 id="gw-deep-summary-title">Games Workshop Deep Summary — What the December Updates Actually Tell Us</h3>
+      <p>Across four game systems, Games Workshop used the first two weeks of December to reset competitive expectations after Worlds, support its smaller formats and keep a light holiday content cadence. The surface stories are points changes and free rules; the deeper issue is how much GW is willing to correct its biggest armies and how it balances free rules excitement against product promotion.</p>
+
+      <div class="takeaway">
+        <div class="takeaway-num">01</div>
+        <div>
+          <h4>GW is resetting three competitive metagames at once.</h4>
+          <p>The 40k balance update, Blood Bowl FAQ and pending AoS Battlescroll land within days of the World Championships, while The Old World expands its Battle March format. That is unusually concentrated maintenance: it gives tournament players a clear pre-2027 baseline, but it also asks them to re-test lists in three systems during the holidays. The 40k update matters most because it follows a visibly skewed Worlds top 12.</p>
+        </div>
+      </div>
+
+      <div class="takeaway">
+        <div class="takeaway-num">02</div>
+        <div>
+          <h4>The 40k update is a structural correction as much as a points pass.</h4>
+          <p>Raising the podium Space Marine lists by 120–250 points directly attacks the repeatable WCW lists, but the core rules may matter more: Command Points for more Warlords, Stealth resisting Ignores Cover, Monsters and Vehicles moving through each other, and fewer all-in Dawn of War/Sweeping Engagement layouts all change how games are played. The risk is that players read the headline points nerfs as insufficient if Space Marines keep winning the first post-update events.</p>
+        </div>
+      </div>
+
+      <div class="takeaway">
+        <div class="takeaway-num">03</div>
+        <div>
+          <h4>Age of Sigmar enters 2027 with a clear army to beat — and more uncertainty off the table.</h4>
+          <p>Sylvaneth won the title and lead the season data at 56.6%, while Nighthaunt's 60.7% Worlds spike and the bottom-tier struggles of Sons of Behemat give the upcoming Battlescroll obvious targets. At the same time, the unconfirmed Last World/5th edition rumours make some players hesitant to start new armies. GW's silence on the rumour is not neutral: it lets speculation fill the gap until an official announcement.</p>
+        </div>
+      </div>
+
+      <div class="takeaway">
+        <div class="takeaway-num">04</div>
+        <div>
+          <h4>Old World and Blood Bowl get targeted, format-specific support.</h4>
+          <p>Three free Armies of Infamy keep The Old World's Battle March format in the spotlight, and Tomb Kings plus upcoming Bretonnian kits show the game still has release momentum. But limiting the new lists to Battle March leaves a chunk of the full-size community feeling left out. Blood Bowl's FAQ is more surgical: it nudges Dwarfs, Bretonnians and Orcs toward healthier roster choices and releases a new Night Goblin team, while coaches still ask for better digital tools.</p>
+        </div>
+      </div>
+
+      <div class="takeaway">
+        <div class="takeaway-num">05</div>
+        <div>
+          <h4>The Christmas Countdown is lighter on free rules than the Grotmas era.</h4>
+          <p>This year's Countdown has mixed novel extracts and short fiction with a handful of playable drops — Endless Spells, Scorched Earth, two Warcry warbands and the Old World Armies of Infamy. The rules releases are genuinely useful when they arrive, but the community's "thin" complaint reflects a real change in cadence: GW is using December more for promotion and teasers (Secret Level) than for a daily rules advent calendar. The Christmas Day reveal is still ahead.</p>
+        </div>
+      </div>
+
+      <div class="watch-next">
+        <h4>What to watch next</h4>
+        <ul>
+          <li>Publication of the AoS quarterly Battlescroll (expected in the week of Dec 14) and the first post-update AoS event results.</li>
+          <li>FLG Stats' 40k post-update meta snapshot around Dec 23 and early 2027 tournament results.</li>
+          <li>More Christmas Countdown drops through Dec 24, especially the promised Ravening Hordes Armies of Infamy and the Christmas Day reveal.</li>
+          <li>Whether the first 2027 Warhammer Opens (Palm Springs, Liverpool, Marseille) show healthier 40k top-cut diversity.</li>
+          <li>Any official GW statement on Age of Sigmar's future setting or edition — treat Last World claims as rumor until then.</li>
+        </ul>
+      </div>
+    </section>
+
+    <h3>Praise</h3>
+    <div class="card positive">
+      <ul>
+        <li>Core 40k changes such as Strategic Commander CP and Stealth keeping cover against Ignores Cover drew strong approval from competitive players. <a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yf8fe5/" target="_blank" rel="noopener noreferrer">r/WarhammerCompetitive, Dec 7</a></li>
+        <li>Free AoS Endless Spells updates and the Scorched Earth card give existing collections new rules without new purchases. <a href="https://www.warhammer-community.com/en-gb/articles/qgljrhcp/christmas-countdown-6-an-endless-spells-update/" target="_blank" rel="noopener noreferrer">Warhammer Community, Dec 6</a></li>
+        <li>Old World players praised the free Armies of Infamy download, especially the usable-for-events timing and the flavour of Guardians of the Underway. <a href="https://www.reddit.com/r/WarhammerFantasy/comments/1yj6x5e/" target="_blank" rel="noopener noreferrer">r/WarhammerFantasy, Dec 12</a></li>
+        <li>Blood Bowl coaches welcomed a cheaper Deathroller and a clearer Bretonnian identity with ST4 Grail Knights and Hit and Run Catchers. <a href="https://www.reddit.com/r/bloodbowl/comments/1yi7mfb/" target="_blank" rel="noopener noreferrer">r/bloodbowl, Dec 11</a></li>
+      </ul>
+    </div>
+
+    <h3>Complaints &amp; Concerns</h3>
+    <div class="card negative">
+      <ul>
+        <li>“They're really not fixing space marines at all, are they” and similar pushback on whether the 40k nerfs match the Worlds top 12. <a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yfy5u4/" target="_blank" rel="noopener noreferrer">r/WarhammerCompetitive, Dec 8–9</a></li>
+        <li>Some Space Marine and Salamanders players say their lists became unplayable after 120–150+ point hikes with little warning before weekend events. <a href="https://www.reddit.com/r/Salamanders40k/comments/1ygsa01/" target="_blank" rel="noopener noreferrer">r/Salamanders40k, Dec 9</a></li>
+        <li>The Christmas Countdown drew criticism for being heavy on book extracts and light on playable rules compared with previous Grotmas calendars. <a href="https://www.belloflostsouls.net/2026/12/gw-warhammer-christmas-countdown-2026-so-far-lots-of-fiction-few-rules.html" target="_blank" rel="noopener noreferrer">Bell of Lost Souls, Dec 10</a></li>
+        <li>Old World players are disappointed that the new Armies of Infamy are Battle March only and not usable in standard games. <a href="https://www.reddit.com/r/WarhammerOldWorld/comments/1yj6yiu/" target="_blank" rel="noopener noreferrer">r/WarhammerOldWorld, Dec 12</a></li>
+        <li>Blood Bowl coaches ask for an official roster-tracking app and worry about Stunty teams after the skill changes. <a href="https://www.reddit.com/r/bloodbowl/comments/1ygprct/" target="_blank" rel="noopener noreferrer">r/bloodbowl, Dec 9</a></li>
+      </ul>
+    </div>
+
+    <h3>Notable Threads / Posts</h3>
+    <div class="card">
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/Warhammer/comments/1ygodv9/" target="_blank" rel="noopener noreferrer">“Warhammer 40,000 December balance update is live: summary of the biggest changes for every faction”</a></div>
+          <div class="thread-meta">r/Warhammer · Dec 9 — Community summary of the 40k update, with arguments over Space Marine and Blood Angels treatment.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/WarhammerCompetitive/comments/1yfy5u4/" target="_blank" rel="noopener noreferrer">“Warhammer 40,000: December update”</a></div>
+          <div class="thread-meta">r/WarhammerCompetitive · Dec 8–9 — The main competitive reaction thread; heavy debate over whether Marine nerfs are enough.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/ageofsigmar/comments/1yhgfjo/" target="_blank" rel="noopener noreferrer">“Final GGs stats after WCW in Barcelona (40k and AoS)”</a></div>
+          <div class="thread-meta">r/ageofsigmar · Dec 10 — Compares AoS top-20 diversity favorably with 40k's all-Marine top eight.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/ageofsigmar/comments/1yi24it/" target="_blank" rel="noopener noreferrer">“Secret Level Season 2 Age of Sigmar screen grabs including a possible new logo”</a></div>
+          <div class="thread-meta">r/ageofsigmar · Dec 11 — Excitement over the animation and art style mixed with Last World/5th edition speculation.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/WarhammerOldWorld/comments/1yj6yiu/" target="_blank" rel="noopener noreferrer">“Christmas Countdown 12: New Armies of Infamy march on the Old World”</a></div>
+          <div class="thread-meta">r/WarhammerOldWorld · Dec 12 — Mixed reaction: strong theme, disappointment that the lists are Battle March only.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+      <div class="thread">
+        <div>
+          <div class="thread-title"><a href="https://www.reddit.com/r/bloodbowl/comments/1ygzctf/" target="_blank" rel="noopener noreferrer">“Biggest Movers and Shakers after the FAQ”</a></div>
+          <div class="thread-meta">r/bloodbowl · Dec 9 — Community tiering argues Bretonnians rise, Dwarfs improve and Orcs drop after the December FAQ.</div>
+        </div>
+        <span class="pill community">Reddit</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="gw-sources" class="note">
+    <strong>Sources &amp; method.</strong> Warhammer Community articles, downloads, the official live blog, the Warhammer 40,000 Rules, Updates and Points site, the official Warhammer YouTube channel, and the Warhammer Age of Sigmar app are treated as authoritative for rules, releases and event results. Community and press sources — Frontline Gaming/FLG Stats, Wargamer, Spikey Bits, Bell of Lost Souls, NuffleZone, Holywizy, Plastic Craic, Best Coast Pairings, Listhammer, Reddit and YouTube creators — are used for press analysis, tournament data, sentiment and rumor tracking. Tournament win rates are unofficial community data; single-event percentages (especially Worlds) are samples and can swing. Rumors and unconfirmed leaks are labeled as such and are never presented as official. Video links open on YouTube and pass the same screening protocol as the WoW section; view counts are approximate at capture. This section was generated by the “Daily Games Workshop news digest” automation.
+  </section>
+</section>
+<!-- GAMES_WORKSHOP_SECTION_END -->
 
   <footer>
-    WoW: Forever Daily Digest · December 14, 2026 · Self-contained HTML report · Open in any modern browser.<br>
+    PexegoUva News Digest · Self-contained HTML report · Open in any modern browser.<br>
+    <a href="#wow">WoW: Forever</a> · <a href="#games-workshop">Games Workshop</a> · <a href="metrics.html">Metrics</a><br>
     Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
   </footer>
 </div>
