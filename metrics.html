@@ -307,13 +307,13 @@
   <header class="hero">
     <div class="eyebrow">Azeroth Intelligence Briefing</div>
     <h1>WoW: Forever Metrics</h1>
-    <p class="subtitle">Population, level distribution and raid completion — the server pulse side of the daily digest, updated with each run.</p>
+    <p class="subtitle">Population, level distribution and raid completion — the server pulse side of the daily digest, refreshed daily alongside the news.</p>
     <div class="meta-row">
       <span class="pill community">Independent fan censuses</span>
-      <span class="pill">Census read Dec 11–14, 2026</span>
+      <span class="pill">Refreshed Dec 15, 2026 · 08:56 CET</span>
       <span class="pill datamined">Characters ≠ unique players</span>
-      <span class="pill" id="last-updated">Last updated Dec 14, 2026</span>
-      <span class="pill good" id="refresh-status">Auto-refresh hourly</span>
+      <span class="pill" id="last-updated">Last updated Dec 15, 2026 · 08:56 CET</span>
+      <span class="pill good">Updated daily · 14:00 CET</span>
     </div>
   </header>
 
@@ -329,7 +329,7 @@
           <a class="source-chip" href="https://wowforeverprogress.com/en/class-distribution" target="_blank" rel="noopener noreferrer">Class mix · WoW Forever Progress</a>
         </div>
       </div>
-      <span class="pill community">Census read Dec 11–14, 2026</span>
+      <span class="pill community">Census read Dec 11 · Raid/roster Dec 15, 2026</span>
     </div>
 
     <div class="kpi-grid">
@@ -346,7 +346,7 @@
         <div class="kpi-label">median character level</div>
       </div>
       <div class="kpi">
-        <div class="kpi-value">2,978</div>
+        <div class="kpi-value">2,980</div>
         <div class="kpi-label">tracked guilds with at least one raid kill</div>
       </div>
     </div>
@@ -400,23 +400,23 @@
             <div class="chart-title">Who has finished the first raids?</div>
             <div class="chart-sub">Full-clear rate among tracked guilds with a kill in that raid</div>
           </div>
-          <span class="pill">Live · Dec 14</span>
+          <span class="pill">Live · Dec 15</span>
         </div>
-        <div class="bar-list" role="img" aria-label="Raid full-clear rate: Hyjal Summit 1.2% with 31 of 2,531 guilds cleared; Barrow Deeps 0% with 0 of 2,368; Onyxia's Lair 100% with 1,428 of 1,428.">
+        <div class="bar-list" role="img" aria-label="Raid full-clear rate: Hyjal Summit 1.6% with 42 of 2,671 guilds cleared; Barrow Deeps 0% with 0 of 2,539; Onyxia's Lair 100% with 1,746 of 1,746.">
           <div class="bar-row raid-row">
             <div class="bar-label">Hyjal Summit</div>
-            <div class="bar-track"><div class="bar-fill violet nonzero" style="width:1.2%"></div></div>
-            <div class="bar-value">1.2%<span class="bar-count">31 / 2,531</span></div>
+            <div class="bar-track"><div class="bar-fill violet nonzero" style="width:1.6%"></div></div>
+            <div class="bar-value">1.6%<span class="bar-count">42 / 2,671</span></div>
           </div>
           <div class="bar-row raid-row">
             <div class="bar-label">Barrow Deeps</div>
             <div class="bar-track"><div class="bar-fill red" style="width:0%"></div></div>
-            <div class="bar-value">0%<span class="bar-count">0 / 2,368</span></div>
+            <div class="bar-value">0%<span class="bar-count">0 / 2,539</span></div>
           </div>
           <div class="bar-row raid-row">
             <div class="bar-label">Onyxia’s Lair</div>
             <div class="bar-track"><div class="bar-fill green" style="width:100%"></div></div>
-            <div class="bar-value">100%<span class="bar-count">1,428 / 1,428</span></div>
+            <div class="bar-value">100%<span class="bar-count">1,746 / 1,746</span></div>
           </div>
         </div>
         <p class="data-note" style="margin-top:16px">Raid data is tracker-observed, not a Blizzard official clear rate. Barrow Deeps’ last three bosses sit behind the Watchers reputation gate; Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill.</p>
@@ -426,9 +426,9 @@
         <div class="chart-head">
           <div>
             <div class="chart-title">Class mix at level 60</div>
-            <div class="chart-sub">150,111 level-60 characters in 2,870 tracked guild rosters</div>
+            <div class="chart-sub">152,570 level-60 characters in 2,895 tracked guild rosters</div>
           </div>
-          <span class="pill">Roster data · Dec 14</span>
+          <span class="pill">Roster data · Dec 15</span>
         </div>
         <div class="class-stack" role="img" aria-label="Level-60 class share: Paladin 13.4%, Druid 13.2%, Warrior 12.6%, Shaman 12.4%, Priest 10.9%, Hunter 10.8%, Rogue 9.3%, Mage 8.9%, Warlock 8.6%.">
           <div class="class-seg" style="width:13.4%;background:#b58900" title="Paladin 13.4%"></div>
@@ -459,28 +459,16 @@
   </section>
 
   <footer>
-    WoW: Forever Metrics · December 14, 2026 · <a href="index.html">Back to today’s news</a>
+    WoW: Forever Metrics · December 15, 2026 · <a href="index.html">Back to today’s news</a>
   </footer>
 </div>
 <script>
 (() => {
-  const period = 60 * 60 * 1000;
-  const startedAt = Date.now();
-  const status = document.getElementById('refresh-status');
   const updated = document.getElementById('last-updated');
   const modified = new Date(document.lastModified);
   if (!Number.isNaN(modified.getTime())) {
     updated.textContent = 'Last updated ' + modified.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
   }
-  const tick = () => {
-    const left = Math.max(0, period - (Date.now() - startedAt));
-    const mins = Math.floor(left / 60000);
-    const secs = Math.floor((left % 60000) / 1000);
-    status.textContent = 'Auto-refresh in ' + mins + ':' + String(secs).padStart(2, '0');
-  };
-  tick();
-  setInterval(tick, 1000);
-  setTimeout(() => window.location.reload(), period);
 })();
 </script>
 </body>
