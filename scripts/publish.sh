@@ -4,7 +4,7 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
-KIND="${1:?usage: publish.sh <news|metrics|wow|gw|all> [commit message]}"
+KIND="${1:?usage: publish.sh <news|metrics|wow|gw|world|all> [commit message]}"
 
 case "$KIND" in
   news)
@@ -23,8 +23,12 @@ case "$KIND" in
     FILES=(games-workshop.html data/wahapedia.js content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html)
     DEFAULT_MSG="Daily Games Workshop digest"
     ;;
+  world)
+    FILES=(world-news.html content/world-news.html content/world-news.meta.json templates/world-news.html)
+    DEFAULT_MSG="World news digest"
+    ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html data/bosses.js data/wahapedia.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json content/games-workshop.html content/games-workshop.meta.json templates/index.html templates/metrics.html templates/games-workshop.html)
+    FILES=(index.html metrics.html games-workshop.html world-news.html data/bosses.js data/wahapedia.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json content/games-workshop.html content/games-workshop.meta.json content/world-news.html content/world-news.meta.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)

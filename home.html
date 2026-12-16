@@ -99,7 +99,7 @@
   .pill.official { color: var(--yellow); border-color: rgba(181, 137, 0, .5); background: rgba(181, 137, 0, .10); }
   .pill.community { color: var(--violet); border-color: rgba(108, 113, 196, .55); background: rgba(108, 113, 196, .12); }
   .home-grid {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px;
     margin-top: 34px; align-items: start;
   }
   .home-column {
@@ -109,12 +109,14 @@
   }
   .home-column.wow { border-color: rgba(42, 161, 152, .34); }
   .home-column.gw { border-color: rgba(181, 137, 0, .38); }
+  .home-column.world { border-color: rgba(108, 113, 196, .42); }
   .column-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
   .section-kicker {
     display: block; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase;
     color: var(--yellow); font-weight: 800; margin-bottom: 4px;
   }
   .home-column.wow .section-kicker { color: var(--cyan); }
+  .home-column.world .section-kicker { color: #b3b7ee; }
   h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.7rem); letter-spacing: -.02em; color: var(--base3); }
   .column-sub { margin: 8px 0 0; color: var(--muted); font-size: .86rem; max-width: 520px; min-height: 1.3em; }
   .column-link {
@@ -133,6 +135,9 @@
   .news-item.community-card { border-left-color: var(--violet); }
   .news-item.competitive-card { border-left-color: var(--cyan); }
   .news-item.rumor-card { border-left-color: var(--orange); }
+  .news-item.verified-card { border-left-color: var(--green); }
+  .news-item.analysis-card { border-left-color: var(--violet); }
+  .news-item.context-card { border-left-color: var(--orange); }
   .news-item.positive { border-left-color: var(--green); }
   .news-item.negative { border-left-color: var(--red); }
   .news-item h3 { margin: 0; font-size: 1rem; line-height: 1.34; letter-spacing: -.005em; color: var(--base2); }
@@ -490,9 +495,13 @@
         <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h14l2 2v4l-2 2h-5v10h-4V11H5l-2-2V5Z"/></svg>
         <span>Games Workshop</span>
       </a>
+      <a class="side-link" href="world-news.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+        <span>World News</span>
+      </a>
     </div>
     </nav>
-  <div class="sidebar-foot">Top stories from both sections, refreshed with each daily digest.</div>
+  <div class="sidebar-foot">Top stories from every section: WoW and Games Workshop daily, World News every 2 hours.</div>
   </aside>
   <div class="page-col">
     <div class="mobile-bar">
@@ -506,11 +515,11 @@
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Home</div>
     <h1>Today’s Top News</h1>
-    <p class="subtitle">Up to five top stories from each digest section, pulled straight from the latest <a href="index.html">WoW: Forever</a> and <a href="games-workshop.html">Games Workshop</a> pages.</p>
+    <p class="subtitle">Up to five top stories from each section, pulled straight from the latest <a href="index.html">WoW: Forever</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> pages.</p>
     <div class="meta-row">
       <span class="pill official">Top 5 per section</span>
       <span class="pill">Synced from section pages</span>
-      <span class="pill">Updated with each daily digest</span>
+      <span class="pill">World News refreshes every 2 hours</span>
     </div>
   </header>
 
@@ -548,12 +557,29 @@
         <a href="games-workshop.html#competitive-40k">Competitive 40k &amp; AoS →</a>
       </div>
     </section>
+
+    <section class="home-column world" id="world-news" aria-labelledby="world-news-title">
+      <div class="column-head">
+        <div>
+          <span class="section-kicker">Sub-section 03</span>
+          <h2 id="world-news-title">World News</h2>
+          <p class="column-sub">Loading latest World News digest…</p>
+        </div>
+      </div>
+      <div class="news-list" aria-live="polite">
+        <p class="loading">Loading top stories…</p>
+      </div>
+      <div class="column-foot">
+        <a class="column-link" href="world-news.html">All World News →</a>
+        <a href="world-news.html#investments">Investments · AI · Software →</a>
+      </div>
+    </section>
   </main>
   <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
   <footer>
     PexegoUva News Digest · Home · Top stories are read live from the section pages when this page opens.<br>
-    <a href="home.html">Home</a> · <a href="index.html">WoW News</a> · <a href="metrics.html">WoW Metrics</a> · <a href="games-workshop.html">Games Workshop</a><br>
+    <a href="home.html">Home</a> · <a href="index.html">WoW News</a> · <a href="metrics.html">WoW Metrics</a> · <a href="games-workshop.html">Games Workshop</a> · <a href="world-news.html">World News</a><br>
     Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
   </footer>
   </div>
@@ -576,6 +602,14 @@ const FEEDS = [
       return Array.from(doc.querySelectorAll('.card')).filter((card) =>
         !card.closest('.competitive-section, #gw-community, #gw-deep-summary')
       );
+    }
+  },
+  {
+    id: 'world-news',
+    page: 'world-news.html',
+    empty: 'No World News stories found.',
+    select(doc) {
+      return Array.from(doc.querySelectorAll('#world-top .card'));
     }
   }
 ];
@@ -627,7 +661,7 @@ function cardUrl(card) {
 }
 
 function cardType(card) {
-  for (const type of ['official-card', 'community-card', 'competitive-card', 'rumor-card', 'positive', 'negative']) {
+  for (const type of ['official-card', 'community-card', 'competitive-card', 'rumor-card', 'verified-card', 'analysis-card', 'context-card', 'positive', 'negative']) {
     if (card.classList.contains(type)) return type;
   }
   return '';
