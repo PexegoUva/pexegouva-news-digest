@@ -15,21 +15,70 @@ The site has a home page and two independent sections, each with its own pages, 
 - Competitive rules tooltips use the **Wahapedia** CSV data export via `data/wahapedia.js`, refreshed daily by `.github/workflows/sync-wahapedia.yml` and `scripts/sync-wahapedia.py`.
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
 - Boss detail modals (loot, race firsts, first 10 guild kills, Warcraft Logs intelligence) read `data/bosses.js`, generated from WoW Forever Progress boss pages by `scripts/sync-boss-details.py`.
-- Local OpenCode automations regenerate the sections and push `update/*` branches:
-  - **Daily WoW Forever news digest** (14:00 CET) — owns `index.html` and `metrics.html`.
-  - **Daily Games Workshop news digest** (14:30 CET) — owns `games-workshop.html`, including competitive Age of Sigmar and the Ork / Black Templars 40k list guides.
-- GitHub Actions opens a PR for each `update/*` branch and squash-merges it to `main`.
-  Requires **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**.
-- Git pushes use the `github-personal` SSH alias (PexegoUva), independent of the work identity on `github.com`.
-- GitHub Pages serves the site from `main` at `https://pexegouva.github.io/pexegouva-news-digest/`.
+
+## Templates own the HTML; automations own the content
+
+The published root HTML pages are **generated**. They are never edited by hand or by an automation:
+
+| Main-owned file | What it owns |
+| --- | --- |
+| `templates/<page>.html` | Full document shell: `<head>`, palette/CSS, sidebar, mobile bar, filter bar, hero, footer, inline JS, boss modal, service-worker registration, Wahapedia tooltip widget and battlefield-guide renderer. |
+| `scripts/build.py` | Validates `content/` and assembles `templates/` + `content/` into the root pages. |
+| `content/<page>.meta.json` | Per-run title/date/hero copy and meta pills. |
+| `content/<page>.html` | Per-run `<main>` content sections only. |
+| `data/*.js` | External datasets (`bosses.js`, `wahapedia.js`). |
+
+Which files feed each page:
+
+- `index.html` ← `templates/index.html` + `content/index.html` + `content/index.meta.json`
+- `metrics.html` ← `templates/metrics.html` + `content/metrics.html` + `content/metrics.meta.json`
+- `games-workshop.html` ← `templates/games-workshop.html` + `content/games-workshop.html` + `content/games-workshop.meta.json`
+
+Build and verify:
+
+```bash
+python3 scripts/build.py          # rebuild the three HTML pages
+python3 scripts/build.py --check  # fail if the root HTML is out of sync
+```
+
+`scripts/build.py` rejects automations that try to write a full document or touch the template contract: it refuses `<html>/<head>/<body>/<style>/<script>/<link>/<meta>` and inline event handlers in content, rejects unknown CSS classes and unsupported inline styles, checks that template anchors resolve, and requires the page metadata fields.
+
+### What daily automations may write
+
+Daily automations only replace these files each run:
+
+- **Daily WoW Forever news digest** (14:00 CET): `content/index.html`, `content/index.meta.json`, `content/metrics.html`, `content/metrics.meta.json`, and `data/bosses.js` when refreshed.
+- **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`.
+
+They must not edit `templates/`, `scripts/`, `home.html`, the other section's content, or the generated root HTML pages. The fixed feature widgets stay in the templates:
+
+- **Battlefield guides** for the four competitive playbook cards (`ork-wagon`, `ork-bully`, `bt-assault`, `bt-fist`) and the AoS primer are injected from the template renderer after the "How to play" block / AoS snapshot. The guide data lives in `templates/games-workshop.html`.
+- **Wahapedia tooltips** and the "Rules synced from Wahapedia" section labels are injected by the template script; content only needs the usual `.unit-chip`, `.playbook-card`, `.rule-strip` and `.meta-bar-row` markup.
+- **Boss modals** on `metrics.html` are owned by the template.
+- **Mobile/sidebar/filter/footer/PWA behavior** is owned by the templates.
+
+### Publishing
+
+GitHub Actions opens a PR for each `update/*` branch and squash-merges it to `main`.
+Requires **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**.
+Git pushes use the `github-personal` SSH alias (PexegoUva), independent of the work identity on `github.com`.
+GitHub Pages serves the site from `main` at `https://pexegouva.github.io/pexegouva-news-digest/`.
+
+```bash
+python3 scripts/build.py
+./scripts/publish.sh wow "Daily WoW Forever digest"
+./scripts/publish.sh gw "Daily Games Workshop digest"
+./scripts/publish.sh all "Update all pages"
+```
+
+`publish.sh` runs `scripts/build.py` first, then stages the content files, generated root pages and the relevant template, commits and pushes an `update/*` branch. The auto-PR workflow runs `python3 scripts/build.py --check` before opening/merging.
 
 ## Publishing manually
 
 ```bash
 ./scripts/publish.sh news "Update WoW news"
 ./scripts/publish.sh metrics "Refresh WoW metrics"
+./scripts/publish.sh wow "Update WoW news and metrics"
 ./scripts/publish.sh gw "Update Games Workshop digest"
 ./scripts/publish.sh all "Update all pages"
 ```
-
-The script stages the changed page(s), commits, and pushes an `update/*` branch. GitHub Actions then opens and merges the PR.

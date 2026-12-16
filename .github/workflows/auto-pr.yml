@@ -17,6 +17,9 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check templates and content build in sync
+        run: python3 scripts/build.py --check
+
       - name: Create and merge PR
         env:
           GH_TOKEN: ${{ github.token }}

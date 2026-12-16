@@ -1,4 +1,4 @@
-const CACHE = 'pexegouva-news-digest-v10';
+const CACHE = 'pexegouva-news-digest-v11';
 const APP_SHELL = [
   './',
   './home.html',
