@@ -1983,6 +1983,17 @@
     }
     return null;
   };
+  const ruleAliases = Object.entries(ruleTerms)
+    .map(([term, key]) => ({ term: normalize(term), label: term, key }))
+    .filter((item) => item.term && rules[item.key])
+    .sort((a, b) => b.term.length - a.term.length);
+  const findRuleMatch = (text) => {
+    const haystack = ' ' + normalize(text) + ' ';
+    for (const alias of ruleAliases) {
+      if (haystack.includes(' ' + alias.term + ' ')) return alias;
+    }
+    return null;
+  };
 
   const factionAliases = Object.entries(aos.factionAliases || {})
     .map(([term, key]) => ({ term, key }))
@@ -2223,11 +2234,19 @@
     const firstLabel = Array.from(chip.children).find((child) => child.tagName === 'SPAN' && !child.classList.contains('unit-cost') && !child.classList.contains('delta'));
     const chipText = firstLabel ? firstLabel.textContent : chip.textContent;
     if (!key || !units[key]) key = findUnitKey(chipText);
-    if (!key || !units[key]) return;
+    if (key && units[key]) {
+      chip.classList.add('waha-ref');
+      chip.tabIndex = 0;
+      chip.setAttribute('role', 'button');
+      bindTrigger(chip, 'unit', key, chipText.trim());
+      return;
+    }
+    const ruleMatch = findRuleMatch(chipText) || findRuleMatch(chip.textContent);
+    if (!ruleMatch) return;
     chip.classList.add('waha-ref');
     chip.tabIndex = 0;
     chip.setAttribute('role', 'button');
-    bindTrigger(chip, 'unit', key, chipText.trim());
+    bindTrigger(chip, 'rule', ruleMatch.key, ruleMatch.label);
   });
 
   document.querySelectorAll('.meta-bar-row').forEach((row) => {

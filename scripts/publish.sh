@@ -20,7 +20,7 @@ case "$KIND" in
     DEFAULT_MSG="Daily WoW Forever digest"
     ;;
   gw)
-    FILES=(games-workshop.html content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html)
+    FILES=(games-workshop.html data/wahapedia.js content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html)
     DEFAULT_MSG="Daily Games Workshop digest"
     ;;
   all)
