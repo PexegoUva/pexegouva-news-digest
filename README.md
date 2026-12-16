@@ -12,9 +12,14 @@ The site has a home page and two independent sections, each with its own pages, 
 
 - Plain static HTML/CSS plus a manifest and service worker, so Chrome can install it as a PWA.
 - Solarized Dark theme with an embedded WoW favicon.
-- Competitive rules tooltips use the **Wahapedia** CSV data export via `data/wahapedia.js`, refreshed daily by `.github/workflows/sync-wahapedia.yml` and `scripts/sync-wahapedia.py`.
+- Competitive rules tooltips use the **Wahapedia** CSV data export via `data/wahapedia.js`, refreshed daily by `.github/workflows/sync-wahapedia.yml` and `scripts/sync-wahapedia.py` (which also auto-discovers new Ork/Space Marine datasheet and detachment chip labels from `content/games-workshop.html`). Every `.unit-chip` must resolve to a unit or rule; `scripts/build.py` fails otherwise.
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
 - Boss detail modals (loot, race firsts, first 10 guild kills, Warcraft Logs intelligence) read `data/bosses.js`, generated from WoW Forever Progress boss pages by `scripts/sync-boss-details.py`.
+
+## Architecture decisions
+
+- [ADR 0001 — Templates own the HTML, daily automations own the content](docs/adr/0001-templates-own-html-automations-own-content.md)
+- [ADR 0002 — Wahapedia tooltip resolution must cover every competitive `.unit-chip`](docs/adr/0002-wahapedia-tooltip-coverage.md)
 
 ## Templates own the HTML; automations own the content
 
