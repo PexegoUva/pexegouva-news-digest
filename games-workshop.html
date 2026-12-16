@@ -414,7 +414,7 @@
   .to-top:hover { border-color: var(--cyan); color: var(--base3); }
   .filter-bar {
     display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    margin: 0 0 22px; padding: 9px 12px;
+    margin: 22px 0 22px; padding: 9px 12px;
     border: 1px solid var(--base01); border-radius: 13px;
     background: rgba(0, 43, 54, .58);
     transition: border-color .16s ease, box-shadow .16s ease;
@@ -458,6 +458,7 @@
     .source-date { text-align: left; }
     .to-top { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); width: 42px; height: 42px; }
   }
+  @media (max-width: 780px) { .filter-bar { margin-top: 16px; } }
   @media (max-width: 600px) { .filter-kbd { display: none; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
