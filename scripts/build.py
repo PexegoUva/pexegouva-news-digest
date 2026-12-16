@@ -35,6 +35,11 @@ PAGES = {
         "body": "games-workshop.html",
         "meta": "games-workshop.meta.json",
     },
+    "world-news.html": {
+        "template": "world-news.html",
+        "body": "world-news.html",
+        "meta": "world-news.meta.json",
+    },
 }
 
 EXTRA_CLASSES = {
