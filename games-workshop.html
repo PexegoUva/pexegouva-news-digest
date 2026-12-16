@@ -13,13 +13,13 @@
     --base03: #002b36;
     --base02: #073642;
     --base01: #586e75;
-    --base00: #586e75;
-    --base0: #93a1a1;
+    --base00: #657b83;
+    --base0: #839496;
     --base1: #93a1a1;
     --base2: #eee8d5;
-    --base3: #eee8d5;
+    --base3: #fdf6e3;
     --yellow: #b58900;
-    --orange: var(--yellow);
+    --orange: #cb4b16;
     --red: #dc322f;
     --magenta: #d33682;
     --violet: #6c71c4;
@@ -125,7 +125,9 @@
   }
   .deep-summary h3 { margin: 0 0 6px; color: var(--yellow); font-size: 1.35rem; }
   .deep-summary > p { margin: 0 0 18px; color: var(--base1); max-width: 880px; }
-  .takeaway { display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding: 16px 0; border-top: 1px solid rgba(88, 110, 117, .65); }
+  .takeaway { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding: 16px 0; border-top: 1px solid rgba(88, 110, 117, .65); }
+  .takeaway > * { min-width: 0; }
+  .takeaway h4, .takeaway p { overflow-wrap: anywhere; }
   .takeaway:first-of-type { border-top: 0; padding-top: 6px; }
   .takeaway-num {
     width: 30px; height: 30px; border-radius: 50%;
@@ -134,7 +136,7 @@
     color: var(--base2); font-weight: 800; font-size: .86rem;
   }
   .takeaway h4 { margin: 4px 0 6px; font-size: 1.02rem; color: var(--base2); }
-  .takeaway p { margin: 0; color: var(--base2); }
+  .takeaway p { margin: 0; color: #c5cfcc; }
   .watch-next {
     margin-top: 18px; padding-top: 16px; border-top: 1px dashed rgba(181, 137, 0, .42);
   }
@@ -924,32 +926,119 @@
     .sidebar, .mobile-bar, .nav-scrim { display: none !important; }
     .wrap { display: block; max-width: none; padding: 0; }
   }
-
-  /* Standalone single-column layout (no sidebar on this page) */
-  .wrap { display: block; max-width: 1120px; margin: 0 auto; padding: 40px 22px 64px; }
-  @media (max-width: 1024px) {
-    .wrap { display: block; max-width: 1120px; padding: 22px 14px 44px; }
-    .nav-stack { margin: -22px -14px 16px; padding: 12px 14px; }
-  }
-  @media (max-width: 780px) {
-    .wrap { padding: 22px 14px 44px; }
-    .nav-stack { margin: -22px -14px 16px; padding: 9px 14px; }
-  }
-  @media print {
-    .wrap { display: block; max-width: none; padding: 0; }
-  }
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="read-progress" aria-hidden="true"><span></span></div>
 <div class="wrap">
-  <div class="nav-stack">
-    <nav class="page-tabs" aria-label="Digest sections">
-      <a href="index.html">WoW: Forever</a>
-      <a class="active" aria-current="page" href="games-workshop.html">Games Workshop</a>
+  <div class="nav-scrim" aria-hidden="true"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Site navigation">
+    <div class="sidebar-head">
+      <a class="brand" href="home.html" aria-label="PexegoUva News Digest home">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span class="brand-text"><strong>PexegoUva</strong><small>News Digest</small></span>
+      </a>
+      <button class="sidebar-close" type="button" aria-label="Close navigation">×</button>
+    </div>
+    <nav class="side-nav" aria-label="Site navigation">
+    <div class="side-group">
+      <span class="side-label">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+        Sections
+      </span>
+      <a class="side-link" href="home.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+        <span>Home</span>
+      </a>
+      <a class="side-link" href="index.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M6.5 8l2.7 8 2.8-6 2.8 6 2.7-8"/></svg>
+        <span>WoW: Forever</span>
+      </a>
+      <div class="side-sub">
+        <a class="side-sublink" href="index.html">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1"/><path d="M8 9h7M8 13h7M8 17h4"/></svg>
+          <span>WoW News</span>
+        </a>
+        <a class="side-sublink" href="metrics.html">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 17v-5M12 17V7M17 17v-8"/></svg>
+          <span>WoW Metrics</span>
+        </a>
+      </div>
+      <a class="side-link active" aria-current="page" href="games-workshop.html">
+        <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h14l2 2v4l-2 2h-5v10h-4V11H5l-2-2V5Z"/></svg>
+        <span>Games Workshop</span>
+      </a>
+    </div>
+    <div class="side-group">
+      <span class="side-label">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+        On this page
+      </span>
+      <div class="side-toc">
+        <a href="#gw-summary">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+          <span>TL;DR</span>
+        </a>
+        <span class="side-sub-label">Official news</span>
+        <a href="#gw-40k">
+          <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.8 8.8C8.4 6.8 5.2 6 1.4 6.6 3.8 7.5 5.4 8.8 6.2 10.4 4.6 10.1 3 10 1.6 10.3 3.8 11.4 5.5 12.7 6.5 14.2 5 14.1 3.5 14.2 2.2 14.7 4.8 15.8 7.5 16 10 15.2Z"/><path d="M13.2 8.8C15.6 6.8 18.8 6 22.6 6.6 20.2 7.5 18.6 8.8 17.8 10.4 19.4 10.1 21 10 22.4 10.3 20.2 11.4 18.5 12.7 17.5 14.2 19 14.1 20.5 14.2 21.8 14.7 19.2 15.8 16.5 16 14 15.2Z"/><path d="M11.8 8.8 9.6 7.4 8.2 4.8 10.4 5.6 12 7.6Z"/><path d="M12.2 8.8 14.4 7.4 15.8 4.8 13.6 5.6 12 7.6Z"/><path d="M11.2 9 12.8 9 13.2 15.2 15 19.2 12 17.7 9 19.2 10.8 15.2Z"/></svg>
+          <span>Warhammer 40,000</span>
+        </a>
+        <a href="#gw-aos">
+          <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.5 13.3 8.9 16.6 7.4 15.1 10.7 22.5 12 15.1 13.3 16.6 16.6 13.3 15.1 12 22.5 10.7 15.1 7.4 16.6 8.9 13.3 1.5 12 8.9 10.7 7.4 7.4 10.7 8.9Z"/></svg>
+          <span>Age of Sigmar</span>
+        </a>
+        <a href="#gw-old-world">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 10 4-2.5 7-5.5 7-10V6l-7-3Z"/><path d="M12 7v9"/></svg>
+          <span>The Old World</span>
+        </a>
+        <a href="#gw-blood-bowl">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="13" r="5.5"/><path d="M12 4v3.5M4 13h3M20 13h-3M6 7l2.2 2.2M18 7l-2.2 2.2M9.5 13h5"/></svg>
+          <span>Blood Bowl</span>
+        </a>
+        <span class="side-sub-label">Competitive play</span>
+        <a href="#competitive-40k">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" y1="14" x2="9" y2="18"/><line x1="7" y1="17" x2="4" y2="20"/><line x1="3" y1="19" x2="5" y2="21"/></svg>
+          <span>Competitive 40k</span>
+        </a>
+        <div class="side-toc-sub">
+          <a href="#orks-lists">
+            <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M12 22.2C9.5 20.7 6.9 18.3 6 16 5.4 14.7 5.2 13.3 5.4 12 3.1 10.3 1.4 7.8 1 4.3 3.9 5.8 6.1 8 7.1 10.6 8 9.4 9.6 8.7 12 8.7 14.4 8.7 16 9.4 16.9 10.6 17.9 8 20.1 5.8 23 4.3 22.6 7.8 20.9 10.3 18.6 12 18.8 13.3 18.6 14.7 18 16 17.1 18.3 14.5 20.7 12 22.2ZM8.7 11l2.1-.4.3 1.4-2.1.4Zm6.6 0-2.1-.4-.3 1.4 2.1.4ZM11 17l1-1 1 1-1 1.3Z"/></svg>
+            <span>Ork lists</span>
+          </a>
+          <a href="#bt-lists">
+            <svg class="side-ico solid" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10l-2.5 7.5L22 7v10l-7.5-2.5L17 22H7l2.5-7.5L2 17V7l7.5 2.5Z"/></svg>
+            <span>Black Templars lists</span>
+          </a>
+        </div>
+        <a href="#competitive-aos">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" y1="14" x2="9" y2="18"/><line x1="7" y1="17" x2="4" y2="20"/><line x1="3" y1="19" x2="5" y2="21"/></svg>
+          <span>Competitive AoS</span>
+        </a>
+        <span class="side-sub-label">Community</span>
+        <a href="#gw-community">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v10H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>
+          <span>Player sentiment</span>
+        </a>
+        <span class="side-sub-label">Reference</span>
+        <a href="#gw-sources">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20"/><path d="M8 7h8M8 10.5h5"/></svg>
+          <span>Sources &amp; method</span>
+        </a>
+      </div>
+    </div>
     </nav>
-  </div>
+  <div class="sidebar-foot">Warhammer news and competitive coverage, refreshed daily at 14:30 CET.</div>
+  </aside>
+  <div class="page-col">
+    <div class="mobile-bar">
+      <button class="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <span class="mobile-page-title">Games Workshop</span>
+    </div>
 
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Games Workshop Intelligence Briefing</div>
@@ -962,20 +1051,6 @@
       <span class="pill">Updated 2026-12-16 · 14:45 CET</span>
     </div>
   </header>
-
-  <nav class="toc" aria-label="Games Workshop sections">
-    <a href="#gw-summary">TL;DR</a>
-    <a href="#gw-40k">Warhammer 40,000</a>
-    <a href="#gw-aos">Age of Sigmar</a>
-    <a href="#gw-old-world">The Old World</a>
-    <a href="#gw-blood-bowl">Blood Bowl</a>
-    <a href="#competitive-40k">Competitive 40k</a>
-    <a href="#orks-lists">Ork lists</a>
-    <a href="#bt-lists">Black Templars lists</a>
-    <a href="#competitive-aos">Competitive AoS</a>
-    <a href="#gw-community">Player sentiment</a>
-    <a href="#gw-sources">Sources &amp; method</a>
-  </nav>
 
   <main id="main">
   <div class="filter-bar" role="search">
@@ -2136,11 +2211,67 @@
 
   <footer>
     PexegoUva News Digest · Games Workshop · Self-contained HTML report · Open in any modern browser.<br>
+    <a href="home.html">Home</a> · <a href="index.html">WoW News</a> · <a href="games-workshop.html">Games Workshop</a><br>
     Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
   </footer>
+  </div>
 </div>
 <script>
 (() => {
+  const bar = document.querySelector('.mobile-bar');
+  const setNavHeight = () => {
+    const visible = bar && getComputedStyle(bar).display !== 'none';
+    document.documentElement.style.setProperty('--nav-h', (visible ? bar.getBoundingClientRect().height : 0) + 'px');
+  };
+  setNavHeight();
+  window.addEventListener('resize', setNavHeight);
+  if (bar && 'ResizeObserver' in window) new ResizeObserver(setNavHeight).observe(bar);
+
+  const sidebar = document.getElementById('sidebar');
+  const toggle = document.querySelector('.menu-toggle');
+  const scrim = document.querySelector('.nav-scrim');
+  const closeBtn = document.querySelector('.sidebar-close');
+  const mobileQuery = window.matchMedia('(max-width: 1024px)');
+  let lastFocus = null;
+  const setOpen = (open) => {
+    if (!sidebar) return;
+    const isOpen = sidebar.classList.contains('open');
+    if (isOpen === open) return;
+    sidebar.classList.toggle('open', open);
+    document.body.classList.toggle('drawer-open', open);
+    if (toggle) toggle.setAttribute('aria-expanded', String(open));
+    if (open) {
+      lastFocus = document.activeElement;
+      const target = closeBtn || sidebar.querySelector('a[href], button');
+      if (target) requestAnimationFrame(() => {
+        if (sidebar.classList.contains('open')) target.focus({ preventScroll: true });
+      });
+    } else if (lastFocus && mobileQuery.matches) {
+      lastFocus.focus({ preventScroll: true });
+    }
+  };
+  if (toggle) toggle.addEventListener('click', () => setOpen(!sidebar.classList.contains('open')));
+  if (scrim) scrim.addEventListener('click', () => setOpen(false));
+  if (closeBtn) closeBtn.addEventListener('click', () => setOpen(false));
+  if (sidebar) sidebar.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href]');
+    if (link && mobileQuery.matches) setOpen(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (!sidebar || !sidebar.classList.contains('open')) return;
+    if (event.key === 'Escape') { event.preventDefault(); setOpen(false); return; }
+    if (event.key !== 'Tab') return;
+    const focusables = Array.from(sidebar.querySelectorAll('a[href], button:not([disabled])')).filter((el) => el.getClientRects().length > 0);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+  });
+  const onBreakpoint = (event) => { if (!event.matches) setOpen(false); };
+  if (mobileQuery.addEventListener) mobileQuery.addEventListener('change', onBreakpoint);
+  else if (mobileQuery.addListener) mobileQuery.addListener(onBreakpoint);
+
   const progress = document.querySelector('.read-progress span');
   const toTop = document.querySelector('.to-top');
   const root = document.documentElement;
@@ -2155,9 +2286,10 @@
   if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
 })();
 (() => {
-  const links = Array.from(document.querySelectorAll('.toc a[href^="#"]'));
+  const links = Array.from(document.querySelectorAll('.side-toc a[href^="#"]'));
   if (!links.length) return;
   const targets = links.map((link) => document.getElementById(link.getAttribute('href').slice(1)));
+  const sidebar = document.getElementById('sidebar');
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let current = '';
   const setActive = (id) => {
@@ -2168,14 +2300,27 @@
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
     });
+    if (sidebar && !reduceMotion && window.matchMedia('(min-width: 1025px)').matches && sidebar.scrollHeight > sidebar.clientHeight) {
+      const activeLink = links.find((link) => link.getAttribute('href') === '#' + id);
+      if (!activeLink) return;
+      const sideBox = sidebar.getBoundingClientRect();
+      const linkBox = activeLink.getBoundingClientRect();
+      const linkTop = linkBox.top - sideBox.top + sidebar.scrollTop;
+      const linkBottom = linkTop + linkBox.height;
+      if (linkTop < sidebar.scrollTop + 12) sidebar.scrollTo({ top: Math.max(0, linkTop - 12), behavior: 'smooth' });
+      else if (linkBottom > sidebar.scrollTop + sidebar.clientHeight - 12) sidebar.scrollTo({ top: linkBottom - sidebar.clientHeight + 12, behavior: 'smooth' });
+    }
   };
   let ticking = false;
   const update = () => {
     ticking = false;
+    const mobileBar = document.querySelector('.mobile-bar');
+    const offset = mobileBar && getComputedStyle(mobileBar).display !== 'none' ? mobileBar.offsetHeight : 0;
+    const threshold = offset + 100;
     let found = '';
     targets.forEach((target) => {
-      if (!target) return;
-      if (target.getBoundingClientRect().top <= 130) found = target.id;
+      if (!target || target.hidden || target.closest('[hidden]')) return;
+      if (target.getBoundingClientRect().top <= threshold) found = target.id;
     });
     if (found) setActive(found);
   };
@@ -2199,6 +2344,7 @@
   const wrappers = Array.from(document.querySelectorAll('.grid, .video-grid, .deep-summary'));
   const headings = Array.from(document.querySelectorAll('h3')).filter((h) => !h.closest('.card, .video-card, .deep-summary'));
   const sectionHeads = Array.from(document.querySelectorAll('.section-head'));
+  const sections = Array.from(document.querySelectorAll('main > section')).filter((section) => section.querySelector('.card, .video-card, .takeaway'));
   const summaries = Array.from(document.querySelectorAll('.summary'));
   const notes = Array.from(document.querySelectorAll('.data-note, .note'));
   const apply = () => {
@@ -2237,7 +2383,7 @@
       let el = head.nextElementSibling;
       while (el) {
         if (el.matches('section')) break;
-        if (el.matches('.section-head') && !head.classList.contains('game-head')) break;
+        if (el.matches('.section-head') && (head.classList.contains('game-head') || !el.classList.contains('game-head'))) break;
         if (el.matches('.card, .video-card, .takeaway')) {
           sawTarget = true;
           if (!el.hidden) hasVisible = true;
@@ -2249,6 +2395,11 @@
         el = el.nextElementSibling;
       }
       head.hidden = sawTarget && !hasVisible;
+    });
+    sections.forEach((section) => {
+      if (!active) { section.hidden = false; return; }
+      const inner = Array.from(section.querySelectorAll('.card, .video-card, .takeaway'));
+      section.hidden = inner.length > 0 && inner.every((el) => el.hidden);
     });
     const count = targets.filter((el) => !el.hidden).length;
     clearBtn.hidden = !active;
@@ -2283,10 +2434,10 @@
     input.focus();
     input.select();
   });
-  document.querySelectorAll('.toc a[href^="#"]').forEach((link) => {
+  document.querySelectorAll('.side-toc a[href^="#"]').forEach((link) => {
     link.addEventListener('click', () => {
       const target = document.getElementById(link.getAttribute('href').slice(1));
-      if (input.value.trim() && target && target.closest('[hidden]')) {
+      if (input.value.trim() && target && (target.hidden || target.closest('[hidden]'))) {
         input.value = '';
         apply();
       }
