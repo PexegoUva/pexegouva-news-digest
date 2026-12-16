@@ -664,6 +664,186 @@
     .sidebar, .mobile-bar, .nav-scrim { display: none !important; }
     .wrap { display: block; max-width: none; padding: 0; }
   }
+
+  /* Boss detail modal */
+  .boss-card[role="button"] {
+    cursor: pointer;
+    transition: border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+  }
+  .boss-card[role="button"]:hover,
+  .boss-card[role="button"]:focus-visible {
+    border-color: var(--cyan);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .32);
+  }
+  body.boss-modal-open { overflow: hidden; }
+  .boss-modal {
+    position: fixed; inset: 0; z-index: 120;
+    display: grid; place-items: center;
+    padding: 20px;
+  }
+  .boss-modal-backdrop {
+    position: absolute; inset: 0;
+    background: rgba(0, 12, 18, .78);
+    -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+  }
+  .boss-modal-dialog {
+    position: relative;
+    display: flex; flex-direction: column;
+    width: min(980px, 100%);
+    max-height: min(90dvh, 920px);
+    background: linear-gradient(165deg, var(--base02), var(--base03) 58%);
+    border: 1px solid rgba(42, 161, 152, .55);
+    border-radius: 20px;
+    box-shadow: 0 32px 80px rgba(0, 0, 0, .58);
+    overflow: hidden;
+  }
+  .boss-modal-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    flex: 0 0 auto; padding: 11px 14px 10px 26px;
+    background: rgba(0, 43, 54, .5);
+    border-bottom: 1px solid rgba(88, 110, 117, .35);
+  }
+  .boss-modal-bar-label {
+    color: var(--muted); font-size: .68rem; font-weight: 800;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .boss-modal-dialog:focus { outline: none; }
+  .boss-modal-close {
+    flex: 0 0 auto;
+    width: 34px; height: 34px; padding: 0;
+    display: grid; place-items: center;
+    border-radius: 50%; cursor: pointer;
+    color: var(--base2); background: rgba(0, 43, 54, .82);
+    border: 1px solid rgba(88, 110, 117, .8);
+    font: inherit; font-size: 1.25rem; line-height: 1;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .boss-modal-close:hover { color: var(--base3); border-color: var(--cyan); background: rgba(7, 54, 66, .96); }
+  .boss-modal-body {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 22px 26px 28px;
+    scrollbar-width: thin; scrollbar-color: var(--base01) transparent;
+  }
+  .boss-modal-hero {
+    display: grid; grid-template-columns: 260px minmax(0, 1fr);
+    gap: 24px; align-items: center;
+  }
+  .boss-modal-art {
+    position: relative; min-height: 240px;
+    display: grid; place-items: center;
+    padding: 12px;
+    border: 1px solid rgba(88, 110, 117, .5);
+    border-radius: 16px;
+    background:
+      radial-gradient(180px 140px at 50% 58%, rgba(42, 161, 152, .20), transparent 72%),
+      linear-gradient(180deg, rgba(7, 54, 66, .72), rgba(0, 43, 54, .25));
+    overflow: hidden;
+  }
+  .boss-modal-art img {
+    display: block; width: 100%; max-height: 300px; object-fit: contain;
+    filter: drop-shadow(0 16px 24px rgba(0, 0, 0, .45));
+    transition: transform .3s ease;
+  }
+  .boss-modal-art:hover img { transform: scale(1.04) rotate(-1deg); }
+  .boss-modal-art-tag {
+    position: absolute; top: 10px; left: 10px;
+    padding: 3px 8px; border-radius: 999px;
+    font-size: .62rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--cyan); background: rgba(0, 43, 54, .82);
+    border: 1px solid rgba(42, 161, 152, .55);
+  }
+  .boss-modal-art-fallback { display: grid; gap: 8px; place-items: center; text-align: center; }
+  .boss-modal-art-fallback .boss-fallback-mark { width: 72px; height: 72px; font-size: 1.15rem; }
+  .boss-modal-kicker { color: var(--cyan); font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 7px; }
+  .boss-modal-title { margin: 0 0 10px; font-size: clamp(1.65rem, 4vw, 2.3rem); line-height: 1.08; letter-spacing: -.02em; color: var(--base3); }
+  .boss-modal-summary { margin: 0 0 12px; color: var(--base1); font-size: .92rem; }
+  .boss-modal-link { font-size: .82rem; font-weight: 700; }
+  .boss-modal-stats, .boss-modal-intel-stats {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+    margin: 22px 0 6px;
+  }
+  .boss-modal-stat {
+    min-width: 0; padding: 12px 13px; border-radius: 12px;
+    background: rgba(0, 43, 54, .58); border: 1px solid var(--base01);
+  }
+  .boss-modal-stat-value { display: block; color: var(--base3); font-size: 1.22rem; font-weight: 800; line-height: 1.15; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  .boss-modal-stat-label { display: block; margin-top: 3px; color: var(--muted); font-size: .73rem; }
+  .boss-modal-section { margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(88, 110, 117, .45); }
+  .boss-modal-section-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px; }
+  .boss-modal-section h3, .boss-modal-section h4 { margin: 0; color: var(--cyan); font-size: 1rem; }
+  .boss-modal-section-note { color: var(--muted); font-size: .76rem; }
+  .boss-modal-section h4 { margin: 18px 0 9px; color: var(--base2); font-size: .88rem; }
+  .boss-firsts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .boss-first {
+    padding: 12px 14px; border-radius: 12px;
+    background: rgba(0, 43, 54, .45); border: 1px solid rgba(88, 110, 117, .45);
+  }
+  .boss-first-label { color: var(--muted); font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .boss-first-guild { display: block; margin: 3px 0 2px; color: var(--base2); font-size: .95rem; font-weight: 700; }
+  .boss-first-guild.pending { color: var(--muted); font-weight: 600; }
+  .boss-first-detail { display: block; color: var(--base1); font-size: .76rem; overflow-wrap: anywhere; }
+  .boss-first a.boss-first-guild { color: var(--yellow); text-decoration: none; }
+  .boss-first a.boss-first-guild:hover { color: var(--base3); text-decoration: underline; }
+  .boss-table-wrap { overflow-x: auto; border: 1px solid rgba(88, 110, 117, .45); border-radius: 12px; }
+  .boss-table { width: 100%; border-collapse: collapse; font-size: .8rem; }
+  .boss-table th, .boss-table td { padding: 8px 10px; text-align: left; border-top: 1px solid rgba(88, 110, 117, .32); vertical-align: middle; }
+  .boss-table thead th { border-top: 0; color: var(--muted); font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; background: rgba(0, 43, 54, .62); white-space: nowrap; }
+  .boss-table tbody tr:nth-child(even) { background: rgba(0, 43, 54, .22); }
+  .boss-table td.num, .boss-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .boss-table td.rank { color: var(--yellow); font-weight: 800; width: 36px; }
+  .boss-table a { font-weight: 700; }
+  .boss-guild-cell { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; min-width: 130px; }
+  .boss-region { padding: 1px 6px; border-radius: 999px; border: 1px solid var(--base01); color: var(--muted); font-size: .64rem; font-weight: 700; }
+  .boss-loot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .boss-loot-item {
+    display: flex; align-items: center; gap: 10px; min-width: 0;
+    padding: 8px 10px; border-radius: 10px;
+    border: 1px solid rgba(88, 110, 117, .42);
+    background: rgba(0, 43, 54, .42);
+    text-decoration: none;
+    transition: border-color .16s ease, background .16s ease;
+  }
+  .boss-loot-item:hover { border-color: var(--cyan); background: rgba(42, 161, 152, .10); }
+  .boss-loot-item img { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 6px; border: 1px solid rgba(88, 110, 117, .55); }
+  .boss-loot-text { display: flex; flex-direction: column; min-width: 0; }
+  .boss-loot-name { color: var(--base2); font-size: .81rem; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+  .boss-loot-item:hover .boss-loot-name { color: var(--base3); }
+  .boss-loot-slot { color: var(--muted); font-size: .68rem; }
+  .boss-note {
+    margin: 0; padding: 12px 14px; border-radius: 12px;
+    color: var(--base1); background: rgba(0, 43, 54, .42);
+    border: 1px dashed var(--base01); font-size: .83rem;
+  }
+  .boss-intel-kicker { color: var(--muted); font-size: .74rem; }
+  .boss-intel-seen { margin: 12px 0 0; color: var(--muted); font-size: .78rem; }
+  .boss-intel-seen strong { color: var(--base1); }
+  .boss-modal-details { margin-top: 18px; border: 1px solid rgba(88, 110, 117, .42); border-radius: 12px; background: rgba(0, 43, 54, .28); }
+  .boss-modal-details summary { padding: 10px 12px; color: var(--base1); font-size: .82rem; font-weight: 700; cursor: pointer; }
+  .boss-modal-details[open] summary { border-bottom: 1px solid rgba(88, 110, 117, .35); }
+  .boss-modal-details-body { display: grid; gap: 14px; padding: 12px; }
+  .boss-spec-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 12px; }
+  .boss-spec-grid.single { grid-template-columns: 1fr; }
+  .boss-spec-card h5 { margin: 0 0 7px; color: var(--base2); font-size: .78rem; }
+  .boss-spec-card .boss-table-wrap { border-radius: 9px; }
+  .boss-spec-card .boss-table th, .boss-spec-card .boss-table td { padding: 5px 7px; font-size: .72rem; }
+  .boss-spec-card .boss-table td.num { white-space: nowrap; }
+  .boss-modal-source { margin: 24px 0 0; padding-top: 14px; border-top: 1px dashed rgba(88, 110, 117, .45); color: var(--muted); font-size: .74rem; }
+  @media (max-width: 780px) {
+    .boss-modal { padding: 0; align-items: stretch; }
+    .boss-modal-dialog { width: 100%; max-height: 100dvh; height: 100dvh; border-radius: 0; border-left: 0; border-right: 0; }
+    .boss-modal-body { padding: 18px 16px calc(24px + env(safe-area-inset-bottom)); }
+    .boss-modal-bar { padding: 9px 10px 8px 16px; }
+    .boss-modal-hero { grid-template-columns: 1fr; gap: 14px; }
+    .boss-modal-art { min-height: 190px; }
+    .boss-modal-art img { max-height: 220px; }
+    .boss-modal-stats, .boss-modal-intel-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .boss-firsts, .boss-loot, .boss-spec-grid { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .boss-modal { display: none !important; }
+  }
 </style>
 </head>
 <body>
@@ -857,7 +1037,7 @@
               <span>First clear: <strong>who</strong> (8/8)</span>
             </div>
             <div class="boss-grid">
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="chillhowl">
                 <div class="boss-art">
                   <img src="assets/bosses/chillhowl-figur.webp" alt="Chillhowl figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#1</span>
@@ -870,7 +1050,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="elder-tangleclaw">
                 <div class="boss-art">
                   <img src="assets/bosses/elder-tangleclaw-figur.webp" alt="Elder Tangleclaw figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#2</span>
@@ -883,7 +1063,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="khalith-the-dreadspinner">
                 <div class="boss-art">
                   <img src="assets/bosses/khalith-the-dreadspinner-figur.webp" alt="Khalith the Dreadspinner figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#3</span>
@@ -896,7 +1076,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="well-of-sorrow">
                 <div class="boss-art">
                   <img src="assets/bosses/well-of-sorrow-figur.webp" alt="Well of Sorrow figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#4</span>
@@ -909,7 +1089,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="amethrax">
                 <div class="boss-art">
                   <img src="assets/bosses/amethrax-figur.webp" alt="Amethrax figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#5</span>
@@ -922,7 +1102,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="dellynar-songwood">
                 <div class="boss-art">
                   <div class="boss-art-fallback" aria-hidden="true">
                     <span class="boss-fallback-mark">DS</span>
@@ -938,7 +1118,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="ravus-and-darlissa">
                 <div class="boss-art">
                   <img src="assets/bosses/ravus-and-darlissa-figur.webp" alt="Ravus and Darlissa figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#7</span>
@@ -951,7 +1131,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="sonya-darkhallow">
                 <div class="boss-art">
                   <div class="boss-art-fallback" aria-hidden="true">
                     <span class="boss-fallback-mark">SD</span>
@@ -976,7 +1156,7 @@
               <span>First clear: <strong>Vexillum</strong> (13/13)</span>
             </div>
             <div class="boss-grid">
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="bandalar">
                 <div class="boss-art">
                   <img src="assets/bosses/bandalar-figur.webp" alt="Bandalar figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#1</span>
@@ -989,7 +1169,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="ancient-of-decay">
                 <div class="boss-art">
                   <img src="assets/bosses/ancient-of-decay-figur.webp" alt="Ancient of Decay figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#2</span>
@@ -1002,7 +1182,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="time-lost-battalion">
                 <div class="boss-art">
                   <img src="assets/bosses/time-lost-battalion-figur.webp" alt="Time-Lost Battalion figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#3</span>
@@ -1015,7 +1195,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="sylvestris-dusksong">
                 <div class="boss-art">
                   <img src="assets/bosses/sylvestris-dusksong-figur.webp" alt="Sylvestris Dusksong figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#4</span>
@@ -1028,7 +1208,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="old-gloomlurker">
                 <div class="boss-art">
                   <img src="assets/bosses/old-gloomlurker-figur.webp" alt="Old Gloomlurker figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#5</span>
@@ -1041,7 +1221,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="gharalis-the-abyssal">
                 <div class="boss-art">
                   <img src="assets/bosses/gharalis-the-abyssal-figur.webp" alt="Gharalis the Abyssal figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#6</span>
@@ -1054,7 +1234,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="kathris-the-haunted">
                 <div class="boss-art">
                   <img src="assets/bosses/kathris-the-haunted-figur.webp" alt="Kathris the Haunted figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#7</span>
@@ -1067,7 +1247,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="anara-chillwind">
                 <div class="boss-art">
                   <img src="assets/bosses/anara-chillwind-figur.webp" alt="Anara Chillwind figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#8</span>
@@ -1080,7 +1260,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="elder-minderel">
                 <div class="boss-art">
                   <img src="assets/bosses/elder-minderel-figur.webp" alt="Elder Minderel figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#9</span>
@@ -1093,7 +1273,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="tracker-stillwind">
                 <div class="boss-art">
                   <img src="assets/bosses/tracker-stillwind-figur.webp" alt="Tracker Stillwind figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#10</span>
@@ -1106,7 +1286,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="council-of-thorns">
                 <div class="boss-art">
                   <img src="assets/bosses/council-of-thorns-figur.webp" alt="Council of Thorns figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#11</span>
@@ -1119,7 +1299,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="nythus-the-dreambound">
                 <div class="boss-art">
                   <img src="assets/bosses/nythus-the-dreambound-figur.webp" alt="Nythus the Dreambound figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#12</span>
@@ -1132,7 +1312,7 @@
                   </div>
                 </div>
               </article>
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="the-wild-king">
                 <div class="boss-art">
                   <img src="assets/bosses/the-wild-king-figur.webp" alt="The Wild King figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#13</span>
@@ -1154,7 +1334,7 @@
               <span>First clear: <strong>Hanterbart</strong> (1/1)</span>
             </div>
             <div class="boss-grid">
-              <article class="boss-card">
+              <article class="boss-card" role="button" tabindex="0" aria-haspopup="dialog" data-boss="onyxia">
                 <div class="boss-art">
                   <img src="assets/bosses/onyxia.webp" alt="Onyxia figurine render" loading="lazy" decoding="async">
                   <span class="boss-number">#1</span>
@@ -1217,6 +1397,332 @@
   </footer>
   </div>
 </div>
+<div class="boss-modal" id="boss-modal" hidden>
+  <div class="boss-modal-backdrop" data-boss-close></div>
+  <div class="boss-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="boss-modal-title" tabindex="-1">
+    <div class="boss-modal-bar">
+      <span class="boss-modal-bar-label">Boss details</span>
+      <button class="boss-modal-close" type="button" aria-label="Close boss details" data-boss-close>×</button>
+    </div>
+    <div class="boss-modal-body" id="boss-modal-body"></div>
+  </div>
+</div>
+<script src="data/bosses.js"></script>
+<script>
+(() => {
+  const data = window.WOW_BOSS_DETAILS;
+  const modal = document.getElementById('boss-modal');
+  const dialog = modal && modal.querySelector('.boss-modal-dialog');
+  const modalBody = document.getElementById('boss-modal-body');
+  if (!data || !data.bosses || !modal || !dialog || !modalBody) return;
+
+  let lastFocus = null;
+
+  const make = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  };
+
+  const externalLink = (href, text, className) => {
+    const link = make('a', className, text);
+    link.href = href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  };
+
+  const safeColor = (value) => (typeof value === 'string' && /^#[0-9a-f]{3,8}$/i.test(value) ? value : null);
+
+  const initials = (name) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase();
+
+  const artFallback = (name, label) => {
+    const wrap = make('div', 'boss-modal-art-fallback');
+    wrap.append(make('span', 'boss-fallback-mark', initials(name)));
+    wrap.append(make('span', 'boss-fallback-label', label));
+    return wrap;
+  };
+
+  const statGrid = (stats, className) => {
+    const grid = make('div', className || 'boss-modal-stats');
+    stats.forEach(({ label, value }) => {
+      const card = make('div', 'boss-modal-stat');
+      card.append(make('span', 'boss-modal-stat-value', value));
+      card.append(make('span', 'boss-modal-stat-label', label));
+      grid.append(card);
+    });
+    return grid;
+  };
+
+  const table = (headers, rows) => {
+    const wrap = make('div', 'boss-table-wrap');
+    const tbl = make('table', 'boss-table');
+    const thead = make('thead');
+    const headRow = make('tr');
+    headers.forEach((header) => {
+      const config = typeof header === 'object' ? header : { label: header };
+      headRow.append(make('th', config.numeric ? 'num' : '', config.label));
+    });
+    thead.append(headRow);
+    const tbody = make('tbody');
+    rows.forEach((cells) => {
+      const tr = make('tr');
+      cells.forEach((cell) => {
+        const td = make('td', cell.className || '');
+        if (cell.node) td.append(cell.node);
+        else td.textContent = cell.value;
+        tr.append(td);
+      });
+      tbody.append(tr);
+    });
+    tbl.append(thead, tbody);
+    wrap.append(tbl);
+    return wrap;
+  };
+
+  const sectionHead = (title, note) => {
+    const head = make('div', 'boss-modal-section-head');
+    head.append(make('h3', '', title));
+    if (note) head.append(make('span', 'boss-modal-section-note', note));
+    return head;
+  };
+
+  const renderBoss = (boss) => {
+    modalBody.replaceChildren();
+
+    const hero = make('div', 'boss-modal-hero');
+    const art = make('div', 'boss-modal-art');
+    if (boss.render) {
+      const img = make('img');
+      img.src = boss.render;
+      img.alt = boss.name + ' figurine render';
+      img.decoding = 'async';
+      img.addEventListener('error', () => art.replaceChildren(artFallback(boss.name, 'Render unavailable')));
+      art.append(img);
+      art.append(make('span', 'boss-modal-art-tag', '3D render'));
+    } else {
+      art.append(artFallback(boss.name, 'No render yet'));
+    }
+
+    const info = make('div', 'boss-modal-info');
+    const kickerParts = [];
+    if (boss.raid) kickerParts.push(boss.raid);
+    if (boss.bossOrder && boss.bossCount) kickerParts.push('Boss ' + boss.bossOrder + '/' + boss.bossCount);
+    if (boss.players) kickerParts.push(boss.players + '-player raid');
+    info.append(make('div', 'boss-modal-kicker', kickerParts.join(' · ')));
+    const title = make('h2', 'boss-modal-title', boss.name);
+    title.id = 'boss-modal-title';
+    info.append(title);
+    if (boss.summary) info.append(make('p', 'boss-modal-summary', boss.summary));
+    if (boss.url) info.append(externalLink(boss.url, 'Open on WoW Forever Progress ↗', 'boss-modal-link'));
+    hero.append(art, info);
+    modalBody.append(hero);
+
+    if (boss.stats && boss.stats.length) modalBody.append(statGrid(boss.stats));
+
+    if (boss.firsts && boss.firsts.length) {
+      const section = make('section', 'boss-modal-section');
+      section.append(sectionHead('Race to first kill', 'World, EU, US and Turkey'));
+      const firsts = make('div', 'boss-firsts');
+      boss.firsts.forEach((first) => {
+        const card = make('div', 'boss-first');
+        card.append(make('span', 'boss-first-label', first.label));
+        if (first.pending) card.append(make('span', 'boss-first-guild pending', 'Not yet'));
+        else if (first.guildUrl) card.append(externalLink(first.guildUrl, first.guild, 'boss-first-guild'));
+        else card.append(make('span', 'boss-first-guild', first.guild || '—'));
+        if (first.detail) card.append(make('span', 'boss-first-detail', first.detail));
+        firsts.append(card);
+      });
+      section.append(firsts);
+      modalBody.append(section);
+    }
+
+    const killsSection = make('section', 'boss-modal-section');
+    killsSection.append(sectionHead('First 10 guilds that killed it', 'Earliest recorded first kills'));
+    if (boss.firstKills && boss.firstKills.length) {
+      killsSection.append(table(
+        ['#', 'Guild', 'Region', 'First kill', { label: 'Pulls', numeric: true }, { label: 'Kill time', numeric: true }, 'Log'],
+        boss.firstKills.map((kill) => [
+          { value: String(kill.rank), className: 'rank' },
+          { node: kill.guildUrl ? externalLink(kill.guildUrl, kill.guild) : make('span', '', kill.guild) },
+          { node: make('span', 'boss-region', kill.region || '—') },
+          { value: kill.date },
+          { value: kill.pull || '—', className: 'num' },
+          { value: kill.length || '—', className: 'num' },
+          { node: kill.log ? externalLink(kill.log, 'WCL') : make('span', '', '—') },
+        ])
+      ));
+    } else {
+      killsSection.append(make('p', 'boss-note', 'No guild kills recorded yet.'));
+    }
+    modalBody.append(killsSection);
+
+    const lootSection = make('section', 'boss-modal-section');
+    lootSection.append(sectionHead('Boss loot', boss.loot && boss.loot.length ? boss.loot.length + (boss.loot.length === 1 ? ' item' : ' items') : ''));
+    if (boss.loot && boss.loot.length) {
+      const lootGrid = make('div', 'boss-loot');
+      boss.loot.forEach((item) => {
+        const node = item.url ? externalLink(item.url, null, 'boss-loot-item') : make('div', 'boss-loot-item');
+        node.title = [item.quality, item.slot].filter(Boolean).join(' · ');
+        if (item.icon) {
+          const icon = make('img');
+          icon.src = item.icon;
+          icon.alt = '';
+          icon.width = 28;
+          icon.height = 28;
+          icon.loading = 'lazy';
+          icon.decoding = 'async';
+          icon.addEventListener('error', () => icon.remove());
+          node.append(icon);
+        }
+        const textWrap = make('div', 'boss-loot-text');
+        const name = make('span', 'boss-loot-name', item.name);
+        const color = safeColor(item.color);
+        if (color) name.style.color = color;
+        textWrap.append(name);
+        textWrap.append(make('span', 'boss-loot-slot', [item.slot, item.quality].filter(Boolean).join(' · ')));
+        node.append(textWrap);
+        lootGrid.append(node);
+      });
+      lootSection.append(lootGrid);
+    } else {
+      lootSection.append(make('p', 'boss-note', boss.lootNote || 'No loot list yet.'));
+    }
+    modalBody.append(lootSection);
+
+    const intel = boss.intelligence;
+    if (intel) {
+      const section = make('section', 'boss-modal-section');
+      section.append(sectionHead('Boss intelligence', 'Warcraft Logs' + (intel.kills ? ' · ' + intel.kills + ' kills' : '')));
+      if (intel.stats && intel.stats.length) section.append(statGrid(intel.stats, 'boss-modal-intel-stats'));
+      if (intel.firstKillSeen) {
+        const seen = make('p', 'boss-intel-seen');
+        seen.append('First kill seen in logs: ');
+        seen.append(make('strong', '', intel.firstKillSeen));
+        seen.append('. Tracker-observed from uploaded Warcraft Logs reports.');
+        section.append(seen);
+      }
+      if (intel.deaths && intel.deaths.length) {
+        const heading = make('h4', '', 'Deaths during successful kills');
+        const deathsTable = table(
+          ['Killing blow', { label: 'Deaths', numeric: true }, { label: 'Kills with it', numeric: true }],
+          intel.deaths.map((row) => [
+            { value: row.ability },
+            { value: row.deaths, className: 'num' },
+            { value: row.killsWithIt, className: 'num' },
+          ])
+        );
+        section.append(heading, deathsTable);
+      }
+      if ((intel.dps && intel.dps.length) || (intel.healing && intel.healing.length)) {
+        const details = make('details', 'boss-modal-details');
+        details.append(make('summary', '', 'Spec performance in kills'));
+        const detailsBody = make('div', 'boss-modal-details-body');
+        const specGrid = make('div', 'boss-spec-grid' + ((intel.dps && intel.dps.length && intel.healing && intel.healing.length) ? '' : ' single'));
+        if (intel.dps && intel.dps.length) {
+          const card = make('div', 'boss-spec-card');
+          card.append(make('h5', '', 'Damage per second (median)'));
+          card.append(table(
+            ['#', 'Spec', { label: 'Players', numeric: true }, { label: 'Median', numeric: true }, { label: 'P75', numeric: true }],
+            intel.dps.map((row) => [
+              { value: row.rank || '' },
+              { value: row.spec },
+              { value: row.players, className: 'num' },
+              { value: row.median, className: 'num' },
+              { value: row.p75, className: 'num' },
+            ])
+          ));
+          specGrid.append(card);
+        }
+        if (intel.healing && intel.healing.length) {
+          const card = make('div', 'boss-spec-card');
+          card.append(make('h5', '', 'Healing per second (median)'));
+          card.append(table(
+            ['Spec', { label: 'Players', numeric: true }, { label: 'Median', numeric: true }, { label: 'P75', numeric: true }],
+            intel.healing.map((row) => [
+              { value: row.spec },
+              { value: row.players, className: 'num' },
+              { value: row.median, className: 'num' },
+              { value: row.p75, className: 'num' },
+            ])
+          ));
+          specGrid.append(card);
+        }
+        detailsBody.append(specGrid);
+        detailsBody.append(make('p', 'boss-intel-kicker', 'Only specs with at least 20 players are shown; healers are not ranked.'));
+        details.append(detailsBody);
+        section.append(details);
+      }
+      modalBody.append(section);
+    }
+
+    const generated = data.generatedAt ? new Date(data.generatedAt) : null;
+    const snapshot = generated && !Number.isNaN(generated.getTime())
+      ? generated.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+      : '';
+    modalBody.append(make(
+      'p',
+      'boss-modal-source',
+      'Boss details, loot and kill race from WoW Forever Progress' + (snapshot ? ' · snapshot ' + snapshot : '') + '. Tracker-observed data from Warcraft Logs; item icons from WoW Forever renders.'
+    ));
+  };
+
+  const openModal = (boss, trigger) => {
+    lastFocus = trigger || document.activeElement;
+    renderBoss(boss);
+    modal.hidden = false;
+    document.body.classList.add('boss-modal-open');
+    modalBody.scrollTop = 0;
+    dialog.focus({ preventScroll: true });
+  };
+
+  const closeModal = () => {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('boss-modal-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus({ preventScroll: true });
+    lastFocus = null;
+  };
+
+  document.querySelectorAll('.boss-card[data-boss]').forEach((card) => {
+    const open = () => {
+      const boss = data.bosses[card.dataset.boss];
+      if (boss) openModal(boss, card);
+    };
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open();
+      }
+    });
+  });
+
+  modal.querySelectorAll('[data-boss-close]').forEach((node) => node.addEventListener('click', closeModal));
+  document.addEventListener('keydown', (event) => {
+    if (modal.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeModal();
+      return;
+    }
+    if (event.key !== 'Tab') return;
+    const focusables = Array.from(dialog.querySelectorAll('a[href], button:not([disabled]), summary, [tabindex]:not([tabindex="-1"])'))
+      .filter((node) => node.getClientRects().length > 0);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (event.shiftKey && (document.activeElement === first || document.activeElement === dialog)) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+})();
+</script>
 <script>
 (() => {
   const updated = document.getElementById('last-updated');
