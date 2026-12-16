@@ -287,6 +287,146 @@
   .competitive-section { margin-top: 50px; padding-top: 6px; border-top: 1px solid rgba(88, 110, 117, .55); }
   .card.competitive-card { border-left: 3px solid var(--cyan); }
   .card.rumor-card { border-left: 3px solid var(--orange); }
+  .playbook-stack { display: grid; gap: 18px; }
+  .playbook-stack .card { margin-bottom: 0; }
+  .playbook-card { border-left: 3px solid var(--playbook-accent, var(--cyan)); padding: 22px 22px 20px; }
+  .playbook-card.ork { --playbook-accent: var(--green); }
+  .playbook-card.bt { --playbook-accent: var(--yellow); }
+  .playbook-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .playbook-kicker {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: var(--playbook-accent, var(--cyan)); font-size: .66rem; font-weight: 800;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .playbook-kicker::before { content: "◆"; font-size: .55rem; }
+  .playbook-title { margin: 4px 0 4px; font-size: clamp(1.15rem, 2vw, 1.42rem); color: var(--base3); letter-spacing: -.015em; line-height: 1.2; }
+  .playbook-subtitle { margin: 0; color: var(--muted); font-size: .88rem; max-width: 760px; }
+  .playbook-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 16px; }
+  .tag {
+    display: inline-flex; align-items: center; padding: 4px 8px; border-radius: 999px;
+    border: 1px solid rgba(88, 110, 117, .55); background: rgba(7, 54, 66, .55);
+    color: var(--base1); font-size: .7rem; font-weight: 700; letter-spacing: .02em;
+  }
+  .tag.accent { color: var(--playbook-accent, var(--cyan)); border-color: color-mix(in srgb, var(--playbook-accent, var(--cyan)) 45%, transparent); background: rgba(42, 161, 152, .08); }
+  .playbook-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 14px; align-items: start; }
+  .playbook-panel {
+    border: 1px solid rgba(88, 110, 117, .48); border-radius: 14px;
+    background: rgba(0, 43, 54, .36); padding: 15px;
+  }
+  .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 11px; }
+  .panel-head h5, .block-title {
+    margin: 0; color: var(--base2); font-size: .76rem; font-weight: 800;
+    letter-spacing: .1em; text-transform: uppercase;
+  }
+  .points-badge {
+    display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 999px;
+    border: 1px solid rgba(88, 110, 117, .55); background: rgba(7, 54, 66, .5);
+    color: var(--base1); font-size: .69rem; font-weight: 700; font-variant-numeric: tabular-nums;
+  }
+  .budget-bars { display: grid; gap: 5px; margin-bottom: 12px; }
+  .budget-row { display: grid; grid-template-columns: 62px minmax(0, 1fr) 58px; gap: 8px; align-items: center; font-size: .68rem; color: var(--muted); }
+  .budget-row strong { color: var(--base2); font-variant-numeric: tabular-nums; text-align: right; }
+  .budget-track { height: 7px; border-radius: 999px; background: rgba(88, 110, 117, .25); overflow: hidden; }
+  .budget-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--cyan), var(--blue)); }
+  .budget-fill.over { background: linear-gradient(90deg, var(--orange), var(--red)); }
+  .roster-role { padding: 8px 0; border-top: 1px solid rgba(88, 110, 117, .32); }
+  .roster-role:first-of-type { border-top: 0; padding-top: 0; }
+  .roster-role:last-of-type { padding-bottom: 0; }
+  .role-label { display: block; margin-bottom: 6px; color: var(--base0); font-size: .61rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .unit-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .unit-chip {
+    display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px;
+    padding: 4px 7px; border-radius: 7px; border: 1px solid rgba(88, 110, 117, .42);
+    background: rgba(7, 54, 66, .5); color: var(--base1);
+    font-size: .73rem; font-weight: 600; line-height: 1.25;
+  }
+  .unit-chip em { font-style: normal; color: var(--base0); font-weight: 500; }
+  .unit-cost { color: var(--base2); font-size: .68rem; font-variant-numeric: tabular-nums; }
+  .delta { display: inline-block; padding: 0 4px; border-radius: 4px; font-size: .61rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .delta.up { color: var(--red); background: rgba(220, 50, 47, .15); }
+  .delta.down { color: var(--green); background: rgba(133, 153, 0, .15); }
+  .engine-list { display: grid; gap: 8px; }
+  .engine-item { padding: 9px 10px; border-radius: 10px; border: 1px solid rgba(88, 110, 117, .34); background: rgba(0, 43, 54, .28); }
+  .engine-item h6 { margin: 0 0 3px; color: var(--playbook-accent, var(--cyan)); font-size: .77rem; }
+  .engine-item p { margin: 0; color: var(--base1); font-size: .78rem; line-height: 1.48; }
+  .playbook-block { margin-top: 16px; }
+  .playbook-block > .block-title { margin-bottom: 9px; }
+  .game-plan { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
+  .phase-card {
+    padding: 11px 11px 10px; border-radius: 12px;
+    border: 1px solid rgba(88, 110, 117, .36); border-top: 2px solid var(--playbook-accent, var(--cyan));
+    background: rgba(0, 43, 54, .3);
+  }
+  .phase-kicker { display: block; color: var(--playbook-accent, var(--cyan)); font-size: .59rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+  .phase-card h6 { margin: 3px 0 5px; color: var(--base2); font-size: .83rem; line-height: 1.25; }
+  .phase-card p { margin: 0; color: var(--base1); font-size: .75rem; line-height: 1.48; }
+  .tactics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  details.tactic-card { border: 1px solid rgba(88, 110, 117, .4); border-radius: 11px; background: rgba(0, 43, 54, .3); overflow: hidden; }
+  details.tactic-card summary {
+    display: flex; align-items: flex-start; gap: 8px; padding: 10px 11px; cursor: pointer; list-style: none;
+    color: var(--base2); font-size: .78rem; font-weight: 700; line-height: 1.35;
+  }
+  details.tactic-card summary::-webkit-details-marker { display: none; }
+  details.tactic-card summary::after { content: "+"; margin-left: auto; color: var(--muted); font-size: .95rem; line-height: 1; }
+  details.tactic-card[open] summary::after { content: "−"; }
+  .tactic-if, .tactic-do {
+    flex: 0 0 auto; padding: 1px 5px; border-radius: 4px;
+    font-size: .58rem; font-weight: 800; letter-spacing: .06em; line-height: 1.5;
+  }
+  .tactic-if { color: var(--yellow); background: rgba(181, 137, 0, .13); border: 1px solid rgba(181, 137, 0, .38); }
+  .tactic-do { color: var(--cyan); background: rgba(42, 161, 152, .13); border: 1px solid rgba(42, 161, 152, .38); }
+  .tactic-body { display: flex; gap: 8px; align-items: flex-start; padding: 0 11px 11px; border-top: 1px solid rgba(88, 110, 117, .25); padding-top: 9px; }
+  .tactic-body p { margin: 0; color: var(--base1); font-size: .76rem; line-height: 1.5; }
+  .points-panel {
+    margin-top: 16px; padding: 14px; border-radius: 12px;
+    border: 1px solid rgba(181, 137, 0, .36);
+    background: linear-gradient(150deg, rgba(181, 137, 0, .09), rgba(0, 43, 54, .32));
+  }
+  .points-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .points-head h5 { margin: 0; color: var(--yellow); font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .points-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+  .points-subtitle { margin: 0 0 6px; color: var(--base0); font-size: .61rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+  .delta-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .delta-chip {
+    display: inline-flex; align-items: center; gap: 4px; padding: 4px 7px; border-radius: 7px;
+    border: 1px solid rgba(88, 110, 117, .4); background: rgba(0, 43, 54, .35);
+    color: var(--base1); font-size: .71rem; font-weight: 600;
+  }
+  .points-copy { margin: 0; color: var(--base1); font-size: .77rem; line-height: 1.5; }
+  .playbook-more { margin-top: 14px; border-top: 1px dashed rgba(88, 110, 117, .4); padding-top: 11px; }
+  .playbook-more summary { cursor: pointer; color: var(--muted); font-size: .76rem; font-weight: 700; }
+  .playbook-more summary:hover { color: var(--base3); }
+  .playbook-notes { margin-top: 10px; padding: 4px 2px 0; }
+  .playbook-notes p { margin: 0 0 10px; color: var(--base1); font-size: .8rem; line-height: 1.55; }
+  .table-scroll { overflow-x: auto; margin: 0 -4px; padding: 0 4px; }
+  .compare-table { width: 100%; border-collapse: collapse; min-width: 700px; font-size: .79rem; }
+  .compare-table th, .compare-table td { padding: 9px 11px; border-top: 1px solid rgba(88, 110, 117, .38); text-align: left; vertical-align: top; line-height: 1.42; }
+  .compare-table thead th { border-top: 0; color: var(--yellow); font-size: .64rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .compare-table tbody th { color: var(--base2); font-weight: 700; white-space: nowrap; }
+  .compare-table td { color: var(--base1); }
+  .compare-table .ork-row th { color: var(--green); }
+  .compare-table .bt-row th { color: var(--yellow); }
+  .meta-board { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 14px 0 16px; }
+  .meta-group h5 { margin: 0 0 8px; color: var(--base0); font-size: .62rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .meta-bar-row { display: grid; grid-template-columns: 168px minmax(0, 1fr) 54px; gap: 8px; align-items: center; margin: 7px 0; font-size: .75rem; color: var(--base1); }
+  .meta-bar-row .bar-track { height: 10px; }
+  .meta-bar-row .bar-value { font-size: .72rem; color: var(--base2); font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .stat-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin: 12px 0 14px; }
+  .stat-box { padding: 10px 11px; border-radius: 11px; border: 1px solid rgba(88, 110, 117, .38); background: rgba(0, 43, 54, .3); }
+  .stat-box strong { display: block; color: var(--cyan); font-size: 1.05rem; letter-spacing: -.01em; }
+  .stat-box span { display: block; margin-top: 2px; color: var(--base1); font-size: .72rem; line-height: 1.4; }
+  @media (max-width: 780px) {
+    .playbook-grid, .points-grid, .meta-board { grid-template-columns: 1fr; }
+    .game-plan { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tactics-grid { grid-template-columns: 1fr; }
+    .stat-strip { grid-template-columns: 1fr; }
+    .meta-bar-row { grid-template-columns: 110px minmax(0, 1fr) 48px; }
+  }
+  @media (max-width: 520px) {
+    .playbook-card { padding: 16px 14px 15px; }
+    .game-plan { grid-template-columns: 1fr; }
+    .budget-row { grid-template-columns: 54px minmax(0, 1fr) 52px; }
+  }
   .digest-part, .game-head, .competitive-section { scroll-margin-top: 18px; }
   .nav-stack { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
   .nav-stack .page-tabs, .nav-stack .section-tabs { margin-bottom: 0; }
@@ -1016,66 +1156,706 @@
     <p class="data-note"><strong>Focus:</strong> the rest of this section goes deep on two Ork list families and two Black Templars list families — why they work, how to build them after the Dec 9 update, and how to play them. Points shown are from the Dec 9 Munitorum Field Manual and should be re-checked in the app before you buy or submit a list.</p>
 
     <h3 id="orks-lists">Orks — two lists worth learning</h3>
-    <div class="grid two">
-      <div class="card competitive-card">
-        <div class="card-head">
-          <h4>1. Wagon &amp; Rig Dakka — Blitz Brigade + Da Big Hunt + Wreckas</h4>
+    <div class="playbook-stack">
+      <article class="card competitive-card playbook-card ork">
+        <div class="playbook-head">
+          <div>
+            <span class="playbook-kicker">Orks · List 01</span>
+            <h4 class="playbook-title">Wagon &amp; Rig Dakka</h4>
+            <p class="playbook-subtitle">Blitz Brigade + Da Big Hunt + Wreckas · hull-wall shooting with a mobile counter-punch.</p>
+          </div>
           <span class="source-date">Dan Sammons · 3rd, Iron Cage Winter Whammy (42 players) · Dec 5</span>
         </div>
-        <p><strong>Why it works:</strong> this is a hull-wall army with real reach. Two Kill Rigs and two Tankbusta squads supply the high-damage shooting, while Gunwagons with Zzap Guns, a Battlewagon carrying <em>Targetin' Gizmos</em>, a Trukk, Deffkoptas and Stormboyz give the opponent very few cheap targets. Mozrog and a Beastboss on Squigosaur are mobile Beast Snagga counter-threats that don't dilute the armour. Wreckas lets Tankbustas reroll hit rolls of 1 when they or their target are near an objective; Da Big Hunt turns Beast Snagga units into monster/vehicle hunters; Blitz Brigade powers the wagon/transport shell. Gretchin are cheap objective scorers and screen pieces.</p>
-        <p><strong>Build shell (original 1,995 pts, pre-Dec 9):</strong> Beastboss on Squigosaur (Warlord), Mozrog Skragbad, Big Mek in Mega Armour; Battlewagon with Targetin' Gizmos; 2 Gunwagons with Zzap Guns; 2 Kill Rigs; 2 Tankbustas squads; 3×10 Gretchin; 2×5 Stormboyz; 3 Deffkoptas; Trukk.</p>
-        <p><strong>How to play:</strong> deploy the wagon/rig block so the opponent has to commit real anti-tank to stop two or three hulls at once; use Gretchin to hold home/quiet objectives and to enable Grot Shields on the elite infantry or a key hull-maker. On the Waaagh! turn, riled-up units get a 5+ invulnerable save, Assault on guns and can charge after Advancing — the Kill Rigs, Mozrog and Stormboyz should arrive from multiple angles rather than as one obvious wave. Wreckas Tankbustas should shoot from or toward an objective when possible. Remember the December errata: Grab It! can move a unit up to 6" onto an objective, but that unit cannot charge or embark afterwards.</p>
-        <p><strong>After Dec 9:</strong> Battlewagon 170 (+10), Trukk 70 (+10), Kill Rig 185 (+10 each), Tankbustas 170 (+10 each) and Targetin' Gizmos 35 (+10) make this exact shell roughly 70 points more expensive. The cheaper Gorkanaut/Morkanaut (−20 each), Breaka Boyz (−10), Kommandos (−10), Stormboyz and Nobz/Squighog Boyz offer swaps; drop the Deffkoptas or Trukk, trim an upgrade, or trade a Gunwagon for cheaper melee pressure. The core plan survives — just don't copy the pre-December points list unchanged.</p>
-        <p class="small muted">Sources: <a href="https://tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-1/" target="_blank" rel="noopener noreferrer">Tabletop Battles / Goonhammer list breakdown — Dec 9</a> · <a href="https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/" target="_blank" rel="noopener noreferrer">GW Xenos update — Dec 9</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
-      </div>
+        <div class="playbook-tags">
+          <span class="tag accent">Hull wall</span>
+          <span class="tag">Long-range dakka</span>
+          <span class="tag">Multi-angle Waaagh!</span>
+          <span class="tag">Objective scoring</span>
+        </div>
+        <div class="playbook-grid">
+          <section class="playbook-panel" aria-label="Wagon and Rig Dakka army sheet">
+            <div class="panel-head">
+              <h5>Army sheet</h5>
+              <span class="points-badge">1,995 pts pre-update</span>
+            </div>
+            <div class="budget-bars" aria-label="Points budget: 1,995 before December 9, roughly 2,065 after">
+              <div class="budget-row"><span>Pre-Dec 9</span><div class="budget-track"><div class="budget-fill" style="width:99.8%"></div></div><strong>1,995</strong></div>
+              <div class="budget-row"><span>After Dec 9</span><div class="budget-track"><div class="budget-fill over" style="width:100%"></div></div><strong>~2,065</strong></div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Characters</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>Beastboss on Squigosaur</span><em>Warlord</em></span>
+                <span class="unit-chip">Mozrog Skragbad</span>
+                <span class="unit-chip">Big Mek in Mega Armour</span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Heavy hitters</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>Battlewagon</span><span class="unit-cost">170</span><span class="delta up">+10</span></span>
+                <span class="unit-chip"><span>Targetin' Gizmos</span><span class="unit-cost">35</span><span class="delta up">+10</span><em>upgrade</em></span>
+                <span class="unit-chip"><span>2× Gunwagon</span><em>Zzap Guns</em></span>
+                <span class="unit-chip"><span>2× Kill Rig</span><span class="unit-cost">185 ea</span><span class="delta up">+10 ea</span></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Shooting &amp; utility</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>2× Tankbustas</span><span class="unit-cost">170 ea</span><span class="delta up">+10 ea</span></span>
+                <span class="unit-chip">3 Deffkoptas</span>
+                <span class="unit-chip">2×5 Stormboyz</span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Scoring &amp; transport</span>
+              <div class="unit-chips">
+                <span class="unit-chip">3×10 Gretchin</span>
+                <span class="unit-chip"><span>Trukk</span><span class="unit-cost">70</span><span class="delta up">+10</span></span>
+              </div>
+            </div>
+          </section>
+          <section class="playbook-panel" aria-label="Why Wagon and Rig Dakka works">
+            <div class="panel-head"><h5>Why it works</h5></div>
+            <div class="engine-list">
+              <div class="engine-item">
+                <h6>Hull-wall pressure</h6>
+                <p>Two Kill Rigs and two Tankbusta squads supply the high-damage shooting; Gunwagons, Battlewagon, Trukk, Deffkoptas and Stormboyz give the opponent very few cheap targets.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Mobile counter-threat</h6>
+                <p>Mozrog and a Beastboss on Squigosaur add fast Beast Snagga threats without diluting the armour.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Detachment engine</h6>
+                <p>Wreckas lets Tankbustas reroll hit rolls of 1 when they or their target are near an objective; Da Big Hunt turns Beast Snagga units into monster/vehicle hunters; Blitz Brigade powers the wagon/transport shell.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Cheap objective pieces</h6>
+                <p>Gretchin score quiet objectives and screen; they also enable Grot Shields on elite infantry or a key hull-maker.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Game plan</h5>
+          <div class="game-plan">
+            <div class="phase-card">
+              <span class="phase-kicker">Deploy</span>
+              <h6>Present multiple hulls</h6>
+              <p>Deploy the wagon/rig block so the opponent has to commit real anti-tank to stop two or three hulls at once.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Early</span>
+              <h6>Stage and screen</h6>
+              <p>Use Gretchin to hold home/quiet objectives and enable Grot Shields. Keep Wreckas Tankbustas shooting from or toward an objective when possible.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Waaagh! turn</span>
+              <h6>Arrive from several angles</h6>
+              <p>Riled-up units get a 5+ invulnerable save, Assault on guns and can charge after Advancing. Send Kill Rigs, Mozrog and Stormboyz from multiple angles — not one obvious wave.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Late game</span>
+              <h6>Use Grab It! carefully</h6>
+              <p>Grab It! can move a unit up to 6" onto an objective, but that unit cannot charge or embark afterwards. Keep Gretchin scoring home.</p>
+            </div>
+          </div>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Tactics &amp; decisions</h5>
+          <div class="tactics-grid">
+            <details class="tactic-card" open>
+              <summary><span class="tactic-if">IF</span> They castle and refuse to come out</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Hold home objectives with Gretchin, keep Wreckas Tankbustas shooting from or toward an objective, and stage the Waaagh! turn so Kill Rigs, Mozrog and Stormboyz arrive from multiple angles.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They rush the hull wall</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Screen with Gretchin, enable Grot Shields on elite infantry or a key hull-maker, and keep Mozrog plus the Beastboss on Squigosaur as counter-threats behind the armour.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> You need a quiet objective late</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Use the Grab It! errata: move a unit up to 6" onto the objective, but plan around it being unable to charge or embark afterwards.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They bring monsters or vehicles</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Da Big Hunt turns Beast Snagga units into monster/vehicle hunters — commit Mozrog and the Beastboss where the big targets are.</p></div>
+            </details>
+          </div>
+        </div>
+        <div class="points-panel">
+          <div class="points-head">
+            <h5>Points check · after Dec 9</h5>
+            <span class="points-badge">~+70 pts</span>
+          </div>
+          <div class="points-grid">
+            <div>
+              <p class="points-subtitle">What went up</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Battlewagon 170 <span class="delta up">+10</span></span>
+                <span class="delta-chip">Trukk 70 <span class="delta up">+10</span></span>
+                <span class="delta-chip">Kill Rig 185 ea <span class="delta up">+10 ea</span></span>
+                <span class="delta-chip">Tankbustas 170 ea <span class="delta up">+10 ea</span></span>
+                <span class="delta-chip">Targetin' Gizmos 35 <span class="delta up">+10</span></span>
+              </div>
+            </div>
+            <div>
+              <p class="points-subtitle">How to make room</p>
+              <p class="points-copy">Cheaper swaps: <strong>Gorkanaut / Morkanaut</strong> (−20 each), <strong>Breaka Boyz</strong> (−10), <strong>Kommandos</strong> (−10), plus <strong>Stormboyz</strong> and <strong>Nobz / Squighog Boyz</strong>. Drop the Deffkoptas or Trukk, trim an upgrade, or trade a Gunwagon for cheaper melee pressure.</p>
+            </div>
+          </div>
+        </div>
+        <details class="playbook-more">
+          <summary>Full notes &amp; sources</summary>
+          <div class="playbook-notes">
+            <p><strong>Why it works:</strong> this is a hull-wall army with real reach. Two Kill Rigs and two Tankbusta squads supply the high-damage shooting, while Gunwagons with Zzap Guns, a Battlewagon carrying <em>Targetin' Gizmos</em>, a Trukk, Deffkoptas and Stormboyz give the opponent very few cheap targets. Mozrog and a Beastboss on Squigosaur are mobile Beast Snagga counter-threats that don't dilute the armour. Wreckas lets Tankbustas reroll hit rolls of 1 when they or their target are near an objective; Da Big Hunt turns Beast Snagga units into monster/vehicle hunters; Blitz Brigade powers the wagon/transport shell. Gretchin are cheap objective scorers and screen pieces.</p>
+            <p><strong>Build shell (original 1,995 pts, pre-Dec 9):</strong> Beastboss on Squigosaur (Warlord), Mozrog Skragbad, Big Mek in Mega Armour; Battlewagon with Targetin' Gizmos; 2 Gunwagons with Zzap Guns; 2 Kill Rigs; 2 Tankbustas squads; 3×10 Gretchin; 2×5 Stormboyz; 3 Deffkoptas; Trukk.</p>
+            <p><strong>How to play:</strong> deploy the wagon/rig block so the opponent has to commit real anti-tank to stop two or three hulls at once; use Gretchin to hold home/quiet objectives and to enable Grot Shields on the elite infantry or a key hull-maker. On the Waaagh! turn, riled-up units get a 5+ invulnerable save, Assault on guns and can charge after Advancing — the Kill Rigs, Mozrog and Stormboyz should arrive from multiple angles rather than as one obvious wave. Wreckas Tankbustas should shoot from or toward an objective when possible. Remember the December errata: Grab It! can move a unit up to 6" onto an objective, but that unit cannot charge or embark afterwards.</p>
+            <p><strong>After Dec 9:</strong> Battlewagon 170 (+10), Trukk 70 (+10), Kill Rig 185 (+10 each), Tankbustas 170 (+10 each) and Targetin' Gizmos 35 (+10) make this exact shell roughly 70 points more expensive. The cheaper Gorkanaut/Morkanaut (−20 each), Breaka Boyz (−10), Kommandos (−10), Stormboyz and Nobz/Squighog Boyz offer swaps; drop the Deffkoptas or Trukk, trim an upgrade, or trade a Gunwagon for cheaper melee pressure. The core plan survives — just don't copy the pre-December points list unchanged.</p>
+            <p class="small muted">Sources: <a href="https://tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-1/" target="_blank" rel="noopener noreferrer">Tabletop Battles / Goonhammer list breakdown — Dec 9</a> · <a href="https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/" target="_blank" rel="noopener noreferrer">GW Xenos update — Dec 9</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
+          </div>
+        </details>
+      </article>
 
-      <div class="card competitive-card">
-        <div class="card-head">
-          <h4>2. Flash Gitz Shooting — Bully Boyz + Shoota Boyz + Wreckas</h4>
+      <article class="card competitive-card playbook-card ork">
+        <div class="playbook-head">
+          <div>
+            <span class="playbook-kicker">Orks · List 02</span>
+            <h4 class="playbook-title">Flash Gitz Shooting</h4>
+            <p class="playbook-subtitle">Bully Boyz + Shoota Boyz + Wreckas · patient castle shooting with a late Waaagh! punch.</p>
+          </div>
           <span class="source-date">Damien Owen · 1st, Diamond Series GT (53 players) · Dec 5</span>
         </div>
-        <p><strong>Why it works:</strong> two big Flash Gitz bricks are the engine. Each unit has a Big Mek with a Traktor Blasta/Drilla (giving the unit ignores cover and mek support), <em>Supa-snazz Dakka</em> for Rapid Fire 1, and a Painboy in the second brick for durability. Wreckas gives Flash Gitz and Tankbustas reroll 1s near objectives; Shoota Boyz adds Assault to Ork infantry guns and extends the Waaagh! threat; Bully Boyz powers the Meganobz/Big Mek in Mega Armour package. <em>Kaptin's Hat</em> gives you a redeployment/reserve feint with three infantry units, and Gun-crazy Show-offs punishes opponents who try to chip the Gitz down.</p>
-        <p><strong>Build shell (2,000 pts pre-Dec 9):</strong> Big Mek + 10 Flash Gitz (Supa-snazz Dakka); Big Mek + Painboy + 10 Flash Gitz (Supa-snazz Dakka); Big Mek in Mega Armour (Supa-glowy Fing) + Meganobz; Big Mek with Shokk Attack Gun (Kaptin's Hat) + Tankbustas; Nazdreg, Wazdakka Gutsmek, Boss Snikrot; Kommandos; 2 Trukks; 2×10 Gretchin.</p>
-        <p><strong>How to play:</strong> this is a patient, layered shooting list — not a turn-one charge army. Use Kaptin's Hat to hide or reposition the Gitz/Tankbustas after seeing the opponent's deployment, then stage the Gitz in cover near an objective so Wreckin' &amp; Lootin' is active. Shoot the biggest threat first, use Gun-crazy Show-offs when an enemy commits shooting into a Gitz brick, and save the Waaagh! for the turn you need riled-up Assault and 5+ invulnerable saves to push onto objectives or finish a kill. Meganobz + Big Mek in Mega Armour and Nazdreg provide the late-game melee/secondary pressure; Gretchin and Kommandos score.</p>
-        <p><strong>After Dec 9:</strong> Trukks 70 each (+10), Nazdreg 175 (+10), Kaptin's Hat 35 (+10), Gretchin 20-model unit 90 (+10) and Targetin' Gizmos 35 (+10) hit this style; Flash Gitz, Big Mek (Traktor Blasta), Painboy and Meganobz (not in the change table) are unchanged. You need to find roughly 40 points in the original 2,000-point list — drop one Trukk, a Gretchin unit or flex piece, or accept fewer upgrades. If you want an easier Ork melee alternative, start from Bully Boyz with Ghazghkull plus Meganobz/Nobz and Painboy, then add Wreckas or Blitz Brigade.</p>
-        <p class="small muted">Sources: <a href="https://tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-2/" target="_blank" rel="noopener noreferrer">Tabletop Battles / Goonhammer list breakdown — Dec 11</a> · <a href="https://tabletopbattles.com/detachment-focus-wreckas" target="_blank" rel="noopener noreferrer">Wreckas detachment focus</a> · <a href="https://warhammerguild.com/guides/orks-new-codex-2026/" target="_blank" rel="noopener noreferrer">Warhammer Guild Orks codex rules — updated Dec 13</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
-      </div>
+        <div class="playbook-tags">
+          <span class="tag accent">Castle shooting</span>
+          <span class="tag">Layered threats</span>
+          <span class="tag">Objective rerolls</span>
+          <span class="tag">Late Waaagh!</span>
+        </div>
+        <div class="playbook-grid">
+          <section class="playbook-panel" aria-label="Flash Gitz Shooting army sheet">
+            <div class="panel-head">
+              <h5>Army sheet</h5>
+              <span class="points-badge">2,000 pts pre-update</span>
+            </div>
+            <div class="budget-bars" aria-label="Points budget: 2,000 before December 9, roughly 40 points over after">
+              <div class="budget-row"><span>Pre-Dec 9</span><div class="budget-track"><div class="budget-fill" style="width:100%"></div></div><strong>2,000</strong></div>
+              <div class="budget-row"><span>After Dec 9</span><div class="budget-track"><div class="budget-fill over" style="width:100%"></div></div><strong>~40 over</strong></div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Shooting bricks</span>
+              <div class="unit-chips">
+                <span class="unit-chip">Big Mek + 10 Flash Gitz <em>Supa-snazz Dakka</em></span>
+                <span class="unit-chip">Big Mek + Painboy + 10 Flash Gitz <em>Supa-snazz Dakka</em></span>
+                <span class="unit-chip">Big Mek with Shokk Attack Gun + Tankbustas <em>Kaptin's Hat</em></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Characters</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>Nazdreg</span><span class="unit-cost">175</span><span class="delta up">+10</span></span>
+                <span class="unit-chip">Wazdakka Gutsmek</span>
+                <span class="unit-chip">Boss Snikrot</span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Melee &amp; late pressure</span>
+              <div class="unit-chips">
+                <span class="unit-chip">Big Mek in Mega Armour <em>Supa-glowy Fing</em> + Meganobz</span>
+                <span class="unit-chip">Kommandos</span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Scoring &amp; transport</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>2×10 Gretchin</span><span class="unit-cost">90 ea</span><span class="delta up">+10 ea</span></span>
+                <span class="unit-chip"><span>2 Trukks</span><span class="unit-cost">70 ea</span><span class="delta up">+10 ea</span></span>
+                <span class="unit-chip"><span>Kaptin's Hat</span><span class="unit-cost">35</span><span class="delta up">+10</span><em>upgrade</em></span>
+              </div>
+            </div>
+          </section>
+          <section class="playbook-panel" aria-label="Why Flash Gitz Shooting works">
+            <div class="panel-head"><h5>Why it works</h5></div>
+            <div class="engine-list">
+              <div class="engine-item">
+                <h6>Two Flash Gitz bricks</h6>
+                <p>Each brick has a Big Mek with Traktor Blasta/Drilla (ignores cover plus Mek support), <em>Supa-snazz Dakka</em> for Rapid Fire 1, and a Painboy in the second brick for durability.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Shoot from objectives</h6>
+                <p>Wreckas gives Flash Gitz and Tankbustas reroll 1s near objectives; Shoota Boyz adds Assault to Ork infantry guns and extends the Waaagh! threat.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Bully Boyz package</h6>
+                <p>Bully Boyz powers the Meganobz / Big Mek in Mega Armour package, while <em>Kaptin's Hat</em> gives a redeployment/reserve feint with three infantry units.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Punish chip damage</h6>
+                <p>Gun-crazy Show-offs punishes opponents who try to chip the Gitz down. This is a patient, layered shooting list — not a turn-one charge army.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Game plan</h5>
+          <div class="game-plan">
+            <div class="phase-card">
+              <span class="phase-kicker">Pre-game</span>
+              <h6>Hide or reposition</h6>
+              <p>Use Kaptin's Hat to hide or reposition the Gitz/Tankbustas after seeing the opponent's deployment.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Early</span>
+              <h6>Stage in cover</h6>
+              <p>Stage the Gitz in cover near an objective so Wreckin' &amp; Lootin' is active. Stay patient — don't commit to a turn-one charge.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Mid-game</span>
+              <h6>Shoot the biggest threat</h6>
+              <p>Shoot the biggest threat first, and use Gun-crazy Show-offs when an enemy commits shooting into a Gitz brick.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Waaagh! / late</span>
+              <h6>Push or finish a kill</h6>
+              <p>Save the Waaagh! for riled-up Assault and 5+ invulnerable saves to push objectives or finish a kill. Meganobz, the Mega Mek and Nazdreg handle late melee/secondary pressure; Gretchin and Kommandos score.</p>
+            </div>
+          </div>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Tactics &amp; decisions</h5>
+          <div class="tactics-grid">
+            <details class="tactic-card" open>
+              <summary><span class="tactic-if">IF</span> Opponent deploys aggressively</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Use Kaptin's Hat to hide or reposition the Flash Gitz or Tankbustas after seeing their deployment, then stage the bricks in cover near an objective.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They commit shooting into a Gitz brick</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Trigger Gun-crazy Show-offs, lean on the Painboy in the second brick for durability, and make sure you shoot the biggest threat first on your turn.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> You need to push objectives late</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Save the Waaagh! for that turn: riled-up units get Assault and 5+ invulnerable saves to push onto objectives or finish a kill.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> You're ~40 points over after Dec 9</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Drop one Trukk, a Gretchin unit or a flex piece, or accept fewer upgrades. For an easier melee alternative, start from Bully Boyz with Ghazghkull + Meganobz/Nobz + Painboy, then add Wreckas or Blitz Brigade.</p></div>
+            </details>
+          </div>
+        </div>
+        <div class="points-panel">
+          <div class="points-head">
+            <h5>Points check · after Dec 9</h5>
+            <span class="points-badge">~40 pts over</span>
+          </div>
+          <div class="points-grid">
+            <div>
+              <p class="points-subtitle">What went up</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Trukk 70 ea <span class="delta up">+10 ea</span></span>
+                <span class="delta-chip">Nazdreg 175 <span class="delta up">+10</span></span>
+                <span class="delta-chip">Kaptin's Hat 35 <span class="delta up">+10</span></span>
+                <span class="delta-chip">Gretchin 20-model 90 <span class="delta up">+10</span></span>
+                <span class="delta-chip">Targetin' Gizmos 35 <span class="delta up">+10</span></span>
+              </div>
+            </div>
+            <div>
+              <p class="points-subtitle">Unchanged &amp; how to make room</p>
+              <p class="points-copy"><strong>Flash Gitz, Big Mek (Traktor Blasta), Painboy and Meganobz</strong> are unchanged. Find roughly 40 points: drop one Trukk, a Gretchin unit or flex piece, or accept fewer upgrades.</p>
+            </div>
+          </div>
+        </div>
+        <details class="playbook-more">
+          <summary>Full notes &amp; sources</summary>
+          <div class="playbook-notes">
+            <p><strong>Why it works:</strong> two big Flash Gitz bricks are the engine. Each unit has a Big Mek with a Traktor Blasta/Drilla (giving the unit ignores cover and mek support), <em>Supa-snazz Dakka</em> for Rapid Fire 1, and a Painboy in the second brick for durability. Wreckas gives Flash Gitz and Tankbustas reroll 1s near objectives; Shoota Boyz adds Assault to Ork infantry guns and extends the Waaagh! threat; Bully Boyz powers the Meganobz/Big Mek in Mega Armour package. <em>Kaptin's Hat</em> gives you a redeployment/reserve feint with three infantry units, and Gun-crazy Show-offs punishes opponents who try to chip the Gitz down.</p>
+            <p><strong>Build shell (2,000 pts pre-Dec 9):</strong> Big Mek + 10 Flash Gitz (Supa-snazz Dakka); Big Mek + Painboy + 10 Flash Gitz (Supa-snazz Dakka); Big Mek in Mega Armour (Supa-glowy Fing) + Meganobz; Big Mek with Shokk Attack Gun (Kaptin's Hat) + Tankbustas; Nazdreg, Wazdakka Gutsmek, Boss Snikrot; Kommandos; 2 Trukks; 2×10 Gretchin.</p>
+            <p><strong>How to play:</strong> this is a patient, layered shooting list — not a turn-one charge army. Use Kaptin's Hat to hide or reposition the Gitz/Tankbustas after seeing the opponent's deployment, then stage the Gitz in cover near an objective so Wreckin' &amp; Lootin' is active. Shoot the biggest threat first, use Gun-crazy Show-offs when an enemy commits shooting into a Gitz brick, and save the Waaagh! for the turn you need riled-up Assault and 5+ invulnerable saves to push onto objectives or finish a kill. Meganobz + Big Mek in Mega Armour and Nazdreg provide the late-game melee/secondary pressure; Gretchin and Kommandos score.</p>
+            <p><strong>After Dec 9:</strong> Trukks 70 each (+10), Nazdreg 175 (+10), Kaptin's Hat 35 (+10), Gretchin 20-model unit 90 (+10) and Targetin' Gizmos 35 (+10) hit this style; Flash Gitz, Big Mek (Traktor Blasta), Painboy and Meganobz (not in the change table) are unchanged. You need to find roughly 40 points in the original 2,000-point list — drop one Trukk, a Gretchin unit or flex piece, or accept fewer upgrades. If you want an easier Ork melee alternative, start from Bully Boyz with Ghazghkull plus Meganobz/Nobz and Painboy, then add Wreckas or Blitz Brigade.</p>
+            <p class="small muted">Sources: <a href="https://tabletopbattles.com/40k-competitive-innovations-in-11th-world-championships-of-warhammer-week-2026-pt-2/" target="_blank" rel="noopener noreferrer">Tabletop Battles / Goonhammer list breakdown — Dec 11</a> · <a href="https://tabletopbattles.com/detachment-focus-wreckas" target="_blank" rel="noopener noreferrer">Wreckas detachment focus</a> · <a href="https://warhammerguild.com/guides/orks-new-codex-2026/" target="_blank" rel="noopener noreferrer">Warhammer Guild Orks codex rules — updated Dec 13</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
+          </div>
+        </details>
+      </article>
     </div>
 
     <h3 id="bt-lists">Black Templars — two lists worth learning</h3>
-    <div class="grid two">
-      <div class="card competitive-card">
-        <div class="card-head">
-          <h4>1. Assault Brethren + Vow-sworn Crusaders — flexible all-comers</h4>
+    <div class="playbook-stack">
+      <article class="card competitive-card playbook-card bt">
+        <div class="playbook-head">
+          <div>
+            <span class="playbook-kicker">Black Templars · List 01</span>
+            <h4 class="playbook-title">Assault Brethren + Vow-sworn Crusaders</h4>
+            <p class="playbook-subtitle">Flexible all-comers · pick the right Vow, stage a counter-charge, own the two key turns.</p>
+          </div>
           <span class="source-date">8 of 16 winning BT lists (35-8) · Egor WatchMaster 4-1, Manawatu Maelstrom (47p) · Nov 13</span>
         </div>
-        <p><strong>Why it works:</strong> this is the standard Templar shell. <strong>Vow-sworn Crusaders</strong> (2 DP, Purge the Foe) supplies one of three battle-long Vows: <em>Accept Any Challenge</em> (+1 to wound in melee against targets with higher Toughness), <em>Uphold the Honour of the Emperor</em> (Infantry secure objectives at the end of your Movement phase and can act after Advancing), or <em>Abhor the Witch</em> (Precision and Lance into Psykers). <strong>Assault Brethren</strong> (1 DP, Take and Hold) lets you use the Assault Doctrine one extra time per battle — the advance-and-charge turn that gets Helbrecht and the Sword Brethren/Crusaders where they need to be. Together they are the most flexible way to play Templars: you can out-fight melee armies, play the objective against shooting castles, or tech into psykers.</p>
-        <p><strong>Build shell (current price notes):</strong> High Marshal Helbrecht (115) as Warlord; Chaplain Grimaldus (110); a Judiciar for Fights First or Castellan (65); 2 large Crusader Squads; Sword Brethren (5 models 130, 10 models 260 — take one big brick or two small); Scouts (65) and Incursors (90) for early board play; melta Eradicators (3 models 110) and Storm Speeder Thunderstrikes for anti-tank; 1–2 Impulsors (90) for delivery; Company Heroes or a Techmarine as flex. Check shared Space Marine costs in the app — several rose in December.</p>
-        <p><strong>How to play:</strong> choose the Vow after seeing the mission and opponent — Uphold into objective-heavy or shooting matchups, Accept Any Challenge into monsters/vehicles/elites, Abhor into psykers. Stage Scouts/Incursors forward to force early commitments and score secondaries. Keep Helbrecht's unit (with Sword Brethren or Crusaders plus character support) behind cover as a counter-charge threat; use Assault Doctrine on the two key turns to advance and charge through the midfield. Use Dread Crusaders on enemy charges to force battle-shock at -1, For the Emperor's Honour for Precision against characters, Spoor of the Unholy to switch off hit modifiers, and Devout Push for d3+3" pile-ins/consolidations that flip objectives. Make a Transhuman Strategist Warlord for the extra CP each battle round, and don't trade the big brick for a screen.</p>
-        <p><strong>After Dec 9:</strong> Helbrecht (−10), Grimaldus (−10), Castellan (−10) and Sword Brethren (−10 to −15) are all cheaper; Grimaldus's Cenobyte Servitors also no longer die when he is destroyed. But Impulsors (+20), Repulsors/Repulsor Executioners (+5 to +10), melta Eradicators (+10 for 3) and many other shared Marine units cost more. The hero discounts make the melee core stronger; the vehicle tax punishes the old Impulsor/Eradicator formula — expect successful Templar lists to lean harder on foot Crusaders, Scouts, Sword Brethren and cheaper heroes.</p>
-        <p class="small muted">Sources: <a href="https://www.tabletopbattles.com/detachment-focus-vow-sworn-crusaders" target="_blank" rel="noopener noreferrer">Vow-sworn Crusaders focus</a> · <a href="https://lexmechanic.com/metamerge/black-templars" target="_blank" rel="noopener noreferrer">Lexmechanic winning-list merge</a> · <a href="https://www.infinitearchive.org/factions/black-templars" target="_blank" rel="noopener noreferrer">Infinite Archive list breakdowns</a> · <a href="https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/" target="_blank" rel="noopener noreferrer">GW Imperial update — Dec 8</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
-      </div>
+        <div class="playbook-tags">
+          <span class="tag accent">All-comers</span>
+          <span class="tag">Vow selection</span>
+          <span class="tag">Counter-charge</span>
+          <span class="tag">Assault Doctrine ×2</span>
+        </div>
+        <div class="playbook-grid">
+          <section class="playbook-panel" aria-label="Assault Brethren and Vow-sworn Crusaders army sheet">
+            <div class="panel-head">
+              <h5>Army sheet</h5>
+              <span class="points-badge">Current price notes</span>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Characters</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>High Marshal Helbrecht</span><span class="unit-cost">115</span><span class="delta down">−10</span><em>Warlord</em></span>
+                <span class="unit-chip"><span>Chaplain Grimaldus</span><span class="unit-cost">110</span><span class="delta down">−10</span></span>
+                <span class="unit-chip"><span>Castellan</span><span class="unit-cost">65</span><span class="delta down">−10</span></span>
+                <span class="unit-chip">Judiciar <em>Fights First</em></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Battleline &amp; early board</span>
+              <div class="unit-chips">
+                <span class="unit-chip">2 large Crusader Squads</span>
+                <span class="unit-chip"><span>Scouts</span><span class="unit-cost">65</span></span>
+                <span class="unit-chip"><span>Incursors</span><span class="unit-cost">90</span></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Melee strike</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>Sword Brethren</span><span class="unit-cost">5 = 130</span><span class="unit-cost">10 = 260</span><span class="delta down">−10 to −15</span><em>one big brick or two small</em></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Anti-tank</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>melta Eradicators</span><span class="unit-cost">3 = 110</span><span class="delta up">+10</span></span>
+                <span class="unit-chip">Storm Speeder Thunderstrikes</span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Transport &amp; flex</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>1–2 Impulsors</span><span class="unit-cost">90 ea</span><span class="delta up">+20</span></span>
+                <span class="unit-chip">Company Heroes <em>or</em> Techmarine</span>
+              </div>
+            </div>
+          </section>
+          <section class="playbook-panel" aria-label="Why Assault Brethren and Vow-sworn Crusaders works">
+            <div class="panel-head"><h5>Why it works</h5></div>
+            <div class="engine-list">
+              <div class="engine-item">
+                <h6>Vow-sworn Crusaders · 2 DP · Purge the Foe</h6>
+                <p>Supplies one battle-long Vow: <em>Accept Any Challenge</em> (+1 to wound in melee vs higher Toughness), <em>Uphold the Honour of the Emperor</em> (Infantry secure objectives at end of Movement and can act after Advancing), or <em>Abhor the Witch</em> (Precision and Lance into Psykers).</p>
+              </div>
+              <div class="engine-item">
+                <h6>Assault Brethren · 1 DP · Take and Hold</h6>
+                <p>Lets you use the Assault Doctrine one extra time per battle — the advance-and-charge turn that delivers Helbrecht and the Sword Brethren/Crusaders where they need to be.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Counter-charge threat</h6>
+                <p>Keep Helbrecht's unit behind cover as a counter-charge threat. Dread Crusaders forces battle-shock at −1 on enemy charges; Devout Push adds d3+3" pile-ins/consolidations to flip objectives.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Toolbox &amp; CP</h6>
+                <p>For the Emperor's Honour gives Precision against characters; Spoor of the Unholy switches off hit modifiers. Make a Transhuman Strategist Warlord for +1 CP each battle round, and don't trade the big brick for a screen.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Game plan</h5>
+          <div class="game-plan">
+            <div class="phase-card">
+              <span class="phase-kicker">Pre-game</span>
+              <h6>Choose the Vow</h6>
+              <p>Pick after seeing the mission and opponent. Use Uphold into objective-heavy or shooting matchups, Accept Any Challenge into monsters/vehicles/elites, Abhor into psykers.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Deploy &amp; early</span>
+              <h6>Push Scouts, hide the brick</h6>
+              <p>Stage Scouts/Incursors forward to force early commitments and score secondaries. Keep Helbrecht's unit (Sword Brethren or Crusaders plus character support) behind cover as a counter-charge threat.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Key turns</span>
+              <h6>Double Assault Doctrine</h6>
+              <p>Use Assault Doctrine on the two key turns to advance and charge through the midfield.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Mid / late</span>
+              <h6>Trade on your terms</h6>
+              <p>Use Dread Crusaders on enemy charges, For the Emperor's Honour for Precision, Spoor of the Unholy to switch off hit modifiers, and Devout Push to flip objectives. Don't trade the big brick for a screen.</p>
+            </div>
+          </div>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Tactics &amp; decisions</h5>
+          <div class="tactics-grid">
+            <details class="tactic-card" open>
+              <summary><span class="tactic-if">IF</span> Objective-heavy or shooting matchup</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Choose <em>Uphold the Honour of the Emperor</em>: Infantry secure objectives at the end of your Movement phase and can act after Advancing.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They bring monsters, vehicles or elites</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Choose <em>Accept Any Challenge</em> for +1 to wound in melee against targets with higher Toughness.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They have Psykers</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Choose <em>Abhor the Witch</em> for Precision and Lance into Psykers.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> An enemy unit charges your brick</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Use Dread Crusaders to force battle-shock at −1, then Devout Push for d3+3" pile-ins/consolidations to flip an objective. Use For the Emperor's Honour for Precision against characters.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> They rely on hit modifiers</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Use Spoor of the Unholy to switch those hit modifiers off.</p></div>
+            </details>
+          </div>
+        </div>
+        <div class="points-panel">
+          <div class="points-head">
+            <h5>Points check · after Dec 9</h5>
+            <span class="points-badge">Mixed changes</span>
+          </div>
+          <div class="points-grid">
+            <div>
+              <p class="points-subtitle">Cheaper core</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Helbrecht <span class="delta down">−10</span></span>
+                <span class="delta-chip">Grimaldus <span class="delta down">−10</span></span>
+                <span class="delta-chip">Castellan <span class="delta down">−10</span></span>
+                <span class="delta-chip">Sword Brethren <span class="delta down">−10 to −15</span></span>
+              </div>
+            </div>
+            <div>
+              <p class="points-subtitle">Vehicle tax</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Impulsor <span class="delta up">+20</span></span>
+                <span class="delta-chip">Repulsor / Executioner <span class="delta up">+5 to +10</span></span>
+                <span class="delta-chip">melta Eradicators (3) <span class="delta up">+10</span></span>
+              </div>
+            </div>
+          </div>
+          <p class="points-copy" style="margin-top:10px">The hero discounts make the melee core stronger; the vehicle tax punishes the old Impulsor/Eradicator formula. Grimaldus's Cenobyte Servitors also no longer die when he is destroyed. Expect successful Templar lists to lean harder on foot Crusaders, Scouts, Sword Brethren and cheaper heroes — and re-check shared Space Marine costs in the app.</p>
+        </div>
+        <details class="playbook-more">
+          <summary>Full notes &amp; sources</summary>
+          <div class="playbook-notes">
+            <p><strong>Why it works:</strong> this is the standard Templar shell. <strong>Vow-sworn Crusaders</strong> (2 DP, Purge the Foe) supplies one of three battle-long Vows: <em>Accept Any Challenge</em> (+1 to wound in melee against targets with higher Toughness), <em>Uphold the Honour of the Emperor</em> (Infantry secure objectives at the end of your Movement phase and can act after Advancing), or <em>Abhor the Witch</em> (Precision and Lance into Psykers). <strong>Assault Brethren</strong> (1 DP, Take and Hold) lets you use the Assault Doctrine one extra time per battle — the advance-and-charge turn that gets Helbrecht and the Sword Brethren/Crusaders where they need to be. Together they are the most flexible way to play Templars: you can out-fight melee armies, play the objective against shooting castles, or tech into psykers.</p>
+            <p><strong>Build shell (current price notes):</strong> High Marshal Helbrecht (115) as Warlord; Chaplain Grimaldus (110); a Judiciar for Fights First or Castellan (65); 2 large Crusader Squads; Sword Brethren (5 models 130, 10 models 260 — take one big brick or two small); Scouts (65) and Incursors (90) for early board play; melta Eradicators (3 models 110) and Storm Speeder Thunderstrikes for anti-tank; 1–2 Impulsors (90) for delivery; Company Heroes or a Techmarine as flex. Check shared Space Marine costs in the app — several rose in December.</p>
+            <p><strong>How to play:</strong> choose the Vow after seeing the mission and opponent — Uphold into objective-heavy or shooting matchups, Accept Any Challenge into monsters/vehicles/elites, Abhor into psykers. Stage Scouts/Incursors forward to force early commitments and score secondaries. Keep Helbrecht's unit (with Sword Brethren or Crusaders plus character support) behind cover as a counter-charge threat; use Assault Doctrine on the two key turns to advance and charge through the midfield. Use Dread Crusaders on enemy charges to force battle-shock at -1, For the Emperor's Honour for Precision against characters, Spoor of the Unholy to switch off hit modifiers, and Devout Push for d3+3" pile-ins/consolidations that flip objectives. Make a Transhuman Strategist Warlord for the extra CP each battle round, and don't trade the big brick for a screen.</p>
+            <p><strong>After Dec 9:</strong> Helbrecht (−10), Grimaldus (−10), Castellan (−10) and Sword Brethren (−10 to −15) are all cheaper; Grimaldus's Cenobyte Servitors also no longer die when he is destroyed. But Impulsors (+20), Repulsors/Repulsor Executioners (+5 to +10), melta Eradicators (+10 for 3) and many other shared Marine units cost more. The hero discounts make the melee core stronger; the vehicle tax punishes the old Impulsor/Eradicator formula — expect successful Templar lists to lean harder on foot Crusaders, Scouts, Sword Brethren and cheaper heroes.</p>
+            <p class="small muted">Sources: <a href="https://www.tabletopbattles.com/detachment-focus-vow-sworn-crusaders" target="_blank" rel="noopener noreferrer">Vow-sworn Crusaders focus</a> · <a href="https://lexmechanic.com/metamerge/black-templars" target="_blank" rel="noopener noreferrer">Lexmechanic winning-list merge</a> · <a href="https://www.infinitearchive.org/factions/black-templars" target="_blank" rel="noopener noreferrer">Infinite Archive list breakdowns</a> · <a href="https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium/" target="_blank" rel="noopener noreferrer">GW Imperial update — Dec 8</a> · <a href="https://spritehammer.ca/updates/december-2026/points" target="_blank" rel="noopener noreferrer">December points — Dec 10</a></p>
+          </div>
+        </details>
+      </article>
 
-      <div class="card competitive-card">
-        <div class="card-head">
-          <h4>2. Fist of the God-Emperor + Vow-sworn Crusaders — Crusader tide</h4>
+      <article class="card competitive-card playbook-card bt">
+        <div class="playbook-head">
+          <div>
+            <span class="playbook-kicker">Black Templars · List 02</span>
+            <h4 class="playbook-title">Fist of the God-Emperor + Vow-sworn Crusaders</h4>
+            <p class="playbook-subtitle">Crusader tide · flood objectives with cheap bodies, make two bricks real kill threats, spend CP at the right moment.</p>
+          </div>
           <span class="source-date">Mason Dusome · 5-0, OFF THE RAILS GT (26 players) · Nov 14</span>
         </div>
-        <p><strong>Why it works:</strong> instead of relying on a few elite bricks, this build makes <strong>Crusader Squads</strong> the win condition. <strong>Fist of the God-Emperor</strong> (1 DP, Take and Hold) lets Crusader surge moves head for the nearest objective, gives them <em>Righteous Fervour</em> (reroll Advances), <em>Angels Defiant</em> (attacks with higher Strength than Toughness get −1 to wound), <em>Avowed Destruction</em> (Lethal Hits or Sustained Hits 1) and <em>Oathbound Exemplar</em> (act after Advancing or Falling Back). Paired with Vow-sworn Crusaders' <em>Uphold the Honour</em> (or Accept Any Challenge), you get a wall of cheap objective-securing bodies that advances, actions and surges onto points while Helbrecht, Grimaldus, the Emperor's Champion and Crusade Ancients deliver the real damage.</p>
-        <p><strong>Build shell:</strong> High Marshal Helbrecht (115), Chaplain Grimaldus (110), Emperor's Champion (100), 2 Crusade Ancients (45 each), an Apothecary (70, Zealous Vanguard style), 3 Crusader Squads (mix of 10- and 20-model bricks), 2 melta Eradicator squads, 2 Scout Squads, 1 Impulsor and a Callidus Assassin for secondary play. The exact brick sizes flex around mission and points — verify totals because Eradicators and Impulsors went up while the heroes went down.</p>
-        <p><strong>How to play:</strong> play the primary hard from turn one. Advance Crusader bricks onto objectives; with Uphold active they secure at the end of your Movement phase and can still start actions after Advancing, while the Fist surge move lets a surviving squad slide onto a nearby objective the opponent thought was safe. Spread the Ancients and Apothecary across separate bricks so the opponent cannot switch off all your support with one unit; use Grimaldus and Helbrecht to make one or two bricks genuine kill threats. Spend 1 CP on Avowed Destruction before key fights (Lethal Hits into high-toughness targets, Sustained Hits 1 into chaff), Angels Defiant when a brick is targeted by high-Strength shooting or melee, and Doctrinal Flexibility to give a specific squad Assault or Tactical as needed. The Eradicators, Callidus and Scouts handle tanks, backfield objectives and secondaries while the Crusader tide clogs the mid-board.</p>
-        <p><strong>After Dec 9:</strong> cheaper Helbrecht/Grimaldus/Castellan/Sword Brethren helps the character core, but Impulsor (+20) and melta Eradicators (+10 per 3) hurt this version the most. Lean into foot Crusaders, 2 Scout Squads and one transport; cut the Impulsor or a character upgrade if needed. This is also the list to consider if your local meta is full of elite armies with few models — forcing 50+ wounds onto objectives wins games even when your raw damage is modest.</p>
-        <p class="small muted">Sources: <a href="https://tacticalreroll.com/factions/space-marines/detachments/fist-of-the-god-emperor" target="_blank" rel="noopener noreferrer">Fist of the God-Emperor rules</a> · <a href="https://www.infinitearchive.org/factions/black-templars" target="_blank" rel="noopener noreferrer">Infinite Archive top-list breakdown</a> · <a href="https://whatshot40k.com/black-templars" target="_blank" rel="noopener noreferrer">What's Hot Templars dossier</a> · <a href="https://lexmechanic.com/metamerge/black-templars" target="_blank" rel="noopener noreferrer">Lexmechanic detachment data</a></p>
-      </div>
+        <div class="playbook-tags">
+          <span class="tag accent">Objective flood</span>
+          <span class="tag">Advance &amp; act</span>
+          <span class="tag">Surge moves</span>
+          <span class="tag">50+ wounds on points</span>
+        </div>
+        <div class="playbook-grid">
+          <section class="playbook-panel" aria-label="Fist of the God-Emperor army sheet">
+            <div class="panel-head">
+              <h5>Army sheet</h5>
+              <span class="points-badge">Current price notes</span>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Characters &amp; support</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>High Marshal Helbrecht</span><span class="unit-cost">115</span><span class="delta down">−10</span></span>
+                <span class="unit-chip"><span>Chaplain Grimaldus</span><span class="unit-cost">110</span><span class="delta down">−10</span></span>
+                <span class="unit-chip"><span>Emperor's Champion</span><span class="unit-cost">100</span></span>
+                <span class="unit-chip"><span>Apothecary</span><span class="unit-cost">70</span><em>Zealous Vanguard style</em></span>
+                <span class="unit-chip"><span>2× Crusade Ancients</span><span class="unit-cost">45 ea</span></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Crusader tide</span>
+              <div class="unit-chips">
+                <span class="unit-chip">3× Crusader Squads <em>mix of 10- and 20-model bricks</em></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Anti-tank</span>
+              <div class="unit-chips">
+                <span class="unit-chip"><span>2× melta Eradicator squads</span><span class="delta up">+10 per 3</span></span>
+              </div>
+            </div>
+            <div class="roster-role">
+              <span class="role-label">Scouts, secondary &amp; transport</span>
+              <div class="unit-chips">
+                <span class="unit-chip">2 Scout Squads</span>
+                <span class="unit-chip">Callidus Assassin</span>
+                <span class="unit-chip"><span>1 Impulsor</span><span class="unit-cost">90</span><span class="delta up">+20</span></span>
+              </div>
+            </div>
+          </section>
+          <section class="playbook-panel" aria-label="Why Fist of the God-Emperor works">
+            <div class="panel-head"><h5>Why it works</h5></div>
+            <div class="engine-list">
+              <div class="engine-item">
+                <h6>Fist of the God-Emperor · 1 DP · Take and Hold</h6>
+                <p>Crusader surge moves head for the nearest objective; <em>Righteous Fervour</em> rerolls Advances; <em>Angels Defiant</em> gives −1 to wound from higher Strength attacks; <em>Avowed Destruction</em> grants Lethal Hits or Sustained Hits 1; <em>Oathbound Exemplar</em> lets them act after Advancing or Falling Back.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Vow-sworn Crusaders</h6>
+                <p>Paired with <em>Uphold the Honour</em> (or Accept Any Challenge), you get a wall of cheap objective-securing bodies that advances, actions and surges onto points.</p>
+              </div>
+              <div class="engine-item">
+                <h6>Real kill threats</h6>
+                <p>Helbrecht, Grimaldus, the Emperor's Champion and Crusade Ancients deliver the damage. Spread the Ancients and Apothecary across separate bricks so the opponent cannot switch off all your support with one unit.</p>
+              </div>
+              <div class="engine-item">
+                <h6>CP priorities</h6>
+                <p>1 CP on Avowed Destruction before key fights (Lethal Hits into high-Toughness, Sustained Hits 1 into chaff); Angels Defiant when a brick is targeted by high-Strength shooting/melee; Doctrinal Flexibility to give a squad Assault or Tactical as needed.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Game plan</h5>
+          <div class="game-plan">
+            <div class="phase-card">
+              <span class="phase-kicker">Pre-game</span>
+              <h6>Play the primary hard</h6>
+              <p>Plan to play the primary from turn one. Spread the Ancients and Apothecary across separate bricks so one enemy unit can't switch off all your support.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Early</span>
+              <h6>Advance onto points</h6>
+              <p>With Uphold active, Crusader bricks secure objectives at the end of your Movement phase and can still start actions after Advancing. The Fist surge move lets a surviving squad slide onto a nearby objective the opponent thought was safe.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Mid-game</span>
+              <h6>Spend CP on key fights</h6>
+              <p>Use Avowed Destruction before key fights, Angels Defiant when a brick is targeted by high-Strength shooting or melee, and Doctrinal Flexibility to give a specific squad Assault or Tactical.</p>
+            </div>
+            <div class="phase-card">
+              <span class="phase-kicker">Late game</span>
+              <h6>Clog the mid-board</h6>
+              <p>Eradicators, Callidus and Scouts handle tanks, backfield objectives and secondaries while the Crusader tide clogs the mid-board. Use Grimaldus and Helbrecht to make one or two bricks genuine kill threats.</p>
+            </div>
+          </div>
+        </div>
+        <div class="playbook-block">
+          <h5 class="block-title">Tactics &amp; decisions</h5>
+          <div class="tactics-grid">
+            <details class="tactic-card" open>
+              <summary><span class="tactic-if">IF</span> Enemy targets a brick with high Strength</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Spend 1 CP on Angels Defiant: attacks with higher Strength than Toughness get −1 to wound. Keep the Ancients and Apothecary split across separate bricks.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> A key fight is coming up</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Spend 1 CP on Avowed Destruction before the fight: choose Lethal Hits into high-Toughness targets or Sustained Hits 1 into chaff.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> One squad needs Assault or Tactical</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Use Doctrinal Flexibility to give that specific squad the doctrine it needs for the turn.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> Local meta is full of elite armies</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>This is the list to consider. Force 50+ wounds onto objectives — it wins games even when your raw damage is modest.</p></div>
+            </details>
+            <details class="tactic-card">
+              <summary><span class="tactic-if">IF</span> Points are tight after Dec 9</summary>
+              <div class="tactic-body"><span class="tactic-do">DO</span><p>Cut the Impulsor or a character upgrade and lean into foot Crusaders, 2 Scout Squads and one transport. Verify brick sizes and totals in the app.</p></div>
+            </details>
+          </div>
+        </div>
+        <div class="points-panel">
+          <div class="points-head">
+            <h5>Points check · after Dec 9</h5>
+            <span class="points-badge">Mixed changes</span>
+          </div>
+          <div class="points-grid">
+            <div>
+              <p class="points-subtitle">Cheaper character core options</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Helbrecht <span class="delta down">−10</span></span>
+                <span class="delta-chip">Grimaldus <span class="delta down">−10</span></span>
+                <span class="delta-chip">Castellan <span class="delta down">−10</span></span>
+                <span class="delta-chip">Sword Brethren <span class="delta down">−10 to −15</span></span>
+              </div>
+            </div>
+            <div>
+              <p class="points-subtitle">Hurts this version most</p>
+              <div class="delta-chips">
+                <span class="delta-chip">Impulsor <span class="delta up">+20</span></span>
+                <span class="delta-chip">melta Eradicators <span class="delta up">+10 per 3</span></span>
+              </div>
+            </div>
+          </div>
+          <p class="points-copy" style="margin-top:10px">Lean into foot Crusaders, 2 Scout Squads and one transport; cut the Impulsor or a character upgrade if needed. The exact brick sizes flex around mission and points — verify totals because Eradicators and Impulsors went up while the heroes went down.</p>
+        </div>
+        <details class="playbook-more">
+          <summary>Full notes &amp; sources</summary>
+          <div class="playbook-notes">
+            <p><strong>Why it works:</strong> instead of relying on a few elite bricks, this build makes <strong>Crusader Squads</strong> the win condition. <strong>Fist of the God-Emperor</strong> (1 DP, Take and Hold) lets Crusader surge moves head for the nearest objective, gives them <em>Righteous Fervour</em> (reroll Advances), <em>Angels Defiant</em> (attacks with higher Strength than Toughness get −1 to wound), <em>Avowed Destruction</em> (Lethal Hits or Sustained Hits 1) and <em>Oathbound Exemplar</em> (act after Advancing or Falling Back). Paired with Vow-sworn Crusaders' <em>Uphold the Honour</em> (or Accept Any Challenge), you get a wall of cheap objective-securing bodies that advances, actions and surges onto points while Helbrecht, Grimaldus, the Emperor's Champion and Crusade Ancients deliver the real damage.</p>
+            <p><strong>Build shell:</strong> High Marshal Helbrecht (115), Chaplain Grimaldus (110), Emperor's Champion (100), 2 Crusade Ancients (45 each), an Apothecary (70, Zealous Vanguard style), 3 Crusader Squads (mix of 10- and 20-model bricks), 2 melta Eradicator squads, 2 Scout Squads, 1 Impulsor and a Callidus Assassin for secondary play. The exact brick sizes flex around mission and points — verify totals because Eradicators and Impulsors went up while the heroes went down.</p>
+            <p><strong>How to play:</strong> play the primary hard from turn one. Advance Crusader bricks onto objectives; with Uphold active they secure at the end of your Movement phase and can still start actions after Advancing, while the Fist surge move lets a surviving squad slide onto a nearby objective the opponent thought was safe. Spread the Ancients and Apothecary across separate bricks so the opponent cannot switch off all your support with one unit; use Grimaldus and Helbrecht to make one or two bricks genuine kill threats. Spend 1 CP on Avowed Destruction before key fights (Lethal Hits into high-toughness targets, Sustained Hits 1 into chaff), Angels Defiant when a brick is targeted by high-Strength shooting or melee, and Doctrinal Flexibility to give a specific squad Assault or Tactical as needed. The Eradicators, Callidus and Scouts handle tanks, backfield objectives and secondaries while the Crusader tide clogs the mid-board.</p>
+            <p><strong>After Dec 9:</strong> cheaper Helbrecht/Grimaldus/Castellan/Sword Brethren helps the character core, but Impulsor (+20) and melta Eradicators (+10 per 3) hurt this version the most. Lean into foot Crusaders, 2 Scout Squads and one transport; cut the Impulsor or a character upgrade if needed. This is also the list to consider if your local meta is full of elite armies with few models — forcing 50+ wounds onto objectives wins games even when your raw damage is modest.</p>
+            <p class="small muted">Sources: <a href="https://tacticalreroll.com/factions/space-marines/detachments/fist-of-the-god-emperor" target="_blank" rel="noopener noreferrer">Fist of the God-Emperor rules</a> · <a href="https://www.infinitearchive.org/factions/black-templars" target="_blank" rel="noopener noreferrer">Infinite Archive top-list breakdown</a> · <a href="https://whatshot40k.com/black-templars" target="_blank" rel="noopener noreferrer">What's Hot Templars dossier</a> · <a href="https://lexmechanic.com/metamerge/black-templars" target="_blank" rel="noopener noreferrer">Lexmechanic detachment data</a></p>
+          </div>
+        </details>
+      </article>
     </div>
 
     <div class="card">
+      <h5 class="block-title" style="margin-bottom:10px">Compare the four lists</h5>
+      <div class="table-scroll">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>List</th>
+              <th>Plan</th>
+              <th>Best for</th>
+              <th>Watch out for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="ork-row">
+              <th>Orks · Wagon &amp; Rig Dakka</th>
+              <td>Hull wall with long-range dakka and a multi-angle Waaagh! turn.</td>
+              <td>Board control, layered threats, flexible Waaagh timing; chunkier and more forgiving.</td>
+              <td>~70 pts more expensive after Dec 9; Grab It! movement blocks charging and embarking.</td>
+            </tr>
+            <tr class="ork-row">
+              <th>Orks · Flash Gitz Shooting</th>
+              <td>Two Flash Gitz bricks shooting from objectives with a late Waaagh! push.</td>
+              <td>Patient castle shooting, objective rerolls and punishing chip damage.</td>
+              <td>~40 pts over after Dec 9; not a turn-one charge army.</td>
+            </tr>
+            <tr class="bt-row">
+              <th>Black Templars · Assault Brethren + Vow-sworn</th>
+              <td>Pick the right Vow, stage Helbrecht's brick behind cover, use Assault Doctrine twice.</td>
+              <td>Flexible all-comers; can out-fight melee, play objectives into shooting or tech into psykers.</td>
+              <td>Vehicle tax on Impulsors and melta Eradicators; don't trade the big brick for a screen.</td>
+            </tr>
+            <tr class="bt-row">
+              <th>Black Templars · Fist + Vow-sworn</th>
+              <td>Advance Crusader bricks onto points, surge onto objectives, spend CP on key fights.</td>
+              <td>Primary-heavy play and elite/low-model local metas; forcing 50+ wounds onto objectives.</td>
+              <td>Impulsor and Eradicator hikes; exact brick sizes and totals need an app check.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <div class="watch-next">
-        <h4>Quick comparison &amp; what to watch</h4>
+        <h4>What to watch</h4>
         <ul>
-          <li><strong>Pick Orks if</strong> you want board control through hulls and shooting, layered threats and flexible Waaagh timing; Wagon/Rig Dakka is chunkier and more forgiving, while Flash Gitz is a patient castle-shooting plan.</li>
-          <li><strong>Pick Black Templars if</strong> you want melee pressure and objective play; Assault Brethren + Vow-sworn is the flexible all-comers build, while Fist + Vow-sworn is the Crusader-horde plan.</li>
-          <li><strong>Watch:</strong> FLG's post-update 40k meta around Dec 23; whether Orks keep winning after the Wreckas Grab It errata and transport hikes; and whether cheaper Helbrecht/Grimaldus/Sword Brethren lift Black Templars from the high-40s once players rework their Impulsor/Eradicator costs.</li>
+          <li>FLG's post-update 40k meta around Dec 23.</li>
+          <li>Whether Orks keep winning after the Wreckas Grab It errata and transport hikes.</li>
+          <li>Whether cheaper Helbrecht/Grimaldus/Sword Brethren lift Black Templars from the high-40s once players rework their Impulsor/Eradicator costs.</li>
         </ul>
       </div>
     </div>
@@ -1086,7 +1866,7 @@
       <span class="section-num">Competitive Play · Age of Sigmar</span>
       <h2>Age of Sigmar Competitive Scene</h2>
     </div>
-    <div class="grid two">
+    <div class="grid">
       <div class="card competitive-card">
         <div class="card-head">
           <h4>Tomasz Mucha's Sylvaneth win the 2026 World Championship on tiebreaks</h4>
@@ -1100,9 +1880,39 @@
           <h4>Meta snapshot: Sylvaneth on top, Nighthaunt the Worlds surprise</h4>
           <span class="source-date">FLG Stats · Dec 6–7</span>
         </div>
-        <p>Sylvaneth were the most-played army at Worlds (38 players) and won 54.7% of their games; across 10,862 games at 371 tournaments since the Sep 23 battlescroll they lead FLG Stats at <strong>56.6%</strong> (up 3.7 points). Disciples of Tzeentch (55.1%), Kharadron Overlords (54.5%, +8.0), Idoneth Deepkin (54.4%) and Blades of Khorne (53.5%) follow. At the bottom: Sons of Behemat 38.4% (down 14.2), Hedonites of Slaanesh 43.2%, Flesh-eater Courts 44.6%, Stormcast Eternals 45.6% and Gloomspite Gitz 46.0%; Ossiarch Bonereapers rose 8.2 points to 46.9%.</p>
-        <p>Nighthaunt posted the best Worlds win rate at ~60.7% despite a ~50% season mark — a single-event spike worth watching, not yet proof of a broken faction. Idoneth (57.6–58.2%) and Lumineth (55.5%) also outperformed.</p>
-        <p class="small muted">Sources: <a href="https://store.frontlinegaming.org/blogs/news/season-2027-starts-now-age-of-sigmar-meta-after-worlds" target="_blank" rel="noopener noreferrer">FLG post-Worlds meta — Dec 7</a> · <a href="https://store.frontlinegaming.org/blogs/news/flg-worlds-tracker-day-4-age-of-sigmar" target="_blank" rel="noopener noreferrer">FLG Worlds Day 4 — Dec 6</a></p>
+        <div class="stat-strip">
+          <div class="stat-box"><strong>56.6%</strong><span>Sylvaneth season win rate — No. 1 across 10,862 games at 371 tournaments since Sep 23</span></div>
+          <div class="stat-box"><strong>~60.7%</strong><span>Nighthaunt Worlds win rate despite a ~50% season mark — a single-event spike, not proof yet</span></div>
+          <div class="stat-box"><strong>54.7%</strong><span>Sylvaneth at Worlds — also the most-played army with 38 players</span></div>
+        </div>
+        <div class="meta-board">
+          <div class="meta-group">
+            <h5>Top of FLG Stats</h5>
+            <div class="meta-bar-row"><span>Sylvaneth <span class="muted">+3.7</span></span><div class="bar-track"><div class="bar-fill" style="width:56.6%"></div></div><span class="bar-value">56.6%</span></div>
+            <div class="meta-bar-row"><span>Disciples of Tzeentch</span><div class="bar-track"><div class="bar-fill" style="width:55.1%"></div></div><span class="bar-value">55.1%</span></div>
+            <div class="meta-bar-row"><span>Kharadron Overlords <span class="muted">+8.0</span></span><div class="bar-track"><div class="bar-fill" style="width:54.5%"></div></div><span class="bar-value">54.5%</span></div>
+            <div class="meta-bar-row"><span>Idoneth Deepkin</span><div class="bar-track"><div class="bar-fill" style="width:54.4%"></div></div><span class="bar-value">54.4%</span></div>
+            <div class="meta-bar-row"><span>Blades of Khorne</span><div class="bar-track"><div class="bar-fill" style="width:53.5%"></div></div><span class="bar-value">53.5%</span></div>
+          </div>
+          <div class="meta-group">
+            <h5>Bottom of FLG Stats</h5>
+            <div class="meta-bar-row"><span>Ossiarch Bonereapers <span class="muted">+8.2</span></span><div class="bar-track"><div class="bar-fill violet" style="width:46.9%"></div></div><span class="bar-value">46.9%</span></div>
+            <div class="meta-bar-row"><span>Gloomspite Gitz</span><div class="bar-track"><div class="bar-fill violet" style="width:46.0%"></div></div><span class="bar-value">46.0%</span></div>
+            <div class="meta-bar-row"><span>Stormcast Eternals</span><div class="bar-track"><div class="bar-fill violet" style="width:45.6%"></div></div><span class="bar-value">45.6%</span></div>
+            <div class="meta-bar-row"><span>Flesh-eater Courts</span><div class="bar-track"><div class="bar-fill red" style="width:44.6%"></div></div><span class="bar-value">44.6%</span></div>
+            <div class="meta-bar-row"><span>Hedonites of Slaanesh</span><div class="bar-track"><div class="bar-fill red" style="width:43.2%"></div></div><span class="bar-value">43.2%</span></div>
+            <div class="meta-bar-row"><span>Sons of Behemat <span class="muted">−14.2</span></span><div class="bar-track"><div class="bar-fill red" style="width:38.4%"></div></div><span class="bar-value">38.4%</span></div>
+          </div>
+        </div>
+        <p class="small muted" style="margin-top:0">Nighthaunt posted the best Worlds win rate at ~60.7% despite a ~50% season mark — a single-event spike worth watching, not yet proof of a broken faction. Idoneth (57.6–58.2%) and Lumineth (55.5%) also outperformed.</p>
+        <details class="playbook-more">
+          <summary>Full numbers &amp; sources</summary>
+          <div class="playbook-notes">
+            <p>Sylvaneth were the most-played army at Worlds (38 players) and won 54.7% of their games; across 10,862 games at 371 tournaments since the Sep 23 battlescroll they lead FLG Stats at <strong>56.6%</strong> (up 3.7 points). Disciples of Tzeentch (55.1%), Kharadron Overlords (54.5%, +8.0), Idoneth Deepkin (54.4%) and Blades of Khorne (53.5%) follow. At the bottom: Sons of Behemat 38.4% (down 14.2), Hedonites of Slaanesh 43.2%, Flesh-eater Courts 44.6%, Stormcast Eternals 45.6% and Gloomspite Gitz 46.0%; Ossiarch Bonereapers rose 8.2 points to 46.9%.</p>
+            <p>Nighthaunt posted the best Worlds win rate at ~60.7% despite a ~50% season mark — a single-event spike worth watching, not yet proof of a broken faction. Idoneth (57.6–58.2%) and Lumineth (55.5%) also outperformed.</p>
+            <p class="small muted">Sources: <a href="https://store.frontlinegaming.org/blogs/news/season-2027-starts-now-age-of-sigmar-meta-after-worlds" target="_blank" rel="noopener noreferrer">FLG post-Worlds meta — Dec 7</a> · <a href="https://store.frontlinegaming.org/blogs/news/flg-worlds-tracker-day-4-age-of-sigmar" target="_blank" rel="noopener noreferrer">FLG Worlds Day 4 — Dec 6</a></p>
+          </div>
+        </details>
       </div>
     </div>
     <div class="card competitive-card">
