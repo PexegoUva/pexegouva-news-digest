@@ -691,6 +691,82 @@
     .waha-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
 
+  /* Competitive battlefield guides */
+  details.battle-plan {
+    margin-top: 16px; border: 1px solid rgba(42, 161, 152, .34); border-radius: 13px;
+    background: rgba(0, 43, 54, .28); overflow: hidden;
+  }
+  details.battle-plan summary {
+    display: flex; align-items: center; gap: 9px; padding: 12px 14px; cursor: pointer;
+    list-style: none; color: var(--base2); font-size: .85rem; font-weight: 800; line-height: 1.35;
+  }
+  details.battle-plan summary::-webkit-details-marker { display: none; }
+  details.battle-plan summary::before {
+    content: "▸"; color: var(--cyan); font-size: .9rem; line-height: 1; transition: transform .16s ease;
+  }
+  details.battle-plan[open] summary::before { transform: rotate(90deg); }
+  details.battle-plan summary:hover { color: var(--base3); }
+  .battle-summary-hint { margin-left: auto; color: var(--muted); font-size: .66rem; font-weight: 600; white-space: nowrap; }
+  .battle-body { padding: 0 14px 14px; border-top: 1px solid rgba(88, 110, 117, .3); }
+  .battle-controls { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .battle-step {
+    appearance: none; padding: 6px 10px; border-radius: 8px; cursor: pointer;
+    border: 1px solid rgba(88, 110, 117, .5); background: rgba(0, 43, 54, .45);
+    color: var(--base1); font: inherit; font-size: .72rem; font-weight: 700; line-height: 1.2;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .battle-step:hover { color: var(--base3); border-color: var(--cyan); }
+  .battle-step[aria-pressed="true"] { color: var(--base3); background: rgba(42, 161, 152, .18); border-color: var(--cyan); }
+  .battle-stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(240px, .85fr); gap: 14px; align-items: start; }
+  .battle-map-scroll {
+    overflow-x: auto; padding: 8px; border-radius: 12px;
+    border: 1px solid rgba(88, 110, 117, .35); background: rgba(0, 43, 54, .4);
+    scrollbar-width: thin; scrollbar-color: var(--base01) transparent;
+  }
+  .battle-map { min-width: 520px; }
+  .battle-map svg { display: block; width: 100%; height: auto; border-radius: 8px; }
+  .battle-notes { padding: 12px; border: 1px solid rgba(88, 110, 117, .35); border-radius: 12px; background: rgba(0, 43, 54, .28); }
+  .battle-notes h4 { margin: 0 0 4px; color: var(--base2); font-size: .9rem; }
+  .battle-focus { margin: 0; color: var(--cyan); font-size: .75rem; font-weight: 700; line-height: 1.4; }
+  .battle-notes ul { margin: 8px 0 0; padding-left: 18px; }
+  .battle-notes li { margin: 5px 0; color: var(--base1); font-size: .77rem; line-height: 1.48; }
+  .battle-legend {
+    display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 12px; padding-top: 10px;
+    border-top: 1px dashed rgba(88, 110, 117, .4); font-size: .64rem; color: var(--muted);
+  }
+  .battle-legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .battle-swatch { display: inline-block; width: 14px; height: 8px; border-radius: 99px; border: 1.5px solid; }
+  .battle-swatch.character { border-color: var(--yellow); background: rgba(181, 137, 0, .22); }
+  .battle-swatch.heavy { border-color: var(--cyan); background: rgba(42, 161, 152, .18); }
+  .battle-swatch.scoring { border-color: var(--green); background: rgba(133, 153, 0, .18); }
+  .battle-swatch.support { border-color: var(--blue); background: rgba(38, 139, 210, .18); }
+  .battle-swatch.enemy { border-color: var(--red); background: rgba(220, 50, 47, .16); border-style: dashed; }
+  .battle-swatch.move { width: 18px; height: 0; border: 0; border-top: 2px dashed var(--cyan); border-radius: 0; }
+  .battle-disclaimer { margin: 10px 0 0; color: var(--muted); font-size: .67rem; line-height: 1.45; }
+  .battle-field { fill: #002b36; }
+  .battle-zone-friendly { fill: rgba(42, 161, 152, .09); stroke: rgba(42, 161, 152, .42); stroke-dasharray: 6 5; stroke-width: 1; }
+  .battle-zone-enemy { fill: rgba(220, 50, 47, .07); stroke: rgba(220, 50, 47, .38); stroke-dasharray: 6 5; stroke-width: 1; }
+  .battle-zone-label { fill: rgba(147, 161, 161, .75); font-size: 10px; font-weight: 800; letter-spacing: .12em; }
+  .battle-centerline { stroke: rgba(88, 110, 117, .35); stroke-dasharray: 3 5; stroke-width: 1; }
+  .battle-terrain { fill: rgba(88, 110, 117, .22); stroke: rgba(88, 110, 117, .58); stroke-width: 1.2; }
+  .battle-objective { fill: rgba(181, 137, 0, .12); stroke: var(--yellow); stroke-width: 1.5; }
+  .battle-objective-label { fill: var(--yellow); font-size: 10px; font-weight: 800; text-anchor: middle; pointer-events: none; }
+  .battle-token rect { fill: rgba(0, 43, 54, .9); stroke-width: 1.6; }
+  .battle-token text { fill: var(--base2); font-size: 9.5px; font-weight: 700; text-anchor: middle; pointer-events: none; }
+  .battle-token.role-character rect { fill: rgba(181, 137, 0, .24); stroke: var(--yellow); }
+  .battle-token.role-heavy rect { fill: rgba(42, 161, 152, .2); stroke: var(--cyan); }
+  .battle-token.role-scoring rect { fill: rgba(133, 153, 0, .2); stroke: var(--green); }
+  .battle-token.role-support rect { fill: rgba(38, 139, 210, .2); stroke: var(--blue); }
+  .battle-token.team-enemy rect { fill: rgba(220, 50, 47, .16); stroke: var(--red); stroke-dasharray: 4 3; }
+  .battle-move { fill: none; stroke-width: 2; stroke-dasharray: 5 4; opacity: .85; }
+  .battle-move.friendly { stroke: var(--cyan); }
+  .battle-move.enemy { stroke: var(--red); }
+  @media (max-width: 780px) {
+    .battle-stage { grid-template-columns: 1fr; }
+    .battle-map { min-width: 500px; }
+    .battle-summary-hint { display: none; }
+  }
+
   /* Left sidebar navigation */
   .nav-scrim {
     position: fixed; inset: 0; z-index: 70;
@@ -1356,6 +1432,17 @@
             </div>
           </div>
         </div>
+        <details class="battle-plan">
+          <summary>Battlefield guide · deploy &amp; each turn<span class="battle-summary-hint">Interactive map · turn by turn</span></summary>
+          <div class="battle-body" data-battle="ork-wagon">
+            <div class="battle-controls" role="group" aria-label="Battlefield turn"></div>
+            <div class="battle-stage">
+              <div class="battle-map-scroll"><div class="battle-map"></div></div>
+              <div class="battle-notes" aria-live="polite"></div>
+            </div>
+            <p class="battle-disclaimer">Generic teaching sketch — rotate, mirror or adjust to your mission, terrain and opponent. Not a fixed deployment diagram.</p>
+          </div>
+        </details>
         <div class="playbook-block">
           <h5 class="block-title">Tactics &amp; decisions</h5>
           <div class="tactics-grid">
@@ -1525,6 +1612,17 @@
             </div>
           </div>
         </div>
+        <details class="battle-plan">
+          <summary>Battlefield guide · deploy &amp; each turn<span class="battle-summary-hint">Interactive map · turn by turn</span></summary>
+          <div class="battle-body" data-battle="ork-flash">
+            <div class="battle-controls" role="group" aria-label="Battlefield turn"></div>
+            <div class="battle-stage">
+              <div class="battle-map-scroll"><div class="battle-map"></div></div>
+              <div class="battle-notes" aria-live="polite"></div>
+            </div>
+            <p class="battle-disclaimer">Generic teaching sketch — rotate, mirror or adjust to your mission, terrain and opponent. Not a fixed deployment diagram.</p>
+          </div>
+        </details>
         <div class="playbook-block">
           <h5 class="block-title">Tactics &amp; decisions</h5>
           <div class="tactics-grid">
@@ -1698,6 +1796,17 @@
             </div>
           </div>
         </div>
+        <details class="battle-plan">
+          <summary>Battlefield guide · deploy &amp; each turn<span class="battle-summary-hint">Interactive map · turn by turn</span></summary>
+          <div class="battle-body" data-battle="bt-assault">
+            <div class="battle-controls" role="group" aria-label="Battlefield turn"></div>
+            <div class="battle-stage">
+              <div class="battle-map-scroll"><div class="battle-map"></div></div>
+              <div class="battle-notes" aria-live="polite"></div>
+            </div>
+            <p class="battle-disclaimer">Generic teaching sketch — rotate, mirror or adjust to your mission, terrain and opponent. Not a fixed deployment diagram.</p>
+          </div>
+        </details>
         <div class="playbook-block">
           <h5 class="block-title">Tactics &amp; decisions</h5>
           <div class="tactics-grid">
@@ -1870,6 +1979,17 @@
             </div>
           </div>
         </div>
+        <details class="battle-plan">
+          <summary>Battlefield guide · deploy &amp; each turn<span class="battle-summary-hint">Interactive map · turn by turn</span></summary>
+          <div class="battle-body" data-battle="bt-fist">
+            <div class="battle-controls" role="group" aria-label="Battlefield turn"></div>
+            <div class="battle-stage">
+              <div class="battle-map-scroll"><div class="battle-map"></div></div>
+              <div class="battle-notes" aria-live="polite"></div>
+            </div>
+            <p class="battle-disclaimer">Generic teaching sketch — rotate, mirror or adjust to your mission, terrain and opponent. Not a fixed deployment diagram.</p>
+          </div>
+        </details>
         <div class="playbook-block">
           <h5 class="block-title">Tactics &amp; decisions</h5>
           <div class="tactics-grid">
@@ -2039,6 +2159,17 @@
         </details>
       </div>
     </div>
+    <details class="battle-plan">
+      <summary>Competitive battlefield primer · deploy &amp; each round<span class="battle-summary-hint">Interactive map · AoS movement guide</span></summary>
+      <div class="battle-body" data-battle="aos-primer">
+        <div class="battle-controls" role="group" aria-label="Battlefield round"></div>
+        <div class="battle-stage">
+          <div class="battle-map-scroll"><div class="battle-map"></div></div>
+          <div class="battle-notes" aria-live="polite"></div>
+        </div>
+        <p class="battle-disclaimer">General Age of Sigmar competitive movement primer for the current top-table meta. It is a teaching sketch, not a fixed deployment diagram — adapt to your battlepack, terrain, priority roll and opponent.</p>
+      </div>
+    </details>
     <div class="card competitive-card">
       <div class="card-head">
         <h4>Balance watch: quarterly Battlescroll due in the week of Dec 14</h4>
@@ -2514,6 +2645,580 @@
         apply();
       }
     });
+  });
+})();
+</script>
+<script>
+(() => {
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const SCALE = 10;
+  const TERRAIN = [
+    [16, 8, 10, 5], [34, 8, 10, 5],
+    [17, 18, 7, 5], [36, 18, 7, 5],
+    [23, 29, 8, 5], [34, 29, 8, 5],
+    [27, 15, 6, 4]
+  ];
+  const OBJECTIVES = [
+    [30, 36, '1'], [30, 8, '2'], [30, 22, '3'], [12, 22, '4'], [48, 22, '5']
+  ];
+  const BOARD_40K = { terrain: TERRAIN, objectives: OBJECTIVES };
+  const BOARD_AOS = { terrain: TERRAIN, objectives: OBJECTIVES };
+
+  const GUIDES = {
+    'ork-wagon': {
+      accent: '#859900',
+      title: 'Wagon & Rig Dakka battlefield plan',
+      board: BOARD_40K,
+      turns: [
+        {
+          label: 'Deploy',
+          title: 'Deploy the hull block',
+          focus: 'Make the opponent commit real anti-tank to stop two or three hulls at once.',
+          notes: [
+            'Put the Battlewagon and Kill Rigs in the centre, overlapping fire lanes and cover.',
+            'Keep Gunwagons and Tankbustas behind the first hulls; Gretchin hold home.',
+            'Stage Mozrog/Beastboss and Stormboyz on a flank for the Waaagh! counter-punch.'
+          ]
+        },
+        {
+          label: 'Turn 1',
+          title: 'Stage and screen',
+          focus: 'Creep the hulls onto the mid-board without spending the Waaagh! yet.',
+          notes: [
+            'Advance the Battlewagon/Kill Rigs into cover near the centre; keep two hulls mutually supporting.',
+            'Move Gretchin onto the home objective and screen with Trukk/Tankbustas.',
+            'Push Stormboyz/Deffkoptas wide to threaten a flank objective, but stay outside easy charge lanes.'
+          ]
+        },
+        {
+          label: 'Turn 2',
+          title: 'Waaagh! — arrive from multiple angles',
+          focus: 'Pop Waaagh! when two or more hulls plus Mozrog/Stormboyz can trade at once.',
+          notes: [
+            'Send Kill Rigs and Battlewagon through the centre; Mozrog/Beastboss come from one flank, Stormboyz/Deffkoptas from the other.',
+            'Keep Tankbustas shooting from or toward an objective so Wreckas rerolls 1s.',
+            'Trample screens with riled-up units; use the 5++ and Assault to close the angle.'
+          ]
+        },
+        {
+          label: 'Turn 3',
+          title: 'Trade and hold',
+          focus: 'Hold the centre with hulls while cheap units score and counter-charge threats.',
+          notes: [
+            'Keep the hull wall between the enemy and your home objective; do not chase into the open.',
+            'Counter-charge with Mozrog/Beastboss if a hull dies; keep Gretchin out of harm.',
+            'Use Grab It! to slide a unit onto a quiet objective (no charge or embark afterwards).'
+          ]
+        },
+        {
+          label: 'Turn 4',
+          title: 'Spread for primary',
+          focus: 'Turn the hull brick into board control and let Gretchin/Stormboyz score.',
+          notes: [
+            'Fan the Battlewagon/Kill Rigs across the mid-board lanes so the opponent cannot score two objectives at once.',
+            'Move Tankbustas to remain within range of an objective and keep firing at the biggest threat.',
+            'Score with Gretchin, Stormboyz and Deffkoptas; preserve one hull as a late blocker.'
+          ]
+        },
+        {
+          label: 'Turn 5',
+          title: 'Close out the primary',
+          focus: 'Maximise primary and deny the enemy home objective without overextending.',
+          notes: [
+            'Use Grab It! for the last objective if a Breaka Boyz/Flash Gitz/Tankbustas unit is unengaged and in range.',
+            'Keep Gretchin alive on home; use remaining hulls to block enemy scoring lanes.',
+            'If ahead, play safe: score what you hold instead of trading the last hull.'
+          ]
+        }
+      ],
+      units: [
+        { label: 'BW + Kill Rigs', role: 'heavy', path: [[30,34],[30,29],[30,23],[30,22],[29,20],[28,22]] },
+        { label: 'Gunwagons', role: 'heavy', path: [[44,38],[44,33],[45,27],[45,25],[46,24],[45,22]] },
+        { label: 'Tankbustas', role: 'support', path: [[18,39],[17,33],[16,27],[15,23],[15,22],[15,20]] },
+        { label: 'Gretchin', role: 'scoring', path: [[30,40],[30,37],[30,36],[30,36],[30,36],[30,36]] },
+        { label: 'Mozrog + Boss', role: 'character', path: [[50,34],[50,30],[47,24],[46,22],[47,20],[47,18]] },
+        { label: 'Storm/Koptas', role: 'support', path: [[12,34],[11,29],[8,23],[20,17],[27,13],[34,11]] },
+        { label: 'Trukk', role: 'support', path: [[38,40],[37,36],[38,31],[39,29],[39,27],[39,25]] },
+        { label: 'Enemy castle', role: 'heavy', team: 'enemy', path: [[30,9],[30,12],[30,15],[30,16],[30,17],[30,18]] },
+        { label: 'Enemy flank', role: 'scoring', team: 'enemy', path: [[10,9],[9,12],[9,16],[8,19],[8,21],[9,23]] }
+      ]
+    },
+    'ork-flash': {
+      accent: '#859900',
+      title: 'Flash Gitz Shooting battlefield plan',
+      board: BOARD_40K,
+      turns: [
+        {
+          label: 'Deploy',
+          title: 'Castle behind cover',
+          focus: 'Hide the Flash Gitz bricks near objectives; keep them out of turn-one charge range.',
+          notes: [
+            'Deploy both Flash Gitz bricks in cover around the centre, each with its Big Mek/Painboy support.',
+            'Keep Tankbustas with Kaptin\'s Hat ready to redeploy or feint; Meganobz + Mega Mek hidden for the counter.',
+            'Gretchin and Trukks hold home; Kommandos and Nazdreg stage on a flank.'
+          ]
+        },
+        {
+          label: 'Turn 1',
+          title: 'Settle into cover',
+          focus: 'Stage the Gitz near an objective and shoot the biggest threat, not the easiest target.',
+          notes: [
+            'Use Kaptin\'s Hat to hide or reposition the Gitz/Tankbustas after seeing the opponent\'s deployment.',
+            'Move both Gitz bricks into cover within range of an objective so Wreckin\' & Lootin\' can switch on.',
+            'Stay patient — do not commit the Waaagh! or Meganobz yet.'
+          ]
+        },
+        {
+          label: 'Turn 2',
+          title: 'Layer your shooting',
+          focus: 'Shoot the biggest threat first and punish any unit that commits into a brick.',
+          notes: [
+            'Keep Gitz near the objective; Tankbustas take angles on vehicles/monsters.',
+            'Use Gun-crazy Show-offs if the opponent shoots a Flash Gitz brick; Painboy keeps the second brick durable.',
+            'Use Shoota Boyz Assault to extend threat range and force the opponent to respect the Waaagh! threat.'
+          ]
+        },
+        {
+          label: 'Turn 3',
+          title: 'Waaagh! when they close',
+          focus: 'Save the Waaagh! for the turn you need Assault + 5++ to push objectives or finish a kill.',
+          notes: [
+            'Send Meganobz + Mega Mek and Nazdreg into the centre only once the enemy is committed.',
+            'Keep the Gitz shooting from the objective; score Gretchin/Kommandos on home and quiet points.',
+            'Use the Waaagh! to jump onto objectives or finish a wounded unit — not to chase.'
+          ]
+        },
+        {
+          label: 'Turn 4',
+          title: 'Hold and trade',
+          focus: 'Keep the castle functioning while the melee package trades for tempo.',
+          notes: [
+            'Do not let the Gitz get pulled off the objective; keep the Painboy with the second brick.',
+            'Keep Tankbustas within objective range for rerolls; use Gun-crazy Show-offs on any chip damage.',
+            'Let Meganobz/Kommandos contest the middle while the Gitz provide the damage.'
+          ]
+        },
+        {
+          label: 'Turn 5',
+          title: 'Finish the kill or secure primary',
+          focus: 'Use the last Waaagh!/melee push only if it scores, and protect your home objective.',
+          notes: [
+            'If the Waaagh! is still available, use it to finish a key unit or flip a contested objective.',
+            'Keep at least one Gitz brick shooting from the objective; Gretchin and Kommandos score.',
+            'If already ahead, pull back and deny — do not trade the castle for a low-value fight.'
+          ]
+        }
+      ],
+      units: [
+        { label: 'Flash Gitz 1', role: 'support', path: [[22,34],[22,31],[22,28],[23,26],[22,25],[23,24]] },
+        { label: 'Flash Gitz 2', role: 'support', path: [[38,34],[38,31],[38,28],[37,26],[38,25],[37,24]] },
+        { label: 'Tankbustas', role: 'support', path: [[14,39],[14,34],[14,27],[15,24],[15,22],[15,20]] },
+        { label: 'Meganobz', role: 'heavy', path: [[48,36],[48,33],[49,28],[47,25],[47,21],[46,19]] },
+        { label: 'Nazdreg/Komm.', role: 'character', path: [[49,40],[51,36],[50,31],[50,28],[49,24],[49,22]] },
+        { label: 'Gretchin', role: 'scoring', path: [[30,40],[30,37],[30,36],[30,36],[30,36],[30,36]] },
+        { label: 'Enemy push', role: 'heavy', team: 'enemy', path: [[30,9],[30,13],[30,17],[30,20],[30,22],[30,23]] },
+        { label: 'Enemy flank', role: 'support', team: 'enemy', path: [[6,9],[6,14],[7,19],[7,21],[7,23],[8,25]] }
+      ]
+    },
+    'bt-assault': {
+      accent: '#b58900',
+      title: 'Assault Brethren battlefield plan',
+      board: BOARD_40K,
+      turns: [
+        {
+          label: 'Deploy',
+          title: 'Deploy the counter-charge',
+          focus: 'Stage Scouts/Incursors forward and hide Helbrecht\'s brick behind cover as a counter-charge threat.',
+          notes: [
+            'Choose your Vow after seeing mission/opponent — this diagram assumes a flexible all-comers setup.',
+            'Put Helbrecht + Sword Brethren/Crusaders behind central cover; keep the second Crusader brick nearby.',
+            'Push Scouts/Incursors wide to force early commitments; Eradicators/Storm Speeder find firing lanes.'
+          ]
+        },
+        {
+          label: 'Turn 1',
+          title: 'Force commitments',
+          focus: 'Scouts/Incursors move up and score secondaries; the big brick stays concealed.',
+          notes: [
+            'Advance Scouts and Incursors to force the opponent to deal with them or give up board control.',
+            'Keep Helbrecht\'s unit behind cover — do not expose it to a trade before Assault Doctrine.',
+            'Move Eradicators/Thunderstrike into firing lanes on the enemy\'s vehicles/monsters.'
+          ]
+        },
+        {
+          label: 'Turn 2',
+          title: 'Assault Doctrine key turn #1',
+          focus: 'Advance and charge through the midfield with Helbrecht\'s brick.',
+          notes: [
+            'Pop Assault Doctrine on the key turn to get Helbrecht + Sword Brethren/Crusaders into combat.',
+            'Use Dread Crusaders on an enemy charge and Devout Push to flip an objective with pile-ins.',
+            'Scouts/Incursors hold flank objectives; Eradicators focus the biggest tank.'
+          ]
+        },
+        {
+          label: 'Turn 3',
+          title: 'Hold the new ground',
+          focus: 'Stabilise on the objective you took and keep the brick alive for the second doctrine turn.',
+          notes: [
+            'Keep character support with the brick; do not let it get isolated.',
+            'Use For the Emperor\'s Honour for Precision on characters; Spoor of the Unholy switches off hit modifiers.',
+            'Score secondaries with Scouts/Incursors while the centre is contested.'
+          ]
+        },
+        {
+          label: 'Turn 4',
+          title: 'Second wave or counter-charge',
+          focus: 'Use the second Assault Doctrine when the opponent commits to retake the centre.',
+          notes: [
+            'Counter-charge the unit that moved onto your objective; Devout Push into range to flip it back.',
+            'Keep one big brick healthy — never trade it for a screen unit.',
+            'Let Scouts/Incursors keep scoring; Eradicators/Thunderstrike remove armour.'
+          ]
+        },
+        {
+          label: 'Turn 5',
+          title: 'Close the primary',
+          focus: 'Score what you hold and use your remaining mobility to threaten the final primary.',
+          notes: [
+            'If the opponent leaves a gap, advance/charge with the brick to contest their objective.',
+            'Use Devout Push to drag a unit onto a nearby objective if the fight is close.',
+            'Protect Helbrecht and the big brick; if ahead, play safe and deny.'
+          ]
+        }
+      ],
+      units: [
+        { label: 'Helbrecht brick', role: 'character', path: [[30,33],[30,31],[28,24],[28,23],[29,21],[30,20]] },
+        { label: 'Crusader brick', role: 'scoring', path: [[30,37],[30,35],[30,29],[30,27],[30,25],[30,24]] },
+        { label: 'Scouts', role: 'scoring', path: [[14,35],[13,28],[12,22],[12,22],[12,22],[12,22]] },
+        { label: 'Incursors', role: 'scoring', path: [[46,35],[47,28],[48,22],[48,22],[48,22],[48,22]] },
+        { label: 'Eradicators', role: 'support', path: [[38,38],[38,32],[39,27],[39,25],[39,23],[39,21]] },
+        { label: 'Storm Speeder', role: 'heavy', path: [[20,38],[21,32],[20,27],[19,23],[19,21],[18,19]] },
+        { label: 'Enemy centre', role: 'heavy', team: 'enemy', path: [[30,9],[30,12],[30,15],[30,16],[30,17],[30,17]] },
+        { label: 'Enemy flank', role: 'scoring', team: 'enemy', path: [[5,9],[5,13],[5,17],[5,21],[5,23],[5,24]] }
+      ]
+    },
+    'bt-fist': {
+      accent: '#b58900',
+      title: 'Fist of the God-Emperor battlefield plan',
+      board: BOARD_40K,
+      turns: [
+        {
+          label: 'Deploy',
+          title: 'Deploy the Crusader tide',
+          focus: 'Spread three Crusader bricks across the board so the opponent cannot focus one flank.',
+          notes: [
+            'Pick Uphold the Honour when you want to advance, secure and still act; Accept Any Challenge vs monsters/vehicles/elites.',
+            'Spread Ancients and Apothecary across separate bricks so one enemy unit cannot switch off all support.',
+            'Scouts/Callidus take wide lanes; Eradicators and Impulsor stay behind the tide.'
+          ]
+        },
+        {
+          label: 'Turn 1',
+          title: 'Advance onto objectives',
+          focus: 'Use Uphold to secure objectives at the end of Movement — then act.',
+          notes: [
+            'Advance Crusader bricks onto the nearest objectives; with Uphold they secure and can still start actions.',
+            'Keep bricks within support range of Helbrecht/Grimaldus but spread them to cover two points.',
+            'Surge moves from Fist of the God-Emperor threaten the next objective the opponent thought was safe.'
+          ]
+        },
+        {
+          label: 'Turn 2',
+          title: 'Spend CP before fights',
+          focus: 'Win key fights with Avowed Destruction and Angels Defiant.',
+          notes: [
+            'Before a key fight: 1 CP Avowed Destruction — Lethal Hits into high Toughness, Sustained Hits 1 into chaff.',
+            'When a brick is targeted by high-Strength shooting/melee: Angels Defiant for -1 to wound.',
+            'Use Doctrinal Flexibility if one squad needs Assault or Tactical.'
+          ]
+        },
+        {
+          label: 'Turn 3',
+          title: 'Clog the mid-board',
+          focus: 'Force the opponent to chew through 50+ wounds while your characters make two bricks real threats.',
+          notes: [
+            'Keep Grimaldus and Helbrecht with the two bricks that can threaten kills; do not spread all characters thin.',
+            'Use the Fist surge to slide a surviving brick onto a nearby objective.',
+            'Eradicators/Scouts/Callidus handle tanks, backfield and secondaries.'
+          ]
+        },
+        {
+          label: 'Turn 4',
+          title: 'Score the primary',
+          focus: 'Hold with cheap bodies and trade one brick if it buys the primary.',
+          notes: [
+            'Keep Ancients/Apothecary support split; a brick with support holds longer than one without.',
+            'Use Angels Defiant on the brick the opponent commits to; do not waste CP on a dying unit.',
+            'Send Callidus/Scouts after backfield objectives and battle tactics.'
+          ]
+        },
+        {
+          label: 'Turn 5',
+          title: 'Flood the last objectives',
+          focus: 'Use your remaining bodies and surge moves to take the final points.',
+          notes: [
+            'Advance multiple Crusader Squads onto contested objectives at once — force the opponent to choose.',
+            'Use surge move to reach an objective the opponent left just out of range.',
+            'Protect the home objective and keep Grimaldus/Helbrecht alive; do not give up secondaries.'
+          ]
+        }
+      ],
+      units: [
+        { label: 'Crusaders 1', role: 'scoring', path: [[20,35],[19,30],[16,24],[14,22],[13,22],[12,22]] },
+        { label: 'Crusaders 2', role: 'scoring', path: [[30,37],[30,34],[30,29],[30,24],[30,22],[30,22]] },
+        { label: 'Crusaders 3', role: 'scoring', path: [[40,35],[40,30],[42,25],[45,22],[47,22],[48,22]] },
+        { label: 'Helbrecht', role: 'character', path: [[27,33],[26,30],[23,27],[23,24],[23,21],[23,20]] },
+        { label: 'Ancients', role: 'support', path: [[23,40],[23,36],[23,32],[23,28],[23,25],[22,23]] },
+        { label: 'Eradicators', role: 'support', path: [[42,40],[42,35],[41,30],[40,26],[39,24],[39,22]] },
+        { label: 'Callidus', role: 'character', path: [[50,36],[50,30],[50,25],[50,20],[50,18],[50,17]] },
+        { label: 'Enemy elite', role: 'heavy', team: 'enemy', path: [[30,9],[30,12],[30,15],[30,17],[30,18],[30,18]] },
+        { label: 'Enemy ranged', role: 'support', team: 'enemy', path: [[43,10],[43,13],[42,16],[42,17],[41,17],[41,16]] }
+      ]
+    },
+    'aos-primer': {
+      accent: '#d33682',
+      title: 'AoS competitive battlefield primer',
+      board: BOARD_AOS,
+      turns: [
+        {
+          label: 'Deploy',
+          title: 'Deploy across three lanes',
+          focus: 'Spread cheap anchors and keep your main hammer hidden behind terrain near the centre.',
+          notes: [
+            'Put a cheap anchor on home; keep the main hammer behind terrain in the centre so it can counter-charge.',
+            'Put ranged support near terrain with a firing lane; place fast flankers wide on both sides.',
+            'Do not castle into one drop — force the opponent to come at you across multiple ranges.'
+          ]
+        },
+        {
+          label: 'Round 1',
+          title: 'Stage without overcommitting',
+          focus: 'Move cheap units onto objectives and keep hammers just outside enemy threat range.',
+          notes: [
+            'Move anchors and screens onto objectives; use terrain to block charges and shooting lanes.',
+            'Stage the main hammer behind terrain near the centre, ready to punish an enemy overextension.',
+            'Send fast flankers wide to threaten battle tactics and force the opponent to split.'
+          ]
+        },
+        {
+          label: 'Round 2',
+          title: 'Contest the centre',
+          focus: 'Commit the hammer when you can double-team a key enemy unit or flip the centre.',
+          notes: [
+            'Use double-turn/priority pressure: move the hammer and second threat to contest the centre together.',
+            'Keep ranged support within terrain cover, but in range to punish the unit that moves first.',
+            'Do not let a single enemy hammer catch your broad units alone.'
+          ]
+        },
+        {
+          label: 'Round 3',
+          title: 'Trade screens for position',
+          focus: 'Score primary with cheap bodies while hammers trade into the enemy key piece.',
+          notes: [
+            'Feed a cheap screen to absorb a charge, then counter-charge with the hammer.',
+            'Keep flankers alive to score battle tactics; do not trade them for chips.',
+            'Watch for flying/charge threats like Nighthaunt — keep 1–2 screens between the enemy and your hammer.'
+          ]
+        },
+        {
+          label: 'Round 4+',
+          title: 'Close out',
+          focus: 'Hold objectives, preserve the hammer and play to remaining battle tactics.',
+          notes: [
+            'Spread cheap units across objectives to max primary; keep one unit in reserve to backfill a lost point.',
+            'Preserve the hammer if ahead; if behind, commit it to the objective that swings the score.',
+            'Adapt to the battlepack and priority roll — this is a movement pattern, not a fixed deployment.'
+          ]
+        }
+      ],
+      units: [
+        { label: 'Home anchor', role: 'scoring', path: [[30,37],[30,36],[30,34],[30,34],[30,34]] },
+        { label: 'Main hammer', role: 'character', path: [[30,31],[28,27],[26,22],[27,22],[28,21]] },
+        { label: 'Ranged support', role: 'support', path: [[40,38],[43,31],[43,26],[42,23],[41,21]] },
+        { label: 'Fast flankers', role: 'heavy', path: [[14,35],[13,29],[12,22],[11,20],[12,18]] },
+        { label: 'Second threat', role: 'heavy', path: [[46,35],[47,29],[48,22],[49,20],[48,18]] },
+        { label: 'Enemy pressure', role: 'heavy', team: 'enemy', path: [[30,9],[30,12],[30,15],[30,17],[30,18]] },
+        { label: 'Enemy flankers', role: 'scoring', team: 'enemy', path: [[5,9],[5,13],[5,18],[5,23],[5,24]] }
+      ]
+    }
+  };
+
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  const svgEl = (tag, attrs) => {
+    const node = document.createElementNS(SVG_NS, tag);
+    Object.entries(attrs || {}).forEach(([key, value]) => node.setAttribute(key, value));
+    return node;
+  };
+
+  const drawBoard = (guide, turnIndex, guideId) => {
+    const board = guide.board || {};
+    const terrain = board.terrain || TERRAIN;
+    const objectives = board.objectives || OBJECTIVES;
+    const turn = guide.turns[turnIndex];
+    const svg = svgEl('svg', {
+      viewBox: '0 0 600 440',
+      role: 'img',
+      'aria-label': guide.title + ' — ' + turn.label + ': ' + turn.title
+    });
+    const defs = svgEl('defs');
+    [['friendly', '#2aa198'], ['enemy', '#dc322f']].forEach(([team, color]) => {
+      const marker = svgEl('marker', {
+        id: 'battle-arrow-' + team + '-' + guideId,
+        viewBox: '0 0 10 10',
+        refX: '8',
+        refY: '5',
+        markerWidth: '6',
+        markerHeight: '6',
+        orient: 'auto-start-reverse'
+      });
+      marker.appendChild(svgEl('path', { d: 'M 0 0 L 10 5 L 0 10 z', fill: color }));
+      defs.appendChild(marker);
+    });
+    svg.appendChild(defs);
+    svg.appendChild(svgEl('rect', { x: 0, y: 0, width: 600, height: 440, rx: 10, class: 'battle-field' }));
+    svg.appendChild(svgEl('rect', { x: 2, y: 2, width: 596, height: 118, rx: 8, class: 'battle-zone-enemy' }));
+    svg.appendChild(svgEl('rect', { x: 2, y: 320, width: 596, height: 118, rx: 8, class: 'battle-zone-friendly' }));
+    svg.appendChild(svgEl('line', { x1: 0, y1: 220, x2: 600, y2: 220, class: 'battle-centerline' }));
+
+    const enemyLabel = svgEl('text', { x: 12, y: 18, class: 'battle-zone-label' });
+    enemyLabel.textContent = 'OPPONENT DEPLOYMENT ZONE';
+    svg.appendChild(enemyLabel);
+    const friendlyLabel = svgEl('text', { x: 12, y: 432, class: 'battle-zone-label' });
+    friendlyLabel.textContent = 'YOUR DEPLOYMENT ZONE';
+    svg.appendChild(friendlyLabel);
+
+    terrain.forEach((rect) => {
+      svg.appendChild(svgEl('rect', {
+        x: rect[0] * SCALE,
+        y: rect[1] * SCALE,
+        width: rect[2] * SCALE,
+        height: rect[3] * SCALE,
+        rx: 4,
+        class: 'battle-terrain'
+      }));
+    });
+
+    objectives.forEach((objective) => {
+      const cx = objective[0] * SCALE;
+      const cy = objective[1] * SCALE;
+      svg.appendChild(svgEl('circle', { cx, cy, r: 15, class: 'battle-objective' }));
+      const label = svgEl('text', { x: cx, y: cy + 3.5, class: 'battle-objective-label' });
+      label.textContent = objective[2];
+      svg.appendChild(label);
+    });
+
+    guide.units.forEach((unit) => {
+      if (turnIndex === 0) return;
+      const from = unit.path[turnIndex - 1];
+      const to = unit.path[turnIndex];
+      if (!from || !to || (from[0] === to[0] && from[1] === to[1])) return;
+      const team = unit.team === 'enemy' ? 'enemy' : 'friendly';
+      const x1 = from[0] * SCALE;
+      const y1 = from[1] * SCALE;
+      const x2 = to[0] * SCALE;
+      const y2 = to[1] * SCALE;
+      const dx = x2 - x1;
+      const dy = y2 - y1;
+      const length = Math.hypot(dx, dy);
+      if (length < 18) return;
+      const ux = dx / length;
+      const uy = dy / length;
+      const endX = x2 - ux * 16;
+      const endY = y2 - uy * 16;
+      const bend = Math.min(26, length * 0.16);
+      const midX = (x1 + endX) / 2 - uy * bend;
+      const midY = (y1 + endY) / 2 + ux * bend;
+      const path = svgEl('path', {
+        d: 'M ' + x1 + ' ' + y1 + ' Q ' + midX + ' ' + midY + ' ' + endX + ' ' + endY,
+        class: 'battle-move ' + team,
+        'marker-end': 'url(#battle-arrow-' + team + '-' + guideId + ')'
+      });
+      svg.appendChild(path);
+    });
+
+    guide.units.forEach((unit) => {
+      const position = unit.path[turnIndex];
+      if (!position) return;
+      const label = unit.label;
+      const width = Math.max(38, Math.round(label.length * 5) + 14);
+      const height = 20;
+      const rx = unit.role === 'character' ? 10 : 5;
+      const classes = ['battle-token', 'role-' + (unit.role || 'support')];
+      if (unit.team === 'enemy') classes.push('team-enemy');
+      const group = svgEl('g', {
+        class: classes.join(' '),
+        transform: 'translate(' + position[0] * SCALE + ' ' + position[1] * SCALE + ')'
+      });
+      const title = svgEl('title');
+      title.textContent = label;
+      group.appendChild(title);
+      group.appendChild(svgEl('rect', { x: -width / 2, y: -height / 2, width, height, rx, class: 'battle-token-shape' }));
+      const text = svgEl('text', { x: 0, y: 3.4 });
+      text.textContent = label;
+      group.appendChild(text);
+      svg.appendChild(group);
+    });
+    return svg;
+  };
+
+  document.querySelectorAll('[data-battle]').forEach((shell) => {
+    const guideId = shell.getAttribute('data-battle');
+    const guide = GUIDES[guideId];
+    if (!guide) return;
+    const controls = shell.querySelector('.battle-controls');
+    const map = shell.querySelector('.battle-map');
+    const notes = shell.querySelector('.battle-notes');
+    let active = 0;
+
+    const render = () => {
+      const turn = guide.turns[active];
+      if (controls) {
+        Array.from(controls.children).forEach((button, index) => button.setAttribute('aria-pressed', String(index === active)));
+      }
+      if (map) {
+        map.replaceChildren(drawBoard(guide, active, guideId));
+      }
+      if (notes) {
+        const title = el('h4', '', turn.title);
+        const focus = el('p', 'battle-focus', turn.focus);
+        const list = el('ul');
+        turn.notes.forEach((note) => list.appendChild(el('li', '', note)));
+        const legend = el('div', 'battle-legend');
+        [
+          ['character', 'Character / leader'],
+          ['heavy', 'Heavy / hull'],
+          ['scoring', 'Scoring / battleline'],
+          ['support', 'Shooting / support'],
+          ['enemy', 'Opponent'],
+          ['move', 'Move / push']
+        ].forEach(([type, text]) => {
+          const item = el('span');
+          item.appendChild(el('i', 'battle-swatch ' + type));
+          item.appendChild(document.createTextNode(text));
+          legend.appendChild(item);
+        });
+        notes.replaceChildren(title, focus, list, legend);
+      }
+    };
+
+    if (controls) {
+      guide.turns.forEach((turn, index) => {
+        const button = el('button', 'battle-step', turn.label);
+        button.type = 'button';
+        button.setAttribute('aria-pressed', String(index === 0));
+        button.addEventListener('click', () => {
+          active = index;
+          render();
+        });
+        controls.appendChild(button);
+      });
+    }
+    render();
   });
 })();
 </script>
