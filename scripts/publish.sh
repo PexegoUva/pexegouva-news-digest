@@ -4,23 +4,27 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
-KIND="${1:?usage: publish.sh <news|metrics|gw|all> [commit message]}"
+KIND="${1:?usage: publish.sh <news|metrics|wow|gw|all> [commit message]}"
 
 case "$KIND" in
   news)
-    FILES=(index.html)
+    FILES=(index.html content/index.html content/index.meta.json templates/index.html)
     DEFAULT_MSG="Daily WoW Forever news digest"
     ;;
   metrics)
-    FILES=(metrics.html data/bosses.js)
+    FILES=(metrics.html data/bosses.js content/metrics.html content/metrics.meta.json templates/metrics.html)
     DEFAULT_MSG="Daily WoW Forever metrics refresh"
     ;;
+  wow)
+    FILES=(index.html metrics.html data/bosses.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json templates/index.html templates/metrics.html)
+    DEFAULT_MSG="Daily WoW Forever digest"
+    ;;
   gw)
-    FILES=(games-workshop.html)
+    FILES=(games-workshop.html content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html)
     DEFAULT_MSG="Daily Games Workshop digest"
     ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html data/bosses.js)
+    FILES=(index.html metrics.html games-workshop.html data/bosses.js data/wahapedia.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json content/games-workshop.html content/games-workshop.meta.json templates/index.html templates/metrics.html templates/games-workshop.html)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)
@@ -28,6 +32,8 @@ case "$KIND" in
     exit 2
     ;;
 esac
+
+python3 scripts/build.py
 
 MSG="${2:-${DEFAULT_MSG} $(date '+%Y-%m-%d %H:%M %Z')}"
 BRANCH="update/${KIND}-$(date +%Y%m%d-%H%M%S)"
