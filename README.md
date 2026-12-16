@@ -2,12 +2,13 @@
 
 Gaming news, community sentiment and competitive coverage, plus a global news section, published as static HTML.
 
-The site has a home page and three independent sections, each with its own pages, navigation and automation:
+The site has a home page and four independent sections, each with its own pages, navigation and automation:
 
-- **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever, Games Workshop and World News pages when opened.
+- **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever, Videogames, Games Workshop and World News pages when opened.
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
+- **Videogames** — [`videogames.html`](videogames.html): MMO-first games desk with Steam Charts performance snapshots, the public PexegoUva Steam profile taste map, Steam launch radar, the MMO pulse and calendar moved from World News, and a labelled fake-news/rumour filter.
 - **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
-- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development, global-shaping news and an MMO/videogames pulse. Visual-first dashboard cards, stat tiles, timelines and source chips. Refreshed every 2 hours by the `World news digest — every 2 hours` automation, with source verification and clickbait/fake-news screening.
+- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Visual-first dashboard cards, stat tiles, timelines and source chips. Refreshed every 2 hours by the `World news digest — every 2 hours` automation, with source verification and clickbait/fake-news screening.
 
 ## Stack
 
@@ -22,6 +23,7 @@ The site has a home page and three independent sections, each with its own pages
 - [ADR 0001 — Templates own the HTML, daily automations own the content](docs/adr/0001-templates-own-html-automations-own-content.md)
 - [ADR 0002 — Wahapedia tooltip resolution must cover every competitive `.unit-chip`](docs/adr/0002-wahapedia-tooltip-coverage.md)
 - [ADR 0003 — World News section refreshed every two hours](docs/adr/0003-world-news-section-every-two-hours.md)
+- [ADR 0004 — Dedicated Videogames section for MMOs, Steam and fact-checking](docs/adr/0004-videogames-section.md)
 
 ## Templates own the HTML; automations own the content
 
@@ -41,11 +43,12 @@ Which files feed each page:
 - `metrics.html` ← `templates/metrics.html` + `content/metrics.html` + `content/metrics.meta.json`
 - `games-workshop.html` ← `templates/games-workshop.html` + `content/games-workshop.html` + `content/games-workshop.meta.json`
 - `world-news.html` ← `templates/world-news.html` + `content/world-news.html` + `content/world-news.meta.json`
+- `videogames.html` ← `templates/videogames.html` + `content/videogames.html` + `content/videogames.meta.json`
 
 Build and verify:
 
 ```bash
-python3 scripts/build.py          # rebuild the three HTML pages
+python3 scripts/build.py          # rebuild the five HTML pages
 python3 scripts/build.py --check  # fail if the root HTML is out of sync
 ```
 
@@ -58,6 +61,7 @@ Daily automations only replace these files each run:
 - **Daily WoW Forever news digest** (14:00 CET): `content/index.html`, `content/index.meta.json`, `content/metrics.html`, `content/metrics.meta.json`, and `data/bosses.js` when refreshed.
 - **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`.
 - **World news digest** (every 2 hours): `content/world-news.html`, `content/world-news.meta.json`. The automation verifies stories against primary sources and established newsrooms, labels analysis/context separately, excludes clickbait/fake news, and replaces the page on each run.
+- **Videogames digest** (manual / as data changes): `content/videogames.html`, `content/videogames.meta.json`. Steam Charts snapshots, Steam launches, the public PexegoUva Steam profile read and the MMO pulse; every claim is labelled confirmed/pending/mixed and linked to its source.
 
 They must not edit `templates/`, `scripts/`, `home.html`, the other section's content, or the generated root HTML pages. The fixed feature widgets stay in the templates:
 
@@ -78,6 +82,7 @@ python3 scripts/build.py
 ./scripts/publish.sh wow "Daily WoW Forever digest"
 ./scripts/publish.sh gw "Daily Games Workshop digest"
 ./scripts/publish.sh world "World news digest"
+./scripts/publish.sh games "Videogames digest"
 ./scripts/publish.sh all "Update all pages"
 ```
 
@@ -91,5 +96,6 @@ python3 scripts/build.py
 ./scripts/publish.sh wow "Update WoW news and metrics"
 ./scripts/publish.sh gw "Update Games Workshop digest"
 ./scripts/publish.sh world "Update World News digest"
+./scripts/publish.sh games "Update Videogames digest"
 ./scripts/publish.sh all "Update all pages"
 ```
