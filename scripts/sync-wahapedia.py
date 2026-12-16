@@ -12,10 +12,14 @@ WH40K_BASE = "https://wahapedia.ru/wh40k11ed/"
 AOS_BASE = "https://wahapedia.ru/aos4/"
 ROOT = Path(__file__).resolve().parent.parent
 OUT_FILE = ROOT / "data" / "wahapedia.js"
+CONTENT_FILE = ROOT / "content" / "games-workshop.html"
 
 UNITS_40K = [
     ("Beastboss on Squigosaur", "ORK"),
     ("Mozrog Skragbad", "ORK"),
+    ("Ghazghkull Thraka", "ORK"),
+    ("Warboss", "ORK"),
+    ("Warboss In Mega Armour", "ORK"),
     ("Big Mek", "ORK"),
     ("Big Mek In Mega Armour", "ORK"),
     ("Big Mek With Shokk Attack Gun", "ORK"),
@@ -23,6 +27,10 @@ UNITS_40K = [
     ("Gunwagon", "ORK"),
     ("Kill Rig", "ORK"),
     ("Tankbustas", "ORK"),
+    ("Boyz", "ORK"),
+    ("Beast Snagga Boyz", "ORK"),
+    ("Squighog Boyz", "ORK"),
+    ("Breaka Boyz", "ORK"),
     ("Gretchin", "ORK"),
     ("Stormboyz", "ORK"),
     ("Deffkoptas", "ORK"),
@@ -32,6 +40,7 @@ UNITS_40K = [
     ("Meganobz", "ORK"),
     ("Nazdreg", "ORK"),
     ("Wazdakka Gutsmek", "ORK"),
+    ("Wazbom Blastajet", "ORK"),
     ("Boss Snikrot", "ORK"),
     ("Kommandos", "ORK"),
     ("High Marshal Helbrecht", "SM"),
@@ -41,8 +50,13 @@ UNITS_40K = [
     ("Crusader Squad", "SM"),
     ("Scout Squad", "SM"),
     ("Incursor Squad", "SM"),
+    ("Assault Intercessors With Jump Packs", "SM"),
     ("Sword Brethren Squad", "SM"),
     ("Eradicator Squad with Melta Rifles", "SM"),
+    ("Gladiator Valiant", "SM"),
+    ("Land Raider", "SM"),
+    ("Repulsor Executioner", "SM"),
+    ("Invader ATVs", "SM"),
     ("Storm Speeder Thunderstrike", "SM"),
     ("Impulsor", "SM"),
     ("Company Heroes", "SM"),
@@ -55,10 +69,14 @@ UNITS_40K = [
 
 UNIT_ALIASES = {
     "mozrog": "Mozrog Skragbad",
+    "ghazghkull": "Ghazghkull Thraka",
+    "boyz": "Boyz",
+    "beast snagga boyz": "Beast Snagga Boyz",
     "kill rigs": "Kill Rig",
     "trukks": "Trukk",
     "tankbusta": "Tankbustas",
     "wazdakka": "Wazdakka Gutsmek",
+    "wazbom blastajets": "Wazbom Blastajet",
     "snikrot": "Boss Snikrot",
     "helbrecht": "High Marshal Helbrecht",
     "grimaldus": "Chaplain Grimaldus",
@@ -67,9 +85,13 @@ UNIT_ALIASES = {
     "scout squads": "Scout Squad",
     "incursors": "Incursor Squad",
     "sword brethren": "Sword Brethren Squad",
+    "eradicator squad": "Eradicator Squad with Melta Rifles",
     "melta eradicators": "Eradicator Squad with Melta Rifles",
     "eradicators": "Eradicator Squad with Melta Rifles",
     "melta eradicator squads": "Eradicator Squad with Melta Rifles",
+    "gladiator valiants": "Gladiator Valiant",
+    "invader atv": "Invader ATVs",
+    "assault intercessors w/ jump packs": "Assault Intercessors With Jump Packs",
     "storm speeder thunderstrikes": "Storm Speeder Thunderstrike",
     "impulsors": "Impulsor",
     "emperor's champion": "Emperor’s Champion",
@@ -272,6 +294,24 @@ AOS_FACTIONS = [
 ]
 
 
+def extract_unit_chip_labels():
+    if not CONTENT_FILE.exists():
+        return []
+    markup = CONTENT_FILE.read_text(encoding="utf-8")
+    labels = []
+    for raw in re.findall(r'<span class="unit-chip[^"]*"[^>]*>(.*?)</span>', markup, re.S):
+        text = re.sub(r"<[^>]+>", "", raw)
+        text = " ".join(html.unescape(text).split())
+        if text and text not in labels:
+            labels.append(text)
+    return labels
+
+
+def clean_chip_label(label):
+    text = re.sub(r"^\s*(?:\d+\s*[x×]\s*)*\d*\s*", "", label or "")
+    return " ".join(text.split())
+
+
 def fetch_csv(base, filename):
     request = urllib.request.Request(
         base + filename,
@@ -470,10 +510,37 @@ def build_wh40k():
         ]
         if matches:
             unit_aliases[normalize(alias)] = slugify(matches[0]["name"])
+
+    chip_labels = extract_unit_chip_labels()
+    ork_sm_datasheets = [row for row in datasheets if row.get("faction_id") in ("ORK", "SM")]
+    by_norm_name = {}
+    for row in ork_sm_datasheets:
+        by_norm_name.setdefault(normalize(row["name"]), []).append(row)
+    for label in chip_labels:
+        term = clean_chip_label(label)
+        norm_term = normalize(term)
+        if not norm_term:
+            continue
+        matches = by_norm_name.get(norm_term, [])
+        if len(matches) != 1:
+            continue
+        row = matches[0]
+        key = slugify(row["name"])
+        if key not in units:
+            faction = factions.get(row.get("faction_id", ""), {"name": row.get("faction_id", ""), "link": ""})
+            units[key] = build_unit(
+                row,
+                faction["name"],
+                rows["Datasheets_models"],
+                rows["Datasheets_models_cost"],
+                rows["Datasheets_abilities"],
+            )
+        unit_aliases[norm_term] = key
+        unit_aliases[normalize(row["name"])] = key
+
     rules = {}
     rule_terms = {}
     for spec in RULE_GROUPS:
-        canonical = (spec["source"], spec["name"])
         title = spec.get("title") or html.unescape(spec["name"])
         key = slugify(title)
         if key not in rules:
@@ -487,6 +554,28 @@ def build_wh40k():
             )
         for term in spec["terms"]:
             rule_terms[term] = key
+
+    detachments = [row for row in rows["Detachments"] if row.get("faction_id") in ("ORK", "SM")]
+    for label in chip_labels:
+        norm_label = normalize(label)
+        if not norm_label:
+            continue
+        for row in detachments:
+            norm_name = normalize(row["name"])
+            if f" {norm_name} " not in f" {norm_label} ":
+                continue
+            key = slugify(row["name"])
+            if key not in rules:
+                rules[key] = build_rule(
+                    {"source": "detachments", "name": row["name"], "kind": "Detachment", "terms": [row["name"]]},
+                    rows,
+                    {},
+                    factions,
+                    detachments_by_id,
+                    rows["Detachment_abilities"],
+                )
+            rule_terms[row["name"]] = key
+
     last_update = (rows["Last_update"][0].get("last_update") or "").strip()
     return {
         "lastUpdate": last_update,

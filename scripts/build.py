@@ -98,6 +98,63 @@ def validate_body(page: str, body: str, template: str, rules: dict) -> None:
         raise BuildError("\n".join(errors))
 
 
+def normalize_wahapedia(value: str) -> str:
+    value = (value or "").lower().replace("’", "'").replace("–", "-").replace("—", "-")
+    return re.sub(r"[^a-z0-9]+", " ", value).strip()
+
+
+def extract_chip_labels(body: str) -> list[str]:
+    labels = []
+    for raw in re.findall(r'<span class="unit-chip[^"]*"[^>]*>(.*?)</span>', body, re.S):
+        text = re.sub(r"<[^>]+>", "", raw)
+        text = " ".join(html.unescape(text).split())
+        if text and text not in labels:
+            labels.append(text)
+    return labels
+
+
+def validate_games_workshop_tooltips(body: str) -> None:
+    data_path = ROOT / "data" / "wahapedia.js"
+    if not data_path.exists():
+        raise BuildError("data/wahapedia.js is missing")
+    raw = data_path.read_text()
+    match = re.search(r"window\.WAHAPEDIA_DATA\s*=\s*(\{.*\})\s*;?\s*$", raw, re.S)
+    if not match:
+        raise BuildError("data/wahapedia.js does not contain WAHAPEDIA_DATA")
+    try:
+        data = json.loads(match.group(1))
+    except json.JSONDecodeError as exc:
+        raise BuildError(f"data/wahapedia.js is invalid JSON: {exc}") from exc
+    wh40k = data.get("wh40k") or {}
+    units = wh40k.get("units") or {}
+    rules = wh40k.get("rules") or {}
+    unit_aliases = [
+        (term, key)
+        for term, key in (wh40k.get("unitAliases") or {}).items()
+        if key in units
+    ]
+    unit_aliases.sort(key=lambda item: len(item[0]), reverse=True)
+    rule_aliases = [
+        (normalize_wahapedia(term), key)
+        for term, key in (wh40k.get("ruleTerms") or {}).items()
+        if key in rules
+    ]
+    rule_aliases.sort(key=lambda item: len(item[0]), reverse=True)
+    missing = []
+    for label in extract_chip_labels(body):
+        haystack = " " + normalize_wahapedia(label) + " "
+        has_unit = any(f" {term} " in haystack for term, _ in unit_aliases)
+        has_rule = any(f" {term} " in haystack for term, _ in rule_aliases)
+        if not has_unit and not has_rule:
+            missing.append(label)
+    if missing:
+        raise BuildError(
+            "Wahapedia tooltip coverage missing for .unit-chip labels: "
+            + ", ".join(missing)
+            + " (run python3 scripts/sync-wahapedia.py)"
+        )
+
+
 def render_meta(meta: dict) -> str:
     parts = []
     for item in meta.get("meta", []):
@@ -117,6 +174,8 @@ def build_page(page: str, rules: dict) -> str:
     meta = json.loads((CONTENT / rules["meta"]).read_text())
 
     validate_body(page, body, template, rules)
+    if page == "games-workshop.html":
+        validate_games_workshop_tooltips(body)
 
     values = {
         "DOC_TITLE": html.escape(meta["title"]),
