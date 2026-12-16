@@ -7,7 +7,7 @@ The site has a home page and three independent sections, each with its own pages
 - **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever, Games Workshop and World News pages when opened.
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
 - **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
-- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Refreshed every 2 hours by the `World news digest — every 2 hours` automation, with source verification and clickbait/fake-news screening.
+- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development, global-shaping news and an MMO/videogames pulse. Visual-first dashboard cards, stat tiles, timelines and source chips. Refreshed every 2 hours by the `World news digest — every 2 hours` automation, with source verification and clickbait/fake-news screening.
 
 ## Stack
 
