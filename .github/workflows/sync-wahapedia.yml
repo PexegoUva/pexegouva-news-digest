@@ -1,0 +1,47 @@
+name: Sync Wahapedia rules
+
+on:
+  schedule:
+    - cron: '15 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+
+      - name: Sync Wahapedia data
+        run: python3 scripts/sync-wahapedia.py
+
+      - name: Commit and merge if data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/wahapedia.js; then
+            echo "Wahapedia data is already up to date."
+            exit 0
+          fi
+          BRANCH="update/wahapedia-$(date +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/wahapedia.js
+          git commit -m "Sync Wahapedia rules data"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Sync Wahapedia rules data" \
+            --body "Automated Wahapedia CSV export sync."
+          gh pr merge "$BRANCH" --squash --delete-branch

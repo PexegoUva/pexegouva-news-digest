@@ -608,6 +608,89 @@
     .nav-stack, nav.toc, .to-top, .read-progress, .skip-link, .filter-bar, .filter-empty { display: none !important; }
   }
 
+  /* Wahapedia rules references */
+  .waha-sync {
+    display: inline-flex; align-items: center; gap: 5px; margin-left: auto;
+    padding: 4px 9px; border-radius: 999px; text-decoration: none;
+    border: 1px solid rgba(42, 161, 152, .35); background: rgba(42, 161, 152, .08);
+    color: var(--base1); font-size: .68rem; font-weight: 600; line-height: 1.35;
+  }
+  .waha-sync:hover { color: var(--base3); border-color: var(--cyan); }
+  .waha-sync strong { color: var(--cyan); font-weight: 800; }
+  .rule-strip { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: -4px 0 16px; }
+  .rule-strip-label { margin-right: 2px; color: var(--base0); font-size: .61rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .waha-pill {
+    appearance: none; display: inline-flex; align-items: center; gap: 5px;
+    padding: 4px 8px; border-radius: 999px; border: 1px solid rgba(42, 161, 152, .35);
+    background: rgba(42, 161, 152, .07); color: var(--base1);
+    font: inherit; font-size: .7rem; font-weight: 700; cursor: help;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .waha-pill::before {
+    content: "?"; display: inline-grid; place-items: center; width: 12px; height: 12px;
+    border-radius: 50%; border: 1px solid currentColor; font-size: .56rem; font-weight: 800; line-height: 1; opacity: .75;
+  }
+  .waha-pill:hover, .waha-pill:focus-visible { border-color: var(--cyan); color: var(--base3); background: rgba(42, 161, 152, .14); }
+  .waha-term {
+    appearance: none; padding: 0; margin: 0; border: 0; background: none; font: inherit; color: inherit;
+    cursor: help; text-decoration: underline dotted rgba(42, 161, 152, .7); text-underline-offset: .18em; text-decoration-thickness: 1px;
+  }
+  .waha-term:hover, .waha-term:focus-visible { color: var(--cyan); outline: 1px solid rgba(42, 161, 152, .6); outline-offset: 2px; border-radius: 3px; }
+  .waha-ref { cursor: help; }
+  .unit-chip.waha-ref { border-color: rgba(42, 161, 152, .42); }
+  .unit-chip.waha-ref:hover, .unit-chip.waha-ref:focus-visible { border-color: var(--cyan); color: var(--base3); outline: 2px solid rgba(42, 161, 152, .5); outline-offset: 1px; }
+  .meta-faction-ref { cursor: help; text-decoration: underline dotted rgba(42, 161, 152, .55); text-underline-offset: .16em; }
+  .meta-faction-ref:hover, .meta-faction-ref:focus-visible { color: var(--cyan); }
+  #waha-tooltip {
+    position: fixed; z-index: 120; top: 0; left: 0; width: min(380px, calc(100vw - 24px));
+    max-height: min(70vh, 620px); display: flex; flex-direction: column;
+    background: linear-gradient(165deg, var(--base02), var(--base03));
+    border: 1px solid rgba(42, 161, 152, .5); border-radius: 14px;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .55); color: var(--base2);
+    opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(4px);
+    transition: opacity .14s ease, transform .14s ease, visibility .14s ease;
+  }
+  #waha-tooltip.visible { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+  .waha-card { display: flex; flex-direction: column; min-height: 0; max-height: inherit; }
+  .waha-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 14px 0; }
+  .waha-kind { color: var(--yellow); font-size: .62rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .waha-close {
+    appearance: none; width: 24px; height: 24px; padding: 0; border-radius: 7px;
+    border: 1px solid rgba(88, 110, 117, .55); background: rgba(0, 43, 54, .5);
+    color: var(--base1); font: inherit; font-size: .95rem; line-height: 1; cursor: pointer;
+  }
+  .waha-close:hover { color: var(--base3); border-color: var(--cyan); }
+  .waha-title { margin: 6px 14px 3px; color: var(--base3); font-size: 1rem; line-height: 1.25; letter-spacing: -.01em; }
+  .waha-subtitle { margin: 0 14px 8px; color: var(--muted); font-size: .72rem; line-height: 1.35; }
+  .waha-chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 14px 8px; }
+  .waha-chip { display: inline-flex; padding: 2px 6px; border-radius: 5px; border: 1px solid rgba(88, 110, 117, .45); background: rgba(0, 43, 54, .4); color: var(--base1); font-size: .63rem; font-weight: 700; }
+  .waha-content { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 0 14px 10px; scrollbar-width: thin; scrollbar-color: var(--base01) transparent; }
+  .waha-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; margin: 2px 0 10px; }
+  .waha-stat { padding: 6px 4px; border-radius: 8px; border: 1px solid rgba(88, 110, 117, .38); background: rgba(0, 43, 54, .32); text-align: center; }
+  .waha-stat span { display: block; color: var(--base0); font-size: .55rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+  .waha-stat strong { display: block; margin-top: 2px; color: var(--base2); font-size: .78rem; font-variant-numeric: tabular-nums; }
+  .waha-section + .waha-section { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(88, 110, 117, .28); }
+  .waha-section strong { display: block; margin-bottom: 3px; color: var(--cyan); font-size: .75rem; }
+  .waha-section p { margin: 0; color: var(--base1); font-size: .75rem; line-height: 1.5; white-space: pre-line; }
+  .waha-points { margin: 2px 0 10px; color: var(--base1); font-size: .72rem; line-height: 1.45; }
+  .waha-points strong { color: var(--base2); }
+  .waha-foot {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-top: auto; padding: 9px 14px 11px; border-top: 1px dashed rgba(88, 110, 117, .45);
+    background: rgba(0, 43, 54, .35); border-radius: 0 0 14px 14px; font-size: .65rem; color: var(--muted);
+  }
+  .waha-foot a { color: var(--cyan); font-weight: 700; text-decoration: none; }
+  .waha-foot a:hover { color: var(--base3); text-decoration: underline; }
+  @media (max-width: 640px) {
+    #waha-tooltip {
+      left: 12px !important; right: 12px; top: auto !important;
+      bottom: calc(12px + env(safe-area-inset-bottom)); width: auto; max-height: 62vh;
+      transform: translateY(8px);
+    }
+    #waha-tooltip.visible { transform: none; }
+    .waha-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+
   /* Left sidebar navigation */
   .nav-scrim {
     position: fixed; inset: 0; z-index: 70;
@@ -1138,6 +1221,7 @@
     <div class="section-head">
       <span class="section-num">Competitive Play · 40,000</span>
       <h2>Warhammer 40,000 Competitive Scene</h2>
+      <a class="waha-sync" href="https://wahapedia.ru/wh40k11ed/the-rules/data-export/" target="_blank" rel="noopener noreferrer">Rules synced from <strong>Wahapedia</strong> · <span data-waha-sync="wh40k">local snapshot</span></a>
     </div>
 
     <div class="card competitive-card">
@@ -1171,6 +1255,16 @@
           <span class="tag">Long-range dakka</span>
           <span class="tag">Multi-angle Waaagh!</span>
           <span class="tag">Objective scoring</span>
+        </div>
+        <div class="rule-strip" aria-label="Live rules references">
+          <span class="rule-strip-label">Rules</span>
+          <button type="button" class="waha-pill" data-waha-rule="Wreckas">Wreckas</button>
+          <button type="button" class="waha-pill" data-waha-rule="Blitz Brigade">Blitz Brigade</button>
+          <button type="button" class="waha-pill" data-waha-rule="Da Big Hunt">Da Big Hunt</button>
+          <button type="button" class="waha-pill" data-waha-rule="Targetin' Gizmos">Targetin' Gizmos</button>
+          <button type="button" class="waha-pill" data-waha-rule="Grot Shields">Grot Shields</button>
+          <button type="button" class="waha-pill" data-waha-rule="Grab It!">Grab It!</button>
+          <button type="button" class="waha-pill" data-waha-rule="Wreckin' & Lootin'">Wreckin' &amp; Lootin'</button>
         </div>
         <div class="playbook-grid">
           <section class="playbook-panel" aria-label="Wagon and Rig Dakka army sheet">
@@ -1331,6 +1425,16 @@
           <span class="tag">Layered threats</span>
           <span class="tag">Objective rerolls</span>
           <span class="tag">Late Waaagh!</span>
+        </div>
+        <div class="rule-strip" aria-label="Live rules references">
+          <span class="rule-strip-label">Rules</span>
+          <button type="button" class="waha-pill" data-waha-rule="Wreckas">Wreckas</button>
+          <button type="button" class="waha-pill" data-waha-rule="Bully Boyz">Bully Boyz</button>
+          <button type="button" class="waha-pill" data-waha-rule="Shoota Boyz">Shoota Boyz</button>
+          <button type="button" class="waha-pill" data-waha-rule="Supa-snazz Dakka">Supa-snazz Dakka</button>
+          <button type="button" class="waha-pill" data-waha-rule="Supa-glowy Fing">Supa-glowy Fing</button>
+          <button type="button" class="waha-pill" data-waha-rule="Kaptin's Hat">Kaptin's Hat</button>
+          <button type="button" class="waha-pill" data-waha-rule="Gun-crazy Show-offs">Gun-crazy Show-offs</button>
         </div>
         <div class="playbook-grid">
           <section class="playbook-panel" aria-label="Flash Gitz Shooting army sheet">
@@ -1493,6 +1597,15 @@
           <span class="tag">Vow selection</span>
           <span class="tag">Counter-charge</span>
           <span class="tag">Assault Doctrine ×2</span>
+        </div>
+        <div class="rule-strip" aria-label="Live rules references">
+          <span class="rule-strip-label">Rules</span>
+          <button type="button" class="waha-pill" data-waha-rule="Vow-sworn Crusaders">Vow-sworn Crusaders</button>
+          <button type="button" class="waha-pill" data-waha-rule="Assault Brethren">Assault Brethren</button>
+          <button type="button" class="waha-pill" data-waha-rule="Dread Crusaders">Dread Crusaders</button>
+          <button type="button" class="waha-pill" data-waha-rule="For the Emperor's Honour">For the Emperor's Honour</button>
+          <button type="button" class="waha-pill" data-waha-rule="Devout Push">Devout Push</button>
+          <button type="button" class="waha-pill" data-waha-rule="Spoor of the Unholy">Spoor of the Unholy</button>
         </div>
         <div class="playbook-grid">
           <section class="playbook-panel" aria-label="Assault Brethren and Vow-sworn Crusaders army sheet">
@@ -1662,6 +1775,16 @@
           <span class="tag">Advance &amp; act</span>
           <span class="tag">Surge moves</span>
           <span class="tag">50+ wounds on points</span>
+        </div>
+        <div class="rule-strip" aria-label="Live rules references">
+          <span class="rule-strip-label">Rules</span>
+          <button type="button" class="waha-pill" data-waha-rule="Fist of the God-Emperor">Fist of the God-Emperor</button>
+          <button type="button" class="waha-pill" data-waha-rule="Vow-sworn Crusaders">Vow-sworn Crusaders</button>
+          <button type="button" class="waha-pill" data-waha-rule="Avowed Destruction">Avowed Destruction</button>
+          <button type="button" class="waha-pill" data-waha-rule="Angels Defiant">Angels Defiant</button>
+          <button type="button" class="waha-pill" data-waha-rule="Doctrinal Flexibility">Doctrinal Flexibility</button>
+          <button type="button" class="waha-pill" data-waha-rule="Righteous Fervour">Righteous Fervour</button>
+          <button type="button" class="waha-pill" data-waha-rule="Oathbound Exemplar">Oathbound Exemplar</button>
         </div>
         <div class="playbook-grid">
           <section class="playbook-panel" aria-label="Fist of the God-Emperor army sheet">
@@ -1865,6 +1988,7 @@
     <div class="section-head">
       <span class="section-num">Competitive Play · Age of Sigmar</span>
       <h2>Age of Sigmar Competitive Scene</h2>
+      <a class="waha-sync" href="https://wahapedia.ru/aos4/the-rules/data-export/" target="_blank" rel="noopener noreferrer">Rules synced from <strong>Wahapedia</strong> · <span data-waha-sync="aos">local snapshot</span></a>
     </div>
     <div class="grid">
       <div class="card competitive-card">
@@ -2152,7 +2276,7 @@
   </section>
 
   <section id="gw-sources" class="note">
-    <strong>Sources &amp; method.</strong> Warhammer Community articles, downloads, event coverage, Warhammer TV/Warhammer+ announcements and the official Warhammer 40,000 YouTube channel were treated as authoritative for rules, releases, dates and event results. The latest official check covered Warhammer Community’s Dec 14–15 front page and articles; no December AoS quarterly Battlescroll article had been published on Warhammer Community as of 14:30 CET on Dec 15, so that update is reported as still pending. Community and press sources — Frontline Gaming/FLG Stats, Wargamer, Spikey Bits, Bell of Lost Souls, NuffleZone, Holywizy, Plastic Craic, Best Coast Pairings, Listhammer, War Council, Tabletop Battles/Goonhammer, Infinite Archive, What's Hot 40K, Lexmechanic, Spritehammer/MFMDiff/Praetorium, Reddit, Bolter &amp; Chainsword and YouTube creators — are used for press analysis, tournament data, sentiment and rumor tracking. The 40k competitive guides focus on current top-placing Ork and Black Templars lists and use the latest December 2026 MFM points; always verify points in the official app. Tournament win rates are unofficial community data; single-event percentages (especially Worlds) are samples and can swing. Rumors, teasers and unconfirmed leaks are labeled as such and are never presented as official. Video links open on YouTube and pass the video screening protocol; view counts are approximate at capture. This section was generated by the “Daily Games Workshop news digest” automation.
+    <strong>Sources &amp; method.</strong> Warhammer Community articles, downloads, event coverage, Warhammer TV/Warhammer+ announcements and the official Warhammer 40,000 YouTube channel were treated as authoritative for rules, releases, dates and event results. The latest official check covered Warhammer Community’s Dec 14–15 front page and articles; no December AoS quarterly Battlescroll article had been published on Warhammer Community as of 14:30 CET on Dec 15, so that update is reported as still pending. Community and press sources — Frontline Gaming/FLG Stats, Wargamer, Spikey Bits, Bell of Lost Souls, NuffleZone, Holywizy, Plastic Craic, Best Coast Pairings, Listhammer, War Council, Tabletop Battles/Goonhammer, Infinite Archive, What's Hot 40K, Lexmechanic, Spritehammer/MFMDiff/Praetorium, Reddit, Bolter &amp; Chainsword and YouTube creators — are used for press analysis, tournament data, sentiment and rumor tracking. The 40k competitive guides focus on current top-placing Ork and Black Templars lists and use the latest December 2026 MFM points; always verify points in the official app. Tournament win rates are unofficial community data; single-event percentages (especially Worlds) are samples and can swing. Rumors, teasers and unconfirmed leaks are labeled as such and are never presented as official. Video links open on YouTube and pass the video screening protocol; view counts are approximate at capture. This section was generated by the “Daily Games Workshop news digest” automation. Interactive rules tooltips are powered by <a href="https://wahapedia.ru/wh40k11ed/the-rules/data-export/" target="_blank" rel="noopener noreferrer">Wahapedia</a>’s community data export; always verify with the official rules and your army app.
   </section>
   </main>
   <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
@@ -2390,6 +2514,377 @@
         apply();
       }
     });
+  });
+})();
+</script>
+<script src="data/wahapedia.js"></script>
+<script>
+(() => {
+  const data = window.WAHAPEDIA_DATA;
+  if (!data) return;
+  const wh40k = data.wh40k || {};
+  const aos = data.aos || {};
+  const rules = wh40k.rules || {};
+  const units = wh40k.units || {};
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  const normalize = (value) => (value || '')
+    .toLowerCase()
+    .replace(/[’]/g, "'")
+    .replace(/[–—]/g, '-')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+  const formatDate = (value) => {
+    if (!value) return 'snapshot';
+    const parts = value.split(' ')[0].split('-');
+    if (parts.length !== 3) return value;
+    return MONTHS[Number(parts[1]) - 1] + ' ' + Number(parts[2]) + ', ' + parts[0];
+  };
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+
+  document.querySelectorAll('[data-waha-sync]').forEach((node) => {
+    const game = node.getAttribute('data-waha-sync') === 'aos' ? aos : wh40k;
+    if (game.lastUpdate) node.textContent = formatDate(game.lastUpdate);
+    const link = node.closest('.waha-sync');
+    if (link && game.source) link.href = game.source;
+  });
+
+  const ruleTerms = wh40k.ruleTerms || {};
+  const ruleTermLookup = new Map();
+  Object.entries(ruleTerms).forEach(([term, key]) => ruleTermLookup.set(normalize(term), key));
+  const resolveRuleKey = (term) => ruleTermLookup.get(normalize(term)) || (rules[term] ? term : null);
+
+  const unitAliases = Object.entries(wh40k.unitAliases || {})
+    .map(([term, key]) => ({ term, key }))
+    .sort((a, b) => b.term.length - a.term.length);
+  const findUnitKey = (text) => {
+    const haystack = ' ' + normalize(text) + ' ';
+    for (const alias of unitAliases) {
+      if (haystack.includes(' ' + alias.term + ' ')) return alias.key;
+    }
+    return null;
+  };
+
+  const factionAliases = Object.entries(aos.factionAliases || {})
+    .map(([term, key]) => ({ term, key }))
+    .sort((a, b) => b.term.length - a.term.length);
+  const findFactionKey = (text) => {
+    const haystack = ' ' + normalize(text) + ' ';
+    for (const alias of factionAliases) {
+      if (haystack.includes(' ' + alias.term + ' ')) return alias.key;
+    }
+    return null;
+  };
+
+  const tip = el('div');
+  tip.id = 'waha-tooltip';
+  tip.setAttribute('role', 'dialog');
+  tip.setAttribute('aria-label', 'Rules reference');
+  document.body.appendChild(tip);
+
+  let activeTrigger = null;
+  let pinned = false;
+  let hideTimer = null;
+
+  const keepOpen = () => {
+    if (hideTimer) clearTimeout(hideTimer);
+    hideTimer = null;
+  };
+  const scheduleHide = () => {
+    if (pinned) return;
+    keepOpen();
+    hideTimer = setTimeout(() => hideTooltip(false), 180);
+  };
+  const positionTooltip = (trigger) => {
+    if (!trigger) return;
+    if (window.matchMedia('(max-width: 640px)').matches) {
+      tip.style.left = '';
+      tip.style.top = '';
+      return;
+    }
+    const rect = trigger.getBoundingClientRect();
+    const tipWidth = tip.offsetWidth;
+    const tipHeight = tip.offsetHeight;
+    const gap = 8;
+    let left = rect.left + rect.width / 2 - tipWidth / 2;
+    left = Math.max(12, Math.min(left, window.innerWidth - tipWidth - 12));
+    let top = rect.bottom + gap;
+    if (top + tipHeight > window.innerHeight - 12) top = rect.top - tipHeight - gap;
+    if (top < 12) top = 12;
+    tip.style.left = left + 'px';
+    tip.style.top = top + 'px';
+  };
+  const hideTooltip = (force) => {
+    if (pinned && !force) return;
+    keepOpen();
+    if (activeTrigger) activeTrigger.setAttribute('aria-expanded', 'false');
+    tip.classList.remove('visible');
+    activeTrigger = null;
+    if (force) pinned = false;
+  };
+  const makeFooter = (updated, link, label) => {
+    const foot = el('div', 'waha-foot');
+    foot.appendChild(el('span', '', 'Wahapedia · synced ' + formatDate(updated)));
+    if (link) {
+      const anchor = el('a', '', label || 'Open on Wahapedia ↗');
+      anchor.href = link;
+      anchor.target = '_blank';
+      anchor.rel = 'noopener noreferrer';
+      foot.appendChild(anchor);
+    }
+    return foot;
+  };
+  const makeHead = (kindText) => {
+    const head = el('div', 'waha-card-head');
+    head.appendChild(el('span', 'waha-kind', kindText));
+    const close = el('button', 'waha-close', '×');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close rules card');
+    close.addEventListener('click', () => hideTooltip(true));
+    head.appendChild(close);
+    return head;
+  };
+
+  const buildCard = (type, key, termLabel) => {
+    const card = el('div', 'waha-card');
+    if (type === 'rule') {
+      const rule = rules[key];
+      if (!rule) return null;
+      const kind = rule.kind + (rule.faction ? ' · ' + rule.faction : '');
+      card.appendChild(makeHead(kind));
+      card.appendChild(el('h4', 'waha-title', rule.name));
+      if (termLabel && normalize(termLabel) !== normalize(rule.name)) {
+        card.appendChild(el('p', 'waha-subtitle', 'Looked up from “' + termLabel + '”'));
+      }
+      const chips = (rule.meta || []).slice(1);
+      if (chips.length) {
+        const chipRow = el('div', 'waha-chips');
+        chips.forEach((chip) => chipRow.appendChild(el('span', 'waha-chip', chip)));
+        card.appendChild(chipRow);
+      }
+      const content = el('div', 'waha-content');
+      (rule.sections || []).forEach((section) => {
+        const block = el('div', 'waha-section');
+        if (section.label) block.appendChild(el('strong', '', section.label));
+        block.appendChild(el('p', '', section.text));
+        content.appendChild(block);
+      });
+      card.appendChild(content);
+      card.appendChild(makeFooter(wh40k.lastUpdate, rule.link || wh40k.source));
+      return card;
+    }
+    if (type === 'unit') {
+      const unit = units[key];
+      if (!unit) return null;
+      card.appendChild(makeHead('Datasheet' + (unit.faction ? ' · ' + unit.faction : '')));
+      card.appendChild(el('h4', 'waha-title', unit.name));
+      const subtitle = [unit.role, unit.profiles > 1 ? unit.profiles + ' model profiles' : ''].filter(Boolean).join(' · ');
+      if (subtitle) card.appendChild(el('p', 'waha-subtitle', subtitle));
+      const content = el('div', 'waha-content');
+      const stats = el('div', 'waha-stats');
+      [['M', 'M'], ['T', 'T'], ['Sv', 'SV'], ['W', 'W'], ['Ld', 'LD'], ['OC', 'OC']].forEach(([field, label]) => {
+        const stat = el('div', 'waha-stat');
+        stat.appendChild(el('span', '', label));
+        stat.appendChild(el('strong', '', (unit.stats && unit.stats[field]) || '—'));
+        stats.appendChild(stat);
+      });
+      content.appendChild(stats);
+      if (unit.costs && unit.costs.length) {
+        const points = el('p', 'waha-points');
+        points.appendChild(el('strong', '', 'Points: '));
+        points.appendChild(document.createTextNode(unit.costs.slice(0, 4).map((cost) => cost.value + ' (' + cost.label + ')').join(' · ')));
+        content.appendChild(points);
+      }
+      (unit.abilities || []).forEach((ability) => {
+        const block = el('div', 'waha-section');
+        block.appendChild(el('strong', '', ability.name));
+        block.appendChild(el('p', '', ability.text));
+        content.appendChild(block);
+      });
+      card.appendChild(content);
+      card.appendChild(makeFooter(wh40k.lastUpdate, unit.link || wh40k.source));
+      return card;
+    }
+    if (type === 'faction') {
+      const faction = (aos.factions || {})[key];
+      if (!faction) return null;
+      card.appendChild(makeHead('Age of Sigmar faction'));
+      card.appendChild(el('h4', 'waha-title', faction.name));
+      const content = el('div', 'waha-content');
+      const block = el('div', 'waha-section');
+      block.appendChild(el('p', '', 'Open Wahapedia for faction rules, warscrolls and army organisation.'));
+      content.appendChild(block);
+      card.appendChild(content);
+      card.appendChild(makeFooter(aos.lastUpdate, faction.link || aos.source));
+      return card;
+    }
+    return null;
+  };
+
+  const showTooltip = (trigger, type, key, termLabel) => {
+    const card = buildCard(type, key, termLabel);
+    if (!card) return;
+    keepOpen();
+    if (activeTrigger && activeTrigger !== trigger) activeTrigger.setAttribute('aria-expanded', 'false');
+    activeTrigger = trigger;
+    trigger.setAttribute('aria-expanded', 'true');
+    tip.replaceChildren(card);
+    tip.classList.add('visible');
+    positionTooltip(trigger);
+  };
+
+  const bindTrigger = (trigger, type, key, termLabel) => {
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.addEventListener('mouseenter', () => {
+      if (!pinned) showTooltip(trigger, type, key, termLabel);
+    });
+    trigger.addEventListener('mouseleave', () => {
+      if (!pinned) scheduleHide();
+    });
+    trigger.addEventListener('focus', () => {
+      if (!pinned) showTooltip(trigger, type, key, termLabel);
+    });
+    trigger.addEventListener('blur', () => {
+      if (!pinned) scheduleHide();
+    });
+    trigger.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (pinned && activeTrigger === trigger) {
+        hideTooltip(true);
+        return;
+      }
+      pinned = true;
+      showTooltip(trigger, type, key, termLabel);
+    });
+    trigger.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        trigger.click();
+      } else if (event.key === 'Escape') {
+        hideTooltip(true);
+      }
+    });
+  };
+
+  tip.addEventListener('mouseenter', keepOpen);
+  tip.addEventListener('mouseleave', () => {
+    if (!pinned) scheduleHide();
+  });
+  document.addEventListener('click', (event) => {
+    if (!tip.classList.contains('visible')) return;
+    if (tip.contains(event.target)) return;
+    if (activeTrigger && activeTrigger.contains(event.target)) return;
+    hideTooltip(true);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !tip.classList.contains('visible')) return;
+    event.preventDefault();
+    hideTooltip(true);
+  });
+  window.addEventListener('scroll', () => {
+    if (!tip.classList.contains('visible')) return;
+    if (pinned) positionTooltip(activeTrigger);
+    else hideTooltip(true);
+  }, { passive: true });
+  window.addEventListener('resize', () => {
+    if (tip.classList.contains('visible')) positionTooltip(activeTrigger);
+  });
+
+  document.querySelectorAll('[data-waha-rule]').forEach((trigger) => {
+    const term = trigger.getAttribute('data-waha-rule');
+    const key = resolveRuleKey(term);
+    if (!key || !rules[key]) return;
+    bindTrigger(trigger, 'rule', key, term);
+  });
+
+  document.querySelectorAll('.unit-chip').forEach((chip) => {
+    let key = chip.getAttribute('data-waha-unit');
+    const firstLabel = Array.from(chip.children).find((child) => child.tagName === 'SPAN' && !child.classList.contains('unit-cost') && !child.classList.contains('delta'));
+    const chipText = firstLabel ? firstLabel.textContent : chip.textContent;
+    if (!key || !units[key]) key = findUnitKey(chipText);
+    if (!key || !units[key]) return;
+    chip.classList.add('waha-ref');
+    chip.tabIndex = 0;
+    chip.setAttribute('role', 'button');
+    bindTrigger(chip, 'unit', key, chipText.trim());
+  });
+
+  document.querySelectorAll('.meta-bar-row').forEach((row) => {
+    const label = row.firstElementChild;
+    if (!label) return;
+    const key = findFactionKey(label.textContent);
+    if (!key) return;
+    label.classList.add('meta-faction-ref');
+    label.tabIndex = 0;
+    label.setAttribute('role', 'button');
+    bindTrigger(label, 'faction', key, label.textContent.trim());
+  });
+
+  const termEntries = [];
+  const seenTerms = new Set();
+  Object.entries(ruleTerms).forEach(([term, key]) => {
+    if (!term || seenTerms.has(term)) return;
+    seenTerms.add(term);
+    termEntries.push({ term, key, norm: normalize(term) });
+  });
+  termEntries.sort((a, b) => b.term.length - a.term.length);
+  const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const termRegex = termEntries.length ? new RegExp('(' + termEntries.map((entry) => escapeRegex(entry.term)).join('|') + ')', 'gi') : null;
+  const SKIP_SELECTOR = 'a, button, summary, code, pre, script, style, .unit-chip, .waha-term, .rule-strip, .waha-sync, .source-date, .playbook-title, .tag';
+  const isWordChar = (character) => /[A-Za-z0-9]/.test(character || '');
+
+  const wrapTermsInNode = (node, usedKeys) => {
+    const text = node.nodeValue;
+    if (!text || !termRegex) return;
+    termRegex.lastIndex = 0;
+    let match;
+    let lastIndex = 0;
+    const parts = [];
+    let changed = false;
+    while ((match = termRegex.exec(text))) {
+      const raw = match[0];
+      const start = match.index;
+      const end = start + raw.length;
+      if (isWordChar(text[start - 1]) || isWordChar(text[end])) continue;
+      const key = ruleTermLookup.get(normalize(raw));
+      if (!key || !rules[key] || usedKeys.has(key)) continue;
+      usedKeys.add(key);
+      changed = true;
+      if (start > lastIndex) parts.push(document.createTextNode(text.slice(lastIndex, start)));
+      const button = el('button', 'waha-term', raw);
+      button.type = 'button';
+      button.setAttribute('data-waha-rule', raw);
+      bindTrigger(button, 'rule', key, raw);
+      parts.push(button);
+      lastIndex = end;
+    }
+    if (!changed) return;
+    if (lastIndex < text.length) parts.push(document.createTextNode(text.slice(lastIndex)));
+    const fragment = document.createDocumentFragment();
+    parts.forEach((part) => fragment.appendChild(part));
+    node.parentNode.replaceChild(fragment, node);
+  };
+
+  document.querySelectorAll('.playbook-card, .compare-table').forEach((container) => {
+    const usedKeys = new Set();
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const parent = node.parentElement;
+        if (!parent || parent.closest(SKIP_SELECTOR)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach((node) => wrapTermsInNode(node, usedKeys));
   });
 })();
 </script>
