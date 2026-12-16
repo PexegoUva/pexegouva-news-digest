@@ -7,7 +7,7 @@
 
 ## Context
 
-The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development and global-shaping news. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and it changes faster than once a day.
+The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development, global-shaping news and a dedicated videogames/MMO pulse. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and it changes faster than once a day. The section is visual-first: compact tiles, stat cards, timelines, status badges and source chips so readers can scan a story and click through to the original source instead of reading long blocks of text.
 
 ## Decision
 
@@ -25,7 +25,8 @@ Add a fourth generated page using the same template/content split and publishing
 - Exclude rumours, anonymous leaks, social-only claims, content farms, AI-generated slop, clickbait and speculation presented as fact.
 - Label verified reporting (`verified-card`), analysis/opinion (`analysis-card`) and older context (`context-card`) distinctly.
 - Record publication dates and capture times for market data; never invent prices, quotes or links.
-- Keep five Top 5 cards in `#world-top` with `h4`, `.source-date`, a non-small paragraph and `.source-row` source links so the home page can scrape them.
+- Keep five Top 5 cards in `#world-top` with `h4`, `.source-date`, a non-small paragraph and `.source-row` source links so the home page can scrape them; wrap them in `.top5-grid` / `.top-story` with `.rank-badge` and `.fact-chips`.
+- Present each section with visual dashboard components from `templates/world-news.html`: `tl-grid`/`tl-card` for TL;DR, `stat-grid`/`stat-tile` for numbers, `impact-row`/`impact-chip` for quick signals, `tile-list` for breakouts, `mmo-board`/`game-card` for the MMO pulse, `timeline` for dates, `takeaway-grid` for the big picture and `source-row` chips linking to original reporting.
 
 ## Consequences
 
