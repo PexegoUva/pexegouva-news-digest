@@ -187,6 +187,25 @@
   .bar-fill.nonzero { min-width: 4px; }
   .bar-value { text-align: right; color: var(--base2); font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
   .bar-count { display: block; color: var(--muted); font-weight: 400; font-size: .7rem; }
+  .raid-boss-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px; margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(88, 110, 117, .45);
+  }
+  .raid-boss-group {
+    border: 1px solid var(--base01); background: rgba(0, 43, 54, .35);
+    border-radius: 14px; padding: 14px;
+  }
+  .raid-boss-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .raid-boss-title { font-weight: 700; color: var(--base2); }
+  .raid-boss-count { color: var(--muted); font-size: .76rem; }
+  .boss-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .boss-item { padding-top: 8px; border-top: 1px solid rgba(88, 110, 117, .35); }
+  .boss-item:first-child { padding-top: 0; border-top: 0; }
+  .boss-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .boss-name { color: var(--base2); font-size: .82rem; font-weight: 600; }
+  .boss-guilds { color: var(--base1); font-size: .78rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .boss-first { color: var(--muted); font-size: .72rem; margin-top: 2px; }
   .class-stack {
     display: flex; height: 24px; border-radius: 999px; overflow: hidden;
     border: 1px solid var(--base01); margin-bottom: 16px; background: var(--base02);
@@ -374,7 +393,7 @@
     </div>
 
     <div class="chart-grid">
-      <div class="chart-card">
+      <div class="chart-card wide">
         <div class="chart-head">
           <div>
             <div class="chart-title">Characters by level band</div>
@@ -416,11 +435,11 @@
         </div>
       </div>
 
-      <div class="chart-card">
+      <div class="chart-card wide">
         <div class="chart-head">
           <div>
             <div class="chart-title">Who has finished the first raids?</div>
-            <div class="chart-sub">Full-clear rate among tracked guilds with a kill in that raid</div>
+            <div class="chart-sub">Full-clear rate among tracked guilds with a kill in that raid, plus boss-by-boss kills</div>
           </div>
           <span class="pill">Live · Dec 16</span>
         </div>
@@ -441,7 +460,121 @@
             <div class="bar-value">100%<span class="bar-count">1,926 / 1,926</span></div>
           </div>
         </div>
-        <p class="data-note" style="margin-top:16px">Raid data is tracker-observed, not a Blizzard official clear rate. All 22 raid bosses now have a recorded first kill, and who is the first guild to clear Barrow Deeps (8/8), giving it a 0.04% full-clear rate (1 of 2,638 guilds with a kill). Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill.</p>
+        <div class="raid-boss-grid" aria-label="Boss-by-boss kills and world firsts">
+          <section class="raid-boss-group" aria-labelledby="bosses-barrow-deeps">
+            <div class="raid-boss-head">
+              <span class="raid-boss-title" id="bosses-barrow-deeps">Barrow Deeps</span>
+              <span class="raid-boss-count">8 bosses · 1 guild cleared</span>
+            </div>
+            <ul class="boss-list">
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Chillhowl</span><span class="boss-guilds">2,454 guilds</span></div>
+                <div class="boss-first">World first: Rhapsody · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Elder Tangleclaw</span><span class="boss-guilds">2,280 guilds</span></div>
+                <div class="boss-first">World first: show face · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Khalith the Dreadspinner</span><span class="boss-guilds">2,254 guilds</span></div>
+                <div class="boss-first">World first: Rename · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Well of Sorrow</span><span class="boss-guilds">2,119 guilds</span></div>
+                <div class="boss-first">World first: Asphalt · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Amethrax</span><span class="boss-guilds">2,288 guilds</span></div>
+                <div class="boss-first">World first: Rename · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Del’lynar Songwood</span><span class="boss-guilds">51 guilds</span></div>
+                <div class="boss-first">World first: Eternal · Dec 15</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Ravus and Darlissa</span><span class="boss-guilds">29 guilds</span></div>
+                <div class="boss-first">World first: Disband · Dec 15</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Sonya Darkhallow</span><span class="boss-guilds">1 guild</span></div>
+                <div class="boss-first">World first: who · Dec 16</div>
+              </li>
+            </ul>
+          </section>
+          <section class="raid-boss-group" aria-labelledby="bosses-hyjal-summit">
+            <div class="raid-boss-head">
+              <span class="raid-boss-title" id="bosses-hyjal-summit">Hyjal Summit</span>
+              <span class="raid-boss-count">13 bosses · 48 guilds cleared</span>
+            </div>
+            <ul class="boss-list">
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Bandalar</span><span class="boss-guilds">2,366 guilds</span></div>
+                <div class="boss-first">World first: who · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Ancient of Decay</span><span class="boss-guilds">2,157 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Time-Lost Battalion</span><span class="boss-guilds">1,742 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Sylvestris Dusksong</span><span class="boss-guilds">1,488 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Old Gloomlurker</span><span class="boss-guilds">2,084 guilds</span></div>
+                <div class="boss-first">World first: Welcome Forever · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Gharalis the Abyssal</span><span class="boss-guilds">1,825 guilds</span></div>
+                <div class="boss-first">World first: Welcome Forever · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Kathris the Haunted</span><span class="boss-guilds">1,209 guilds</span></div>
+                <div class="boss-first">World first: who · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Anara Chillwind</span><span class="boss-guilds">1,169 guilds</span></div>
+                <div class="boss-first">World first: Numen · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Elder Minderel</span><span class="boss-guilds">808 guilds</span></div>
+                <div class="boss-first">World first: Numen · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Tracker Stillwind</span><span class="boss-guilds">448 guilds</span></div>
+                <div class="boss-first">World first: Numen · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Council of Thorns</span><span class="boss-guilds">204 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Nythus the Dreambound</span><span class="boss-guilds">186 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">The Wild King</span><span class="boss-guilds">50 guilds</span></div>
+                <div class="boss-first">World first: Vexillum · Dec 10</div>
+              </li>
+            </ul>
+          </section>
+          <section class="raid-boss-group" aria-labelledby="bosses-onyxias-lair">
+            <div class="raid-boss-head">
+              <span class="raid-boss-title" id="bosses-onyxias-lair">Onyxia’s Lair</span>
+              <span class="raid-boss-count">1 boss · 1,926 guilds cleared</span>
+            </div>
+            <ul class="boss-list">
+              <li class="boss-item">
+                <div class="boss-top"><span class="boss-name">Onyxia</span><span class="boss-guilds">1,926 guilds</span></div>
+                <div class="boss-first">World first: Hanterbart · Dec 10</div>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <p class="data-note" style="margin-top:16px">Raid data is tracker-observed, not a Blizzard official clear rate. All 22 raid bosses now have a recorded first kill, and who is the first guild to clear Barrow Deeps (8/8), giving it a 0.04% full-clear rate (1 of 2,638 guilds with a kill). Boss rows show tracked guilds with a kill on each boss and its world-first guild and date. Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill.</p>
       </div>
 
       <div class="chart-card wide">
