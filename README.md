@@ -6,7 +6,7 @@ The site has a home page and four independent sections, each with its own pages,
 
 - **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever, Videogames, Games Workshop and World News pages when opened.
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
-- **Videogames** — [`videogames.html`](videogames.html): MMO-first games desk with Steam Charts performance snapshots, the public PexegoUva Steam profile taste map, Steam launch radar, the MMO pulse and calendar moved from World News, and a labelled fake-news/rumour filter.
+- **Videogames** — [`videogames.html`](videogames.html): MMO-first games desk with Steam Charts performance snapshots, a private-library-driven news radar for favourite and similar games (profile not displayed or linked), Steam launch radar, the MMO pulse and calendar moved from World News, and a labelled fake-news/rumour filter.
 - **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
 - **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Visual-first dashboard cards, stat tiles, timelines and source chips. Refreshed every 2 hours by the `World news digest — every 2 hours` automation, with source verification and clickbait/fake-news screening.
 
@@ -61,7 +61,7 @@ Daily automations only replace these files each run:
 - **Daily WoW Forever news digest** (14:00 CET): `content/index.html`, `content/index.meta.json`, `content/metrics.html`, `content/metrics.meta.json`, and `data/bosses.js` when refreshed.
 - **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`.
 - **World news digest** (every 2 hours): `content/world-news.html`, `content/world-news.meta.json`. The automation verifies stories against primary sources and established newsrooms, labels analysis/context separately, excludes clickbait/fake news, and replaces the page on each run.
-- **Videogames digest** (manual / as data changes): `content/videogames.html`, `content/videogames.meta.json`. Steam Charts snapshots, Steam launches, the public PexegoUva Steam profile read and the MMO pulse; every claim is labelled confirmed/pending/mixed and linked to its source.
+- **Videogames digest** (manual / as data changes): `content/videogames.html`, `content/videogames.meta.json`. Steam Charts snapshots, Steam launches, news around your favourite and similar games (private library signal, never displayed) and the MMO pulse; every claim is labelled confirmed/pending/mixed and linked to its source.
 
 They must not edit `templates/`, `scripts/`, `home.html`, the other section's content, or the generated root HTML pages. The fixed feature widgets stay in the templates:
 

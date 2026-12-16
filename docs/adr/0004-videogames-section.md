@@ -7,7 +7,7 @@
 
 ## Context
 
-The World News section carried an MMO/videogames pulse, but its two-hour general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews) and the games on the public PexegoUva Steam profile, with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text.
+The World News section carried an MMO/videogames pulse, but its two-hour general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews) and the games in their Steam library, with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text. The Steam profile itself must stay private: it is only an editorial signal for choosing which favourite and similar games to follow, never displayed or linked.
 
 ## Decision
 
@@ -22,7 +22,7 @@ Add a fifth generated page using the existing template/content split:
 ### Content and verification rules
 
 - Present Steam Charts numbers as a point-in-time snapshot, not total players or subscribers; state that Steam-only counts undercount standalone launchers and consoles.
-- Read only the public Steam profile page (showcases, favorite, recent activity, profile stats). Do not infer hidden library contents; the full games tab requires a Steam sign-in.
+- Use the Steam library only as a private interest signal to pick favourite and similar games for news coverage. Never publish the profile link, username, playtime, achievements or library stats on the page; explain the private signal in the method note.
 - Separate chart rank from quality: show review health beside concurrency and top-seller rank, with review counts and dates.
 - Label claims `Confirmed`, `Pending` or `Mixed` in the fake-news filter; treat announced mergers and Early Access/beta dates as not shipped, and publisher exits as not closures.
 - Prefer primary Steam/official-studio pages and named reporting (VGC, Variety, MassivelyOP, MMOHuts, MMORPG); exclude anonymous leaks, social-only claims, content farms and clickbait.
@@ -38,5 +38,5 @@ Add a fifth generated page using the existing template/content split:
 
 ### Negative / trade-offs
 
-- Steam numbers and profile showcases change quickly; the static page is a dated snapshot and needs re-capturing to stay current.
+- Steam numbers and game news change quickly; the static page is a dated snapshot and needs re-capturing to stay current.
 - Steam review scores are self-selected and can be affected by review bombing, so they are presented as one signal beside charts and official sources rather than a verdict.
