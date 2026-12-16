@@ -1,16 +1,19 @@
-const CACHE = 'pexegouva-news-digest-v11';
+const CACHE = 'pexegouva-news-digest-v12';
 const APP_SHELL = [
   './',
   './home.html',
   './index.html',
   './metrics.html',
   './games-workshop.html',
-  './data/wahapedia.js',
+  './data/wahapedia.js?v=2',
   './data/bosses.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
+
+const NETWORK_FIRST = (request, url) =>
+  request.mode === 'navigate' || /\.(?:html|js|json)$/i.test(url.pathname);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -35,15 +38,17 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (request.mode === 'navigate' || url.pathname.endsWith('.html')) {
+  if (NETWORK_FIRST(request, url)) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-cache' })
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
           return response;
         })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match('./index.html')))
+        .catch(() => caches.match(request).then((cached) => cached || (url.pathname.endsWith('.html') ? caches.match('./index.html') : undefined)))
     );
     return;
   }
@@ -52,8 +57,10 @@ self.addEventListener('fetch', (event) => {
     caches.match(request).then((cached) => {
       if (cached) return cached;
       return fetch(request).then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE).then((cache) => cache.put(request, copy));
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE).then((cache) => cache.put(request, copy));
+        }
         return response;
       });
     })
