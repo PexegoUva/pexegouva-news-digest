@@ -229,7 +229,7 @@
   .to-top:hover { border-color: var(--cyan); color: var(--base3); }
   .filter-bar {
     display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    margin: 0 0 22px; padding: 9px 12px;
+    margin: 22px 0 22px; padding: 9px 12px;
     border: 1px solid var(--base01); border-radius: 13px;
     background: rgba(0, 43, 54, .58);
     transition: border-color .16s ease, box-shadow .16s ease;
@@ -273,6 +273,7 @@
     .source-date { text-align: left; }
     .to-top { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); width: 42px; height: 42px; }
   }
+  @media (max-width: 780px) { .filter-bar { margin-top: 16px; } }
   @media (max-width: 600px) { .filter-kbd { display: none; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -301,7 +302,7 @@
   .wrap {
     max-width: 1400px;
     display: grid;
-    grid-template-columns: 244px minmax(0, 1fr);
+    grid-template-columns: 264px minmax(0, 1fr);
     gap: 28px;
     align-items: start;
     margin: 0 auto;
@@ -334,42 +335,72 @@
     font: inherit; font-size: 1.15rem; line-height: 1;
   }
   .sidebar-close:hover { color: var(--base3); border-color: var(--cyan); }
-  .side-group + .side-group { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(88, 110, 117, .45); }
-  .side-label { display: block; margin: 0 0 7px; padding: 0 10px; color: var(--yellow); font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .side-group {
+    padding: 11px 9px 9px; border-radius: 12px;
+    border: 1px solid rgba(88, 110, 117, .3);
+    background: rgba(0, 43, 54, .3);
+  }
+  .side-group + .side-group { margin-top: 12px; padding-top: 11px; border-top: 1px solid rgba(88, 110, 117, .32); }
+  .side-label {
+    display: flex; align-items: center; gap: 6px;
+    margin: 0 0 8px; padding: 0 8px; color: var(--yellow);
+    font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  }
+  .side-label .side-ico { flex: 0 0 13px; width: 13px; height: 13px; color: var(--yellow); opacity: .9; }
+  .side-ico {
+    flex: 0 0 16px; width: 16px; height: 16px; color: var(--base1); opacity: .78;
+    fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+  }
   .side-link {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    padding: 8px 10px; border-radius: 9px;
+    display: flex; align-items: center; gap: 9px;
+    padding: 8px 9px; border-radius: 9px;
     color: var(--base1); text-decoration: none;
     font-size: .88rem; font-weight: 700; line-height: 1.25;
     transition: background .16s ease, color .16s ease;
   }
   .side-link:hover { background: rgba(42, 161, 152, .08); color: var(--base3); }
+  .side-link:hover .side-ico, .side-link.active .side-ico { color: var(--cyan); opacity: 1; }
   .side-link.section-active { color: var(--base3); }
   .side-link.section-active:not(.active) { background: rgba(42, 161, 152, .06); }
+  .side-link.section-active:not(.active) .side-ico { color: var(--cyan); opacity: .9; }
   .side-link.active { color: var(--base3); background: rgba(42, 161, 152, .14); box-shadow: inset 2px 0 0 var(--cyan); }
-  .side-link[aria-current="page"]::after { content: "●"; color: var(--cyan); font-size: .55rem; }
-  .side-sub { display: grid; gap: 2px; margin: 2px 0 4px 12px; padding-left: 10px; border-left: 1px solid rgba(88, 110, 117, .45); }
+  .side-link[aria-current="page"]::after { content: "●"; margin-left: auto; color: var(--cyan); font-size: .55rem; }
+  .side-sub { display: grid; gap: 2px; margin: 2px 0 4px 16px; padding-left: 10px; border-left: 1px solid rgba(88, 110, 117, .45); }
   .side-sublink {
-    display: block; padding: 6px 9px; border-radius: 7px;
+    display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 7px;
     color: var(--base1); text-decoration: none;
     font-size: .8rem; font-weight: 600; line-height: 1.3;
     transition: background .16s ease, color .16s ease;
   }
+  .side-sublink .side-ico { flex-basis: 14px; width: 14px; height: 14px; opacity: .72; }
   .side-sublink:hover { background: rgba(42, 161, 152, .08); color: var(--base3); }
+  .side-sublink:hover .side-ico { color: var(--cyan); opacity: 1; }
   .side-sublink.active { color: var(--cyan); background: rgba(42, 161, 152, .11); }
+  .side-sublink.active .side-ico { color: var(--cyan); opacity: 1; }
   .side-toc { display: grid; gap: 2px; }
   .side-toc a {
-    display: block; padding: 6px 9px; border-radius: 7px;
+    display: flex; align-items: center; gap: 9px; padding: 6px 8px; border-radius: 7px;
     color: var(--base1); text-decoration: none;
     font-size: .79rem; font-weight: 600; line-height: 1.35;
     transition: background .16s ease, color .16s ease;
   }
+  .side-toc a .side-ico { flex-basis: 15px; width: 15px; height: 15px; opacity: .72; }
   .side-toc a:hover { background: rgba(42, 161, 152, .08); color: var(--base3); }
+  .side-toc a:hover .side-ico { color: var(--cyan); opacity: 1; }
   .side-toc a.active, .side-toc a[aria-current="location"] {
     color: var(--base3); background: rgba(42, 161, 152, .13);
     box-shadow: inset 2px 0 0 var(--cyan);
   }
-  .sidebar-foot { margin-top: 16px; padding: 12px 10px 0; border-top: 1px dashed rgba(88, 110, 117, .5); color: var(--muted); font-size: .73rem; line-height: 1.45; }
+  .side-toc a.active .side-ico, .side-toc a[aria-current="location"] .side-ico { color: var(--cyan); opacity: 1; }
+  .side-sub-label {
+    display: block; margin: 11px 0 4px; padding: 0 8px;
+    color: var(--muted); font-size: .62rem; font-weight: 800;
+    letter-spacing: .1em; text-transform: uppercase; opacity: .72;
+  }
+  .side-sub-label:first-child { margin-top: 4px; }
+  .side-toc-sub { display: grid; gap: 2px; margin: 1px 0 4px 20px; padding-left: 10px; border-left: 1px solid rgba(88, 110, 117, .4); }
+  .side-toc-sub a { padding: 5px 8px; font-size: .75rem; }
+  .sidebar-foot { margin-top: 12px; padding: 12px 8px 0; border-top: 1px dashed rgba(88, 110, 117, .5); color: var(--muted); font-size: .73rem; line-height: 1.45; }
   .mobile-bar { display: none; }
   .menu-toggle {
     display: inline-flex; align-items: center; gap: 8px;
@@ -432,14 +463,32 @@
     </div>
     <nav class="side-nav" aria-label="Site navigation">
     <div class="side-group">
-      <span class="side-label">Digest</span>
-      <a class="side-link active" aria-current="page" href="home.html">Home</a>
-      <a class="side-link" href="index.html">WoW: Forever</a>
+      <span class="side-label">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+        Sections
+      </span>
+      <a class="side-link active" aria-current="page" href="home.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+        <span>Home</span>
+      </a>
+      <a class="side-link" href="index.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M6.5 8l2.7 8 2.8-6 2.8 6 2.7-8"/></svg>
+        <span>WoW: Forever</span>
+      </a>
       <div class="side-sub">
-        <a class="side-sublink" href="index.html">WoW News</a>
-        <a class="side-sublink" href="metrics.html">WoW Metrics</a>
+        <a class="side-sublink" href="index.html">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1"/><path d="M8 9h7M8 13h7M8 17h4"/></svg>
+          <span>WoW News</span>
+        </a>
+        <a class="side-sublink" href="metrics.html">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 17v-5M12 17V7M17 17v-8"/></svg>
+          <span>WoW Metrics</span>
+        </a>
       </div>
-      <a class="side-link" href="games-workshop.html">Games Workshop</a>
+      <a class="side-link" href="games-workshop.html">
+        <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4l6 6-3 3-6-6 3-3Z"/><path d="M11 10 4 17l3 3 7-7"/></svg>
+        <span>Games Workshop</span>
+      </a>
     </div>
     </nav>
   <div class="sidebar-foot">Top stories from both sections, refreshed with each daily digest.</div>
