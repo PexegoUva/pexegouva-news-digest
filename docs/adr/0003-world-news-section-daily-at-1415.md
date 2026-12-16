@@ -1,4 +1,4 @@
-# ADR 0003: World News section refreshed every two hours
+# ADR 0003: World News section refreshed daily at 14:15
 
 - **Status:** Accepted
 - **Date:** 2026-12-16
@@ -7,7 +7,7 @@
 
 ## Context
 
-The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development, global-shaping news and a dedicated videogames/MMO pulse. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and it changes faster than once a day. The section is visual-first: compact tiles, stat cards, timelines, status badges and source chips so readers can scan a story and click through to the original source instead of reading long blocks of text.
+The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development, global-shaping news and a dedicated videogames/MMO pulse. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and benefits from a predictable daily refresh. The section is visual-first: compact tiles, stat cards, timelines, status badges and source chips so readers can scan a story and click through to the original source instead of reading long blocks of text.
 
 ## Decision
 
@@ -17,7 +17,7 @@ Add a fourth generated page using the same template/content split and publishing
 - `scripts/build.py` validates and builds it exactly like the other pages.
 - `scripts/publish.sh world` publishes only the World News files; `all` includes them.
 - `home.html` reads the Top 5 from `#world-top .card` in `world-news.html`.
-- A dedicated automation, `World news digest — every 2 hours`, replaces only the two `content/world-news.*` files every two hours, validates with `scripts/build.py` and publishes via `scripts/publish.sh world`.
+- A dedicated automation, `World news digest — daily at 14:15`, replaces only the two `content/world-news.*` files every day at 14:15 CET, validates with `scripts/build.py` and publishes via `scripts/publish.sh world`.
 
 ### Verification and labelling rules
 
@@ -32,11 +32,11 @@ Add a fourth generated page using the same template/content split and publishing
 
 ### Positive
 
-- General news runs on a two-hour cadence without changing the design shell or shared navigation.
+- General news runs on a predictable daily 14:15 CET cadence without changing the design shell or shared navigation.
 - Verification rules are visible both in the page and in the automation prompt.
 - The home page includes World News with no new runtime dependencies.
 
 ### Negative / trade-offs
 
 - Verification is model-driven and depends on the quality and accessibility of sources at run time; the page shows sources and capture dates so readers can check claims.
-- Every-two-hour runs consume more search/research capacity than daily digests; the automation is instructed to prefer fewer verified stories over padding.
+- Daily runs share the 14:00–14:30 CET slot with the WoW and Games Workshop digests; the automation is instructed to prefer fewer verified stories over padding.

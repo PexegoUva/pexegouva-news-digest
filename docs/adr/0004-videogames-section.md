@@ -7,7 +7,7 @@
 
 ## Context
 
-The World News section carried an MMO/videogames pulse, but its two-hour general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews) and a curated watchlist of Warhammer 40,000 and ARPG titles, with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text. No Steam profile, username, library list, playtime or achievement data may be displayed or linked.
+The World News section carried an MMO/videogames pulse, but its recurring general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews) and a curated watchlist of Warhammer 40,000 and ARPG titles, with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text. No Steam profile, username, library list, playtime or achievement data may be displayed or linked.
 
 ## Decision
 
