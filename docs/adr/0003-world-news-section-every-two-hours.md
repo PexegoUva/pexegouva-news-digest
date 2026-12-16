@@ -1,0 +1,41 @@
+# ADR 0003: World News section refreshed every two hours
+
+- **Status:** Accepted
+- **Date:** 2026-12-16
+- **Decision owner:** PexegoUva
+- **Related:** ADR 0001, ADR 0002
+
+## Context
+
+The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development and global-shaping news. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and it changes faster than once a day.
+
+## Decision
+
+Add a fourth generated page using the same template/content split and publishing pipeline:
+
+- `world-news.html` ← `templates/world-news.html` + `content/world-news.html` + `content/world-news.meta.json`.
+- `scripts/build.py` validates and builds it exactly like the other pages.
+- `scripts/publish.sh world` publishes only the World News files; `all` includes them.
+- `home.html` reads the Top 5 from `#world-top .card` in `world-news.html`.
+- A dedicated automation, `World news digest — every 2 hours`, replaces only the two `content/world-news.*` files every two hours, validates with `scripts/build.py` and publishes via `scripts/publish.sh world`.
+
+### Verification and labelling rules
+
+- Prefer primary sources and established newsrooms with editorial standards; require two independent sources for significant contested facts.
+- Exclude rumours, anonymous leaks, social-only claims, content farms, AI-generated slop, clickbait and speculation presented as fact.
+- Label verified reporting (`verified-card`), analysis/opinion (`analysis-card`) and older context (`context-card`) distinctly.
+- Record publication dates and capture times for market data; never invent prices, quotes or links.
+- Keep five Top 5 cards in `#world-top` with `h4`, `.source-date`, a non-small paragraph and `.source-row` source links so the home page can scrape them.
+
+## Consequences
+
+### Positive
+
+- General news runs on a two-hour cadence without changing the design shell or shared navigation.
+- Verification rules are visible both in the page and in the automation prompt.
+- The home page includes World News with no new runtime dependencies.
+
+### Negative / trade-offs
+
+- Verification is model-driven and depends on the quality and accessibility of sources at run time; the page shows sources and capture dates so readers can check claims.
+- Every-two-hour runs consume more search/research capacity than daily digests; the automation is instructed to prefer fewer verified stories over padding.
