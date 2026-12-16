@@ -12,7 +12,7 @@ case "$KIND" in
     DEFAULT_MSG="Daily WoW Forever news digest"
     ;;
   metrics)
-    FILES=(metrics.html)
+    FILES=(metrics.html data/bosses.js)
     DEFAULT_MSG="Daily WoW Forever metrics refresh"
     ;;
   gw)
@@ -20,7 +20,7 @@ case "$KIND" in
     DEFAULT_MSG="Daily Games Workshop digest"
     ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html)
+    FILES=(index.html metrics.html games-workshop.html data/bosses.js)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)

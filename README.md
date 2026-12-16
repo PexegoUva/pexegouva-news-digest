@@ -14,6 +14,7 @@ The site has a home page and two independent sections, each with its own pages, 
 - Solarized Dark theme with an embedded WoW favicon.
 - Competitive rules tooltips use the **Wahapedia** CSV data export via `data/wahapedia.js`, refreshed daily by `.github/workflows/sync-wahapedia.yml` and `scripts/sync-wahapedia.py`.
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
+- Boss detail modals (loot, race firsts, first 10 guild kills, Warcraft Logs intelligence) read `data/bosses.js`, generated from WoW Forever Progress boss pages by `scripts/sync-boss-details.py`.
 - Local OpenCode automations regenerate the sections and push `update/*` branches:
   - **Daily WoW Forever news digest** (14:00 CET) — owns `index.html` and `metrics.html`.
   - **Daily Games Workshop news digest** (14:30 CET) — owns `games-workshop.html`, including competitive Age of Sigmar and the Ork / Black Templars 40k list guides.
