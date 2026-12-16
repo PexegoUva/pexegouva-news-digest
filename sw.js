@@ -1,10 +1,11 @@
-const CACHE = 'pexegouva-news-digest-v7';
+const CACHE = 'pexegouva-news-digest-v8';
 const APP_SHELL = [
   './',
   './home.html',
   './index.html',
   './metrics.html',
   './games-workshop.html',
+  './data/wahapedia.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png'

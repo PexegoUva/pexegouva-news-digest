@@ -12,6 +12,7 @@ The site has a home page and two independent sections, each with its own pages, 
 
 - Plain static HTML/CSS plus a manifest and service worker, so Chrome can install it as a PWA.
 - Solarized Dark theme with an embedded WoW favicon.
+- Competitive rules tooltips use the **Wahapedia** CSV data export via `data/wahapedia.js`, refreshed daily by `.github/workflows/sync-wahapedia.yml` and `scripts/sync-wahapedia.py`.
 - Metrics sources: [DistillNote](https://distillnote.com/meta/population) and [WoW Forever Progress](https://wowforeverprogress.com/en/raids).
 - Local OpenCode automations regenerate the sections and push `update/*` branches:
   - **Daily WoW Forever news digest** (14:00 CET) — owns `index.html` and `metrics.html`.
