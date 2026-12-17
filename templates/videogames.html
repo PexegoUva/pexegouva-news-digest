@@ -26,6 +26,7 @@
     --blue: #268bd2;
     --cyan: #2aa198;
     --green: #859900;
+    --logo-peach: #fdd3b1;
     --bg: var(--base03);
     --bg-soft: var(--base02);
     --card: var(--base02);
@@ -991,6 +992,24 @@
   .game-card.healthy { border-left-color: var(--green); }
   .game-card.pending { border-left-color: var(--orange); }
   .game-card.mixed { border-left-color: var(--yellow); }
+  #mmo-pulse .game-card { border-left-color: var(--logo-peach); }
+  #mmo-pulse .stat-value.accent { color: var(--logo-peach); }
+  #mmo-pulse .game-logo {
+    flex: 0 0 32px; width: 32px; height: 32px; padding: 2px; overflow: hidden;
+    border-color: rgba(253, 211, 177, .72);
+    background: linear-gradient(145deg, rgba(253, 211, 177, .28), var(--base03) 75%);
+    color: var(--logo-peach);
+  }
+  #mmo-pulse .game-logo img {
+    width: 100%; height: 100%; display: block; object-fit: contain; border-radius: 5px;
+  }
+  #mmo-pulse .game-list li::before { background: var(--logo-peach); }
+  #mmo-pulse .timeline { border-color: rgba(253, 211, 177, .28); }
+  #mmo-pulse .timeline-track::before {
+    background: linear-gradient(90deg, rgba(253, 211, 177, .85), rgba(253, 211, 177, .32));
+  }
+  #mmo-pulse .mmo-subhead { margin: 24px 0 0; color: var(--logo-peach); font-size: 1.02rem; }
+  #mmo-pulse .mmo-subhead-note { margin: 6px 0 0; color: var(--muted); font-size: .82rem; max-width: 82ch; }
   .game-card .fact-chips { margin-top: 10px; }
   .game-card .bar-list { margin-top: 10px; }
   .game-card .bar-row { grid-template-columns: 92px minmax(0, 1fr) 76px; gap: 8px; }
