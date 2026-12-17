@@ -145,6 +145,13 @@
     border-color: rgba(42, 161, 152, .7); color: var(--base3);
     background: rgba(42, 161, 152, .14);
   }
+  .toc-toggle {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+    font: inherit; font-size: .82rem; font-weight: 700; white-space: nowrap;
+    padding: 8px 12px; border-radius: 10px;
+    border: 1px dashed rgba(88, 110, 117, .65); background: transparent; color: var(--base1);
+  }
+  .toc-toggle:hover { border-color: var(--cyan); color: var(--base3); }
   section[id], h2[id], h3[id], .section-head[id] { scroll-margin-top: calc(var(--nav-h, 0px) + 68px); }
   .to-top {
     position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 50;
@@ -360,6 +367,21 @@
   .desk-id > div { min-width: 0; }
   .desk-id h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); }
   .desk-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .desk-toggle {
+    display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
+    padding: 8px 11px; border-radius: 10px; font: inherit; font-size: .8rem; font-weight: 700;
+    border: 1px solid rgba(88, 110, 117, .55); background: rgba(0, 43, 54, .5); color: var(--base2);
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  .desk-toggle:hover { border-color: var(--desk-border); color: var(--base3); background: var(--desk-soft); }
+  .desk-chevron {
+    width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2;
+    stroke-linecap: round; stroke-linejoin: round;
+    transform: rotate(180deg); transition: transform .18s ease;
+  }
+  .desk-section.collapsed .desk-chevron { transform: none; }
+  .desk-section.collapsed .desk-head { border-bottom: 0; }
+  .desk-section.collapsed .desk-body { display: none; }
 
   .story-grid { display: grid; gap: 14px; padding: 20px 24px 24px; }
   .loading, .load-error { margin: 0; padding: 14px 4px; color: var(--muted); font-size: .88rem; }
@@ -566,6 +588,7 @@
       <a href="#videogames-news">02 · Videogames</a>
       <a href="#gw-news">03 · Games Workshop</a>
       <a href="#world-news">04 · World News</a>
+      <button class="toc-toggle" type="button" aria-label="Collapse all sections">Collapse all</button>
     </nav>
 
     <section class="desk-section wow" id="wow-news" aria-labelledby="wow-news-title">
@@ -581,9 +604,15 @@
         <div class="desk-links">
           <a class="column-link" href="index.html">Open WoW news →</a>
           <a class="desk-alt" href="metrics.html">WoW Metrics →</a>
+          <button class="desk-toggle" type="button" aria-expanded="true" aria-controls="wow-news-body">
+            <span class="desk-toggle-text">Collapse</span>
+            <svg class="desk-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
         </div>
       </header>
-      <div class="story-grid" aria-live="polite"></div>
+      <div class="desk-body" id="wow-news-body">
+        <div class="story-grid" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="desk-section vg" id="videogames-news" aria-labelledby="videogames-news-title">
@@ -599,9 +628,15 @@
         <div class="desk-links">
           <a class="column-link" href="videogames.html">Open Videogames →</a>
           <a class="desk-alt" href="videogames.html#steam-charts">Steam Charts &amp; MMOs →</a>
+          <button class="desk-toggle" type="button" aria-expanded="true" aria-controls="videogames-news-body">
+            <span class="desk-toggle-text">Collapse</span>
+            <svg class="desk-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
         </div>
       </header>
-      <div class="story-grid" aria-live="polite"></div>
+      <div class="desk-body" id="videogames-news-body">
+        <div class="story-grid" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="desk-section gw" id="gw-news" aria-labelledby="gw-news-title">
@@ -617,9 +652,15 @@
         <div class="desk-links">
           <a class="column-link" href="games-workshop.html">Open Games Workshop →</a>
           <a class="desk-alt" href="games-workshop.html#competitive-40k">Competitive 40k &amp; AoS →</a>
+          <button class="desk-toggle" type="button" aria-expanded="true" aria-controls="gw-news-body">
+            <span class="desk-toggle-text">Collapse</span>
+            <svg class="desk-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
         </div>
       </header>
-      <div class="story-grid" aria-live="polite"></div>
+      <div class="desk-body" id="gw-news-body">
+        <div class="story-grid" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="desk-section world" id="world-news" aria-labelledby="world-news-title">
@@ -635,9 +676,15 @@
         <div class="desk-links">
           <a class="column-link" href="world-news.html">Open World News →</a>
           <a class="desk-alt" href="world-news.html#investments">Investments · AI · Software →</a>
+          <button class="desk-toggle" type="button" aria-expanded="true" aria-controls="world-news-body">
+            <span class="desk-toggle-text">Collapse</span>
+            <svg class="desk-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
         </div>
       </header>
-      <div class="story-grid" aria-live="polite"></div>
+      <div class="desk-body" id="world-news-body">
+        <div class="story-grid" aria-live="polite"></div>
+      </div>
     </section>
   </main>
   <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
@@ -1028,6 +1075,77 @@ async function loadFeed(feed) {
 }
 
 FEEDS.forEach(loadFeed);
+
+(() => {
+  const sections = Array.from(document.querySelectorAll('.desk-section'));
+  const storeKey = 'home-collapsed-desks';
+  let collapsed = new Set();
+  try {
+    const saved = JSON.parse(localStorage.getItem(storeKey) || '[]');
+    if (Array.isArray(saved)) collapsed = new Set(saved);
+  } catch (error) {}
+
+  const saveState = () => {
+    try {
+      localStorage.setItem(storeKey, JSON.stringify(Array.from(collapsed)));
+    } catch (error) {}
+  };
+
+  const setCollapsed = (section, collapse) => {
+    section.classList.toggle('collapsed', collapse);
+    const button = section.querySelector('.desk-toggle');
+    const body = section.querySelector('.desk-body');
+    if (button) {
+      button.setAttribute('aria-expanded', String(!collapse));
+      const label = button.querySelector('.desk-toggle-text');
+      if (label) label.textContent = collapse ? 'Expand' : 'Collapse';
+    }
+    if (body) body.hidden = collapse;
+    if (collapse) collapsed.add(section.id);
+    else collapsed.delete(section.id);
+  };
+
+  const tocToggle = document.querySelector('.toc-toggle');
+  const updateAllToggle = () => {
+    if (!tocToggle) return;
+    const anyOpen = sections.some((section) => !section.classList.contains('collapsed'));
+    tocToggle.textContent = anyOpen ? 'Collapse all' : 'Expand all';
+    tocToggle.setAttribute('aria-label', anyOpen ? 'Collapse all sections' : 'Expand all sections');
+  };
+
+  sections.forEach((section) => {
+    const button = section.querySelector('.desk-toggle');
+    if (button) {
+      button.addEventListener('click', () => {
+        setCollapsed(section, !section.classList.contains('collapsed'));
+        saveState();
+        updateAllToggle();
+      });
+    }
+    if (collapsed.has(section.id)) setCollapsed(section, true);
+  });
+
+  if (tocToggle) {
+    tocToggle.addEventListener('click', () => {
+      const anyOpen = sections.some((section) => !section.classList.contains('collapsed'));
+      sections.forEach((section) => setCollapsed(section, anyOpen));
+      saveState();
+      updateAllToggle();
+    });
+  }
+  updateAllToggle();
+
+  document.querySelectorAll('nav.toc a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target && target.classList.contains('collapsed')) {
+        setCollapsed(target, false);
+        saveState();
+        updateAllToggle();
+      }
+    });
+  });
+})();
 
 (() => {
   const bar = document.querySelector('.mobile-bar');
