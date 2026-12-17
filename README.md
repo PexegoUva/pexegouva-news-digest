@@ -8,7 +8,7 @@ The site has a home page and four independent sections, each with its own pages,
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics).
 - **Videogames** — [`videogames.html`](videogames.html): MMO-first games desk with Steam Charts performance snapshots, a patch and news radar for a curated Warhammer 40,000 / ARPG watchlist (no Steam profile or library data shown or linked), Steam launch radar, the MMO pulse (including official [Return of Reckoning](https://returnofreckoning.com/en/news) news) and calendar moved from World News, and a labelled fake-news/rumour filter.
 - **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
-- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Visual-first dashboard cards, stat tiles, timelines and source chips. Refreshed daily at 14:15 CET by the `World news digest — daily at 14:15` automation, with source verification and clickbait/fake-news screening.
+- **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Visual-first dashboard cards, stat tiles, timelines and source chips. Verified videos are embedded inline inside the relevant story cards (click-to-play YouTube facades, or direct HTML5 video when the publisher exposes a stable public source), with no separate videos section. Refreshed daily at 14:15 CET by the `World news digest — daily at 14:15` automation, with source verification and clickbait/fake-news screening.
 
 ## Stack
 
@@ -60,7 +60,7 @@ Daily automations only replace these files each run:
 
 - **Daily WoW Forever news digest** (14:00 CET): `content/index.html`, `content/index.meta.json`, `content/metrics.html`, `content/metrics.meta.json`, and `data/bosses.js` when refreshed.
 - **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`.
-- **World news digest** (daily at 14:15 CET): `content/world-news.html`, `content/world-news.meta.json`. The automation verifies stories against primary sources and established newsrooms, labels analysis/context separately, excludes clickbait/fake news, and replaces the page on each run.
+- **World news digest** (daily at 14:15 CET): `content/world-news.html`, `content/world-news.meta.json`. The automation verifies stories against primary sources and established newsrooms, labels analysis/context separately, excludes clickbait/fake news, embeds verified video inside the matching story cards from established newsrooms, and replaces the page on each run.
 - **Videogames digest** (manual / as data changes): `content/videogames.html`, `content/videogames.meta.json`. Steam Charts snapshots, Steam launches, patch and news radar for a curated Warhammer 40,000 / ARPG watchlist, the MMO pulse and official Return of Reckoning news (`returnofreckoning.com/en/news`, with Public Test Server changes labelled pending); every claim is labelled confirmed/pending/mixed and linked to its source.
 
 They must not edit `templates/`, `scripts/`, `home.html`, the other section's content, or the generated root HTML pages. The fixed feature widgets stay in the templates:
