@@ -7,7 +7,7 @@
 
 ## Context
 
-The World News section carried an MMO/videogames pulse, but its recurring general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews), a curated watchlist of Warhammer 40,000 and ARPG titles, and official news from [Return of Reckoning](https://returnofreckoning.com/en/news) (the free-to-play Warhammer Online: Age of Reckoning revival), with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text. No Steam profile, username, library list, playtime or achievement data may be displayed or linked.
+The World News section carried an MMO/videogames pulse, but its recurring general-news cadence and global scope did not fit a dedicated games desk. The owner wants a videogames section focused on MMOs, informed by live Steam public data (Steam Charts, launches, reviews), a curated watchlist of Warhammer 40,000 and ARPG titles, official news from [Return of Reckoning](https://returnofreckoning.com/en/news) (the free-to-play Warhammer Online: Age of Reckoning revival), and transcripts from the Spanish-language MMORPG channel [Nairril / Nai News](https://www.youtube.com/@nairril), with a stronger fake-news filter and a visual-first presentation that links to sources instead of long text. No Steam profile, username, library list, playtime or achievement data may be displayed or linked.
 
 ## Decision
 
@@ -24,6 +24,7 @@ Add a fifth generated page using the existing template/content split:
 - Present Steam Charts numbers as a point-in-time snapshot, not total players or subscribers; state that Steam-only counts undercount standalone launchers and consoles.
 - Pick coverage from a curated watchlist of Warhammer 40,000 and ARPG titles plus similar releases. Never publish a Steam profile link, username, playtime, achievements, library list or library stats on the page, and never phrase coverage as games the reader owns or plays.
 - Track official Return of Reckoning news from `https://returnofreckoning.com/en/news` in the MMO pulse. Link patch notes, roadmaps and events to their official posts, and label Public Test Server (PTS) changes and roadmap plans `Pending` until they ship to the live server.
+- Use [Nairril / Nai News](https://www.youtube.com/@nairril) as a creator source and analysis input: read the latest weekly video's transcript (Spanish auto-generated captions are acceptable), translate and paraphrase its roundup in the creator radar, and verify proper nouns, dates and claims against official studio, Steam or named reporting before labelling. Treat transcripts as leads, not confirmation; when a video conflicts with a primary source (for example Pirate Royalty's launch date), the primary source wins and the claim stays `Mixed` or `Pending`.
 - Separate chart rank from quality: show review health beside concurrency and top-seller rank, with review counts and dates.
 - Label claims `Confirmed`, `Pending` or `Mixed` in the fake-news filter; treat announced mergers and Early Access/beta dates as not shipped, and publisher exits as not closures.
 - Prefer primary Steam/official-studio pages and named reporting (VGC, Variety, MassivelyOP, MMOHuts, MMORPG); exclude anonymous leaks, social-only claims, content farms and clickbait.
