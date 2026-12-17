@@ -50,7 +50,6 @@
   }
   a { color: var(--cyan); text-decoration-color: rgba(42, 161, 152, .45); text-underline-offset: 2px; }
   a:hover { color: var(--base3); text-decoration-color: var(--base3); }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 40px 22px 64px; }
   .page-tabs {
     display: inline-flex; flex-wrap: wrap; gap: 4px; margin-bottom: 18px; padding: 5px;
     background: var(--base02); border: 1px solid var(--base01); border-radius: 12px;
@@ -98,75 +97,18 @@
   }
   .pill.official { color: var(--yellow); border-color: rgba(181, 137, 0, .5); background: rgba(181, 137, 0, .10); }
   .pill.community { color: var(--violet); border-color: rgba(108, 113, 196, .55); background: rgba(108, 113, 196, .12); }
-  .home-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px;
-    margin-top: 34px; align-items: start;
-  }
-  .home-column {
-    border: 1px solid var(--base01); border-radius: 20px;
-    background: linear-gradient(160deg, rgba(7, 54, 66, .82), rgba(0, 43, 54, .86));
-    padding: 24px 22px 20px; box-shadow: var(--shadow);
-  }
-  .home-column.wow { border-color: rgba(42, 161, 152, .34); }
-  .home-column.vg { border-color: rgba(38, 139, 210, .42); }
-  .home-column.gw { border-color: rgba(181, 137, 0, .38); }
-  .home-column.world { border-color: rgba(108, 113, 196, .42); }
-  .column-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
-  .section-kicker {
-    display: block; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase;
-    color: var(--yellow); font-weight: 800; margin-bottom: 4px;
-  }
-  .home-column.wow .section-kicker { color: var(--cyan); }
-  .home-column.vg .section-kicker { color: var(--blue); }
-  .home-column.world .section-kicker { color: #b3b7ee; }
   h2 { margin: 0; font-size: clamp(1.35rem, 2.4vw, 1.7rem); letter-spacing: -.02em; color: var(--base3); }
-  .column-sub { margin: 8px 0 0; color: var(--muted); font-size: .86rem; max-width: 520px; min-height: 1.3em; }
-  .column-link {
-    flex: 0 0 auto; text-decoration: none; font-size: .82rem; font-weight: 700;
-    padding: 7px 11px; border-radius: 9px; border: 1px solid var(--base01);
-    background: rgba(0, 43, 54, .55); color: var(--base1);
-  }
-  .column-link:hover { border-color: var(--cyan); color: var(--cyan); }
-  .news-list { display: grid; gap: 12px; margin-top: 18px; }
-  .news-item {
-    border: 1px solid var(--base01); border-left: 3px solid var(--cyan);
-    background: rgba(0, 43, 54, .48); border-radius: 14px;
-    padding: 14px 16px 13px;
-  }
-  .news-item.official-card { border-left-color: var(--yellow); }
-  .news-item.community-card { border-left-color: var(--violet); }
-  .news-item.competitive-card { border-left-color: var(--cyan); }
-  .news-item.rumor-card { border-left-color: var(--orange); }
-  .news-item.verified-card { border-left-color: var(--green); }
-  .news-item.analysis-card { border-left-color: var(--violet); }
-  .news-item.context-card { border-left-color: var(--orange); }
-  .news-item.positive { border-left-color: var(--green); }
-  .news-item.negative { border-left-color: var(--red); }
-  .news-item h3 { margin: 0; font-size: 1rem; line-height: 1.34; letter-spacing: -.005em; color: var(--base2); }
-  .news-item h3 a { color: inherit; text-decoration: none; }
-  .news-item h3 a:hover { color: var(--cyan); }
-  .news-meta { margin-top: 5px; color: var(--muted); font-size: .78rem; }
-  .news-summary { margin: 8px 0 0; color: var(--base1); font-size: .86rem; line-height: 1.5; }
-  .news-rank {
-    display: inline-block; margin-right: 6px; color: var(--yellow);
-    font-size: .74rem; font-weight: 800; letter-spacing: .04em; vertical-align: 1px;
-  }
-  .loading, .load-error { margin: 0; padding: 14px 4px; color: var(--muted); font-size: .88rem; }
-  .load-error { color: var(--base1); }
-  .column-foot { margin-top: 16px; padding-top: 13px; border-top: 1px dashed rgba(88, 110, 117, .65); font-size: .84rem; }
   footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
   @media (max-width: 860px) {
     .wrap { padding: 22px 14px 44px; }
     header.hero { padding: 26px 20px; }
-    .home-grid { grid-template-columns: 1fr; }
-    .home-column { padding: 20px 16px 18px; }
   }
   @media print {
     body { background: var(--base3); color: var(--base00); }
     .wrap { max-width: none; padding: 0; }
-    header.hero, .home-column, .news-item { background: var(--base3); color: var(--base00); box-shadow: none; border-color: var(--base1); }
-    h1, h2, .news-item h3 { color: var(--base01); }
-    .subtitle, .column-sub, .news-meta, .news-summary, footer { color: var(--base00); }
+    header.hero, .desk-section, .story-card { background: var(--base3); color: var(--base00); box-shadow: none; border-color: var(--base1); }
+    h1, h2, .story-card h3 { color: var(--base01); }
+    .subtitle, .column-sub, .story-meta, .story-summary, footer { color: var(--base00); }
   }
 
   /* Usability enhancements */
@@ -183,44 +125,27 @@
   .skip-link:focus { top: 0; color: var(--base03); }
   .read-progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; pointer-events: none; }
   .read-progress span { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, var(--cyan), var(--yellow)); }
-  .nav-stack {
-    position: sticky; top: 0; z-index: 40;
-    display: flex; flex-wrap: nowrap; align-items: center; gap: 10px;
-    margin: -40px -22px 20px; padding: 12px 22px;
-    background: rgba(0, 43, 54, .92);
-    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(88, 110, 117, .4);
-    box-shadow: 0 0 0 100vmax rgba(0, 43, 54, .92);
-    clip-path: inset(0 -100vmax);
-    overflow-x: auto; scrollbar-width: none;
-  }
-  .nav-stack::-webkit-scrollbar { display: none; }
-  .nav-stack > * { flex: 0 0 auto; margin-bottom: 0; }
-  .page-tabs { display: flex; flex-wrap: nowrap; width: max-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
-  .page-tabs::-webkit-scrollbar { display: none; }
-  .page-tabs a { white-space: nowrap; }
-  .section-tabs { display: inline-flex; flex-wrap: nowrap; width: max-content; }
-  .section-tabs a { white-space: nowrap; }
   nav.toc {
-    position: sticky; top: var(--nav-h, 56px); z-index: 30;
-    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
-    margin: 18px -8px 28px; padding: 10px 8px;
+    position: sticky; top: var(--nav-h, 0px); z-index: 30;
+    display: flex; flex-wrap: nowrap; gap: 10px; overflow-x: auto; scrollbar-width: none;
+    margin: 20px 0 26px; padding: 10px 2px;
     background: rgba(0, 43, 54, .94);
     -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(88, 110, 117, .35);
   }
   nav.toc::-webkit-scrollbar { display: none; }
-  nav.toc a { flex: 0 0 auto; white-space: nowrap; transition: border-color .16s ease, color .16s ease, background .16s ease; }
-  nav.toc a:hover { background: rgba(42, 161, 152, .08); }
+  nav.toc a {
+    flex: 0 0 auto; white-space: nowrap; text-decoration: none; color: var(--base2);
+    background: var(--base02); border: 1px solid var(--base01);
+    padding: 8px 13px; border-radius: 10px; font-size: .84rem; font-weight: 700;
+    transition: border-color .16s ease, color .16s ease, background .16s ease;
+  }
+  nav.toc a:hover { border-color: var(--cyan); color: var(--base3); }
   nav.toc a.active, nav.toc a[aria-current="location"] {
     border-color: rgba(42, 161, 152, .7); color: var(--base3);
     background: rgba(42, 161, 152, .14);
   }
-  section[id], h2[id], h3[id], .section-head[id] { scroll-margin-top: calc(var(--nav-h, 56px) + 68px); }
-  .card { min-width: 0; overflow-wrap: break-word; }
-  .card > p, .card > ul, .card > .quote { max-width: 80ch; }
-  .summary ul { max-width: 92ch; }
-  .source-date { white-space: normal; overflow-wrap: anywhere; text-align: right; }
+  section[id], h2[id], h3[id], .section-head[id] { scroll-margin-top: calc(var(--nav-h, 0px) + 68px); }
   .to-top {
     position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 50;
     width: 44px; height: 44px; padding: 0; border-radius: 50%;
@@ -234,68 +159,16 @@
   }
   .to-top.visible { opacity: 1; visibility: visible; transform: none; }
   .to-top:hover { border-color: var(--cyan); color: var(--base3); }
-  .filter-bar {
-    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    margin: 22px 0 22px; padding: 9px 12px;
-    border: 1px solid var(--base01); border-radius: 13px;
-    background: rgba(0, 43, 54, .58);
-    transition: border-color .16s ease, box-shadow .16s ease;
-  }
-  .filter-bar:focus-within { border-color: rgba(42, 161, 152, .7); box-shadow: 0 0 0 3px rgba(42, 161, 152, .12); }
-  .filter-icon { flex: 0 0 auto; display: inline-flex; color: var(--muted); }
-  .filter-input {
-    flex: 1 1 220px; min-width: 0; padding: 6px 2px;
-    border: 0; background: transparent; color: var(--base2);
-    font: inherit; font-size: .94rem; line-height: 1.4;
-    -webkit-appearance: none; appearance: none;
-  }
-  .filter-input:focus { outline: none; }
-  .filter-input::placeholder { color: var(--muted); opacity: .82; }
-  .filter-input::-webkit-search-cancel-button { -webkit-appearance: none; }
-  .filter-kbd {
-    flex: 0 0 auto; padding: 1px 6px; border: 1px solid var(--base01); border-radius: 6px;
-    color: var(--muted); font-size: .72rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  }
-  .filter-bar:focus-within .filter-kbd { display: none; }
-  .filter-status { color: var(--muted); font-size: .8rem; white-space: nowrap; }
-  .filter-clear {
-    padding: 5px 10px; border-radius: 8px; cursor: pointer;
-    border: 1px solid var(--base01); background: rgba(7, 54, 66, .6);
-    color: var(--base1); font: inherit; font-size: .78rem; font-weight: 700;
-  }
-  .filter-clear:hover { color: var(--base3); border-color: var(--cyan); }
-  .filter-empty {
-    margin: 0 0 22px; padding: 18px 20px;
-    border: 1px dashed var(--base01); border-radius: 14px;
-    color: var(--base1); background: rgba(0, 43, 54, .4); font-size: .92rem;
-  }
   @media (max-width: 780px) {
-    .nav-stack { margin: -22px -14px 16px; padding: 9px 14px; gap: 8px; }
-    .page-tabs { padding: 4px; }
-    .page-tabs a { padding: 7px 12px; font-size: .82rem; }
-    .section-tabs { padding: 4px; }
-    .section-tabs a { padding: 6px 10px; }
     nav.toc { margin: 14px -14px 22px; padding: 9px 14px; }
-    .grid.two, .grid.three, .video-grid { grid-template-columns: minmax(0, 1fr); }
-    .source-date { text-align: left; }
     .to-top { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); width: 42px; height: 42px; }
   }
-  @media (max-width: 780px) { .filter-bar { margin-top: 16px; } }
-  @media (max-width: 600px) { .filter-kbd { display: none; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   }
   @media print {
-    .nav-stack, nav.toc, .to-top, .read-progress, .skip-link, .filter-bar, .filter-empty { display: none !important; }
-  }
-  section[id], h2[id], h3[id] { scroll-margin-top: calc(var(--nav-h, 56px) + 20px); }
-  .column-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .news-item { transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
-  .news-item.has-link { cursor: pointer; }
-  .news-item h3 a[target="_blank"]::after { content: " ↗"; font-size: .78em; opacity: .55; }
-  @media (hover: hover) {
-    .news-item.has-link:hover { transform: translateY(-2px); border-color: rgba(42, 161, 152, .55); box-shadow: 0 10px 24px rgba(0, 0, 0, .18); }
+    nav.toc, .to-top, .read-progress, .skip-link { display: none !important; }
   }
 
   /* Left sidebar navigation */
@@ -385,29 +258,6 @@
   .side-sublink:hover .side-ico { color: var(--cyan); opacity: 1; }
   .side-sublink.active { color: var(--cyan); background: rgba(42, 161, 152, .11); }
   .side-sublink.active .side-ico { color: var(--cyan); opacity: 1; }
-  .side-toc { display: grid; gap: 2px; }
-  .side-toc a {
-    display: flex; align-items: center; gap: 9px; padding: 6px 8px; border-radius: 7px;
-    color: var(--base1); text-decoration: none;
-    font-size: .79rem; font-weight: 600; line-height: 1.35;
-    transition: background .16s ease, color .16s ease;
-  }
-  .side-toc a .side-ico { flex-basis: 15px; width: 15px; height: 15px; opacity: .72; }
-  .side-toc a:hover { background: rgba(42, 161, 152, .08); color: var(--base3); }
-  .side-toc a:hover .side-ico { color: var(--cyan); opacity: 1; }
-  .side-toc a.active, .side-toc a[aria-current="location"] {
-    color: var(--base3); background: rgba(42, 161, 152, .13);
-    box-shadow: inset 2px 0 0 var(--cyan);
-  }
-  .side-toc a.active .side-ico, .side-toc a[aria-current="location"] .side-ico { color: var(--cyan); opacity: 1; }
-  .side-sub-label {
-    display: block; margin: 11px 0 4px; padding: 0 8px;
-    color: var(--muted); font-size: .62rem; font-weight: 800;
-    letter-spacing: .1em; text-transform: uppercase; opacity: .72;
-  }
-  .side-sub-label:first-child { margin-top: 4px; }
-  .side-toc-sub { display: grid; gap: 2px; margin: 1px 0 4px 20px; padding-left: 10px; border-left: 1px solid rgba(88, 110, 117, .4); }
-  .side-toc-sub a { padding: 5px 8px; font-size: .75rem; }
   .sidebar-foot { margin-top: 12px; padding: 12px 8px 0; border-top: 1px dashed rgba(88, 110, 117, .5); color: var(--muted); font-size: .73rem; line-height: 1.45; }
   .mobile-bar { display: none; }
   .menu-toggle {
@@ -422,7 +272,6 @@
   .menu-icon::before { top: -5px; }
   .menu-icon::after { top: 5px; }
   .mobile-page-title { font-size: .88rem; font-weight: 800; color: var(--base3); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  section[id], h2[id], h3[id], .section-head[id] { scroll-margin-top: calc(var(--nav-h, 0px) + 24px); }
   @media (max-width: 1024px) {
     .wrap { display: block; max-width: 1120px; padding: 22px 14px 44px; }
     .mobile-bar {
@@ -454,6 +303,188 @@
     .sidebar, .mobile-bar, .nav-scrim { display: none !important; }
     .wrap { display: block; max-width: none; padding: 0; }
   }
+
+  /* Visual home dashboard */
+  .wow { --desk: var(--cyan); --desk-soft: rgba(42, 161, 152, .12); --desk-border: rgba(42, 161, 152, .44); }
+  .vg { --desk: var(--blue); --desk-soft: rgba(38, 139, 210, .13); --desk-border: rgba(38, 139, 210, .46); }
+  .gw { --desk: var(--yellow); --desk-soft: rgba(181, 137, 0, .12); --desk-border: rgba(181, 137, 0, .44); }
+  .world { --desk: #b3b7ee; --desk-soft: rgba(108, 113, 196, .15); --desk-border: rgba(108, 113, 196, .46); }
+  .section-kicker {
+    display: block; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--desk, var(--yellow)); font-weight: 800; margin-bottom: 4px;
+  }
+  .column-sub { margin: 8px 0 0; color: var(--muted); font-size: .86rem; max-width: 680px; min-height: 1.3em; }
+  .column-link {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
+    text-decoration: none; font-size: .82rem; font-weight: 700;
+    padding: 8px 12px; border-radius: 10px;
+    border: 1px solid var(--desk-border, var(--base01));
+    background: var(--desk-soft, rgba(0, 43, 54, .55));
+    color: var(--desk, var(--base1));
+  }
+  .column-link:hover { border-color: var(--desk, var(--cyan)); color: var(--base3); }
+  .desk-alt {
+    font-size: .8rem; font-weight: 700; text-decoration: none; color: var(--base1);
+    padding: 8px 10px; border-radius: 10px; border: 1px solid transparent;
+  }
+  .desk-alt:hover { color: var(--base3); border-color: var(--base01); background: rgba(0, 43, 54, .5); }
+
+  #main { display: block; }
+  .desk-section {
+    position: relative; overflow: hidden;
+    border: 1px solid rgba(88, 110, 117, .45);
+    border-radius: 22px;
+    background: linear-gradient(165deg, rgba(7, 54, 66, .86), rgba(0, 43, 54, .9));
+    box-shadow: var(--shadow);
+  }
+  .desk-section + .desk-section { margin-top: 34px; }
+  .desk-section::before {
+    content: ""; position: absolute; inset: 0 0 auto; height: 4px;
+    background: linear-gradient(90deg, var(--desk), transparent 78%);
+    opacity: .85; z-index: 1;
+  }
+  .desk-head {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap;
+    padding: 22px 24px 20px;
+    border-bottom: 1px solid rgba(88, 110, 117, .3);
+    background: linear-gradient(120deg, var(--desk-soft), transparent 72%);
+  }
+  .desk-id { display: flex; align-items: flex-start; gap: 14px; min-width: 0; }
+  .desk-mark {
+    flex: 0 0 48px; width: 48px; height: 48px; display: inline-grid; place-items: center;
+    border-radius: 13px; border: 1px solid var(--desk-border);
+    background: rgba(0, 43, 54, .55); color: var(--desk);
+  }
+  .desk-mark svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .desk-mark svg.solid { fill: currentColor; stroke: none; }
+  .desk-id > div { min-width: 0; }
+  .desk-id h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); }
+  .desk-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+  .story-grid { display: grid; gap: 14px; padding: 20px 24px 24px; }
+  .loading, .load-error { margin: 0; padding: 14px 4px; color: var(--muted); font-size: .88rem; }
+  .story-card {
+    position: relative; min-width: 0; overflow-wrap: break-word;
+    border: 1px solid rgba(88, 110, 117, .45);
+    border-radius: 15px;
+    background: linear-gradient(160deg, rgba(7, 54, 66, .72), rgba(0, 43, 54, .5));
+    padding: 16px 18px 15px;
+    transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+  }
+  .story-card.has-link { cursor: pointer; }
+  @media (hover: hover) {
+    .story-card.has-link:hover {
+      transform: translateY(-2px); border-color: var(--desk-border);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, .2);
+    }
+  }
+  .story-card.lead {
+    display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(230px, 1fr);
+    gap: 20px; align-items: start;
+    padding: 19px 20px;
+    border-color: rgba(88, 110, 117, .55);
+    border-left: 4px solid var(--desk);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .18);
+  }
+  .story-card.lead.single-column { grid-template-columns: minmax(0, 1fr); }
+  .story-card.compact {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 250px);
+    gap: 18px; align-items: start;
+  }
+  .story-card.compact.single-column { grid-template-columns: minmax(0, 1fr); }
+  .lead-main, .story-body { display: flex; flex-direction: column; min-width: 0; }
+  .row-aside {
+    display: flex; flex-direction: column; gap: 10px; min-width: 0;
+    padding-left: 16px; border-left: 1px solid rgba(88, 110, 117, .3);
+  }
+  .row-aside .story-chips, .row-aside .story-sources { margin-top: 0; }
+  .story-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .story-rank {
+    flex: 0 0 auto; display: inline-grid; place-items: center;
+    width: 38px; height: 38px; border-radius: 11px;
+    border: 1px solid var(--desk-border); background: var(--desk-soft);
+    color: var(--desk); font-size: .92rem; font-weight: 800;
+    font-variant-numeric: tabular-nums; line-height: 1;
+  }
+  .story-card.compact .story-rank { width: 29px; height: 29px; border-radius: 9px; font-size: .74rem; }
+  .story-kicker {
+    display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 999px;
+    border: 1px solid rgba(88, 110, 117, .55); background: rgba(88, 110, 117, .12);
+    color: var(--base1); font-size: .62rem; font-weight: 800;
+    letter-spacing: .07em; text-transform: uppercase; line-height: 1.35;
+    max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .story-kicker.official, .story-kicker.scheduled { color: #e7ba41; border-color: rgba(181, 137, 0, .58); background: rgba(181, 137, 0, .14); }
+  .story-kicker.community, .story-kicker.analysis, .story-kicker.debate { color: #b3b7ee; border-color: rgba(108, 113, 196, .62); background: rgba(108, 113, 196, .15); }
+  .story-kicker.rumor, .story-kicker.announced, .story-kicker.context { color: #f59a72; border-color: rgba(203, 75, 22, .6); background: rgba(203, 75, 22, .15); }
+  .story-kicker.verified, .story-kicker.positive, .story-kicker.live, .story-kicker.good { color: #b8cc35; border-color: rgba(133, 153, 0, .58); background: rgba(133, 153, 0, .14); }
+  .story-kicker.negative, .story-kicker.bad { color: #f59a72; border-color: rgba(220, 50, 47, .5); background: rgba(220, 50, 47, .12); }
+  .story-kicker.competitive { color: var(--cyan); border-color: rgba(42, 161, 152, .5); background: rgba(42, 161, 152, .12); }
+  .story-card h3 { margin: 0; color: var(--base3); letter-spacing: -.01em; line-height: 1.3; }
+  .story-card.lead h3 { font-size: clamp(1.12rem, 1.7vw, 1.4rem); line-height: 1.24; letter-spacing: -.015em; }
+  .story-card.compact h3 { font-size: 1.02rem; }
+  .story-card h3 a { color: inherit; text-decoration: none; }
+  .story-card h3 a[target="_blank"]::after { content: " ↗"; font-size: .78em; opacity: .5; }
+  .story-card h3 a:hover { color: var(--cyan); }
+  .story-meta { margin-top: 6px; color: var(--muted); font-size: .73rem; line-height: 1.35; }
+  .story-summary { margin: 9px 0 0; color: #c5cfcc; font-size: .84rem; line-height: 1.52; }
+  .story-card.lead .story-summary { font-size: .88rem; }
+  .story-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .fact-chip {
+    display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px;
+    border: 1px solid rgba(88, 110, 117, .45); border-radius: 999px;
+    background: rgba(7, 54, 66, .55); color: var(--base1);
+    font-size: .67rem; font-weight: 700; line-height: 1.3; max-width: 100%;
+  }
+  .story-sources { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+  .story-sources a {
+    display: inline-flex; align-items: center; padding: 4px 8px; border-radius: 8px;
+    border: 1px solid rgba(42, 161, 152, .32); background: rgba(42, 161, 152, .07);
+    color: var(--cyan); font-size: .69rem; font-weight: 700; line-height: 1.3;
+    text-decoration: none;
+  }
+  .story-sources a:hover { border-color: var(--cyan); color: var(--base3); }
+  .lead-aside {
+    display: flex; flex-direction: column; gap: 13px; min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid rgba(88, 110, 117, .35); border-radius: 14px;
+    background: rgba(0, 43, 54, .42);
+  }
+  .lead-group { min-width: 0; }
+  .lead-label {
+    display: flex; align-items: center; gap: 6px; margin-bottom: 8px;
+    color: var(--desk); font-size: .62rem; font-weight: 800;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .lead-aside .story-sources { margin-top: 0; }
+  .story-skeleton {
+    border: 1px solid rgba(88, 110, 117, .35); border-radius: 15px;
+    background: linear-gradient(100deg, rgba(7, 54, 66, .55) 30%, rgba(42, 161, 152, .08) 50%, rgba(7, 54, 66, .55) 70%);
+    background-size: 220% 100%;
+    animation: skeleton-shimmer 1.5s linear infinite;
+  }
+  .story-skeleton.lead { height: 156px; border-left: 4px solid var(--desk); }
+  .story-skeleton.row { height: 112px; }
+  @keyframes skeleton-shimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+
+  @media (max-width: 820px) {
+    .story-card.lead { grid-template-columns: 1fr; }
+    .story-card.compact { grid-template-columns: 1fr; gap: 12px; }
+    .row-aside { padding-left: 0; padding-top: 12px; border-left: 0; border-top: 1px solid rgba(88, 110, 117, .3); }
+  }
+  @media (max-width: 720px) {
+    .desk-section + .desk-section { margin-top: 24px; }
+    .desk-head { padding: 18px 15px 16px; }
+    .story-grid { padding: 14px 14px 18px; gap: 12px; }
+    .desk-mark { flex-basis: 38px; width: 38px; height: 38px; border-radius: 10px; }
+    .desk-mark svg { width: 19px; height: 19px; }
+    .desk-links { width: 100%; }
+    .story-card.lead { padding: 16px 15px; }
+    .story-card.compact { padding: 15px; }
+    .story-skeleton.lead { height: 140px; }
+    .story-skeleton.row { height: 96px; }
+  }
+  @media print { .story-card, .desk-section { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -521,81 +552,92 @@
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Home</div>
     <h1>Today’s Top News</h1>
-    <p class="subtitle">Up to five top stories from each section, pulled straight from the latest <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> pages.</p>
+    <p class="subtitle">Four desks, one screen. Up to five top stories from each section, pulled straight from the latest <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> pages.</p>
     <div class="meta-row">
-      <span class="pill official">Top 5 per section</span>
-      <span class="pill">Synced from section pages</span>
-      <span class="pill">World News refreshes daily at 14:15 CET</span>
+      <span class="pill official">Top 5 per desk</span>
+      <span class="pill community">Live from section pages</span>
+      <span class="pill">4 desks · visual briefing</span>
     </div>
   </header>
 
-  <main class="home-grid" id="main">
-    <section class="home-column wow" id="wow-news" aria-labelledby="wow-news-title">
-      <div class="column-head">
-        <div>
-          <span class="section-kicker">Sub-section 01</span>
-          <h2 id="wow-news-title">WoW: Forever</h2>
-          <p class="column-sub">Loading latest WoW: Forever digest…</p>
+  <main id="main">
+    <nav class="toc" aria-label="Jump to a desk">
+      <a href="#wow-news">01 · WoW: Forever</a>
+      <a href="#videogames-news">02 · Videogames</a>
+      <a href="#gw-news">03 · Games Workshop</a>
+      <a href="#world-news">04 · World News</a>
+    </nav>
+
+    <section class="desk-section wow" id="wow-news" aria-labelledby="wow-news-title">
+      <header class="desk-head">
+        <div class="desk-id">
+          <span class="desk-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M6.5 8l2.7 8 2.8-6 2.8 6 2.7-8"/></svg></span>
+          <div>
+            <span class="section-kicker">Section 01 of 04</span>
+            <h2 id="wow-news-title">WoW: Forever</h2>
+            <p class="column-sub">Loading latest WoW: Forever digest…</p>
+          </div>
         </div>
-      </div>
-      <div class="news-list" aria-live="polite">
-        <p class="loading">Loading top stories…</p>
-      </div>
-      <div class="column-foot">
-        <a class="column-link" href="index.html#team">All WoW news →</a>
-        <a href="metrics.html">Open WoW Metrics →</a>
-      </div>
+        <div class="desk-links">
+          <a class="column-link" href="index.html">Open WoW news →</a>
+          <a class="desk-alt" href="metrics.html">WoW Metrics →</a>
+        </div>
+      </header>
+      <div class="story-grid" aria-live="polite"></div>
     </section>
 
-    <section class="home-column vg" id="videogames-news" aria-labelledby="videogames-news-title">
-      <div class="column-head">
-        <div>
-          <span class="section-kicker">Sub-section 02</span>
-          <h2 id="videogames-news-title">Videogames</h2>
-          <p class="column-sub">Loading latest Videogames digest…</p>
+    <section class="desk-section vg" id="videogames-news" aria-labelledby="videogames-news-title">
+      <header class="desk-head">
+        <div class="desk-id">
+          <span class="desk-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 8h11a4 4 0 0 1 3.8 5.2l-.8 2.6a2.5 2.5 0 0 1-4.3 1l-1.4-1.6H9.2l-1.4 1.6a2.5 2.5 0 0 1-4.3-1l-.8-2.6A4 4 0 0 1 6.5 8Z"/><path d="M8 10.5v3M6.5 12h3M15.5 11.2h.01M17.5 12.8h.01"/></svg></span>
+          <div>
+            <span class="section-kicker">Section 02 of 04</span>
+            <h2 id="videogames-news-title">Videogames</h2>
+            <p class="column-sub">Loading latest Videogames digest…</p>
+          </div>
         </div>
-      </div>
-      <div class="news-list" aria-live="polite">
-        <p class="loading">Loading top stories…</p>
-      </div>
-      <div class="column-foot">
-        <a class="column-link" href="videogames.html">All Videogames news →</a>
-        <a href="videogames.html#steam-charts">Steam Charts &amp; MMOs →</a>
-      </div>
+        <div class="desk-links">
+          <a class="column-link" href="videogames.html">Open Videogames →</a>
+          <a class="desk-alt" href="videogames.html#steam-charts">Steam Charts &amp; MMOs →</a>
+        </div>
+      </header>
+      <div class="story-grid" aria-live="polite"></div>
     </section>
 
-    <section class="home-column gw" id="gw-news" aria-labelledby="gw-news-title">
-      <div class="column-head">
-        <div>
-          <span class="section-kicker">Sub-section 03</span>
-          <h2 id="gw-news-title">Games Workshop</h2>
-          <p class="column-sub">Loading latest Games Workshop digest…</p>
+    <section class="desk-section gw" id="gw-news" aria-labelledby="gw-news-title">
+      <header class="desk-head">
+        <div class="desk-id">
+          <span class="desk-mark" aria-hidden="true"><svg class="solid" viewBox="0 0 24 24" focusable="false"><path d="M5 3h14l2 2v4l-2 2h-5v10h-4V11H5l-2-2V5Z"/></svg></span>
+          <div>
+            <span class="section-kicker">Section 03 of 04</span>
+            <h2 id="gw-news-title">Games Workshop</h2>
+            <p class="column-sub">Loading latest Games Workshop digest…</p>
+          </div>
         </div>
-      </div>
-      <div class="news-list" aria-live="polite">
-        <p class="loading">Loading top stories…</p>
-      </div>
-      <div class="column-foot">
-        <a class="column-link" href="games-workshop.html">All Games Workshop news →</a>
-        <a href="games-workshop.html#competitive-40k">Competitive 40k &amp; AoS →</a>
-      </div>
+        <div class="desk-links">
+          <a class="column-link" href="games-workshop.html">Open Games Workshop →</a>
+          <a class="desk-alt" href="games-workshop.html#competitive-40k">Competitive 40k &amp; AoS →</a>
+        </div>
+      </header>
+      <div class="story-grid" aria-live="polite"></div>
     </section>
 
-    <section class="home-column world" id="world-news" aria-labelledby="world-news-title">
-      <div class="column-head">
-        <div>
-          <span class="section-kicker">Sub-section 04</span>
-          <h2 id="world-news-title">World News</h2>
-          <p class="column-sub">Loading latest World News digest…</p>
+    <section class="desk-section world" id="world-news" aria-labelledby="world-news-title">
+      <header class="desk-head">
+        <div class="desk-id">
+          <span class="desk-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg></span>
+          <div>
+            <span class="section-kicker">Section 04 of 04</span>
+            <h2 id="world-news-title">World News</h2>
+            <p class="column-sub">Loading latest World News digest…</p>
+          </div>
         </div>
-      </div>
-      <div class="news-list" aria-live="polite">
-        <p class="loading">Loading top stories…</p>
-      </div>
-      <div class="column-foot">
-        <a class="column-link" href="world-news.html">All World News →</a>
-        <a href="world-news.html#investments">Investments · AI · Software →</a>
-      </div>
+        <div class="desk-links">
+          <a class="column-link" href="world-news.html">Open World News →</a>
+          <a class="desk-alt" href="world-news.html#investments">Investments · AI · Software →</a>
+        </div>
+      </header>
+      <div class="story-grid" aria-live="polite"></div>
     </section>
   </main>
   <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
@@ -611,6 +653,7 @@
 const FEEDS = [
   {
     id: 'wow-news',
+    desk: 'wow',
     page: 'index.html',
     empty: 'No WoW: Forever news stories found.',
     select(doc) {
@@ -619,14 +662,18 @@ const FEEDS = [
   },
   {
     id: 'videogames-news',
+    desk: 'vg',
     page: 'videogames.html',
     empty: 'No Videogames news stories found.',
     select(doc) {
+      const summary = Array.from(doc.querySelectorAll('#vg-summary .tl-card'));
+      if (summary.length) return summary;
       return Array.from(doc.querySelectorAll('#mmo-pulse .game-card'));
     }
   },
   {
     id: 'gw-news',
+    desk: 'gw',
     page: 'games-workshop.html',
     empty: 'No Games Workshop news stories found.',
     select(doc) {
@@ -637,6 +684,7 @@ const FEEDS = [
   },
   {
     id: 'world-news',
+    desk: 'world',
     page: 'world-news.html',
     empty: 'No World News stories found.',
     select(doc) {
@@ -644,6 +692,24 @@ const FEEDS = [
     }
   }
 ];
+
+const TYPES = [
+  'official-card', 'community-card', 'competitive-card', 'rumor-card',
+  'verified-card', 'analysis-card', 'context-card', 'positive', 'negative'
+];
+const TYPE_LABELS = {
+  'official-card': 'Official',
+  'community-card': 'Community',
+  'competitive-card': 'Competitive',
+  'rumor-card': 'Rumour',
+  'verified-card': 'Verified',
+  'analysis-card': 'Analysis',
+  'context-card': 'Context',
+  positive: 'Positive',
+  negative: 'Negative'
+};
+const BADGE_KINDS = ['live', 'scheduled', 'announced', 'debate', 'neutral', 'official', 'community', 'datamined', 'good', 'bad'];
+const KIND_ALIASES = { datamined: 'announced' };
 
 function cleanText(text) {
   return (text || '').replace(/\s+/g, ' ').trim();
@@ -658,29 +724,83 @@ function truncate(text, max = 230) {
 }
 
 function cardTitle(card) {
-  const heading = card.querySelector('h4');
-  return heading ? cleanText(heading.textContent) : '';
+  const heading = card.querySelector('h4, h3');
+  if (!heading) return '';
+  const clone = heading.cloneNode(true);
+  clone.querySelectorAll('.game-logo, .rank-badge').forEach((el) => el.remove());
+  return cleanText(clone.textContent);
 }
 
-function cardMeta(card) {
-  const date = card.querySelector('.source-date');
-  if (date && cleanText(date.textContent)) return cleanText(date.textContent);
+function cardType(card) {
+  for (const type of TYPES) {
+    if (card.classList.contains(type)) return type;
+  }
+  return '';
+}
+
+function cardKicker(card, type) {
+  const kicker = card.querySelector('.card-kicker');
+  if (kicker && cleanText(kicker.textContent)) return cleanText(kicker.textContent);
+  const badge = card.querySelector('.status-badge');
+  if (badge && cleanText(badge.textContent)) return cleanText(badge.textContent);
   const pill = card.querySelector('.pill');
-  return pill ? cleanText(pill.textContent) : '';
+  if (pill && cleanText(pill.textContent)) return cleanText(pill.textContent);
+  return type ? TYPE_LABELS[type] || '' : '';
 }
 
-function cardSummary(card) {
+function cardKind(card, type) {
+  if (type) return type.replace('-card', '');
+  for (const node of card.querySelectorAll('.status-badge, .pill')) {
+    for (const kind of BADGE_KINDS) {
+      if (node.classList.contains(kind)) return KIND_ALIASES[kind] || kind;
+    }
+  }
+  return 'neutral';
+}
+
+function cardMeta(card, kicker) {
+  const date = card.querySelector('.source-date');
+  if (date && cleanText(date.textContent)) {
+    const text = cleanText(date.textContent);
+    if (text !== kicker) return text;
+  }
+  const logo = card.querySelector('.game-logo');
+  if (logo && cleanText(logo.textContent)) return cleanText(logo.textContent);
+  const pill = card.querySelector('.pill');
+  if (pill && cleanText(pill.textContent) !== kicker) return cleanText(pill.textContent);
+  return '';
+}
+
+function cardSummary(card, max = 230) {
   for (const paragraph of card.querySelectorAll('p')) {
     if (paragraph.classList.contains('small')) continue;
     const text = cleanText(paragraph.textContent);
-    if (text) return truncate(text);
+    if (text) return truncate(text, max);
   }
   const listItem = card.querySelector('li');
   if (listItem) {
     const text = cleanText(listItem.textContent);
-    if (text) return truncate(text);
+    if (text) return truncate(text, max);
   }
   return '';
+}
+
+function cardChips(card, max = 4) {
+  const chips = [];
+  for (const node of card.querySelectorAll('.fact-chip, .impact-chip, .delta-chip, .metric')) {
+    const text = cleanText(node.textContent);
+    if (!text || chips.includes(text)) continue;
+    chips.push(truncate(text, 58));
+    if (chips.length >= max) break;
+  }
+  return chips;
+}
+
+function resolveHref(href, page) {
+  if (!href) return '';
+  if (/^https?:\/\//i.test(href)) return href;
+  if (href.startsWith('#')) return page + href;
+  return href;
 }
 
 function cardUrl(card) {
@@ -691,83 +811,203 @@ function cardUrl(card) {
   return '';
 }
 
-function cardType(card) {
-  for (const type of ['official-card', 'community-card', 'competitive-card', 'rumor-card', 'verified-card', 'analysis-card', 'context-card', 'positive', 'negative']) {
-    if (card.classList.contains(type)) return type;
+function cardSources(card, page, limit = 3) {
+  const found = [];
+  const seen = new Set();
+  const add = (link) => {
+    const href = resolveHref(link.getAttribute('href'), page);
+    if (!href || /^javascript:/i.test(href) || seen.has(href)) return;
+    seen.add(href);
+    found.push({ href, label: cleanText(link.textContent) || 'Source' });
+  };
+  card.querySelectorAll('.source-row a, .small.muted a').forEach(add);
+  if (!found.length) card.querySelectorAll('a[href]').forEach(add);
+  return found.slice(0, limit);
+}
+
+function renderSkeletons(feed) {
+  const grid = document.getElementById(feed.id).querySelector('.story-grid');
+  grid.replaceChildren();
+  const lead = document.createElement('div');
+  lead.className = 'story-skeleton lead';
+  lead.setAttribute('aria-hidden', 'true');
+  grid.append(lead);
+  for (let i = 0; i < 4; i++) {
+    const item = document.createElement('div');
+    item.className = 'story-skeleton row';
+    item.setAttribute('aria-hidden', 'true');
+    grid.append(item);
   }
-  return '';
+}
+
+function makeSources(sources, page) {
+  const row = document.createElement('div');
+  row.className = 'story-sources';
+  for (const source of sources) {
+    const link = document.createElement('a');
+    link.href = source.href;
+    link.textContent = source.label;
+    if (/^https?:\/\//i.test(source.href)) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
+    row.append(link);
+  }
+  return row;
+}
+
+function renderStoryCard(feed, card, index, isLead) {
+  const type = cardType(card);
+  const kicker = cardKicker(card, type);
+  const kind = cardKind(card, type);
+  const meta = cardMeta(card, kicker);
+  const summary = cardSummary(card, isLead ? 300 : 180);
+  const chips = cardChips(card, isLead ? 4 : 3);
+  const sources = cardSources(card, feed.page, isLead ? 3 : 2);
+  const url = cardUrl(card);
+
+  const article = document.createElement('article');
+  article.className = `story-card ${isLead ? 'lead' : 'compact'}${type ? ' ' + type : ''}`.trim();
+  if (url) {
+    article.classList.add('has-link');
+    article.addEventListener('click', (event) => {
+      if (event.target.closest('a')) return;
+      if (window.getSelection().toString()) return;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  }
+
+  const content = document.createElement('div');
+  content.className = isLead ? 'lead-main' : 'story-body';
+
+  const top = document.createElement('div');
+  top.className = 'story-top';
+  const rank = document.createElement('span');
+  rank.className = 'story-rank';
+  rank.textContent = String(index + 1).padStart(2, '0');
+  top.append(rank);
+  if (kicker) {
+    const kickerEl = document.createElement('span');
+    kickerEl.className = `story-kicker ${kind}`;
+    kickerEl.textContent = kicker;
+    top.append(kickerEl);
+  }
+  content.append(top);
+
+  const heading = document.createElement('h3');
+  const titleLink = document.createElement('a');
+  if (url) {
+    titleLink.href = url;
+    titleLink.target = '_blank';
+    titleLink.rel = 'noopener noreferrer';
+  } else {
+    titleLink.href = feed.page;
+  }
+  titleLink.textContent = cardTitle(card);
+  heading.append(titleLink);
+  content.append(heading);
+
+  if (meta) {
+    const metaLine = document.createElement('div');
+    metaLine.className = 'story-meta';
+    metaLine.textContent = meta;
+    content.append(metaLine);
+  }
+
+  if (summary) {
+    const summaryLine = document.createElement('p');
+    summaryLine.className = 'story-summary';
+    summaryLine.textContent = summary;
+    content.append(summaryLine);
+  }
+
+  if (isLead) {
+    article.append(content);
+    if (chips.length || sources.length) {
+      const aside = document.createElement('aside');
+      aside.className = 'lead-aside';
+      if (chips.length) {
+        const group = document.createElement('div');
+        group.className = 'lead-group';
+        const label = document.createElement('span');
+        label.className = 'lead-label';
+        label.textContent = 'Key facts';
+        const chipRow = document.createElement('div');
+        chipRow.className = 'story-chips';
+        for (const text of chips) {
+          const chip = document.createElement('span');
+          chip.className = 'fact-chip';
+          chip.textContent = text;
+          chipRow.append(chip);
+        }
+        group.append(label, chipRow);
+        aside.append(group);
+      }
+      if (sources.length) {
+        const group = document.createElement('div');
+        group.className = 'lead-group';
+        const label = document.createElement('span');
+        label.className = 'lead-label';
+        label.textContent = 'Open sources';
+        group.append(label, makeSources(sources, feed.page));
+        aside.append(group);
+      }
+      article.append(aside);
+    } else {
+      article.classList.add('single-column');
+    }
+  } else {
+    article.append(content);
+    if (chips.length || sources.length) {
+      const aside = document.createElement('aside');
+      aside.className = 'row-aside';
+      if (chips.length) {
+        const chipRow = document.createElement('div');
+        chipRow.className = 'story-chips';
+        for (const text of chips) {
+          const chip = document.createElement('span');
+          chip.className = 'fact-chip';
+          chip.textContent = text;
+          chipRow.append(chip);
+        }
+        aside.append(chipRow);
+      }
+      if (sources.length) aside.append(makeSources(sources, feed.page));
+      article.append(aside);
+    } else {
+      article.classList.add('single-column');
+    }
+  }
+
+  return article;
 }
 
 function renderFeed(feed, doc) {
-  const column = document.getElementById(feed.id);
-  const list = column.querySelector('.news-list');
-  const sub = column.querySelector('.column-sub');
+  const section = document.getElementById(feed.id);
+  const grid = section.querySelector('.story-grid');
+  const sub = section.querySelector('.column-sub');
   const subtitle = doc.querySelector('.hero .subtitle');
-  if (subtitle) sub.textContent = cleanText(subtitle.textContent);
+  if (subtitle && cleanText(subtitle.textContent)) sub.textContent = cleanText(subtitle.textContent);
 
   const stories = feed.select(doc).filter((card) => cardTitle(card)).slice(0, 5);
-  list.replaceChildren();
+  grid.replaceChildren();
 
   if (!stories.length) {
     const message = document.createElement('p');
     message.className = 'load-error';
     message.textContent = feed.empty;
-    list.append(message);
+    grid.append(message);
     return;
   }
 
   stories.forEach((card, index) => {
-    const item = document.createElement('article');
-    item.className = `news-item ${cardType(card)}`.trim();
-    const cardLink = cardUrl(card);
-    if (cardLink) {
-      item.classList.add('has-link');
-      item.addEventListener('click', (event) => {
-        if (event.target.closest('a')) return;
-        if (window.getSelection().toString()) return;
-        window.open(cardLink, '_blank', 'noopener,noreferrer');
-      });
-    }
-
-    const heading = document.createElement('h3');
-    const rank = document.createElement('span');
-    rank.className = 'news-rank';
-    rank.textContent = String(index + 1).padStart(2, '0');
-    const titleLink = document.createElement('a');
-    const url = cardUrl(card);
-    if (url) {
-      titleLink.href = url;
-      titleLink.target = '_blank';
-      titleLink.rel = 'noopener noreferrer';
-    } else {
-      titleLink.href = feed.page;
-    }
-    titleLink.textContent = cardTitle(card);
-    heading.append(rank, titleLink);
-    item.append(heading);
-
-    const meta = cardMeta(card);
-    if (meta) {
-      const metaLine = document.createElement('div');
-      metaLine.className = 'news-meta';
-      metaLine.textContent = meta;
-      item.append(metaLine);
-    }
-
-    const summary = cardSummary(card);
-    if (summary) {
-      const summaryLine = document.createElement('p');
-      summaryLine.className = 'news-summary';
-      summaryLine.textContent = summary;
-      item.append(summaryLine);
-    }
-
-    list.append(item);
+    grid.append(renderStoryCard(feed, card, index, index === 0));
   });
 }
 
 async function loadFeed(feed) {
-  const column = document.getElementById(feed.id);
+  renderSkeletons(feed);
+  const section = document.getElementById(feed.id);
   try {
     const response = await fetch(feed.page);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -775,7 +1015,7 @@ async function loadFeed(feed) {
     const doc = new DOMParser().parseFromString(html, 'text/html');
     renderFeed(feed, doc);
   } catch (error) {
-    const list = column.querySelector('.news-list');
+    const grid = section.querySelector('.story-grid');
     const message = document.createElement('p');
     message.className = 'load-error';
     message.textContent = `Could not load the latest stories from ${feed.page}. `;
@@ -783,7 +1023,7 @@ async function loadFeed(feed) {
     link.href = feed.page;
     link.textContent = 'Open the full section →';
     message.append(link);
-    list.replaceChildren(message);
+    grid.replaceChildren(message);
   }
 }
 
@@ -847,10 +1087,22 @@ FEEDS.forEach(loadFeed);
   const progress = document.querySelector('.read-progress span');
   const toTop = document.querySelector('.to-top');
   const root = document.documentElement;
+  const tocLinks = Array.from(document.querySelectorAll('nav.toc a[href^="#"]'));
   const onScroll = () => {
     const max = root.scrollHeight - window.innerHeight;
     if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0) + ')';
     if (toTop) toTop.classList.toggle('visible', window.scrollY > 640);
+    let current = '';
+    for (const link of tocLinks) {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target && target.getBoundingClientRect().top <= 160) current = link.getAttribute('href');
+    }
+    tocLinks.forEach((link) => {
+      const active = link.getAttribute('href') === current;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
