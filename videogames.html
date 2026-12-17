@@ -996,6 +996,38 @@
   .game-card .bar-row { grid-template-columns: 92px minmax(0, 1fr) 76px; gap: 8px; }
   .game-card .source-note { margin: 10px 0 0; color: var(--muted); font-size: .76rem; line-height: 1.45; }
   .vg-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .media-embed { display: grid; gap: 6px; margin: 12px 0 0; }
+  .media-frame {
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
+    border: 1px solid rgba(88, 110, 117, .5); border-radius: 12px;
+    background: #001b22; overflow: hidden;
+  }
+  .media-frame iframe, .media-frame video {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    border: 0; display: block;
+  }
+  .media-frame video { object-fit: contain; background: #000; }
+  .media-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; cursor: pointer; }
+  .media-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .88; transition: opacity .16s ease, transform .28s ease; }
+  .media-play:hover img, .media-play:focus-visible img { opacity: 1; transform: scale(1.02); }
+  .media-play-icon {
+    position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; transform: translate(-50%, -50%);
+    display: grid; place-items: center; border-radius: 50%;
+    background: rgba(0, 43, 54, .82); border: 1px solid rgba(238, 232, 213, .55);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+  }
+  .media-play-icon::before {
+    content: ""; display: block; margin-left: 4px;
+    border-left: 16px solid var(--base3);
+    border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+  }
+  .media-play:hover .media-play-icon, .media-play:focus-visible .media-play-icon { border-color: var(--cyan); background: rgba(0, 43, 54, .94); }
+  .media-meta { color: var(--muted); font-size: .72rem; line-height: 1.35; }
+  .media-meta a { color: var(--cyan); }
+  @media (prefers-reduced-motion: reduce) {
+    .media-play img { transition: none; }
+    .media-play:hover img, .media-play:focus-visible img { transform: none; }
+  }
   @media (max-width: 780px) { .vg-two { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -1077,6 +1109,10 @@
           <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 8h11a4 4 0 0 1 3.8 5.2l-.8 2.6a2.5 2.5 0 0 1-4.3 1l-1.4-1.6H9.2l-1.4 1.6a2.5 2.5 0 0 1-4.3-1l-.8-2.6A4 4 0 0 1 6.5 8Z"/><path d="M8 10.5v3M6.5 12h3M15.5 11.2h.01M17.5 12.8h.01"/></svg>
           <span>MMO pulse &amp; calendar</span>
         </a>
+        <a href="#creator-radar">
+          <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg>
+          <span>Creator radar</span>
+        </a>
         <span class="side-sub-label">Critical layer</span>
         <a href="#fact-check">
           <svg class="side-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 10 4-2.5 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -1109,11 +1145,12 @@
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · MMOs, Steam &amp; Fact-Check Desk</div>
     <h1>Videogames</h1>
-    <p class="subtitle">December 16, 2026 · MMOs including Return of Reckoning, Steam Charts, new releases and a Warhammer 40,000 / ARPG watchlist — visual-first, with a fake-news and rumour filter on every claim.</p>
+    <p class="subtitle">December 16, 2026 · MMOs including Return of Reckoning, Steam Charts, new releases, creator transcripts from Nairril and a Warhammer 40,000 / ARPG watchlist — visual-first, with a fake-news and rumour filter on every claim.</p>
     <div class="meta-row">
       <span class="pill official">Steam Charts snapshot</span>
       <span class="pill community">Primary sources + fact-check labels</span>
       <span class="pill community">Includes Return of Reckoning news</span>
+      <span class="pill community">Includes Nairril (Nai News) transcript review</span>
       <span class="pill">Data captured 2026-12-16 · 17:00 CET</span>
       <span class="pill good">MMOs first · Steam news · similar games · critical filter</span>
     </div>
@@ -1187,6 +1224,24 @@
         <div class="source-row">
           <a href="#fact-check">Open fact-check layer →</a>
           <a href="https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095" target="_blank" rel="noopener noreferrer">Variety · Dec 16</a>
+        </div>
+      </article>
+      <article class="tl-card live">
+        <span class="status-badge live">Creator radar</span>
+        <h3>Nairril's latest Nai News covers 16 headlines in 15 minutes</h3>
+        <p>The Dec 8 roundup covers WoW Forever's first raids, RuneScape 3's refresh, Where Winds Meet's Dec 25 Jiangnan update, Palia on Switch 2, two EverQuest expansions and FFXIV Evercold. This desk reads the transcript as a lead and checks each claim.</p>
+        <div class="source-row">
+          <a href="#creator-radar">Open creator radar →</a>
+          <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">Nairril · Dec 8</a>
+        </div>
+      </article>
+      <article class="tl-card announced">
+        <span class="status-badge announced">Transcript fact-check</span>
+        <h3>Nairril said Pirate Royalty launched Dec 4 — Steam says Jan 14, 2027</h3>
+        <p>Creator transcripts are leads, not confirmation. When a video conflicts with a primary announcement, the primary source wins and the claim stays Pending.</p>
+        <div class="source-row">
+          <a href="#fact-check">Open fact-check layer →</a>
+          <a href="https://store.steampowered.com/news/app/4425810/view/683020539207353980" target="_blank" rel="noopener noreferrer">Steam · Pirate Royalty delay</a>
         </div>
       </article>
     </div>
@@ -1453,17 +1508,18 @@
         </div>
         <ul class="game-list">
           <li><strong>News:</strong> December update "Crit the Halls" adds the Stacked Crit Hit system so Crit Rate keeps paying off above 100%, plus Kazeros Raid: Denouement Extreme.</li>
-          <li><strong>Bigger picture:</strong> Lost Ark Part 2 is a major overhaul of gear and growth systems, but Smilegate says it "can't share a release date yet" — announced, not shipped.</li>
+          <li><strong>Bigger picture:</strong> Lost Ark Part 2 (announced Dec 4) expands gear to 16 slots, replaces current gear, removes the Auction House, and ends Powerpass sales on Dec 16 — still with no release date. Announced, not shipped.</li>
           <li><strong>Caution:</strong> Steam reviews are 67% all (104,974) and 51% recent (129); it is outside Steam's top 100 most played today. Similar lane: Path of Exile 2, Diablo IV.</li>
         </ul>
         <div class="fact-chips">
           <span class="fact-chip"><strong>Crit the Halls</strong> Dec 15</span>
           <span class="fact-chip"><strong>Part 2</strong> no date yet</span>
+          <span class="fact-chip"><strong>16</strong> gear slots planned</span>
           <span class="fact-chip"><strong>51%</strong> recent reviews</span>
         </div>
         <div class="source-row">
           <a href="https://store.steampowered.com/news/app/1599340/view/1851729137134443" target="_blank" rel="noopener noreferrer">Official · Crit the Halls</a>
-          <a href="https://store.steampowered.com/news/app/1599340/view/1851095567578578" target="_blank" rel="noopener noreferrer">Official · Lost Ark Part 2</a>
+          <a href="https://www.playlostark.com/en-gb/news/articles/part-2-changes-gear-growth-systems" target="_blank" rel="noopener noreferrer">Official · Lost Ark Part 2</a>
           <a href="https://store.steampowered.com/app/1599340/Lost_Ark/" target="_blank" rel="noopener noreferrer">Store · reviews</a>
         </div>
       </article>
@@ -1504,10 +1560,12 @@
         <li><span class="tile-label">40k strategy</span> <strong>Total War: WARHAMMER III</strong> — Patch 9.0.6 (Dec 8) adds Undead Legions achievements and Lore of Stealth/Skitterleap tweaks; end-of-year Show &amp; Tell recap posted Dec 16. Closest match to Dawn of War IV.</li>
         <li><span class="tile-label">Co-op shooter</span> <strong>Helldivers 2</strong> — still #4 Top Seller in the US live and 34,841 concurrent (#39 most played), but not an MMO; another squad game alongside Space Marine 2.</li>
         <li><span class="tile-label">ARPG / MMO</span> <strong>AION 2 and ArcheAge Chronicles</strong> — the two newest MMO launches this desk is testing critically: AION 2 leads charts but sits Mixed at 48%; ArcheAge Chronicles is paid Early Access with 71% recent reviews. Both are in the launch radar below.</li>
+        <li><span class="tile-label">Co-op ARPG</span> <strong>Wolcen 2</strong> — second closed alpha finished; roadmap targets Early Access in Q2 2027 with the full Act 1, a Playtest 3 before launch, and acts 2–3 plus co-op after. Flagged by Nairril's Dec 8 roundup.</li>
       </ul>
       <div class="source-row">
         <a href="https://store.steampowered.com/news/app/552500/view/1851729137133486" target="_blank" rel="noopener noreferrer">Vermintide 2 · Hotfix 6.14.2</a>
         <a href="https://store.steampowered.com/news/app/1142710/view/1851095567590825" target="_blank" rel="noopener noreferrer">Total War · Patch 9.0.6</a>
+        <a href="https://store.steampowered.com/news/app/4216080/view/712293936786309701" target="_blank" rel="noopener noreferrer">Wolcen 2 · roadmap</a>
         <a href="https://store.steampowered.com/charts/mostplayed" target="_blank" rel="noopener noreferrer">Steam Charts · Most Played</a>
       </div>
     </article>
@@ -1522,8 +1580,8 @@
 
     <div class="stat-grid" aria-label="MMO snapshot">
       <div class="stat-tile">
-        <span class="stat-value accent">6</span>
-        <span class="stat-label">MMOs tracked: FFXIV, ESO, GW2, OSRS, Throne &amp; Liberty, Return of Reckoning</span>
+        <span class="stat-value accent">7</span>
+        <span class="stat-label">MMOs tracked: FFXIV, ESO, GW2, OSRS, RuneScape 3, Throne &amp; Liberty, Return of Reckoning</span>
       </div>
       <div class="stat-tile">
         <span class="stat-value up">LIVE</span>
@@ -1543,15 +1601,22 @@
       <article class="game-card final-fantasy">
         <div class="game-top">
           <h4 class="game-name"><span class="game-logo">XIV</span>Final Fantasy XIV</h4>
-          <span class="status-badge live">Patch 7.58 live</span>
+          <span class="status-badge live">Patch 7.58 live · Evercold Feb 23</span>
         </div>
         <ul class="game-list">
           <li>Patch 7.58 expands same-region matchmaking across NA and EU data centres; adds Crucible fixes and a 17% Savage Echo boost.</li>
           <li>Starlight Celebration 2026, “A Sleigh Ride to Remember”, runs Dec 17–31.</li>
+          <li><strong>Evercold:</strong> sixth expansion launches Feb 23, 2027 with level cap 110, new jobs Bastion (tank) and Zephyr (physical ranged DPS), and a new character creator. The benchmark with the expanded creator arrived Dec 7.</li>
         </ul>
+        <div class="fact-chips">
+          <span class="fact-chip"><strong>Evercold</strong> Feb 23, 2027</span>
+          <span class="fact-chip"><strong>Level 110</strong> cap</span>
+          <span class="fact-chip"><strong>Bastion + Zephyr</strong> new jobs</span>
+        </div>
         <div class="source-row">
           <a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/27a249e737d7b041332c7018949035b03d62c081" target="_blank" rel="noopener noreferrer">Patch 7.58 notes</a>
           <a href="https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td" target="_blank" rel="noopener noreferrer">Starlight event</a>
+          <a href="https://na.finalfantasyxiv.com/evercold/" target="_blank" rel="noopener noreferrer">Evercold · official</a>
         </div>
       </article>
 
@@ -1598,6 +1663,27 @@
         <div class="source-row">
           <a href="https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1" target="_blank" rel="noopener noreferrer">Jagex · Dec 16</a>
           <a href="https://massivelyop.com/2026/12/16/old-school-runescape-brings-on-its-christmas-quest-and-improves-auction-house-trading-for-mobile" target="_blank" rel="noopener noreferrer">MassivelyOP · Dec 16</a>
+        </div>
+      </article>
+
+      <article class="game-card runescape">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">RS3</span>RuneScape 3</h4>
+          <span class="status-badge live">Return to RuneScape · Dec 2</span>
+        </div>
+        <ul class="game-list">
+          <li><strong>Refresh:</strong> Jagex's Dec 2 update rebuilt Tutorial Island as a shared multiplayer start, remastered classic quests and locations, and promised new dungeons, raids and zones through 2027.</li>
+          <li><strong>Trial:</strong> a 10-day free membership ran Dec 2–12 for new and returning players; the Nairril roundup flagged it before it closed.</li>
+          <li><strong>Why it matters:</strong> the oldest-school end of the genre is still shipping big onboarding updates while new MMOs slip.</li>
+        </ul>
+        <div class="fact-chips">
+          <span class="fact-chip"><strong>Dec 2</strong> refresh live</span>
+          <span class="fact-chip"><strong>10 days</strong> free membership</span>
+          <span class="fact-chip"><strong>2027</strong> roadmap</span>
+        </div>
+        <div class="source-row">
+          <a href="https://secure.runescape.com/m=news/reignited-an-update-from-mod-ryan" target="_blank" rel="noopener noreferrer">Jagex · Reignited update</a>
+          <a href="https://rs.runescape.com/news/19750-everything-you-need-to-know-about-returning-to-runescape" target="_blank" rel="noopener noreferrer">Jagex · returning guide</a>
         </div>
       </article>
 
@@ -1650,18 +1736,20 @@
         <ul class="game-list">
           <li>EA and Savvy Games Group to merge into Savvy Entertainment under Saudi PIF, with Andrew Wilson as CEO; subject to regulatory approval.</li>
           <li>Amazon hands Lost Ark and Throne and Liberty back to Smilegate and NC, ending its MMO publishing role.</li>
+          <li>XL Games confirms restructuring and staff cuts at ArcheAge Chronicles; the executive says development and service continue, with a major update on Dec 10.</li>
           <li>Game Awards online reveals: Cinder City closed beta in March 2027; NAKWON: Last Paradise beta Mar 10–14, 2027.</li>
         </ul>
         <div class="source-row">
           <a href="https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095" target="_blank" rel="noopener noreferrer">Variety · Dec 16</a>
           <a href="https://videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence" target="_blank" rel="noopener noreferrer">VGC · Amazon exit</a>
+          <a href="https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385" target="_blank" rel="noopener noreferrer">MMORPG · XL Games</a>
           <a href="https://massivelyop.com/2026/12/10/liveblogging-the-mmo-and-multiplayer-announcements-during-the-game-awards-2026" target="_blank" rel="noopener noreferrer">MassivelyOP · TGA</a>
         </div>
       </article>
     </div>
 
     <div class="timeline" aria-label="MMO calendar">
-      <span class="timeline-label">MMO calendar · next six weeks</span>
+      <span class="timeline-label">MMO calendar · next twelve weeks</span>
       <ol class="timeline-track">
         <li class="tl-step done">
           <span class="tl-date">Dec 16</span>
@@ -1680,6 +1768,12 @@
           <span class="tl-dot" aria-hidden="true"></span>
           <span class="tl-event">T&amp;L Castle Siege</span>
           <span class="tl-state">First post-merge siege</span>
+        </li>
+        <li class="tl-step pending">
+          <span class="tl-date">Dec 25</span>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <span class="tl-event">Where Winds Meet</span>
+          <span class="tl-state">Jiangnan expansion</span>
         </li>
         <li class="tl-step pending">
           <span class="tl-date">Dec</span>
@@ -1706,18 +1800,142 @@
           <span class="tl-state">Quest deadline</span>
         </li>
         <li class="tl-step pending">
+          <span class="tl-date">Jan 14</span>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <span class="tl-event">Pirate Royalty</span>
+          <span class="tl-state">Delayed from Dec 4</span>
+        </li>
+        <li class="tl-step pending">
+          <span class="tl-date">Jan 14</span>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <span class="tl-event">Where Winds Meet</span>
+          <span class="tl-state">Into the Green</span>
+        </li>
+        <li class="tl-step pending">
           <span class="tl-date">Jan 19</span>
           <span class="tl-dot" aria-hidden="true"></span>
           <span class="tl-event">ESO Update 52</span>
           <span class="tl-state">Minimap · housing</span>
         </li>
+        <li class="tl-step pending">
+          <span class="tl-date">Feb 23</span>
+          <span class="tl-dot" aria-hidden="true"></span>
+          <span class="tl-event">FFXIV Evercold</span>
+          <span class="tl-state">Level 110 · two jobs</span>
+        </li>
       </ol>
+    </div>
+  </section>
+
+  <section id="creator-radar">
+    <div class="section-head">
+      <span class="section-num">Section 04</span>
+      <h2>Creator Radar · Nairril / Nai News</h2>
+    </div>
+    <p class="topic-note">Nairril publishes Nai News, a weekly Spanish-language MMORPG roundup on <a href="https://www.youtube.com/@nairril" target="_blank" rel="noopener noreferrer">YouTube</a>. This desk reads the latest video's transcript as a lead and analysis source, then checks names, dates and claims against studio, Steam and named reporting before labelling them. The Dec 8 episode is the example below.</p>
+
+    <div class="stat-grid" aria-label="Nairril creator radar snapshot">
+      <div class="stat-tile">
+        <span class="stat-value accent">Dec 8</span>
+        <span class="stat-label">Latest Nai News video · published 2026-12-08</span>
+        <span class="stat-note"><a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">YouTube · 15:19</a></span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-value">18</span>
+        <span class="stat-label">Chapters in the latest roundup, from WoW to Tibia</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-value up">Weekly</span>
+        <span class="stat-label">Nai News cadence · Tuesdays</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-value warn">ES</span>
+        <span class="stat-label">Auto-generated Spanish transcript reviewed Dec 17, 2026</span>
+      </div>
+    </div>
+
+    <div class="mmo-board">
+      <article class="game-card">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">NN</span>Nai News · latest episode</h4>
+          <span class="status-badge live">Creator source · Dec 8</span>
+        </div>
+        <div class="media-embed">
+          <div class="media-frame">
+            <a class="media-play" href="https://www.youtube.com/watch?v=FXmPMhV1lOE" data-media-embed="FXmPMhV1lOE" target="_blank" rel="noopener noreferrer" aria-label="Play video: Noticias MMORPG 16 en total! Lost Ark y Runescape 3 renovados, World of Warcraft, Tibia | Nai News">
+              <img src="https://i.ytimg.com/vi/FXmPMhV1lOE/maxresdefault.jpg" alt="Nairril Nai News thumbnail: Noticias MMORPG, 16 stories including Lost Ark, RuneScape 3, World of Warcraft and Tibia" width="1280" height="720" loading="lazy">
+              <span class="media-play-icon" aria-hidden="true"></span>
+            </a>
+          </div>
+          <span class="media-meta">Video · Nairril / Nai News · Dec 8, 2026 · 15:19 · <a href="https://www.youtube.com/@nairril/videos" target="_blank" rel="noopener noreferrer">Channel</a> · <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">YouTube</a></span>
+        </div>
+        <ul class="game-list">
+          <li><strong>Episode:</strong> “Noticias MMORPG 📣 16 en total! Lost Ark y Runescape 3 renovados, World of Warcraft, Tibia | Nai News”.</li>
+          <li><strong>Method:</strong> reviewed from the auto-generated Spanish transcript; quotes here are translated and paraphrased, with names checked against official pages.</li>
+          <li><strong>Use:</strong> the roundup surfaces MMO news that English desks and Steam hubs miss, including small and old-school MMOs.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://www.youtube.com/@nairril" target="_blank" rel="noopener noreferrer">Nairril · channel</a>
+          <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">Latest Nai News · Dec 8</a>
+        </div>
+      </article>
+
+      <article class="game-card mixed">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">ADD</span>What the transcript adds</h4>
+          <span class="status-badge scheduled">Creator report · checked</span>
+        </div>
+        <ul class="game-list">
+          <li><strong>WoW:</strong> WoW Forever opened its first raids on Dec 9 — Barrow Deeps (10 players), Hyjal Summit (20 players, 13 bosses) and Onyxia's Lair (40 players). Retail's 12.1.7 “Echoes of the Worldcore” added the Talebound roguelike mode, lore quests, housing and profession changes; Classic Anniversary gets “Fury of the Sunwell” in January.</li>
+          <li><strong>Live MMOs:</strong> RuneScape 3 shipped its Return to RuneScape refresh; Where Winds Meet dates Jiangnan for Dec 25 and Into the Green for Jan 14, 2027; Palia's Beyond the Veil update and Switch 2 launch arrived Dec 8; Tibia's winter update added Rattica, Ratlantis and gem-workshop changes; EverQuest shipped Favors of Fortune and EverQuest Legends launched Rulers of Kunark on Dec 8.</li>
+          <li><strong>Watchlist and new MMOs:</strong> Lost Ark Part 2's overhaul has no date; ArcheAge Chronicles says development continues after restructuring; Wolcen 2 targets Q2 2027 Early Access; Erenshor added a Bard class in Verses of Adventure; Farever shipped The Obral Ascent; the video also flags Ashram Online and the free-to-play Vanhora.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://worldofwarcraft.blizzard.com/en-us/news/24320506" target="_blank" rel="noopener noreferrer">WoW Forever · raids live</a>
+          <a href="https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/" target="_blank" rel="noopener noreferrer">Where Winds Meet · Jiangnan</a>
+          <a href="https://www.cipsoft.com/en/448-tibia-winter-update-2026-now-available" target="_blank" rel="noopener noreferrer">Tibia · winter update</a>
+        </div>
+      </article>
+
+      <article class="game-card pending">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">CHECK</span>Where the transcript needed a check</h4>
+          <span class="status-badge scheduled">Pending · transcript vs primary</span>
+        </div>
+        <ul class="game-list">
+          <li><strong>Pirate Royalty:</strong> the Dec 8 video says the pirate MMO launched on Dec 4. The official Steam announcement moved the full launch to Jan 14, 2027. Label it Pending, not shipped.</li>
+          <li><strong>Lost Ark Part 2:</strong> the video correctly says there is no date; the official Dec 4 post confirms the overhaul and that Powerpass sales end Dec 16, 2026, still without a release date.</li>
+          <li><strong>ArcheAge Chronicles:</strong> the video says XL Games is cutting staff but continuing; MMORPG and MassivelyOP report the same restructuring. Development continues, and the Dec 10 major update shipped. Not a closure, but the studio is under financial pressure.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://store.steampowered.com/news/app/4425810/view/683020539207353980" target="_blank" rel="noopener noreferrer">Steam · Pirate Royalty delay</a>
+          <a href="https://www.playlostark.com/en-gb/news/articles/part-2-changes-gear-growth-systems" target="_blank" rel="noopener noreferrer">Official · Lost Ark Part 2</a>
+          <a href="https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385" target="_blank" rel="noopener noreferrer">MMORPG · XL Games</a>
+        </div>
+      </article>
+
+      <article class="game-card healthy">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">READ</span>What this roundup says about the MMO market</h4>
+          <span class="status-badge live">Analysis · desk read</span>
+        </div>
+        <ul class="game-list">
+          <li><strong>Old MMOs are carrying the winter:</strong> RuneScape 3, Tibia, EverQuest and EverQuest Legends all shipped or dated updates in the same fortnight. The holiday cadence is coming from established games, not only new launches.</li>
+          <li><strong>New MMOs face a credibility test:</strong> Pirate Royalty slipped, ArcheAge Chronicles is restructuring, and Lost Ark Part 2 is a promised overhaul with no date. Announcements are easy; shipping is the filter.</li>
+          <li><strong>Spanish-language creators add coverage:</strong> Nairril tracks titles such as Ashram Online, Vanhora, Erenshor and Farever that rarely make English Steam roundups. Use them as leads, then verify.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://secure.runescape.com/m=news/reignited-an-update-from-mod-ryan" target="_blank" rel="noopener noreferrer">RuneScape · Reignited</a>
+          <a href="https://www.everquestlegends.com/news/eql-kunark-producers-letter" target="_blank" rel="noopener noreferrer">EverQuest Legends · Kunark</a>
+          <a href="https://store.steampowered.com/news/app/2382520/view/688649404028029768" target="_blank" rel="noopener noreferrer">Erenshor · Verses of Adventure</a>
+        </div>
+      </article>
     </div>
   </section>
 
   <section id="launches">
     <div class="section-head">
-      <span class="section-num">Section 04</span>
+      <span class="section-num">Section 05</span>
       <h2>Steam Launch Radar</h2>
     </div>
     <p class="topic-note">Recent PC launches that matter for MMO players, read from Steam's public store pages and Top New Releases chart. Release dates, prices and review counts are as captured on Dec 16, 2026.</p>
@@ -1772,22 +1990,23 @@
       <article class="game-card mixed">
         <div class="game-top">
           <h4 class="game-name"><span class="game-logo">AAC</span>ArcheAge Chronicles</h4>
-          <span class="status-badge scheduled">Early Access · Nov 3, 2026</span>
+          <span class="status-badge scheduled">Early Access · studio watch</span>
         </div>
         <ul class="game-list">
           <li><strong>€29.99</strong> · Action / Adventure / MMO / RPG · appeared in Steam's Top New Releases for November 2026.</li>
           <li><strong>Reviews:</strong> 72% all (3,016) / 71% recent (1,973) — Mostly Positive, but an Early Access build with a paid entry.</li>
-          <li><strong>Read critically:</strong> "new MMO" headlines should say Early Access; check roadmap and refund window before buying into launch hype.</li>
+          <li><strong>Studio watch:</strong> XL Games confirms restructuring and staff cuts after sales fell short; the executive says development and service continue, and the first major update shipped Dec 10. Not a closure. “New MMO” headlines should still say Early Access.</li>
         </ul>
         <div class="fact-chips">
           <span class="fact-chip"><strong>€29.99</strong></span>
           <span class="fact-chip"><strong>Early Access</strong></span>
+          <span class="fact-chip"><strong>Dec 10</strong> major update</span>
           <span class="fact-chip"><strong>71%</strong> recent reviews</span>
-          <span class="fact-chip"><strong>Nov 2026</strong> top releases</span>
         </div>
         <div class="source-row">
           <a href="https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/" target="_blank" rel="noopener noreferrer">ArcheAge Chronicles · Steam</a>
-          <a href="https://store.steampowered.com/charts/topnewreleases/november_2026" target="_blank" rel="noopener noreferrer">Steam · November top releases</a>
+          <a href="https://store.steampowered.com/news/app/3218230/view/707789702442254390" target="_blank" rel="noopener noreferrer">Steam · Ham's letter</a>
+          <a href="https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385" target="_blank" rel="noopener noreferrer">MMORPG · restructuring</a>
         </div>
       </article>
 
@@ -1818,7 +2037,7 @@
 
   <section id="fact-check">
     <div class="section-head">
-      <span class="section-num">Section 05</span>
+      <span class="section-num">Section 06</span>
       <h2>Fake-News &amp; Rumour Filter</h2>
     </div>
     <p class="topic-note">Gaming news is fast, anonymous and screenshot-driven. Here every claim carries a status: confirmed with a primary source, pending approval, or mixed evidence. If it fails the four checks below, it is a rumour and does not become a headline.</p>
@@ -1890,6 +2109,38 @@
           <a href="https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/" target="_blank" rel="noopener noreferrer">ArenaNet · Dec 8</a>
         </div>
       </article>
+
+      <article class="game-card caution">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">WAIT</span>“Pirate Royalty is out now” — no, it moved to Jan 14, 2027</h4>
+          <span class="status-badge announced">Pending · transcript vs Steam</span>
+        </div>
+        <ul class="game-list">
+          <li>Nairril's Dec 8 Nai News says the pirate MMO launched on Dec 4. The official Steam announcement says the full launch, planned for Dec 4, is now <strong>Jan 14, 2027</strong> at 21:00 UTC.</li>
+          <li><strong>Why it matters:</strong> creator transcripts are leads, not confirmation. A studio or Steam post wins when they disagree.</li>
+          <li><strong>Do not share:</strong> “Pirate Royalty launched” until Jan 14, 2027, and do not list it in shipped launches before then.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">Nairril · Dec 8</a>
+          <a href="https://store.steampowered.com/news/app/4425810/view/683020539207353980" target="_blank" rel="noopener noreferrer">Steam · new launch date</a>
+        </div>
+      </article>
+
+      <article class="game-card pending">
+        <div class="game-top">
+          <h4 class="game-name"><span class="game-logo">WAIT</span>Lost Ark Part 2 is announced, not dated</h4>
+          <span class="status-badge scheduled">Pending · no release date</span>
+        </div>
+        <ul class="game-list">
+          <li>Smilegate's Dec 4 post confirms the overhaul: 16 gear slots, current gear replaced, the Auction House no longer used, and Powerpass sales ending Dec 16, 2026.</li>
+          <li><strong>Status:</strong> no release date has been announced. Nairril's Dec 8 roundup says the same; keep it pending.</li>
+          <li><strong>Do not share:</strong> “Lost Ark Part 2 launches this month” or any date that is not on the official post.</li>
+        </ul>
+        <div class="source-row">
+          <a href="https://www.playlostark.com/en-gb/news/articles/part-2-changes-gear-growth-systems" target="_blank" rel="noopener noreferrer">Official · Part 2 changes</a>
+          <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">Nairril · Dec 8</a>
+        </div>
+      </article>
     </div>
 
     <article class="card verified-card mt-16">
@@ -1898,7 +2149,7 @@
           <span class="card-kicker">Four-question checklist</span>
           <h4>Run this before believing or sharing any gaming headline</h4>
         </div>
-        <span class="source-date">Desk rule · Dec 16</span>
+        <span class="source-date">Desk rule · Dec 17</span>
       </div>
       <ul class="tile-list">
         <li><span class="tile-label">1 · Primary link</span> Can you open an official studio post, Steam page, patch note or filing? Screenshots and "trust me bro" do not count.</li>
@@ -1906,7 +2157,7 @@
         <li><span class="tile-label">3 · Date &amp; context</span> Old screenshots, region-only prices and single-weekend charts get recycled. Check the date and what the number measures.</li>
         <li><span class="tile-label">4 · Two named sources</span> For contested claims, require two independent outlets or one primary source plus named reporting. Otherwise label it rumour or skip it.</li>
       </ul>
-      <p class="data-note">This desk excludes anonymous leaks, social-only claims, AI content farms and clickbait framing. When evidence is thin, the story is dropped or marked pending instead of padded with speculation.</p>
+      <p class="data-note">This desk excludes anonymous leaks, social-only claims, AI content farms and clickbait framing. Creator transcripts (Nairril · Nai News) are treated as leads: check the primary announcement before repeating a launch date. When evidence is thin, the story is dropped or marked pending instead of padded with speculation.</p>
     </article>
   </section>
 
@@ -1932,14 +2183,14 @@
         <div class="takeaway-num">3</div>
         <div>
           <h4>Warhammer 40k co-op and ARPGs dominate the desk's watchlist</h4>
-          <p>Space Marine 2, Darktide and Dawn of War IV plus the Path of Exile 2 and Lost Ark ARPG lane set the coverage here. Path of Exile 2 is the evidence-backed pick right now; AION 2 is the hype-versus-reviews test.</p>
+          <p>Space Marine 2, Darktide and Dawn of War IV plus the Path of Exile 2 and Lost Ark ARPG lane set the coverage here. Path of Exile 2 is the evidence-backed pick right now; AION 2 is the hype-versus-reviews test, and Wolcen 2 joins the ARPG watchlist for Q2 2027.</p>
         </div>
       </div>
       <div class="takeaway">
         <div class="takeaway-num">4</div>
         <div>
           <h4>The fake-news layer is part of the story</h4>
-          <p>“Publisher exits” are not closures, “announced merger” is not closed, and a chart-topping game is not automatically good. Every claim here is labelled confirmed, pending or mixed and linked to a source.</p>
+          <p>“Publisher exits” are not closures, “announced merger” is not closed, and a chart-topping game is not automatically good. A creator video can still slip a launch date: Nairril's Dec 8 roundup said Pirate Royalty was out, while Steam moved it to Jan 14, 2027. Transcripts are leads; primary posts decide the label.</p>
         </div>
       </div>
     </div>
@@ -1948,9 +2199,15 @@
       <ul>
         <li><strong>Dec 17:</strong> FFXIV Starlight Celebration starts; OSRS livestream.</li>
         <li><strong>Dec 20:</strong> Throne and Liberty first post-merge Castle Siege.</li>
+        <li><strong>Dec 25:</strong> Where Winds Meet's Jiangnan expansion adds Hangzhou.</li>
+        <li><strong>Jan 14:</strong> Pirate Royalty's delayed launch and Where Winds Meet's Into the Green campaign.</li>
         <li><strong>Jan 19:</strong> ESO Update 52 adds the first built-in minimap.</li>
+        <li><strong>Feb 23, 2027:</strong> FFXIV Evercold raises the cap to 110 and adds Bastion and Zephyr.</li>
         <li><strong>Steam watch:</strong> whether AION 2's recent 55% review score holds and whether PoE 2 stays #3 after its 1.0 launch.</li>
         <li><strong>Return of Reckoning:</strong> the producer's letter promised for later in December and whether the Winter 2026 Siege Ladders and Portcullis move from the Drakwald PTS to live.</li>
+        <li><strong>ArcheAge Chronicles:</strong> whether XL Games' restructuring slows updates after the Dec 10 major patch; the studio says service continues.</li>
+        <li><strong>RuneScape 3:</strong> whether the 2027 dungeon, raid and zone roadmap follows the Dec 2 refresh.</li>
+        <li><strong>Wolcen 2:</strong> Playtest 3 and the Q2 2027 Early Access target.</li>
         <li><strong>Pending deal:</strong> EA/Savvy regulatory approval — not closed until confirmed.</li>
       </ul>
     </div>
@@ -1959,16 +2216,17 @@
   <section id="vg-sources" class="note">
     <div class="trust-strip">
       <span class="trust-chip verified"><strong>Verified:</strong> primary pages + named outlets</span>
-      <span class="trust-chip analysis"><strong>Analysis:</strong> labelled separately</span>
+      <span class="trust-chip analysis"><strong>Creator source:</strong> Nairril transcripts as leads</span>
       <span class="trust-chip context"><strong>Caveats:</strong> Steam-only and point-in-time</span>
     </div>
-    <strong>Sources &amp; method.</strong> Built for the Videogames section on December 16, 2026 (Return of Reckoning news checked on returnofreckoning.com/en/news on December 17, 2026). Steam concurrency and top-seller ranks come from Steam Charts public pages at capture (Most Played; US and Spain Top Sellers; weekly US chart for Dec 8; November 2026 Top New Releases). Steam concurrency is a point-in-time count of Steam clients, not total players, owners or subscribers, and undercounts games with standalone launchers and consoles. Review percentages and counts are English Steam store reviews for all time and the last 30 days; they are self-selected and can be affected by review bombing or off-topic activity. Coverage follows a short watchlist of Warhammer 40,000 and ARPG titles plus similar releases; no Steam profile, library list, playtime or account stats are shown or linked on this page. News items are read from official Steam announcements and named outlets linked on each card. MMO patch and event claims link to official studio/community posts plus named reporting (MassivelyOP, MMOHuts, MMORPG, VGC, Variety); Return of Reckoning items link to official posts at returnofreckoning.com/en/news, and Public Test Server (PTS) features are labelled pending until they reach the live server. Fake-news policy: prefer primary sources, label pending regulatory deals and announced-but-unreleased content, separate chart hype from quality evidence, and exclude anonymous leaks, social-only claims, content farms and clickbait. Prices are shown in EUR for the Spain store region; chart numbers were read at capture time and will move.
+    <strong>Sources &amp; method.</strong> Built for the Videogames section on December 16, 2026 (Return of Reckoning news and Nairril's Dec 8 Nai News transcript checked on December 17, 2026). Steam concurrency and top-seller ranks come from Steam Charts public pages at capture (Most Played; US and Spain Top Sellers; weekly US chart for Dec 8; November 2026 Top New Releases). Steam concurrency is a point-in-time count of Steam clients, not total players, owners or subscribers, and undercounts games with standalone launchers and consoles. Review percentages and counts are English Steam store reviews for all time and the last 30 days; they are self-selected and can be affected by review bombing or off-topic activity. Coverage follows a short watchlist of Warhammer 40,000 and ARPG titles plus similar releases; no Steam profile, library list, playtime or account stats are shown or linked on this page. News items are read from official Steam announcements and named outlets linked on each card. Creator source: Nairril (@nairril) publishes Nai News, a weekly Spanish-language MMORPG roundup on YouTube; the Dec 8, 2026 episode was reviewed from its Spanish transcript and used as a lead and analysis input. Transcript quotes are translated and paraphrased, and proper nouns, dates and claims were checked against official studio, Steam and named-reporting links; where a transcript conflicted with a primary source (Pirate Royalty's launch date), the primary source wins and the claim is labelled pending. MMO patch and event claims link to official studio/community posts plus named reporting (MassivelyOP, MMOHuts, MMORPG, VGC, Variety); Return of Reckoning items link to official posts at returnofreckoning.com/en/news, and Public Test Server (PTS) features are labelled pending until they reach the live server. Fake-news policy: prefer primary sources, label pending regulatory deals and announced-but-unreleased content, separate chart hype from quality evidence, and exclude anonymous leaks, social-only claims, content farms and clickbait. Prices are shown in EUR for the Spain store region; chart numbers were read at capture time and will move.
     <ul class="sources-list">
+      <li><strong>Creator source · Nairril / Nai News:</strong> <a href="https://www.youtube.com/@nairril" target="_blank" rel="noopener noreferrer">YouTube channel</a> · <a href="https://www.youtube.com/watch?v=FXmPMhV1lOE" target="_blank" rel="noopener noreferrer">Latest Nai News · Dec 8, 2026</a> (Spanish transcript reviewed Dec 17, 2026)</li>
       <li><strong>Steam Charts:</strong> <a href="https://store.steampowered.com/charts/mostplayed" target="_blank" rel="noopener noreferrer">Most Played</a> · <a href="https://store.steampowered.com/charts/topselling/US" target="_blank" rel="noopener noreferrer">US Top Sellers</a> · <a href="https://store.steampowered.com/charts/topselling/ES" target="_blank" rel="noopener noreferrer">Spain Top Sellers</a> · <a href="https://store.steampowered.com/charts/topsellers/US/2026-12-8" target="_blank" rel="noopener noreferrer">Weekly US · Dec 8</a> · <a href="https://store.steampowered.com/charts/topnewreleases/november_2026" target="_blank" rel="noopener noreferrer">Top New Releases · Nov 2026</a></li>
-      <li><strong>Watchlist · official news:</strong> <a href="https://store.steampowered.com/news/app/2183900" target="_blank" rel="noopener noreferrer">Space Marine 2 news hub</a> · <a href="https://store.steampowered.com/news/app/1361210" target="_blank" rel="noopener noreferrer">Darktide news hub</a> · <a href="https://store.steampowered.com/news/app/2272360" target="_blank" rel="noopener noreferrer">Dawn of War IV news hub</a> · <a href="https://store.steampowered.com/news/app/2694490" target="_blank" rel="noopener noreferrer">Path of Exile 2 news hub</a> · <a href="https://store.steampowered.com/news/app/1599340" target="_blank" rel="noopener noreferrer">Lost Ark news hub</a> · <a href="https://store.steampowered.com/news/app/892970" target="_blank" rel="noopener noreferrer">Valheim news hub</a></li>
-      <li><strong>Game store pages:</strong> <a href="https://store.steampowered.com/app/3393110/AION_2/" target="_blank" rel="noopener noreferrer">AION 2</a> · <a href="https://store.steampowered.com/app/2694490/Path_of_Exile_2/" target="_blank" rel="noopener noreferrer">Path of Exile 2</a> · <a href="https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/" target="_blank" rel="noopener noreferrer">ArcheAge Chronicles</a> · <a href="https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" target="_blank" rel="noopener noreferrer">Dawn of War IV</a> · <a href="https://store.steampowered.com/app/1599340/Lost_Ark/" target="_blank" rel="noopener noreferrer">Lost Ark</a></li>
-      <li><strong>Official MMO sources:</strong> <a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/27a249e737d7b041332c7018949035b03d62c081" target="_blank" rel="noopener noreferrer">FFXIV patch notes</a> · <a href="https://www.elderscrollsonline.com/en-us/news/post/70707" target="_blank" rel="noopener noreferrer">ESO New Life</a> · <a href="https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/" target="_blank" rel="noopener noreferrer">ArenaNet Hall of Monuments</a> · <a href="https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1" target="_blank" rel="noopener noreferrer">OSRS/Jagex</a> · <a href="https://returnofreckoning.com/en/news" target="_blank" rel="noopener noreferrer">Return of Reckoning news</a> · <a href="https://returnofreckoning.com/en/news/pts-patch-notes-07122026-itemization-and-ladders" target="_blank" rel="noopener noreferrer">Return of Reckoning PTS notes</a> · <a href="https://returnofreckoning.com/en/news/2026-rvr-roadmap" target="_blank" rel="noopener noreferrer">2026 RvR roadmap</a></li>
-      <li><strong>Reporting &amp; fact-check:</strong> <a href="https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095" target="_blank" rel="noopener noreferrer">Variety · EA/Savvy</a> · <a href="https://videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence" target="_blank" rel="noopener noreferrer">VGC · Amazon exit</a> · <a href="https://massivelyop.com/2026/12/16/old-school-runescape-brings-on-its-christmas-quest-and-improves-auction-house-trading-for-mobile" target="_blank" rel="noopener noreferrer">MassivelyOP · OSRS</a> · <a href="https://mmohuts.com/news/eso-update-52-lands-january-19-with-minimap-housing-upgrades-and-more" target="_blank" rel="noopener noreferrer">MMOHuts · ESO</a> · <a href="https://mmorpg.com/news/throne-and-liberty-consolidates-some-servers-adds-recipes-to-upgrade-your-heroic-gear-and-pvp-balance-changes-2000139506" target="_blank" rel="noopener noreferrer">MMORPG · T&amp;L</a></li>
+      <li><strong>Watchlist · official news:</strong> <a href="https://store.steampowered.com/news/app/2183900" target="_blank" rel="noopener noreferrer">Space Marine 2 news hub</a> · <a href="https://store.steampowered.com/news/app/1361210" target="_blank" rel="noopener noreferrer">Darktide news hub</a> · <a href="https://store.steampowered.com/news/app/2272360" target="_blank" rel="noopener noreferrer">Dawn of War IV news hub</a> · <a href="https://store.steampowered.com/news/app/2694490" target="_blank" rel="noopener noreferrer">Path of Exile 2 news hub</a> · <a href="https://store.steampowered.com/news/app/1599340" target="_blank" rel="noopener noreferrer">Lost Ark news hub</a> · <a href="https://store.steampowered.com/news/app/892970" target="_blank" rel="noopener noreferrer">Valheim news hub</a> · <a href="https://store.steampowered.com/news/app/4216080/view/712293936786309701" target="_blank" rel="noopener noreferrer">Wolcen 2 roadmap</a> · <a href="https://store.steampowered.com/news/app/2382520/view/688649404028029768" target="_blank" rel="noopener noreferrer">Erenshor · Verses of Adventure</a> · <a href="https://store.steampowered.com/news/app/3672400/view/667257305800117330" target="_blank" rel="noopener noreferrer">Farever · The Obral Ascent</a></li>
+      <li><strong>Game store pages:</strong> <a href="https://store.steampowered.com/app/3393110/AION_2/" target="_blank" rel="noopener noreferrer">AION 2</a> · <a href="https://store.steampowered.com/app/2694490/Path_of_Exile_2/" target="_blank" rel="noopener noreferrer">Path of Exile 2</a> · <a href="https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/" target="_blank" rel="noopener noreferrer">ArcheAge Chronicles</a> · <a href="https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/" target="_blank" rel="noopener noreferrer">Dawn of War IV</a> · <a href="https://store.steampowered.com/app/1599340/Lost_Ark/" target="_blank" rel="noopener noreferrer">Lost Ark</a> · <a href="https://store.steampowered.com/app/5188230/Ashram_Online/" target="_blank" rel="noopener noreferrer">Ashram Online</a></li>
+      <li><strong>Official MMO sources:</strong> <a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/27a249e737d7b041332c7018949035b03d62c081" target="_blank" rel="noopener noreferrer">FFXIV patch notes</a> · <a href="https://na.finalfantasyxiv.com/evercold/" target="_blank" rel="noopener noreferrer">FFXIV Evercold</a> · <a href="https://www.elderscrollsonline.com/en-us/news/post/70707" target="_blank" rel="noopener noreferrer">ESO New Life</a> · <a href="https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/" target="_blank" rel="noopener noreferrer">ArenaNet Hall of Monuments</a> · <a href="https://secure.runescape.com/m=news/christmas-2026--native-mobile-ge-notifications?oldschool=1" target="_blank" rel="noopener noreferrer">OSRS/Jagex</a> · <a href="https://secure.runescape.com/m=news/reignited-an-update-from-mod-ryan" target="_blank" rel="noopener noreferrer">RuneScape 3 · Reignited</a> · <a href="https://returnofreckoning.com/en/news" target="_blank" rel="noopener noreferrer">Return of Reckoning news</a> · <a href="https://returnofreckoning.com/en/news/pts-patch-notes-07122026-itemization-and-ladders" target="_blank" rel="noopener noreferrer">Return of Reckoning PTS notes</a> · <a href="https://returnofreckoning.com/en/news/2026-rvr-roadmap" target="_blank" rel="noopener noreferrer">2026 RvR roadmap</a> · <a href="https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/" target="_blank" rel="noopener noreferrer">Where Winds Meet · Jiangnan</a> · <a href="https://store.steampowered.com/news/app/2707930/view/669509105613800838" target="_blank" rel="noopener noreferrer">Palia · Beyond the Veil</a> · <a href="https://www.everquestlegends.com/news/eql-kunark-producers-letter" target="_blank" rel="noopener noreferrer">EverQuest Legends · Rulers of Kunark</a> · <a href="https://www.cipsoft.com/en/448-tibia-winter-update-2026-now-available" target="_blank" rel="noopener noreferrer">Tibia · Winter Update 2026</a> · <a href="https://store.steampowered.com/news/app/3218230/view/707789702442254390" target="_blank" rel="noopener noreferrer">ArcheAge Chronicles · Ham's letter</a></li>
+      <li><strong>Reporting &amp; fact-check:</strong> <a href="https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095" target="_blank" rel="noopener noreferrer">Variety · EA/Savvy</a> · <a href="https://videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence" target="_blank" rel="noopener noreferrer">VGC · Amazon exit</a> · <a href="https://massivelyop.com/2026/12/16/old-school-runescape-brings-on-its-christmas-quest-and-improves-auction-house-trading-for-mobile" target="_blank" rel="noopener noreferrer">MassivelyOP · OSRS</a> · <a href="https://mmohuts.com/news/eso-update-52-lands-january-19-with-minimap-housing-upgrades-and-more" target="_blank" rel="noopener noreferrer">MMOHuts · ESO</a> · <a href="https://mmorpg.com/news/throne-and-liberty-consolidates-some-servers-adds-recipes-to-upgrade-your-heroic-gear-and-pvp-balance-changes-2000139506" target="_blank" rel="noopener noreferrer">MMORPG · T&amp;L</a> · <a href="https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385" target="_blank" rel="noopener noreferrer">MMORPG · XL Games</a> · <a href="https://store.steampowered.com/news/app/4425810/view/683020539207353980" target="_blank" rel="noopener noreferrer">Steam · Pirate Royalty delay</a></li>
     </ul>
   </section>
 
@@ -2207,6 +2465,29 @@
         input.value = '';
         apply();
       }
+    });
+  });
+})();
+</script>
+<script>
+(() => {
+  document.querySelectorAll('a.media-play[data-media-embed]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const id = link.getAttribute('data-media-embed') || '';
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+      event.preventDefault();
+      const frame = link.closest('.media-frame');
+      if (!frame) return;
+      const label = (link.getAttribute('aria-label') || 'Embedded video').replace(/^Play video:\s*/, '');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&controls=1&playsinline=1';
+      iframe.title = label;
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.setAttribute('allowfullscreen', '');
+      link.replaceWith(iframe);
+      iframe.focus({ preventScroll: true });
     });
   });
 })();
