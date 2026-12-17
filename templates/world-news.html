@@ -964,6 +964,38 @@
   .deep-summary .watch-next li::before { content: ""; position: absolute; left: 12px; top: 50%; width: 7px; height: 7px; border: 1.5px solid var(--yellow); border-radius: 50%; transform: translateY(-50%); }
   .deep-summary .watch-next li strong { color: var(--base2); }
   .mmo-note { margin: 10px 0 0; color: var(--muted); font-size: .82rem; }
+  .media-embed { display: grid; gap: 6px; margin: 12px 0 0; }
+  .media-frame {
+    position: relative; width: 100%; aspect-ratio: 16 / 9;
+    border: 1px solid rgba(88, 110, 117, .5); border-radius: 12px;
+    background: #001b22; overflow: hidden;
+  }
+  .media-frame iframe, .media-frame video {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    border: 0; display: block;
+  }
+  .media-frame video { object-fit: contain; background: #000; }
+  .media-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; cursor: pointer; }
+  .media-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .88; transition: opacity .16s ease, transform .28s ease; }
+  .media-play:hover img, .media-play:focus-visible img { opacity: 1; transform: scale(1.02); }
+  .media-play-icon {
+    position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; transform: translate(-50%, -50%);
+    display: grid; place-items: center; border-radius: 50%;
+    background: rgba(0, 43, 54, .82); border: 1px solid rgba(238, 232, 213, .55);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+  }
+  .media-play-icon::before {
+    content: ""; display: block; margin-left: 4px;
+    border-left: 16px solid var(--base3);
+    border-top: 10px solid transparent; border-bottom: 10px solid transparent;
+  }
+  .media-play:hover .media-play-icon, .media-play:focus-visible .media-play-icon { border-color: var(--cyan); background: rgba(0, 43, 54, .94); }
+  .media-meta { color: var(--muted); font-size: .72rem; line-height: 1.35; }
+  .media-meta a { color: var(--cyan); }
+  @media (prefers-reduced-motion: reduce) {
+    .media-play img { transition: none; }
+    .media-play:hover img, .media-play:focus-visible img { transform: none; }
+  }
   @media (max-width: 900px) {
     .top5-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .top-story, .top-story:nth-child(1), .top-story:nth-child(2) { grid-column: span 1; }
@@ -1351,6 +1383,27 @@
         input.value = '';
         apply();
       }
+    });
+  });
+})();
+(() => {
+  document.querySelectorAll('a.media-play[data-media-embed]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const id = link.getAttribute('data-media-embed') || '';
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+      event.preventDefault();
+      const frame = link.closest('.media-frame');
+      if (!frame) return;
+      const label = (link.getAttribute('aria-label') || 'Embedded video').replace(/^Play video:\s*/, '');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+      iframe.title = label;
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.setAttribute('allowfullscreen', '');
+      link.replaceWith(iframe);
+      iframe.focus({ preventScroll: true });
     });
   });
 })();
