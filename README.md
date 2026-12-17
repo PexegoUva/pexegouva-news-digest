@@ -70,6 +70,14 @@ They must not edit `templates/`, `scripts/`, `home.html`, the other section's co
 - **Boss modals** on `metrics.html` are owned by the template.
 - **Mobile/sidebar/filter/footer/PWA behavior** is owned by the templates.
 
+### Prose style (Humanizer)
+
+Every report generation runs the [Humanizer](https://github.com/blader/humanizer) skill, vendored at [`.opencode/skills/humanizer/SKILL.md`](.opencode/skills/humanizer/SKILL.md) (MIT), as a mandatory editing pass over all reader-facing prose and meta strings before building:
+
+- The three scheduled automations (WoW Forever, Games Workshop, World News) each require this pass in their prompt.
+- Manual Videogames runs and any hand-authored content edits to the section pages use the same pass.
+- The pass edits text only: markup, classes, IDs, links, quotes, facts, numbers, dates and source labels stay unchanged, and `python3 scripts/build.py` runs after it.
+
 ### Publishing
 
 GitHub Actions opens a PR for each `update/*` branch and squash-merges it to `main`.
