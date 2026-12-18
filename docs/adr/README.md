@@ -5,3 +5,4 @@
 - [ADR 0003 — World News section refreshed daily at 14:15](0003-world-news-section-daily-at-1415.md)
 - [ADR 0004 — Dedicated Videogames section for MMOs, Steam and fact-checking](0004-videogames-section.md)
 - [ADR 0005 — Shared design system and editorial component layer](0005-shared-design-system.md)
+- [ADR 0006 — Games Workshop editorial layer: embedded videos and official game logos](0006-games-workshop-editorial-layer.md)

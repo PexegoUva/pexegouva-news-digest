@@ -168,6 +168,28 @@ def validate_games_workshop_tooltips(body: str) -> None:
         )
 
 
+def validate_games_workshop_media(body: str) -> None:
+    if 'class="video-grid"' in body and 'id="gw-videos"' not in body:
+        raise BuildError(
+            'content/games-workshop.html has .video-grid without the required <h3 id="gw-videos"> heading'
+        )
+    if re.search(r'<a\b[^>]*class="[^"]*\bvideo-card\b', body):
+        raise BuildError(
+            'content/games-workshop.html uses direct-link .video-card anchors; use the media-embed facade'
+        )
+    cards = len(re.findall(r'<[^>]*class="[^"]*\bvideo-card\b[^"]*"', body))
+    embeds = re.findall(r'data-media-embed="([A-Za-z0-9_-]{11})"', body)
+    if cards > len(embeds):
+        raise BuildError(
+            'content/games-workshop.html has .video-card elements without media-embed players'
+        )
+    for video_id in set(embeds):
+        if f'/vi/{video_id}/' not in body:
+            raise BuildError(
+                f'content/games-workshop.html embeds {video_id} without an i.ytimg.com thumbnail'
+            )
+
+
 def render_meta(meta: dict) -> str:
     parts = []
     for item in meta.get("meta", []):
@@ -189,6 +211,7 @@ def build_page(page: str, rules: dict) -> str:
     validate_body(page, body, template, rules)
     if page == "games-workshop.html":
         validate_games_workshop_tooltips(body)
+        validate_games_workshop_media(body)
 
     values = {
         "DOC_TITLE": html.escape(meta["title"]),

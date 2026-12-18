@@ -149,7 +149,7 @@
     requestTocUpdate();
   }
 
-  const TARGET_SELECTOR = '.card, .video-card, .takeaway, .game-card, .tl-card, .stat-tile, .chart-card, .thread-card, .spec-card, .ilvl-tile, .kpi, .stat-box';
+  const TARGET_SELECTOR = '.card, .video-card, .takeaway, .game-card, .tl-card, .stat-tile, .chart-card, .thread-card, .spec-card, .ilvl-tile, .kpi';
   const WRAPPER_SELECTOR = '.grid, .video-grid, .deep-summary, .tl-grid, .mmo-board, .stat-grid, .chart-grid, .top5-grid, .takeaway-grid, .spec-grid, .ilvl-grid, .thread-grid, .vg-two, .playbook-stack, .feedback-grid';
   const filterInput = document.getElementById('digest-filter');
 

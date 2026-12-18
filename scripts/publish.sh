@@ -20,7 +20,7 @@ case "$KIND" in
     DEFAULT_MSG="Daily WoW Forever digest"
     ;;
   gw)
-    FILES=(games-workshop.html data/wahapedia.js content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html assets/site.css assets/site.js assets/games-workshop.js)
+    FILES=(games-workshop.html data/wahapedia.js content/games-workshop.html content/games-workshop.meta.json templates/games-workshop.html assets/site.css assets/site.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg)
     DEFAULT_MSG="Daily Games Workshop digest"
     ;;
   world)
@@ -32,7 +32,7 @@ case "$KIND" in
     DEFAULT_MSG="Videogames digest"
     ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json content/games-workshop.html content/games-workshop.meta.json content/world-news.html content/world-news.meta.json content/videogames.html content/videogames.meta.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/wow-media.js assets/metrics.js assets/games-workshop.js)
+    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.html content/index.meta.json content/metrics.html content/metrics.meta.json content/games-workshop.html content/games-workshop.meta.json content/world-news.html content/world-news.meta.json content/videogames.html content/videogames.meta.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)

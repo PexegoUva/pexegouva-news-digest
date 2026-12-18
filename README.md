@@ -7,7 +7,7 @@ The site has a home page and four independent sections, each with its own pages,
 - **Home** — [`home.html`](home.html): up to five top news stories from each section, read live from the WoW: Forever, Videogames, Games Workshop and World News pages when opened.
 - **WoW: Forever** — [`index.html`](index.html) (news) and [`metrics.html`](metrics.html) (server metrics). The news page embeds its screened YouTube videos inline with click-to-play facades and the template-managed action bar (play/pause, mute, fullscreen, Watch on YouTube, share/copy link).
 - **Videogames** — [`videogames.html`](videogames.html): MMO-first games desk with Steam Charts performance snapshots, a patch and news radar for a curated Warhammer 40,000 / ARPG watchlist (no Steam profile or library data shown or linked), Steam launch radar, and the MMO pulse (including official [Return of Reckoning](https://returnofreckoning.com/en/news) news) and calendar moved from World News. [Nairril / Nai News](https://www.youtube.com/@nairril) transcripts are used as an additional lead source across MMO and patch coverage, with official posts taking precedence.
-- **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar.
+- **Games Workshop** — [`games-workshop.html`](games-workshop.html): Warhammer 40,000, Warhammer Age of Sigmar, Warhammer: The Old World and Blood Bowl news, plus dedicated competitive-play sections for 40,000 (focused on Ork and Black Templars list guides) and Age of Sigmar. Uses the shared editorial layer (TL;DR tiles, update banner, card kickers, fact chips, source chips and trust strip), official game logos injected into the four game sections, and screened Watch & Listen videos embedded as click-to-play YouTube facades with thumbnails.
 - **World News** — [`world-news.html`](world-news.html): top 5 world news, investments, AI & LLMs, software development and global-shaping news. Visual-first dashboard cards, stat tiles and source chips. Verified videos are embedded inline inside the relevant story cards (click-to-play YouTube facades using the native YouTube player controls, or direct HTML5 video when the publisher exposes a stable public source), and there is no separate videos section. Refreshed daily at 14:15 CET by the `World news digest — daily at 14:15` automation, with source verification and clickbait/fake-news screening.
 
 ## Stack
@@ -25,6 +25,7 @@ The site has a home page and four independent sections, each with its own pages,
 - [ADR 0003 — World News section refreshed daily at 14:15](docs/adr/0003-world-news-section-daily-at-1415.md)
 - [ADR 0004 — Dedicated Videogames section for MMOs, Steam and fact-checking](docs/adr/0004-videogames-section.md)
 - [ADR 0005 — Shared design system and editorial component layer](docs/adr/0005-shared-design-system.md)
+- [ADR 0006 — Games Workshop editorial layer: embedded videos and official game logos](docs/adr/0006-games-workshop-editorial-layer.md)
 
 ## Templates own the HTML; automations own the content
 
@@ -60,7 +61,7 @@ python3 scripts/build.py --check  # fail if the root HTML is out of sync
 Daily automations only replace these files each run:
 
 - **Daily WoW Forever news digest** (14:00 CET): `content/index.html`, `content/index.meta.json`, `content/metrics.html`, `content/metrics.meta.json`, and `data/bosses.js` when refreshed. Videos in `content/index.html` use the same `media-embed`/`media-frame`/`media-play`/`media-meta` facade markup as World News so the template supplies the player and action bar.
-- **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`.
+- **Daily Games Workshop news digest** (14:30 CET): `content/games-workshop.html`, `content/games-workshop.meta.json`. Uses the shared editorial layer (summary tiles, update banner, card kickers, fact chips, source rows, trust strip and shared stat tiles) and embeds screened YouTube videos as click-to-play `media-embed` facades with `i.ytimg.com` thumbnails under `#gw-videos`. Official game logos are injected from `assets/gw/*.svg` by the template/`assets/games-workshop.js`; the automation must not edit `assets/gw/`, add `.game-logo` markup or revert to direct-link `.video-card` anchors. `scripts/build.py` rejects missing `#gw-videos`, direct-link video cards and video embeds without a matching thumbnail.
 - **World news digest** (daily at 14:15 CET): `content/world-news.html`, `content/world-news.meta.json`. The automation verifies stories against primary sources and established newsrooms, labels analysis/context separately, excludes clickbait/fake news, embeds verified video inside the matching story cards from established newsrooms, and replaces the page on each run.
 - **Videogames digest** (manual / as data changes): `content/videogames.html`, `content/videogames.meta.json`. Steam Charts snapshots, Steam launches, patch and news radar for a curated Warhammer 40,000 / ARPG watchlist, the MMO pulse and official Return of Reckoning news (`returnofreckoning.com/en/news`, with Public Test Server changes labelled pending), with the latest [Nairril / Nai News](https://www.youtube.com/@nairril) transcript folded in as an additional lead source; every claim is labelled confirmed/pending/mixed and linked to its source.
 
@@ -68,6 +69,7 @@ They must not edit `templates/`, `scripts/`, `home.html`, the other section's co
 
 - **Battlefield guides** for the four competitive playbook cards (`ork-wagon`, `ork-bully`, `bt-assault`, `bt-fist`) and the AoS primer are injected from the template renderer after the "How to play" block / AoS snapshot. The guide data lives in `templates/games-workshop.html`.
 - **Wahapedia tooltips** and the "Rules synced from Wahapedia" section labels are injected by the template script; content only needs the usual `.unit-chip`, `.playbook-card`, `.rule-strip` and `.meta-bar-row` markup.
+- **Official game logos** on the Games Workshop page are injected into the four `.game-head` headings from `assets/gw/*.svg` by `assets/games-workshop.js`, so daily content cannot remove them.
 - **Boss modals** on `metrics.html` are owned by the template.
 - **Mobile/sidebar/filter/footer/PWA behavior** is owned by the templates.
 
@@ -77,7 +79,7 @@ The frontend shell is split so every page uses the same design system and behavi
 
 - `assets/site.css` owns the shared design tokens, editorial layout, navigation/sidebar, filter, cards, media facades, charts, TL;DR tiles, timeline, responsive rules, focus states and reduced-motion/print modes.
 - `assets/site.js` owns the shared sidebar drawer and focus trap, reading progress, back-to-top, active TOC highlighting, digest filter, click-to-play media facades, editorial card enhancements (lead story layout, media detection, collapsible long paragraphs, broken-image fallbacks) and service-worker registration. `templates/index.html` opts into the richer WoW video action bar with `<body data-media-actions="on">`.
-- Each template keeps only its page-specific CSS (for example Games Workshop playbooks/Wahapedia tooltips, WoW spec cards, boss modals on Metrics, and the MMO board on Videogames). Page-specific scripts live in `assets/wow-media.js` (WoW video action bar), `assets/metrics.js` (raid tabs + boss modal) and `assets/games-workshop.js` (battlefield guides + Wahapedia tooltips). `home.html` keeps only its live dashboard CSS and feed renderer.
+- Each template keeps only its page-specific CSS (for example Games Workshop playbooks/Wahapedia/battlefield guides/game logos, WoW spec cards, boss modals on Metrics, and the MMO board on Videogames). Page-specific scripts live in `assets/wow-media.js` (WoW video action bar), `assets/metrics.js` (raid tabs + boss modal) and `assets/games-workshop.js` (battlefield guides + Wahapedia tooltips + official game logo injection). `home.html` keeps only its live dashboard CSS and feed renderer.
 - `scripts/build.py` validates content classes against both the template and `assets/site.css`, so moving a shared component into the design system still lets daily content reference it.
 - `scripts/publish.sh` stages the shared and page-specific JS/CSS assets with every publish, and `sw.js` caches them under the bumped cache version.
 - See [ADR 0005 — Shared design system and editorial component layer](docs/adr/0005-shared-design-system.md).
