@@ -1,4 +1,27 @@
 (() => {
+  const GAME_LOGOS = {
+    'gw-40k': 'assets/gw/warhammer-40000.svg',
+    'gw-aos': 'assets/gw/warhammer-age-of-sigmar.svg',
+    'gw-old-world': 'assets/gw/warhammer-the-old-world.svg',
+    'gw-blood-bowl': 'assets/gw/blood-bowl.svg'
+  };
+  Object.entries(GAME_LOGOS).forEach(([id, src]) => {
+    const heading = document.getElementById(id);
+    const head = heading && heading.closest('.game-head');
+    if (!head || head.querySelector('.game-logo')) return;
+    const logo = document.createElement('span');
+    logo.className = 'game-logo';
+    logo.setAttribute('aria-hidden', 'true');
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = '';
+    img.width = 40;
+    img.height = 40;
+    img.loading = 'lazy';
+    logo.appendChild(img);
+    head.insertBefore(logo, heading);
+  });
+
   const SVG_NS = 'http://www.w3.org/2000/svg';
   const SCALE = 10;
   const TERRAIN = [

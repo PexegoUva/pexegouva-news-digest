@@ -1,4 +1,4 @@
-const CACHE = 'pexegouva-news-digest-v19';
+const CACHE = 'pexegouva-news-digest-v20';
 const APP_SHELL = [
   './',
   './home.html',
@@ -14,6 +14,10 @@ const APP_SHELL = [
   './assets/games-workshop.js',
   './data/wahapedia.js?v=2',
   './data/bosses.js',
+  './assets/gw/warhammer-40000.svg',
+  './assets/gw/warhammer-age-of-sigmar.svg',
+  './assets/gw/warhammer-the-old-world.svg',
+  './assets/gw/blood-bowl.svg',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png'
