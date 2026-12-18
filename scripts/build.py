@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "templates"
 CONTENT = ROOT / "content"
+SHARED_CSS = ROOT / "assets" / "site.css"
 
 PAGES = {
     "index.html": {
@@ -79,6 +80,8 @@ class BuildError(Exception):
 
 def template_classes(template: str) -> set[str]:
     style = "\n".join(re.findall(r"<style\b[^>]*>(.*?)</style>", template, re.S | re.I))
+    if SHARED_CSS.exists():
+        style += "\n" + SHARED_CSS.read_text()
     classes = set(re.findall(r"\.([a-zA-Z_][\w-]*)", style))
     for attr in re.findall(r'class="([^"]*)"', template):
         classes.update(attr.split())
