@@ -38,6 +38,7 @@
     white-space: nowrap; overflow: hidden;
   }
   .game-logo img { width: 100%; height: 100%; display: block; object-fit: contain; border-radius: 5px; }
+  .game-logo:has(img) { flex: 0 0 32px; width: 32px; padding: 2px; }
   .game-list { display: grid; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; max-width: none !important; }
   .game-list li { position: relative; margin: 0; padding-left: 14px; color: var(--base1); font-size: .8rem; line-height: 1.48; }
   .game-list li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 5px; height: 5px; border-radius: 50%; background: var(--yellow); }
@@ -55,6 +56,7 @@
     background: linear-gradient(145deg, rgba(253, 211, 177, .22), var(--base03) 75%);
     color: var(--logo-peach);
   }
+  #mmo-pulse .game-logo:has(img) { flex: 0 0 34px; width: 34px; padding: 2px; }
   #mmo-pulse .game-list li::before { background: var(--logo-peach); }
   #mmo-pulse .timeline { border-color: rgba(253, 211, 177, .24); }
   #mmo-pulse .timeline-track::before { background: linear-gradient(90deg, rgba(253, 211, 177, .8), rgba(253, 211, 177, .28)); }
