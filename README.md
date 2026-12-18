@@ -24,6 +24,7 @@ The site has a home page and four independent sections, each with its own pages,
 - [ADR 0002 — Wahapedia tooltip resolution must cover every competitive `.unit-chip`](docs/adr/0002-wahapedia-tooltip-coverage.md)
 - [ADR 0003 — World News section refreshed daily at 14:15](docs/adr/0003-world-news-section-daily-at-1415.md)
 - [ADR 0004 — Dedicated Videogames section for MMOs, Steam and fact-checking](docs/adr/0004-videogames-section.md)
+- [ADR 0005 — Shared design system and editorial component layer](docs/adr/0005-shared-design-system.md)
 
 ## Templates own the HTML; automations own the content
 
@@ -69,6 +70,17 @@ They must not edit `templates/`, `scripts/`, `home.html`, the other section's co
 - **Wahapedia tooltips** and the "Rules synced from Wahapedia" section labels are injected by the template script; content only needs the usual `.unit-chip`, `.playbook-card`, `.rule-strip` and `.meta-bar-row` markup.
 - **Boss modals** on `metrics.html` are owned by the template.
 - **Mobile/sidebar/filter/footer/PWA behavior** is owned by the templates.
+
+### Shared frontend architecture
+
+The frontend shell is split so every page uses the same design system and behaviour:
+
+- `assets/site.css` owns the shared design tokens, editorial layout, navigation/sidebar, filter, cards, media facades, charts, TL;DR tiles, timeline, responsive rules, focus states and reduced-motion/print modes.
+- `assets/site.js` owns the shared sidebar drawer and focus trap, reading progress, back-to-top, active TOC highlighting, digest filter, click-to-play media facades, editorial card enhancements (lead story layout, media detection, collapsible long paragraphs, broken-image fallbacks) and service-worker registration. `templates/index.html` opts into the richer WoW video action bar with `<body data-media-actions="on">`.
+- Each template keeps only its page-specific CSS (for example Games Workshop playbooks/Wahapedia tooltips, WoW spec cards, boss modals on Metrics, and the MMO board on Videogames). Page-specific scripts live in `assets/wow-media.js` (WoW video action bar), `assets/metrics.js` (raid tabs + boss modal) and `assets/games-workshop.js` (battlefield guides + Wahapedia tooltips). `home.html` keeps only its live dashboard CSS and feed renderer.
+- `scripts/build.py` validates content classes against both the template and `assets/site.css`, so moving a shared component into the design system still lets daily content reference it.
+- `scripts/publish.sh` stages the shared and page-specific JS/CSS assets with every publish, and `sw.js` caches them under the bumped cache version.
+- See [ADR 0005 — Shared design system and editorial component layer](docs/adr/0005-shared-design-system.md).
 
 ### Prose style (Humanizer)
 

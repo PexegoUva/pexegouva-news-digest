@@ -1,4 +1,4 @@
-const CACHE = 'pexegouva-news-digest-v16';
+const CACHE = 'pexegouva-news-digest-v18';
 const APP_SHELL = [
   './',
   './home.html',
@@ -7,6 +7,11 @@ const APP_SHELL = [
   './games-workshop.html',
   './world-news.html',
   './videogames.html',
+  './assets/site.css',
+  './assets/site.js',
+  './assets/wow-media.js',
+  './assets/metrics.js',
+  './assets/games-workshop.js',
   './data/wahapedia.js?v=2',
   './data/bosses.js',
   './manifest.json',
@@ -15,7 +20,7 @@ const APP_SHELL = [
 ];
 
 const NETWORK_FIRST = (request, url) =>
-  request.mode === 'navigate' || /\.(?:html|js|json)$/i.test(url.pathname);
+  request.mode === 'navigate' || /\.(?:html|css|js|json)$/i.test(url.pathname);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
