@@ -122,6 +122,7 @@
   .points-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
   .points-head h5 { margin: 0; color: var(--yellow); font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
   .points-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+  .points-grid > * { min-width: 0; }
   .points-subtitle { margin: 0 0 6px; color: var(--muted); font-size: .61rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
   .delta-chips { display: flex; flex-wrap: wrap; gap: 5px; }
   .delta-chip {
@@ -143,7 +144,7 @@
   .compare-table td { color: var(--base1); }
   .compare-table .ork-row th { color: var(--green); }
   .compare-table .bt-row th { color: var(--yellow); }
-  .meta-board { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 14px 0 16px; }
+  .meta-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 14px 0 16px; }
   .meta-group h5 { margin: 0 0 8px; color: var(--muted); font-size: .62rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
   .meta-bar-row { display: grid; grid-template-columns: 168px minmax(0, 1fr) 54px; gap: 8px; align-items: center; margin: 7px 0; font-size: .75rem; color: var(--base1); }
   .meta-bar-row .bar-track { height: 10px; }
