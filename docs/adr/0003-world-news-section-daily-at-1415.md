@@ -7,7 +7,7 @@
 
 ## Context
 
-The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development and global-shaping news. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and benefits from a predictable daily refresh. The section is visual-first: compact tiles, stat cards, status badges and source chips so readers can scan a story and click through to the original source instead of reading long blocks of text.
+The site covered two domains — WoW: Forever and Games Workshop — with daily digests. The next section needs to cover general world news: Top 5 world stories, investments, AI & LLMs, software development, global-shaping news and cybersecurity/data breaches. The cybersecurity section (`#cybersecurity`) is anchored on the Spanish public breach registry [brechas.es](https://brechas.es/) and supplemented by the AEPD, INCIBE, CCN-CERT, CISA, SecurityWeek, BleepingComputer, The Hacker News, The Record, SANS NewsBites and KrebsOnSecurity. General news carries a higher risk of fake news, clickbait and duplicated or unverified claims than the existing game-focused sources, and benefits from a predictable daily refresh. The section is visual-first: compact tiles, stat cards, status badges and source chips so readers can scan a story and click through to the original source instead of reading long blocks of text.
 
 ## Decision
 
@@ -18,6 +18,7 @@ Add a fourth generated page using the same template/content split and publishing
 - `scripts/publish.sh world` publishes only the World News files; `all` includes them.
 - `home.html` reads the Top 5 from `#world-top .card` in `world-news.html`.
 - A dedicated automation, `World news digest — daily at 14:15`, replaces only the two `content/world-news.*` files every day at 14:15 CET, validates with `scripts/build.py` and publishes via `scripts/publish.sh world`.
+- The template sidebar links to `#cybersecurity`, so the World News content and automation prompt must always include the dedicated Cybersecurity & Data Breaches section, sourced primarily from `brechas.es` plus official and specialist breach/security reporting.
 
 ### Verification and labelling rules
 
