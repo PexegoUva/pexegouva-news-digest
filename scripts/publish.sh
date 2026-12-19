@@ -32,11 +32,11 @@ case "$KIND" in
     DEFAULT_MSG="Videogames digest"
     ;;
   site)
-    FILES=(home.html sw.js manifest.json scripts/build.py scripts/render.py scripts/publish.sh templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/pexegouva-logo.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg index.html metrics.html games-workshop.html world-news.html videogames.html README.md docs/CONTENT-SCHEMA.md)
+    FILES=(home.html sw.js manifest.json scripts/build.py scripts/render.py scripts/publish.sh templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/pexegouva-logo.svg assets/pexegouva-p.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg index.html metrics.html games-workshop.html world-news.html videogames.html README.md docs/CONTENT-SCHEMA.md)
     DEFAULT_MSG="Update site presentation"
     ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.json content/metrics.json content/games-workshop.json content/world-news.json content/videogames.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/pexegouva-logo.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg home.html sw.js manifest.json)
+    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.json content/metrics.json content/games-workshop.json content/world-news.json content/videogames.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/pexegouva-logo.svg assets/pexegouva-p.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg home.html sw.js manifest.json)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)
