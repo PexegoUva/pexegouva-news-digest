@@ -215,7 +215,10 @@ body.drawer-open { overflow: hidden; }
 .menu-icon::before, .menu-icon::after { content: ""; position: absolute; left: 0; width: 15px; height: 2px; border-radius: 2px; background: currentColor; }
 .menu-icon::before { top: -5px; }
 .menu-icon::after { top: 5px; }
-.mobile-page-title { font-size: .88rem; font-weight: 800; color: var(--base3); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mobile-page-title { flex: 1 1 auto; min-width: 0; font-size: .88rem; font-weight: 800; color: var(--base3); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mobile-brand { margin-left: auto; flex: 0 0 auto; display: inline-flex; align-items: center; text-decoration: none; }
+.mobile-brand img { display: block; width: 26px; height: auto; transition: filter .15s ease; }
+.mobile-brand:hover img { filter: brightness(1.1); }
 footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .84rem; line-height: 1.6; }
 
 /* Hero */
