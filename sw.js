@@ -1,4 +1,4 @@
-const CACHE = 'pexegouva-news-digest-v22';
+const CACHE = 'pexegouva-news-digest-v23';
 const APP_SHELL = [
   './',
   './home.html',
@@ -13,6 +13,7 @@ const APP_SHELL = [
   './content/world-news.json',
   './content/videogames.json',
   './assets/site.css',
+  './assets/logo.svg',
   './assets/site.js',
   './assets/wow-media.js',
   './assets/metrics.js',
