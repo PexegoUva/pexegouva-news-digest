@@ -24,7 +24,7 @@
       },
       {
         "class": "pill",
-        "text": "Data captured 2026-12-19 · 14:50 CET"
+        "text": "Data captured 2026-12-19 · 19:30 CET"
       },
       {
         "class": "pill good",
@@ -42,8 +42,8 @@
         {
           "status": "live",
           "label": "Steam · Reality check",
-          "title": "Path of Exile 2 jumps to 485,792 concurrent as the Winter Sale reshuffles live sellers",
-          "text": "Path of Exile 2 is #4 most played with a 529,770 peak and still #1 on the Dec 8–15 weekly US revenue chart, but the live Winter Sale list puts it at #49 US and #50 Spain. Dawn of War IV holds #1 in both regions at full price €59.99.",
+          "title": "Path of Exile 2 holds #3 at 538,236 concurrent as the Winter Sale reshuffles sellers",
+          "text": "Path of Exile 2 is #3 most played with a 566,773 peak, #1 weekly US (Dec 8–15), and #1 US plus #2 Spain live Top Sellers. Dawn of War IV drops to #14 US and #88 Spain at full price €59.99 as sale discounts reorder the live chart, while FFXIV enters the top 100 most played at #90 with 18,735.",
           "links": [
             {
               "label": "Steam Charts · Most Played",
@@ -95,7 +95,7 @@
           "status": "live",
           "label": "AION 2",
           "title": "AION 2 previews a Dec 23 update as recent reviews recover to 60%",
-          "text": "The Dec 23 CET update adds Dying Dramata's Nest, Heroic crafting recipes, cross-faction friends and class adjustments. AION 2 is #18 most played at 89,711 (peak 92,005), #9 US and #7 Spain live Top Sellers, while all reviews stay Mixed at 48% of 26,758.",
+          "text": "The Dec 23 CET update adds Dying Dramata's Nest, Heroic crafting recipes, cross-faction friends and class adjustments. AION 2 is #12 most played at 93,273 (peak 96,579), #11 US and #9 Spain live Top Sellers, while all reviews stay Mixed at 48% of 26,769.",
           "links": [
             {
               "label": "Official · Dec 23 preview",
@@ -111,7 +111,7 @@
           "status": "scheduled",
           "label": "Launch radar",
           "title": "Melvor Idle 2 adds Chinese while ArcheAge Chronicles and Pirate Royalty stay pre-launch",
-          "text": "Melvor Idle 2 added Simplified and Traditional Chinese on Dec 18, holds 21,991 concurrent (#87) and 95% recent reviews. ArcheAge Chronicles is still paid Early Access at 70% recent reviews; Pirate Royalty remains Coming Soon with a Jan 14, 2027 launch after slipping from Dec 4.",
+          "text": "Melvor Idle 2 added Simplified and Traditional Chinese on Dec 18, holds 23,446 concurrent (#74) and 95% recent reviews (2,753). ArcheAge Chronicles is still paid Early Access at 70% recent reviews (1,756); Pirate Royalty remains Coming Soon with a Jan 14, 2027 launch after slipping from Dec 4.",
           "links": [
             {
               "label": "Official · Melvor Chinese",
@@ -143,7 +143,7 @@
           "status": "debate",
           "label": "Fact-check",
           "title": "Return of Reckoning's PTS features are live; Lost Ark Part 2 stays Pending",
-          "text": "The Dec 18 live patch confirms ladders and portcullises left PTS, so those claims are now Confirmed live. Lost Ark Part 2 still has no date, Pirate Royalty moved to Jan 14, 2027, and ArcheAge Chronicles plus Melvor Idle 2 remain Early Access rather than full launches.",
+          "text": "The Dec 18 live patch confirms ladders and portcullises left PTS, so those claims are now Confirmed live. Star Citizen's alpha 5.0 is live (Dec 18) but remains an alpha build, NCSoft's shift to a sole CEO under founder Kim Taek-jin is Pending early-2027 board approval, Lost Ark Part 2 still has no date, Pirate Royalty moved to Jan 14, 2027, and ArcheAge Chronicles plus Melvor Idle 2 remain Early Access rather than full launches.",
           "links": [
             {
               "label": "Official · Lost Ark Part 2",
@@ -152,6 +152,10 @@
             {
               "label": "Steam · Pirate Royalty new date",
               "href": "https://store.steampowered.com/news/app/4425810/view/1851095567582160"
+            },
+            {
+              "label": "MassivelyOP · Star Citizen 5.0",
+              "href": "https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/"
             }
           ]
         }
@@ -160,8 +164,8 @@
     },
     {
       "type": "update_banner",
-      "strong": "Data captured December 19, 2026 at 14:50 CET.",
-      "text": "Steam Charts concurrency is a point-in-time snapshot, not total players or subscribers. Steam-only numbers undercount MMOs with standalone launchers and consoles, and Steam's Winter Sale is live, moving revenue-weighted Top Sellers sharply."
+      "strong": "Data captured December 19, 2026 at 19:30 CET.",
+      "text": "Steam Charts concurrency is a point-in-time snapshot, not total players or subscribers. Steam-only numbers undercount MMOs with standalone launchers and consoles, and the live Winter Sale is moving revenue-weighted Top Sellers sharply; the weekly chart predates the sale."
     },
     {
       "type": "section",
@@ -181,25 +185,25 @@
           "type": "stat_grid",
           "items": [
             {
-              "value": "485,792",
-              "label": "Path of Exile 2 concurrent players · Steam #4",
+              "value": "538,236",
+              "label": "Path of Exile 2 concurrent players · Steam #3",
               "tone": "accent",
               "note": "[Steam Charts · Dec 19](https://store.steampowered.com/charts/mostplayed)"
             },
             {
-              "value": "89,948",
-              "label": "Warframe concurrent players · Steam #17",
-              "note": "[Steam Charts · Dec 19](https://store.steampowered.com/charts/mostplayed)"
-            },
-            {
-              "value": "89,711",
-              "label": "AION 2 concurrent players · Steam #18",
+              "value": "93,273",
+              "label": "AION 2 concurrent players · Steam #12",
               "tone": "warn",
               "note": "[Steam Charts · Dec 19](https://store.steampowered.com/charts/mostplayed)"
             },
             {
-              "value": "21,991",
-              "label": "Melvor Idle 2 concurrent players · Steam #87",
+              "value": "77,529",
+              "label": "Warframe concurrent players · Steam #15",
+              "note": "[Steam Charts · Dec 19](https://store.steampowered.com/charts/mostplayed)"
+            },
+            {
+              "value": "18,735",
+              "label": "Final Fantasy XIV concurrent players · Steam #90",
               "tone": "up",
               "note": "[Steam Charts · Dec 19](https://store.steampowered.com/charts/mostplayed)"
             }
@@ -228,38 +232,28 @@
                       "label": "Path of Exile 2",
                       "width": "100%",
                       "classes": [],
-                      "value": "485,792",
-                      "count": "#4 · peak 529,770",
-                      "row_class": "raid-row"
-                    },
-                    {
-                      "label": "Warframe",
-                      "width": "19%",
-                      "classes": [
-                        "green"
-                      ],
-                      "value": "89,948",
-                      "count": "#17 · peak 89,948",
+                      "value": "538,236",
+                      "count": "#3 · peak 566,773",
                       "row_class": "raid-row"
                     },
                     {
                       "label": "AION 2",
-                      "width": "18%",
+                      "width": "17%",
                       "classes": [
                         "highlight"
                       ],
-                      "value": "89,711",
-                      "count": "#18 · peak 92,005",
+                      "value": "93,273",
+                      "count": "#12 · peak 96,579",
                       "row_class": "raid-row"
                     },
                     {
-                      "label": "Total War: WARHAMMER III",
-                      "width": "6%",
+                      "label": "Warframe",
+                      "width": "14%",
                       "classes": [
-                        "nonzero"
+                        "green"
                       ],
-                      "value": "28,578",
-                      "count": "#73 · peak 28,578",
+                      "value": "77,529",
+                      "count": "#15 · peak 91,926",
                       "row_class": "raid-row"
                     },
                     {
@@ -269,19 +263,61 @@
                         "green",
                         "nonzero"
                       ],
-                      "value": "26,901",
-                      "count": "#76 · peak 32,452",
+                      "value": "34,844",
+                      "count": "#48 · peak 34,844",
+                      "row_class": "raid-row"
+                    },
+                    {
+                      "label": "Total War: WARHAMMER III",
+                      "width": "5%",
+                      "classes": [
+                        "nonzero"
+                      ],
+                      "value": "27,508",
+                      "count": "#65 · peak 30,326",
                       "row_class": "raid-row"
                     },
                     {
                       "label": "Melvor Idle 2",
-                      "width": "5%",
+                      "width": "4%",
                       "classes": [
                         "violet",
                         "nonzero"
                       ],
-                      "value": "21,991",
-                      "count": "#87 · peak 23,270",
+                      "value": "23,446",
+                      "count": "#74 · peak 23,446",
+                      "row_class": "raid-row"
+                    },
+                    {
+                      "label": "Warhammer 40,000: Dawn of War IV",
+                      "width": "4%",
+                      "classes": [
+                        "nonzero"
+                      ],
+                      "value": "21,956",
+                      "count": "#79 · peak 22,239",
+                      "row_class": "raid-row"
+                    },
+                    {
+                      "label": "Black Desert",
+                      "width": "4%",
+                      "classes": [
+                        "green",
+                        "nonzero"
+                      ],
+                      "value": "18,988",
+                      "count": "#89 · peak 19,020",
+                      "row_class": "raid-row"
+                    },
+                    {
+                      "label": "FINAL FANTASY XIV Online",
+                      "width": "3%",
+                      "classes": [
+                        "green",
+                        "nonzero"
+                      ],
+                      "value": "18,735",
+                      "count": "#90 · peak 19,426",
                       "row_class": "raid-row"
                     }
                   ]
@@ -289,7 +325,7 @@
                 {
                   "type": "paragraph",
                   "variant": "data-note",
-                  "text": "Where Winds Meet, FFXIV, Lost Ark, Throne and Liberty, Darktide, Space Marine 2, Dawn of War IV, ArcheAge Chronicles and Return of Reckoning are outside Steam's top 100 most played at capture (rank 100 cutoff: 19,207 concurrent). Those are Steam-client counts only; several games use standalone launchers or consoles. ROB RUN sits at #5 with 300,497 concurrent but is outside this MMO watchlist."
+                  "text": "Where Winds Meet, Lost Ark, Throne and Liberty, Darktide, Space Marine 2, ArcheAge Chronicles, Return of Reckoning and ESO are outside Steam's top 100 most played at capture (rank 100 cutoff: 16,700 concurrent). Those are Steam-client counts only; several games use standalone launchers or consoles. ROB RUN sits at #4 with 390,067 concurrent but is outside this MMO watchlist."
                 }
               ]
             },
@@ -303,11 +339,11 @@
                   "items": [
                     {
                       "label": "US live",
-                      "text": "#1 Dawn of War IV · #2 ROB RUN · #3 Steam Deck · #4 Marvel Rivals · #5 Rainbow Six Siege · #8 Darktide · #9 AION 2 · #16 Warframe · #49 Path of Exile 2 · #74 Where Winds Meet · #79 Space Marine 2"
+                      "text": "#1 Path of Exile 2 · #2 ELDEN RING · #3 Counter-Strike 2 · #4 Marvel Rivals · #5 Call of Duty: Modern Warfare 4 · #7 Warframe · #11 AION 2 · #14 Dawn of War IV · #47 Darktide · #50 ESO · #63 FFXIV · #70 Total War: WARHAMMER III · #73 Space Marine 2 · #97 Black Desert"
                     },
                     {
                       "label": "Spain live",
-                      "text": "#1 Dawn of War IV · #2 ROB RUN · #3 PUBG · #4 EA SPORTS FC 27 · #5 Red Dead Redemption 2 · #7 AION 2 · #13 Darktide · #27 Warframe · #49 Space Marine 2 · #50 Path of Exile 2"
+                      "text": "#1 EA SPORTS FC 27 · #2 Path of Exile 2 · #3 Defilade · #4 Counter-Strike 2 · #5 ROB RUN · #9 AION 2 · #37 Total War: WARHAMMER III · #39 Black Desert · #71 Warframe · #87 Space Marine 2 · #88 Dawn of War IV · #97 Darktide"
                     },
                     {
                       "label": "Weekly US · Dec 8–15",
@@ -315,7 +351,7 @@
                     },
                     {
                       "label": "Reading it right",
-                      "text": "Top Sellers is revenue-weighted, so discounts and free-to-play currency move it more than player count. The weekly chart predates the Winter Sale and is the steadier read; Dawn of War IV holds #1 live at full price €59.99."
+                      "text": "Top Sellers is revenue-weighted, so discounts and free-to-play currency move it more than player count. During the live Winter Sale, discounted titles climbed the chart: ELDEN RING is #2 US, ESO is #50 US at 75% off (€4.99), and Dawn of War IV fell to #14 US and #88 Spain while holding full price €59.99. The weekly chart predates the sale and is the steadier read."
                     }
                   ]
                 },
@@ -428,7 +464,7 @@
                 {
                   "type": "paragraph",
                   "variant": "data-note",
-                  "text": "Steam review percentages are self-selected and shown for English reviews on each store page; they are not representative of all players and can be affected by review bombing or off-topic activity. Counts at capture (all / last 30 days): AION 2 26,758 / 7,529; Lost Ark 104,975 / 126; Path of Exile 2 145,760 / 21,269; FFXIV 61,940 / 665; Where Winds Meet 66,235 / 2,085; Warframe 306,651 / 4,252; Melvor Idle 2 2,248 / 2,749. Warframe's page carries Steam's notice about periods of off-topic review activity."
+                  "text": "Steam review percentages are self-selected and shown for English reviews on each store page; they are not representative of all players and can be affected by review bombing or off-topic activity. Counts at capture (all English / last 30 days): AION 2 26,769 / 7,549; Lost Ark 104,974 / 126; Path of Exile 2 145,930 / 21,618; FFXIV 61,939 / 665; Where Winds Meet 66,239 / 2,094; Warframe 306,663 / 4,271; Melvor Idle 2 2,252 / 2,753. Warframe's page carries Steam's notice about periods of off-topic review activity."
                 },
                 {
                   "type": "source_row",
@@ -527,12 +563,12 @@
               "bullets": [
                 "**News:** Patch 2 (Dec 17) rebalances Orks and walkers, fixes gameplay and stability issues, improves quality of life and adds over 100 Space Marine decals, including Chapters from the upcoming Astartes II animation. The Dec 18 Development Update lists multiplayer pings, spectator mode, replays, new maps and Crusade Mode for early 2027.",
                 "**Pending for 2027:** the studio also names new Commanders for Last Stand and Crusade, Map Packs, the Mission Editor, the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion, with a full Year 1 roadmap promised in the New Year. None of those 2027 items has shipped.",
-                "**Chart and health:** #1 US and Spain live Top Sellers at full price €59.99, #6 weekly US (Dec 8–15), outside Steam's top 100 most played at capture; reviews 79% all (8,960), with no separate recent row. Similar lane: Total War: WARHAMMER III."
+                "**Chart and health:** #14 US and #88 Spain live Top Sellers at full price €59.99 as the Winter Sale reorders the live chart, #6 weekly US (Dec 8–15), and #79 most played at 21,956 (peak 22,239); reviews 79% all (8,988), with no separate recent row. Similar lane: Total War: WARHAMMER III."
               ],
               "facts": [
                 "**Patch 2** Dec 17",
                 "**Dec 18** Development Update",
-                "**#1** US + Spain live",
+                "**#6** weekly US",
                 "**79%** all reviews"
               ],
               "sources": [
@@ -564,7 +600,7 @@
               "bullets": [
                 "**News:** Hotfix 1.14.3 rolls out crash fixes and combat balance changes, including first-target armour damage adjustments on several light attacks. No newer official patch had appeared by Dec 19.",
                 "**Earlier this month:** the Sisters Novitiate DLC class arrived Dec 7, followed by Hotfix 1.14.2 on Dec 10.",
-                "**Health check:** Steam reviews are 76% all (76,605) and 79% recent (1,694). The Winter Sale price is €9.99 (-75%); Darktide ranks #8 US, #13 Spain and #14 weekly US. Similar lane: Space Marine 2, Vermintide 2."
+                "**Health check:** Steam reviews are 76% all (76,608) and 79% recent (1,705). The Winter Sale price is €9.99 (-75%); Darktide ranks #47 US, #97 Spain and #14 weekly US. Similar lane: Space Marine 2, Vermintide 2."
               ],
               "facts": [
                 "**Hotfix 1.14.3** Dec 15",
@@ -602,12 +638,12 @@
               },
               "bullets": [
                 "**News:** Grinding Gear's Dec 17 post responds to launch feedback: Conquerors of Wraeclast troop gold costs were halved, Sevira's Castle enemy vampires were weakened, new endgame maps and hideouts were re-enabled, and five uniques disabled by last-minute bugs are due back shortly. The Shadow and Duelist are getting early buffs.",
-                "**Chart:** 485,792 concurrent (#4 most played), peak 529,770; #1 weekly US (Dec 8–15), but #49 US and #50 Spain live as the Winter Sale reordered revenue. Reviews: 77% all (145,760) and 79% recent (21,269).",
+                "**Chart:** 538,236 concurrent (#3 most played), peak 566,773; #1 weekly US (Dec 8–15), #1 US and #2 Spain live Top Sellers. Reviews: 77% all (145,930) and 79% recent (21,618).",
                 "**Context:** the 1.0 release arrived Dec 11; Grinding Gear says it is still addressing campaign and endgame balance after launch. Similar lane: Path of Exile, Lost Ark."
               ],
               "facts": [
                 "**1.0** Dec 11",
-                "**485,792** Steam concurrent",
+                "**538,236** Steam concurrent",
                 "**79%** recent reviews",
                 "**Dec 17** fix list"
               ],
@@ -642,7 +678,7 @@
               "bullets": [
                 "**News:** the December update \"Crit the Halls\" (Dec 15) adds the Stacked Crit Hit system so Crit Rate keeps paying off above 100%, plus the Kazeros Raid: Denouement Extreme encounter.",
                 "**Pending:** Lost Ark Part 2 (announced Dec 4) expands gear to 16 slots, replaces current gear, removes the Auction House from progression and ended Powerpass sales Dec 16. No release date has been announced.",
-                "**Caution:** Steam reviews are 67% all (104,975) and 51% recent (126); Lost Ark is outside Steam's top 100 most played. Amazon has handed publishing back to Smilegate; the game remains live. Similar lane: Path of Exile 2, Diablo IV."
+                "**Caution:** Steam reviews are 67% all (104,974) and 51% recent (126); Lost Ark is outside Steam's top 100 most played and not in the live Top Sellers top 100 at capture. Amazon has handed publishing back to Smilegate; the game remains live. Similar lane: Path of Exile 2, Diablo IV."
               ],
               "facts": [
                 "**Crit the Halls** Dec 15",
@@ -679,7 +715,7 @@
               "bullets": [
                 "**News:** Hotfix 16.1 (Dec 8) adjusts PvE firearm balance, fixes scoped Artificer/Relic Heavy Bolt Rifle damage and widens perfect-shot windows. It remains the latest official patch in the Steam news feed at capture.",
                 "**Context:** the Decimation 16.0 update (Nov 26) added Weekly Clash PvP and expanded the Vanguard class, and the official post said 2027 would bring Patch 17, 18 and 19; Patch 17 adds the Apothecary class and an Operation. Those plans remain Pending.",
-                "**Health check:** Steam reviews are 86% all (101,074) and 93% recent (4,534). Sale price is €14.39 (-76%); it is #79 US and #49 Spain live Top Sellers. Similar lane: Darktide, Vermintide 2."
+                "**Health check:** Steam reviews are 86% all (101,077) and 93% recent (4,545). Sale price is €14.39 (-76%); it is #73 US and #87 Spain live Top Sellers. Similar lane: Darktide, Vermintide 2."
               ],
               "facts": [
                 "**Hotfix 16.1** Dec 8",
@@ -715,13 +751,13 @@
               },
               "bullets": [
                 "**News:** Hotfix 1.0.32 fixed alt-biomes where Peaceful Meadows could turn into Dark Meadows; Patch 1.0.30 (Nov 25) reworked the Forge of Potential and fixed crossplay compatibility. The Dec 17 official post asks players to vote in the Steam Awards.",
-                "**Health check:** Steam reviews are 94% all (277,422) and 97% recent (26,255). Sale price is €23.99 (-20%); 26,901 concurrent (#76), peak 32,452.",
+                "**Health check:** Steam reviews are 94% all (277,430) and 97% recent (26,276). Sale price is €23.99 (-20%); 34,844 concurrent (#48), peak 34,844.",
                 "**Similar lane:** Don't Starve Together and other co-op survival games; Valheim left Early Access for 1.0 on Sep 9, 2026."
               ],
               "facts": [
                 "**Hotfix 1.0.32**",
                 "**97%** recent reviews",
-                "**26,901** concurrent",
+                "**34,844** concurrent",
                 "**€23.99** sale price"
               ],
               "sources": [
@@ -762,7 +798,7 @@
                 },
                 {
                   "label": "40k strategy",
-                  "text": "**Total War: WARHAMMER III** — Patch 9.0.6 (Dec 8), an end-of-year Show & Tell recap Dec 16 and the Winter Sale live Dec 18; 28,578 concurrent (#73). Closest match to Dawn of War IV."
+                  "text": "**Total War: WARHAMMER III** — Patch 9.0.6 (Dec 8), an end-of-year Show & Tell recap Dec 16 and the Winter Sale live Dec 18; 27,508 concurrent (#65), 90% recent reviews (1,756) and a sale price of €5.99 (-90%). Closest match to Dawn of War IV."
                 },
                 {
                   "label": "Co-op ARPG",
@@ -774,7 +810,7 @@
                 },
                 {
                   "label": "Free-to-play",
-                  "text": "**Warframe** — Tau Weekend Alerts run to Dec 26 (Umbra Forma, Primary Arcane Adapter, 20,000 Chips), followed by Gift of the Lotus Dec 26–Jan 3; 89,948 concurrent (#17), 91% all / 88% recent reviews."
+                  "text": "**Warframe** — Tau Weekend Alerts run to Dec 26 (Umbra Forma, Primary Arcane Adapter, 20,000 Chips), followed by Gift of the Lotus Dec 26–Jan 3; 77,529 concurrent (#15), 91% all / 88% recent reviews, #7 US and #71 Spain live Top Sellers."
                 }
               ]
             },
@@ -900,7 +936,7 @@
               "bullets": [
                 "Starlight Celebration 2026, \"A Sleigh Ride to Remember\", opened Dec 17 at 12:00 a.m. PST and runs to Dec 31 at 6:59 a.m. PST. A Lodestone note on Dec 18 covers a Companion App update.",
                 "Evercold pre-orders are live; early access begins Friday, February 19, 2027. The expansion raises the level cap to 110, adds two jobs and replaces the character creator.",
-                "Steam reviews remain strong at 86% all (61,940) and 92% recent (665), but FFXIV sits outside Steam's top 100 most played because its main client is standalone and console."
+                "Steam reviews remain strong at 86% all (61,939) and 92% recent (665). FFXIV is #90 most played at 18,735 concurrent (peak 19,426) and #63 US live Top Sellers during the Winter Sale, but its main client is standalone and console, so Steam numbers undercount the full audience."
               ],
               "facts": [
                 "**Starlight** Dec 17–31",
@@ -938,7 +974,7 @@
               "bullets": [
                 "New Life Festival is live Dec 16–Jan 6 with +100% XP and seasonal rewards.",
                 "Update 52 arrives Jan 19, 2027 with the first built-in minimap, higher furnishing limits, Scribing with the Armory and companion customization.",
-                "Season Three heads to Winterhold with Jerall Pass open-world PvP and the Rimegales world event. No newer official post had appeared by Dec 19; ESO runs on its own launcher and consoles, so Steam numbers do not measure the full audience."
+                "Season Three heads to Winterhold with Jerall Pass open-world PvP and the Rimegales world event. No newer official post had appeared by Dec 19; ESO's base game is €4.99 (-75%) and sits #50 US live Top Sellers during the Winter Sale. ESO runs on its own launcher and consoles, so Steam numbers do not measure the full audience."
               ],
               "sources": [
                 {
@@ -1101,7 +1137,7 @@
               "bullets": [
                 "**Next:** the Jiangnan expansion arrives Dec 25, adding Hangzhou, Gusu, Jinling and Weiyang City plus the Blood and Silk campaign map. Into the Green follows Jan 14, 2027.",
                 "**Roadmap:** Everstone Studio's Dec 16 dev letter lays out the \"Beyond\" roadmap for 2027; Michelle Yeoh joins as Global Martial Arts Grandmaster, with Tim Yip as Jiangnan Aesthetics Consultant.",
-                "**Health check:** Steam reviews are 86% all (66,235) and 88% recent (2,085); #74 US live Top Sellers, outside Steam's top 100 most played at capture."
+                "**Health check:** Steam reviews are 86% all (66,239) and 88% recent (2,094); the game is outside Steam's top 100 most played and outside the live Top Sellers top 100 at capture."
               ],
               "facts": [
                 "**Jiangnan** Dec 25",
@@ -1135,7 +1171,7 @@
               "bullets": [
                 "Update 4.25.0 cuts multi-target AoE caps from 20 to 10, rebalances PvP and lets level 75 Heroic gear upgrade toward level 93.",
                 "Four Asia/Oceania servers consolidate into Daybreak and Moonlight; the first post-merge Castle Siege is dated Dec 20. Solstice Celebration Packs arrived Dec 16.",
-                "Amazon exits publishing; NC and FirstSpark now run Western live operations. The game remains live, and T&L runs outside Steam's top 100 at capture."
+                "Amazon exits publishing; NC and FirstSpark now run Western live operations. The game remains live, sits outside Steam's top 100 most played at capture, and holds 62% all (32,820) / 65% recent (121) English reviews."
               ],
               "sources": [
                 {
@@ -1168,9 +1204,10 @@
                 "tone": "neutral"
               },
               "bullets": [
-                "**New dates:** Neverwinter dates the Sleeping Gods Lie zone expansion for Feb 9, 2027, and Titan Quest II enters 1.0 on Jan 19, 2027 with its campaign finale and endgame systems. Both are Pending.",
-                "**Testing:** Nightingale's Rewoven update is on the Steam PTR with Unreal Engine 5.8, leveling to 50 and a Research rework; it is not live on the default build. EverQuest Legends' Five Days of Frostfell runs Dec 19–23 with free upgrade items and a 60% faction modifier.",
-                "**Context:** EA and Savvy Games Group plan to merge into Savvy Entertainment under Saudi PIF, subject to regulatory approval and not closed. Epic removed Palworld from its store on Dec 18 and cancelled a Fortnite crossover bonus, MMOHuts reported."
+                "**New dates:** Neverwinter dates the Sleeping Gods Lie zone expansion for Feb 9, 2027; Titan Quest II enters 1.0 on Jan 19, 2027 with its campaign finale and endgame systems; Dungeon & Fighter's Imperial War season raises the level cap from 115 to 120 on Jan 28, 2027 after a mid-January First Server test. All three are Pending.",
+                "**Testing and launches:** Nightingale's Rewoven update is on the Steam PTR with Unreal Engine 5.8, leveling to 50 and a Research rework, not live on the default build. Valdrys entered paid Steam Early Access on Dec 18 at €13.94 (-10%), one live server and no subscription, with 92% positive from 14 reviews; EverQuest Legends' Five Days of Frostfell runs Dec 19–23 with free upgrade items and a 60% faction modifier.",
+                "**Industry:** NCSoft plans to return to a sole CEO under founder Kim Taek-jin in 2027 after board and shareholder meetings, Pending. EA and Savvy Games Group plan to merge into Savvy Entertainment under Saudi PIF, subject to regulatory approval and not closed. Epic removed Palworld from its store on Dec 18 and cancelled a Fortnite crossover bonus, MMOHuts reported.",
+                "**Live update:** Star Citizen's alpha 5.0 went live Dec 18 with the planet Nyx I, new vehicles, Arena Commander updates and a VR pass; it remains an alpha build, not a 1.0 launch."
               ],
               "sources": [
                 {
@@ -1190,12 +1227,32 @@
                   "href": "https://mmohuts.com/news/everquest-legends-five-days-of-frostfell-starts-december-19-with-free-upgrade-items"
                 },
                 {
+                  "label": "MMOHuts · DNF Imperial War",
+                  "href": "https://mmohuts.com/news/dungeon-fighters-imperial-war-season-raises-the-level-cap-in-january"
+                },
+                {
+                  "label": "Steam · Valdrys",
+                  "href": "https://store.steampowered.com/app/5215230/Valdrys/"
+                },
+                {
+                  "label": "MMOHuts · NCSoft CEO",
+                  "href": "https://mmohuts.com/news/ncsoft-founder-kim-taek-jin-to-return-as-sole-ceo-in-2027"
+                },
+                {
                   "label": "Variety · EA/Savvy",
                   "href": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095"
                 },
                 {
                   "label": "MMOHuts · Palworld store removal",
                   "href": "https://mmohuts.com/news/epic-pulls-palworld-from-its-store-and-cancels-fortnite-depresso-bonus"
+                },
+                {
+                  "label": "RSI · Alpha 5.0 LIVE notes",
+                  "href": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes/9313430"
+                },
+                {
+                  "label": "MassivelyOP · Star Citizen 5.0",
+                  "href": "https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/"
                 }
               ]
             }
@@ -1278,6 +1335,12 @@
               "state": "Preludes 17.5 event"
             },
             {
+              "date": "Jan 28",
+              "status": "pending",
+              "event": "Dungeon & Fighter Imperial War",
+              "state": "Level cap 120 · 2027 roadmap"
+            },
+            {
               "date": "Jan 2027",
               "status": "pending",
               "event": "RS3 Grandmaster Clue Scrolls",
@@ -1322,7 +1385,7 @@
         {
           "type": "paragraph",
           "variant": "topic-note",
-          "text": "Recent PC launches that matter for MMO players, read from Steam's public store pages. Release dates, prices and review counts are as captured on Dec 19, 2026. Steam's latest published monthly Top New Releases chart is November 2026; the December chart had not been published at capture. Prices are for the Spain store region and may reflect active sale discounts."
+          "text": "Recent PC launches that matter for MMO players, read from Steam's public store pages. Release dates, prices and review counts are as captured on Dec 19, 2026 at 19:30 CET. Steam's latest published monthly Top New Releases chart is November 2026; the December chart had not been published at capture. Prices are for the Spain store region and may reflect active Winter Sale discounts."
         },
         {
           "type": "mmo_board",
@@ -1342,12 +1405,12 @@
               },
               "bullets": [
                 "**Free to play** · NC · aerial combat MMO; Season 2 went live Dec 17, and the Dec 23 CET update adds Dying Dramata's Nest, Heroic crafting recipes, cross-faction friends, UI improvements and adjustments for Sorcerer, Chanter, Spiritmaster and Brawler.",
-                "**The chart:** 89,711 concurrent (#18 most played), peak 92,005; #9 US live and #7 Spain live Top Sellers, #16 weekly US.",
-                "**Review check:** 48% of 26,758 English reviews are positive (Mixed), though recent reviews improved to 60% of 7,529. It leads the sales chart despite weak review scores."
+                "**The chart:** 93,273 concurrent (#12 most played), peak 96,579; #11 US live and #9 Spain live Top Sellers, #16 weekly US.",
+                "**Review check:** 48% of 26,769 English reviews are positive (Mixed), though recent reviews improved to 60% of 7,549. It still ranks in the top 15 of live Top Sellers despite weak review scores."
               ],
               "facts": [
                 "**F2P**",
-                "**89,711** concurrent",
+                "**93,273** concurrent",
                 "**48%** all reviews",
                 "**60%** recent"
               ],
@@ -1381,12 +1444,12 @@
               },
               "bullets": [
                 "**Free to play** · Grinding Gear Games · left Early Access (started Dec 6, 2024) with the six-act campaign and endgame.",
-                "**The chart:** 485,792 concurrent (#4 most played), peak 529,770; #1 weekly US (Dec 8–15), then #49 US and #50 Spain live as the Winter Sale reordered revenue.",
-                "**Reviews:** 77% all (145,760) and 79% recent (21,269), Mostly Positive and Very Positive. The Dec 17 post details post-launch fixes to league costs, endgame maps and class balance."
+                "**The chart:** 538,236 concurrent (#3 most played), peak 566,773; #1 weekly US (Dec 8–15), and #1 US plus #2 Spain live Top Sellers.",
+                "**Reviews:** 77% all (145,930) and 79% recent (21,618), Mostly Positive. The Dec 17 post details post-launch fixes to league costs, endgame maps and class balance."
               ],
               "facts": [
                 "**F2P**",
-                "**485,792** concurrent",
+                "**538,236** concurrent",
                 "**79%** recent reviews",
                 "**Dec 11** 1.0"
               ],
@@ -1418,12 +1481,12 @@
               },
               "bullets": [
                 "**€59.99** · Action / Strategy · the Warhammer 40,000 strategy launch this month, with no sale discount at capture.",
-                "**The chart:** #1 US live and #1 Spain live Top Sellers, #6 weekly US (Dec 8–15); outside Steam's top 100 most played at capture.",
-                "**Reviews:** 79% all (8,960), Mostly Positive; no separate recent-review row at capture. Patch 2 shipped Dec 17 and the Dec 18 Development Update previewed 2027 content. Included because it fits the Warhammer 40,000 lane this desk tracks, not because it is an MMO."
+                "**The chart:** #14 US live and #88 Spain live Top Sellers as Winter Sale discounts reshuffled the chart, #6 weekly US (Dec 8–15); #79 most played at 21,956 (peak 22,239).",
+                "**Reviews:** 79% all (8,988), Mostly Positive; no separate recent-review row at capture. Patch 2 shipped Dec 17 and the Dec 18 Development Update previewed 2027 content. Included because it fits the Warhammer 40,000 lane this desk tracks, not because it is an MMO."
               ],
               "facts": [
                 "**€59.99**",
-                "**#1** US + Spain live",
+                "**#6** weekly US",
                 "**79%** all reviews",
                 "**Dec 3** launch"
               ],
@@ -1457,7 +1520,7 @@
               },
               "bullets": [
                 "**€23.99** (20% off €29.99) · Action / Adventure / MMO / RPG · appeared in Steam's Top New Releases for November 2026.",
-                "**Reviews:** 71% all (3,040) and 70% recent (1,751), Mostly Positive, but it is a paid Early Access build.",
+                "**Reviews:** 71% all (3,041) and 70% recent (1,756), Mostly Positive, but it is a paid Early Access build.",
                 "**Studio watch:** XL Games confirms restructuring and staff cuts after sales fell short; the executive says development and service continue, and a Dec 17 maintenance patch is live. Not a closure. \"New MMO\" headlines should still say Early Access."
               ],
               "facts": [
@@ -1496,13 +1559,13 @@
               },
               "bullets": [
                 "**€13.04** (10% off €14.49) · Casual / Indie / RPG · Early Access idle adventure built on RuneScape skills; Games by Malcs with Jagex and Xinhuo Games.",
-                "**The chart:** 21,991 concurrent (#87 most played), peak 23,270; listed in Steam's Top Releases of November 2026. Simplified and Traditional Chinese translations were added Dec 18.",
-                "**Reviews:** 95% of 2,248 English reviews positive (Overwhelmingly Positive), and 95% of 2,749 recent reviews. Early Access is not a full launch, but player reception is strong."
+                "**The chart:** 23,446 concurrent (#74 most played), peak 23,446; listed in Steam's Top Releases of November 2026. Simplified and Traditional Chinese translations were added Dec 18.",
+                "**Reviews:** 95% of 2,252 English reviews positive (Overwhelmingly Positive), and 95% of 2,753 recent reviews. Early Access is not a full launch, but player reception is strong."
               ],
               "facts": [
                 "**€13.04** sale",
                 "**Early Access**",
-                "**21,991** concurrent",
+                "**23,446** concurrent",
                 "**95%** reviews"
               ],
               "sources": [
@@ -1533,18 +1596,18 @@
       "takeaways": [
         {
           "num": "1",
-          "title": "Path of Exile 2 leads the Steam player count, while the Winter Sale scrambles revenue ranks",
-          "text": "Path of Exile 2 jumped to 485,792 concurrent at #4, up from 410,809 on Dec 18, and stayed #1 on the weekly US revenue chart. Live Top Sellers tells a different story: free-to-play PoE 2 sits at #49 US and #50 Spain during the Winter Sale, while Dawn of War IV holds #1 at full price €59.99. Use the weekly chart for persistent demand and the live chart for what is discounted today."
+          "title": "Path of Exile 2 leads the Steam player count while the Winter Sale scrambles revenue ranks",
+          "text": "Path of Exile 2 held #3 most played at 538,236 concurrent (peak 566,773) and stayed #1 on the weekly US revenue chart (Dec 8–15). Live Top Sellers tells a different story: free-to-play PoE 2 is #1 US and #2 Spain, ELDEN RING is #2 US at 35% off, and Dawn of War IV sits at #14 US and #88 Spain at full price €59.99. Use the weekly chart for persistent demand and the live chart for what is discounted today."
         },
         {
           "num": "2",
           "title": "Return of Reckoning moves its test-server features live, but most 2027 plans remain pending",
-          "text": "Return of Reckoning shipped the 64-bit client, Enhanced graphics, siege ladders and portcullises on Dec 18, moving features that sat on PTS to live. Dawn of War IV's Development Update previews 2027 without dates, and its Crusade Mode, Mission Editor and AFTERMATH expansion remain Pending. AION 2's Dec 23 patch is dated; WoW Hardcore and FFXIV Evercold have February dates; Guild Wars 3 still only says betas in Fall 2027."
+          "text": "Return of Reckoning shipped the 64-bit client, Enhanced graphics, siege ladders and portcullises on Dec 18, moving features that sat on PTS to live. Dawn of War IV's Development Update previews 2027 without dates, and its Crusade Mode, Mission Editor and AFTERMATH expansion remain Pending. AION 2's Dec 23 patch is dated; WoW Hardcore and FFXIV Evercold have February dates; Guild Wars 3 still only says betas in Fall 2027; Star Citizen's alpha 5.0 is live but still an alpha build."
         },
         {
           "num": "3",
           "title": "Review health still separates durable launches from chart spikes",
-          "text": "AION 2 has recovered to 60% recent reviews but sits Mixed at 48% all-time with 26,758 reviews, despite 89,711 concurrent players and top-ten live seller ranks in the US and Spain. Path of Exile 2 holds 77% all / 79% recent, Melvor Idle 2 sits at 95%, and Early Access builds from ArcheAge Chronicles and Melvor Idle 2 still are not full launches. Creator transcripts are leads: Nairril's Dec 8 episode remains the latest, and its dates were checked against primary posts."
+          "text": "AION 2 has recovered to 60% recent reviews but sits Mixed at 48% all-time with 26,769 reviews, despite 93,273 concurrent players (#12) and top-15 live seller ranks in the US and Spain. Path of Exile 2 holds 77% all / 79% recent, Melvor Idle 2 sits at 95%, and Early Access builds from ArcheAge Chronicles and Melvor Idle 2 still are not full launches. Creator transcripts are leads: Nairril's Dec 8 episode remains the latest, and its dates were checked against primary posts."
         }
       ],
       "watch_next": {
@@ -1555,7 +1618,7 @@
           "**Dec 20:** Throne and Liberty holds its first post-merge Castle Siege after Update 4.25.0.",
           "**Dec 25:** Where Winds Meet launches Jiangnan, with Into the Green following Jan 14, 2027.",
           "**Dec 31–Jan 14:** FFXIV Starlight ends Dec 31, Return of Reckoning's Keg End ends Jan 4, ESO New Life ends Jan 6, OSRS Christmas ends Jan 13, and Pirate Royalty is due Jan 14 after its delay.",
-          "**Jan 19, 2027:** ESO Update 52 adds the first built-in minimap and housing upgrades; Titan Quest II leaves Early Access for 1.0.",
+          "**Jan 19–28, 2027:** ESO Update 52 adds the first built-in minimap and housing upgrades; Titan Quest II leaves Early Access for 1.0; Dungeon & Fighter's Imperial War raises the level cap to 120.",
           "**Feb 4–19, 2027:** WoW: Forever launches its Hardcore ruleset Feb 4; FFXIV Evercold early access begins Feb 19; Dawn of War IV's full Year 1 roadmap and Return of Reckoning's 2027 roadmap are still pending."
         ]
       }
@@ -1580,13 +1643,13 @@
       "sources_list": [
         "**Additional source · Nairril / Nai News:** [YouTube channel](https://www.youtube.com/@nairril) · [Latest Nai News · Dec 8, 2026](https://www.youtube.com/watch?v=FXmPMhV1lOE) (Spanish transcript checked Dec 19; no newer episode posted by Dec 19)",
         "**Steam Charts:** [Most Played](https://store.steampowered.com/charts/mostplayed) · [US Top Sellers](https://store.steampowered.com/charts/topselling/US) · [Spain Top Sellers](https://store.steampowered.com/charts/topselling/ES) · [Weekly US · Dec 8–15](https://store.steampowered.com/charts/topsellers/US/2026-12-15) · [Top Releases · Nov 2026](https://store.steampowered.com/charts/topnewreleases/november_2026)",
-        "**Watchlist · official news:** [Dawn of War IV news hub](https://store.steampowered.com/news/app/2272360) · [Dawn of War IV · Development Update](https://store.steampowered.com/news/app/2272360/view/1852363463737887) · [Dawn of War IV · Patch 2](https://store.steampowered.com/news/app/2272360/view/1852363463730472) · [Darktide · Hotfix 1.14.3](https://store.steampowered.com/news/app/1361210/view/1851729137132792) · [PoE 2 · Dec 17 post](https://store.steampowered.com/news/app/2694490/view/1852363463733708) · [Lost Ark · Crit the Halls](https://store.steampowered.com/news/app/1599340/view/1851729137134443) · [Valheim · Hotfix 1.0.32](https://store.steampowered.com/news/app/892970/view/1850460852999237) · [Space Marine 2 · Hotfix 16.1](https://store.steampowered.com/news/app/2183900/view/1851095567590678) · [Melvor Idle 2 · Chinese](https://store.steampowered.com/news/app/3218350/view/1852363463734713) · [Warframe · Tau alerts](https://store.steampowered.com/news/app/230410/view/1852363463739317) · [Vermintide 2 · Hotfix 6.14.2](https://store.steampowered.com/news/app/552500/view/1851729137133486) · [Total War · Patch 9.0.6](https://store.steampowered.com/news/app/1142710/view/1851095567590825) · [Wolcen · co-op returns](https://store.steampowered.com/news/app/424370/view/1852363463729637) · [Wolcen 2 roadmap](https://store.steampowered.com/news/app/4216080/view/1851095567573167)",
-        "**Game store pages:** [AION 2](https://store.steampowered.com/app/3393110/AION_2/) · [Path of Exile 2](https://store.steampowered.com/app/2694490/Path_of_Exile_2/) · [ArcheAge Chronicles](https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/) · [Dawn of War IV](https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/) · [Melvor Idle 2](https://store.steampowered.com/app/3218350/) · [Lost Ark](https://store.steampowered.com/app/1599340/Lost_Ark/) · [FFXIV](https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/) · [Where Winds Meet](https://store.steampowered.com/app/3564740/Where_Winds_Meet/) · [Warframe](https://store.steampowered.com/app/230410/Warframe/) · [Pirate Royalty](https://store.steampowered.com/app/4425810/Pirate_Royalty/)",
-        "**Official MMO sources:** [Return of Reckoning news](https://returnofreckoning.com/en/news) · [RoR · 64-bit client](https://returnofreckoning.com/en/news/the-new-64-bit-client-and-enhanced-graphics) · [RoR · patch 18/12](https://returnofreckoning.com/en/news/patch-notes-18122026) · [RoR · producer's letter](https://returnofreckoning.com/en/news/end-of-year-producers-letter-2026) · [FFXIV Starlight](https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td) · [FFXIV Lodestone · Dec 18](https://na.finalfantasyxiv.com/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b) · [FFXIV Evercold](https://na.finalfantasyxiv.com/evercold/) · [ESO New Life](https://www.elderscrollsonline.com/en-us/news/post/70707) · [ArenaNet · Vahti](https://www.guildwars3.com/en/news/playable-species-spotlight-vahti) · [ArenaNet · Hall of Monuments](https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/) · [OSRS · Dungeons of Gielinor](https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1) · [RS3 · Grandmaster Clue Scrolls](https://rs.runescape.com/news/19774-grandmaster-clue-scrolls-launch-january-2027) · [Return of Reckoning news](https://returnofreckoning.com/en/news) · [Throne and Liberty · Update 4.25.0](https://store.steampowered.com/news/app/2429640/view/1851729137131423) · [Throne and Liberty news](https://www.playthroneandliberty.com/en-us/news) · [Where Winds Meet · dev letter](https://www.wherewindsmeetgame.com/news/official/1216devletter.html) · [EverQuest Legends · Frostfell](https://www.everquestlegends.com/news/eql-frostfell-2026)",
-        "**Reporting & fact-check:** [Variety · EA/Savvy](https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095) · [VGC · Amazon exit](https://videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence) · [MMOHuts · Palworld](https://mmohuts.com/news/epic-pulls-palworld-from-its-store-and-cancels-fortnite-depresso-bonus) · [MassivelyOP · WoW Hardcore](https://massivelyop.com/2026/12/17/world-of-warcraft-forever-gets-its-hardcore-ruleset-on-february-4/) · [MMOHuts · WoW hotfixes](https://mmohuts.com/news/wow-forever-hotfixes-double-herb-yields-and-tackle-barrow-deeps-bugs) · [MMOHuts · OSRS Dungeons](https://mmohuts.com/news/old-school-runescape-lays-out-proposed-dungeons-of-gielinor-bosses-and-rewards) · [MMOHuts · Where Winds Meet](https://mmohuts.com/news/where-winds-meet-lays-out-jiangnan-expansion-and-2027-beyond-roadmap) · [MMOHuts · Throne and Liberty](https://mmohuts.com/news/throne-and-liberty-4-25-0-cuts-aoe-target-caps-and-consolidates-asia-oceania-servers) · [MMOHuts · Neverwinter](https://mmohuts.com/news/neverwinter-sets-february-date-for-sleeping-gods-lie-zone-expansion) · [MMOHuts · Titan Quest II](https://mmohuts.com/news/titan-quest-ii-1-0-adds-campaign-finale-cyclopes-mastery-changes-and-endgame-systems-on-january-19) · [MMOHuts · Nightingale PTR](https://mmohuts.com/news/nightingale-returns-to-ptr-with-unreal-engine-5-8-upgrade-and-progression-rework) · [MMOHuts · EQ Legends Frostfell](https://mmohuts.com/news/everquest-legends-five-days-of-frostfell-starts-december-19-with-free-upgrade-items) · [MassivelyOP · Soulframe](https://massivelyop.com/2026/12/17/soulframe-kicks-off-its-retooled-and-expanded-thawtide-wintertime-event-alongside-other-updates-and-tweaks/) · [MMORPG · XL Games](https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385) · [Steam · Pirate Royalty new date](https://store.steampowered.com/news/app/4425810/view/1851095567582160)"
+        "**Watchlist · official news:** [Dawn of War IV news hub](https://store.steampowered.com/news/app/2272360) · [Dawn of War IV · Development Update](https://store.steampowered.com/news/app/2272360/view/1852363463737887) · [Dawn of War IV · Patch 2](https://store.steampowered.com/news/app/2272360/view/1852363463730472) · [Darktide · Hotfix 1.14.3](https://store.steampowered.com/news/app/1361210/view/1851729137132792) · [PoE 2 · Dec 17 post](https://store.steampowered.com/news/app/2694490/view/1852363463733708) · [Lost Ark · Crit the Halls](https://store.steampowered.com/news/app/1599340/view/1851729137134443) · [Valheim · Hotfix 1.0.32](https://store.steampowered.com/news/app/892970/view/1850460852999237) · [Space Marine 2 · Hotfix 16.1](https://store.steampowered.com/news/app/2183900/view/1851095567590678) · [Melvor Idle 2 · Chinese](https://store.steampowered.com/news/app/3218350/view/1852363463734713) · [Warframe · Tau alerts](https://store.steampowered.com/news/app/230410/view/1852363463739317) · [Vermintide 2 · Hotfix 6.14.2](https://store.steampowered.com/news/app/552500/view/1851729137133486) · [Total War · Patch 9.0.6](https://store.steampowered.com/news/app/1142710/view/1851095567590825) · [Wolcen · co-op returns](https://store.steampowered.com/news/app/424370/view/1852363463729637) · [Wolcen 2 roadmap](https://store.steampowered.com/news/app/4216080/view/1851095567573167) · [Valdrys · Steam](https://store.steampowered.com/app/5215230/Valdrys/)",
+        "**Game store pages:** [AION 2](https://store.steampowered.com/app/3393110/AION_2/) · [Path of Exile 2](https://store.steampowered.com/app/2694490/Path_of_Exile_2/) · [ArcheAge Chronicles](https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/) · [Dawn of War IV](https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/) · [Melvor Idle 2](https://store.steampowered.com/app/3218350/) · [Lost Ark](https://store.steampowered.com/app/1599340/Lost_Ark/) · [FFXIV](https://store.steampowered.com/app/39210/FINAL_FANTASY_XIV_Online/) · [Where Winds Meet](https://store.steampowered.com/app/3564740/Where_Winds_Meet/) · [Warframe](https://store.steampowered.com/app/230410/Warframe/) · [Pirate Royalty](https://store.steampowered.com/app/4425810/Pirate_Royalty/) · [Valdrys](https://store.steampowered.com/app/5215230/Valdrys/)",
+        "**Official MMO sources:** [Return of Reckoning news](https://returnofreckoning.com/en/news) · [RoR · 64-bit client](https://returnofreckoning.com/en/news/the-new-64-bit-client-and-enhanced-graphics) · [RoR · patch 18/12](https://returnofreckoning.com/en/news/patch-notes-18122026) · [RoR · producer's letter](https://returnofreckoning.com/en/news/end-of-year-producers-letter-2026) · [FFXIV Starlight](https://na.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td) · [FFXIV Lodestone · Dec 18](https://na.finalfantasyxiv.com/lodestone/news/detail/e136efd7d402e9ffaf9b6965c217bfed2cde6b2b) · [FFXIV Evercold](https://na.finalfantasyxiv.com/evercold/) · [ESO New Life](https://www.elderscrollsonline.com/en-us/news/post/70707) · [ArenaNet · Vahti](https://www.guildwars3.com/en/news/playable-species-spotlight-vahti) · [ArenaNet · Hall of Monuments](https://www.guildwars2.com/en/news/build-your-legacy-the-new-hall-of-monuments-has-arrived/) · [OSRS · Dungeons of Gielinor](https://secure.runescape.com/m=news/dungeons-of-gielinor-rewards-and-bosses?oldschool=1) · [RS3 · Grandmaster Clue Scrolls](https://rs.runescape.com/news/19774-grandmaster-clue-scrolls-launch-january-2027) · [Return of Reckoning news](https://returnofreckoning.com/en/news) · [Throne and Liberty · Update 4.25.0](https://store.steampowered.com/news/app/2429640/view/1851729137131423) · [Throne and Liberty news](https://www.playthroneandliberty.com/en-us/news) · [Where Winds Meet · dev letter](https://www.wherewindsmeetgame.com/news/official/1216devletter.html) · [EverQuest Legends · Frostfell](https://www.everquestlegends.com/news/eql-frostfell-2026) · [Star Citizen · Alpha 5.0 LIVE release notes](https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-live-release-notes/9313430)",
+        "**Reporting & fact-check:** [Variety · EA/Savvy](https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095) · [VGC · Amazon exit](https://videogameschronicle.com/news/amazon-game-studios-gives-lost-ark-and-throne-liberty-back-to-their-studios-to-run-ending-its-mmo-presence) · [MMOHuts · Palworld](https://mmohuts.com/news/epic-pulls-palworld-from-its-store-and-cancels-fortnite-depresso-bonus) · [MassivelyOP · WoW Hardcore](https://massivelyop.com/2026/12/17/world-of-warcraft-forever-gets-its-hardcore-ruleset-on-february-4/) · [MMOHuts · WoW hotfixes](https://mmohuts.com/news/wow-forever-hotfixes-double-herb-yields-and-tackle-barrow-deeps-bugs) · [MMOHuts · OSRS Dungeons](https://mmohuts.com/news/old-school-runescape-lays-out-proposed-dungeons-of-gielinor-bosses-and-rewards) · [MMOHuts · Where Winds Meet](https://mmohuts.com/news/where-winds-meet-lays-out-jiangnan-expansion-and-2027-beyond-roadmap) · [MMOHuts · Throne and Liberty](https://mmohuts.com/news/throne-and-liberty-4-25-0-cuts-aoe-target-caps-and-consolidates-asia-oceania-servers) · [MMOHuts · Neverwinter](https://mmohuts.com/news/neverwinter-sets-february-date-for-sleeping-gods-lie-zone-expansion) · [MMOHuts · Titan Quest II](https://mmohuts.com/news/titan-quest-ii-1-0-adds-campaign-finale-cyclopes-mastery-changes-and-endgame-systems-on-january-19) · [MMOHuts · Nightingale PTR](https://mmohuts.com/news/nightingale-returns-to-ptr-with-unreal-engine-5-8-upgrade-and-progression-rework) · [MMOHuts · EQ Legends Frostfell](https://mmohuts.com/news/everquest-legends-five-days-of-frostfell-starts-december-19-with-free-upgrade-items) · [MassivelyOP · Soulframe](https://massivelyop.com/2026/12/17/soulframe-kicks-off-its-retooled-and-expanded-thawtide-wintertime-event-alongside-other-updates-and-tweaks/) · [MMORPG · XL Games](https://www.mmorpg.com/news/archeage-chronicles-ep-addresses-xl-games-restructuring-and-reassures-community-that-development-and-service-will-continue-2000139385) · [Steam · Pirate Royalty new date](https://store.steampowered.com/news/app/4425810/view/1851095567582160) · [MassivelyOP · Star Citizen alpha 5.0](https://massivelyop.com/2026/12/19/star-citizen-alpha-5-0-releases-with-a-new-planet-ship-updates-and-arena-commander-features/) · [MMOHuts · DNF Imperial War](https://mmohuts.com/news/dungeon-fighters-imperial-war-season-raises-the-level-cap-in-january) · [MMOHuts · Valdrys](https://mmohuts.com/news/valdrys-hits-steam-early-access-with-one-server-and-no-subscription) · [MMOHuts · NCSoft CEO](https://mmohuts.com/news/ncsoft-founder-kim-taek-jin-to-return-as-sole-ceo-in-2027) · [Seoul Economic Daily · NCSoft sole CEO](https://en.sedaily.com/news/2026/12/18/ncsoft-returns-to-sole-ceo-system-under-founder-kim-taek-jin)"
       ],
       "paragraphs": [
-        "**Sources & method.** Built for the Videogames section on December 19, 2026 at 14:50 CET; Return of Reckoning news and Nairril's Dec 8 Nai News transcript were checked on Dec 19, 2026. Steam concurrency and top-seller ranks come from Steam Charts public pages at capture (Most Played; US and Spain Top Sellers; weekly US chart for Dec 8–15; November 2026 Top New Releases, still the latest published monthly chart). Steam concurrency is a point-in-time count of Steam clients, not total players, owners or subscribers, and undercounts games with standalone launchers and consoles. Review percentages and counts are English Steam store reviews for all time and the last 30 days; they are self-selected and can be affected by review bombing or off-topic activity. Coverage follows a short watchlist of Warhammer 40,000 and ARPG titles plus similar releases; no Steam profile, library list, playtime or account stats are shown or linked on this page. Prices are shown in EUR for the Spain store region and may reflect active sale discounts. News items are read from official Steam announcements and named outlets linked on each card. Creator source: Nairril (@nairril) publishes Nai News, a weekly Spanish-language MMORPG roundup on YouTube; no newer episode had been posted by Dec 19, so the Dec 8, 2026 episode was reviewed again from its Spanish transcript and used as a lead. Transcript quotes are translated and paraphrased, and proper nouns, dates and claims were checked against official studio, Steam and named-reporting links; where a transcript conflicted with a primary source (Pirate Royalty's launch date), the primary source wins and the claim is labelled Pending. Public Test Server features are labelled Pending until live; Return of Reckoning's ladders and portcullis moved to live on Dec 18 and are now Confirmed. Fake-news policy: prefer primary sources, label Pending for announced-but-unshipped content or regulatory approval, treat Early Access and betas as not fully launched, separate chart rank from review health, and exclude anonymous leaks, social-only claims, content farms and clickbait. This page was generated by the “Videogames digest — daily at 14:45” automation."
+        "**Sources & method.** Built for the Videogames section on December 19, 2026 at 19:30 CET; Steam Charts, store pages, Return of Reckoning news and Nairril's Dec 8 Nai News transcript were checked on Dec 19, 2026. Steam concurrency and top-seller ranks come from Steam Charts public pages at capture (Most Played; US and Spain Top Sellers; weekly US chart for Dec 8–15; November 2026 Top New Releases, still the latest published monthly chart). Steam concurrency is a point-in-time count of Steam clients, not total players, owners or subscribers, and undercounts games with standalone launchers and consoles. Review percentages and counts are English Steam store reviews for all time and the last 30 days; they are self-selected and can be affected by review bombing or off-topic activity. Coverage follows a short watchlist of Warhammer 40,000 and ARPG titles plus similar releases; no Steam profile, library list, playtime or account stats are shown or linked on this page. Prices are shown in EUR for the Spain store region and may reflect active sale discounts. News items are read from official Steam announcements and named outlets linked on each card; late additions on Dec 19 include Valdrys Early Access, Dungeon & Fighter's 2027 roadmap, NCSoft's CEO transition plan and Star Citizen alpha 5.0. Creator source: Nairril (@nairril) publishes Nai News, a weekly Spanish-language MMORPG roundup on YouTube; no newer episode had been posted by Dec 19, so the Dec 8, 2026 episode was reviewed again from its Spanish transcript and used as a lead. Transcript quotes are translated and paraphrased, and proper nouns, dates and claims were checked against official studio, Steam and named-reporting links; where a transcript conflicted with a primary source (Pirate Royalty's launch date), the primary source wins and the claim is labelled Pending. Public Test Server features are labelled Pending until live; Return of Reckoning's ladders and portcullis moved to live on Dec 18 and are now Confirmed. Fake-news policy: prefer primary sources, label Pending for announced-but-unshipped content or regulatory approval, treat Early Access and betas as not fully launched, separate chart rank from review health, and exclude anonymous leaks, social-only claims, content farms and clickbait. This page was generated by the “Videogames digest — daily at 14:45” automation."
       ]
     }
   ]
