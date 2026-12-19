@@ -16,7 +16,7 @@
       },
       {
         "class": "pill",
-        "text": "Updated 2026-12-19 · 15:50 CET"
+        "text": "Updated 2026-12-19 · 19:25 CET"
       },
       {
         "class": "pill good",
@@ -101,17 +101,21 @@
         },
         {
           "status": "live",
-          "label": "Markets",
-          "title": "Oil posts more than 5% weekly gain as Iran widens tanker attacks",
-          "text": "Brent rose 36 cents to close at $90.02 and WTI settled at $81.25; both gained more than 5% on the week. Iran hit at least eight tankers in 24 hours, and Verisk Maplecroft says more than half of December's recorded attacks occurred outside the Strait of Hormuz.",
+          "label": "Black Sea",
+          "title": "Romania accuses Russia of attacking three cargo ships in NATO waters",
+          "text": "President Nicușor Dan said drone flight paths showed Friday’s strikes came from Crimea and hit three cargo ships in Romania’s territorial waters. A Romanian F-16 shot down a drone over the Black Sea on Saturday; the Turkish captain of the Oris Sofi is reportedly still missing. Zelensky called upcoming Christmas and New Year truces a “good chance” for a longer ceasefire.",
           "links": [
             {
-              "label": "CNBC · Dec 18",
-              "href": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+              "label": "BBC · Dec 19",
+              "href": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
             },
             {
-              "label": "Al Jazeera · Dec 18",
-              "href": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+              "label": "Guardian · Dec 19",
+              "href": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
+            },
+            {
+              "label": "BBC · Ceasefires · Dec 14",
+              "href": "https://www.bbc.com/news/articles/ckq6e3jy6gv5o"
             }
           ]
         }
@@ -120,8 +124,8 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 19, 2026 at 15:50 CET.",
-      "text": "Refreshes daily at 14:15 CET · captures the previous 24 hours (Dec 18 15:50 to Dec 19 15:50 CET) with verified context from the last 7 days · tap sources for the full story."
+      "strong": "Updated December 19, 2026 at 19:25 CET.",
+      "text": "Refreshes daily at 14:15 CET · captures the previous 24 hours (Dec 18 19:25 to Dec 19 19:25 CET) with verified context from the last 7 days · tap sources for the full story."
     },
     {
       "type": "section",
@@ -159,10 +163,10 @@
               "note": "[Guardian · Dec 19](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)"
             },
             {
-              "value": "$90.02",
-              "label": "Brent crude Friday close, up 36 cents and over 5% on the week",
-              "tone": "warn",
-              "note": "[CNBC · Dec 18](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)"
+              "value": "3 ships",
+              "label": "Cargo ships hit by drones off Romania on Friday; Romania blames Russia",
+              "tone": "down",
+              "note": "[BBC · Dec 19](https://www.bbc.com/news/articles/ck1wrwzzd1vxo)"
             }
           ],
           "aria_label": "Global snapshot"
@@ -362,34 +366,38 @@
               ],
               "rank": "05",
               "kicker": {
-                "text": "Energy & shipping · Markets · Verified"
+                "text": "Black Sea · NATO · Verified"
               },
-              "title": "Oil gains more than 5% on the week as Iran's tanker attacks spread beyond Hormuz",
-              "meta": "CNBC · Al Jazeera · Dec 18",
+              "title": "Romania accuses Russia of hitting three cargo ships in its waters as Ukraine pushes holiday truces",
+              "meta": "BBC · Guardian · RFI · Dec 19",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Brent crude rose 36 cents to close at $90.02 a barrel on Friday, while WTI fell 26 cents to settle at $81.25; both finished the week up more than 5% after a surge in tanker attacks. Iran hit at least eight oil tankers in a 24-hour span, Reuters reported, the highest single-day tally since the war began on Feb 28. Verisk Maplecroft says more than half of December's recorded attacks were outside the Strait of Hormuz."
+                  "text": "Romanian President Nicușor Dan said Saturday there was “no doubt” that drones which hit three cargo ships in Romania’s western Black Sea waters on Friday were launched from Russian-occupied Crimea. The strikes came in three waves; the Turkish captain of the damaged tanker Oris Sofi is reportedly still missing, and a Romanian F-16 shot down a drone over the Black Sea on Saturday. Separately, President Volodymyr Zelensky said upcoming 48-hour ceasefires on Dec 24–25, Dec 31–Jan 1 and Jan 6–7 offered a “good chance” for a lasting truce. Russia denies targeting merchant shipping."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**$90.02** Brent crude Friday close",
-                    "**8+** tankers hit in 24 hours",
-                    "**>5%** weekly gain for Brent and WTI"
+                    "**3** cargo ships hit off Romania",
+                    "**18** commercial ships struck in the region recently",
+                    "**3 × 48h** holiday ceasefire windows"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "CNBC · Dec 18",
-                      "href": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+                      "label": "BBC · Dec 19",
+                      "href": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo"
                     },
                     {
-                      "label": "Al Jazeera · Dec 18",
-                      "href": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+                      "label": "Guardian · Dec 19",
+                      "href": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
+                    },
+                    {
+                      "label": "RFI · Dec 19",
+                      "href": "https://www.rfi.fr/en/international-news/20261219-romania-accuses-russia-over-black-sea-drone-attacks-on-ships"
                     }
                   ]
                 }
@@ -411,7 +419,7 @@
         {
           "type": "paragraph",
           "variant": "topic-note",
-          "text": "US market levels at the Friday Dec 18 close, captured Dec 19, 2026; oil at Friday's settlement. Not investment advice."
+          "text": "US market levels at the Friday Dec 18 close, captured Dec 19, 2026 at 19:25 CET (US exchanges were closed Saturday); oil at Friday’s settlement. Not investment advice."
         },
         {
           "type": "stat_grid",
@@ -618,19 +626,20 @@
           "type": "impact_row",
           "items": [
             {
+              "text": "4-state AI lawsuit",
+              "tone": "warn"
+            },
+            {
+              "text": "Anthropic pretraining block",
+              "tone": "warn"
+            },
+            {
               "text": "Gemini Helium",
               "tone": "fix"
             },
             {
-              "text": "GPT-Live-1.2 video"
-            },
-            {
               "text": "Anthropic $2tn",
               "tone": "up"
-            },
-            {
-              "text": "DeepMind resignation",
-              "tone": "warn"
             }
           ]
         },
@@ -831,6 +840,111 @@
                     {
                       "label": "Guardian · Nanda op-ed",
                       "href": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI safety · Litigation · Verified"
+              },
+              "title": "Four states sue OpenAI, Anthropic, Google, Meta and Chinese labs over high-risk AI",
+              "meta": "CBS News · AP · Dec 18–19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "4 states sue",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Filed in Rhode Island",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Seeks pause on high-risk models",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island filed a bipartisan federal lawsuit in Rhode Island on Wednesday against Anthropic, Google, Meta, OpenAI, SpaceX and Chinese developers Alibaba, DeepSeek, Moonshot AI and Z.ai. They seek a court order halting development and release of “high-risk” models until independent monitors verify safety, and say the companies’ own warnings put catastrophe odds at 10% to 25%. OpenAI pointed to its testing and external evaluations; Anthropic said it agrees on the need for oversight but disputes the claims."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CBS News · Dec 18",
+                      "href": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+                    },
+                    {
+                      "label": "AP · Dec 18",
+                      "href": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252"
+                    },
+                    {
+                      "label": "NPR · Dec 19",
+                      "href": "https://www.npr.org/2026/12/19/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Model safeguards · Company claim"
+              },
+              "title": "Anthropic says its next Opus model will block LLM pretraining research by default",
+              "meta": "Anthropic · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Blocks pretraining research",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Visible fallback to older Claude"
+                    },
+                    {
+                      "text": "All users by default"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Anthropic said in a Dec 18 post by co-founder and Responsible Scaling Officer Sam McCandlish that its next Opus model will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling at all model sizes. The blocks will be visible, apply to all users by default, and fall back to an earlier Claude model in Anthropic’s apps; API developers can opt in to the fallback. Anthropic also said training changes in models since Fable 5.2 slow gains in AI research and that its internal research models are exempt."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Anthropic · Dec 18",
+                      "href": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
                     }
                   ]
                 }
@@ -1055,6 +1169,107 @@
               ]
             }
           ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "GitHub Changelog · Application security"
+              },
+              "title": "GitHub AI Scan flags weak and classical cryptography for post-quantum migration",
+              "meta": "GitHub Changelog · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Weak crypto alerts",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Classical crypto alerts",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Public preview"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "GitHub added public-preview alerts in AI Scan for repositories in code scanning to flag weak cryptography and classical algorithms that may need review during a move to post-quantum cryptography. Each alert points to the relevant code or configuration, explains why it was flagged and suggests what to investigate; the feature is enabled by default for repositories that use AI Scan and is not available on GitHub Enterprise Server. GitHub says the alerts are a starting point, not a complete cryptographic inventory or compliance assessment."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "GitHub Changelog · Dec 18",
+                      "href": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Node.js security · Critical fix"
+              },
+              "title": "Node.js 26.15.1 patches critical JSON.parse flaw that can crash or execute code",
+              "meta": "Node.js · Dec 17–18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "CVE-2026-143945 · critical",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Node 26 up to 26.15.0 affected",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Node 22 and 24 unaffected"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Node.js project disclosed that versions of its 26.x line before 26.15.1 contain a critical memory-corruption flaw in V8’s JSON.parse() handling of malformed input. A remote, unauthenticated attacker can crash a Node.js 26 application and, in conditions demonstrated to the project, run arbitrary code; catching the SyntaxError does not help. The fix shipped on Dec 17 in 26.15.1 and in 27.0.0-alpha.0.4.0, while Node.js 22 and 24 are not affected. Users should upgrade and restart running processes."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Node.js · advisory",
+                      "href": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+                    },
+                    {
+                      "label": "Azure App Service · Dec 18",
+                      "href": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-linux.html"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1076,27 +1291,28 @@
           "type": "stat_grid",
           "items": [
             {
-              "value": "7,500",
-              "label": "UNIFIL peacekeepers from 45 countries as the mission phases out",
-              "tone": "accent",
-              "note": "[BBC · Dec 18](https://www.bbc.com/news/articles/c65y1yde4ke1o)"
-            },
-            {
-              "value": "11,500",
-              "label": "Soldiers in the renewed UN peacekeeping mission in DR Congo",
-              "note": "[Al Jazeera · Dec 19](https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year)"
-            },
-            {
-              "value": "4,440+",
-              "label": "Somali refugees the White House says are affected by a US removal order",
+              "value": "70,000",
+              "label": "Police and gendarmes deployed across France for pre-Christmas cost-of-living protests",
               "tone": "warn",
-              "note": "[BBC · Dec 19](https://www.bbc.com/news/articles/c60qjqldx1kxo)"
+              "note": "[DW · Reuters · Dec 19](https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005)"
             },
             {
-              "value": "47",
-              "label": "Companies added to the US trade blacklist, including Megaspeed Indonesia",
+              "value": "130+",
+              "label": "Attacks on health facilities reported since Congo’s Ebola outbreak began",
               "tone": "down",
-              "note": "[CNBC · Dec 18](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html)"
+              "note": "[AP via ABC News · Dec 19](https://abcnews.com/Health/wireStory/chief-arrives-eastern-congo-push-truce-violence-hampers-139057658)"
+            },
+            {
+              "value": "4",
+              "label": "Nepalese peacekeepers killed by Israeli artillery fire in southern Syria on Wednesday",
+              "tone": "down",
+              "note": "[Reuters · Dec 19](https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/)"
+            },
+            {
+              "value": "2",
+              "label": "People killed in an Israeli drone strike on a vehicle in southern Lebanon",
+              "tone": "down",
+              "note": "[Al Jazeera · Dec 19](https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit)"
             }
           ],
           "aria_label": "Global watchlist"
@@ -1293,6 +1509,203 @@
               ]
             }
           ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "France · Protests · Verified"
+              },
+              "title": "France deploys 70,000 police as pre-Christmas cost-of-living protests begin",
+              "meta": "DW · Reuters · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "70,000 police deployed",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Bordeaux curfew for minors · 8pm",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Paris march ban upheld"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "France deployed 70,000 police officers and gendarmes on Saturday and shopkeepers from Paris to Marseille boarded up windows ahead of cost-of-living protests on the last shopping weekend before Christmas. Police banned demonstrations in central Paris and near some shopping malls and stepped up checks at transport stations; Bordeaux imposed an 8 p.m. curfew for minors. Interior Minister Laurent Nunez described the tone of some protest calls as “insurrectionist” and said police would end any attempt at violence, while President Emmanuel Macron convened a crisis meeting."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "DW · Dec 19",
+                      "href": "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005"
+                    },
+                    {
+                      "label": "Reuters · Dec 19",
+                      "href": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "DR Congo · Ebola response · Verified"
+              },
+              "title": "WHO chief arrives in eastern Congo to push for a truce as Ebola spreads in conflict zones",
+              "meta": "AP · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": ">13,000 infected",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "130+ attacks on health facilities",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "8 provinces affected"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "WHO Director-General Tedros Adhanom Ghebreyesus arrived in Bunia on Saturday and called for a pause in fighting and humanitarian corridors so health workers can reach Ebola patients in eastern Congo. The outbreak has infected more than 13,000 people and killed half of them, and has reached eight provinces, four of them engulfed in violence. Tedros said more than 130 attacks on health facilities have been reported since the outbreak was declared in May; Doctors Without Borders reported arson attacks on its Beni Ebola center on Wednesday."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "AP via ABC News · Dec 19",
+                      "href": "https://abcnews.com/Health/wireStory/chief-arrives-eastern-congo-push-truce-violence-hampers-139057658"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Syria · UN peacekeeping · Verified"
+              },
+              "title": "Syria and Nepal call for independent UN-led probe into Israeli fire that killed four peacekeepers",
+              "meta": "Reuters · CNN · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "4 Nepalese peacekeepers killed",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Israeli artillery fire · Wednesday",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "UNDOF inquiry under way"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Syria and Nepal called on Saturday for an independent United Nations-led investigation into the killing of four Nepalese peacekeepers by Israeli artillery fire on Wednesday in southern Syria. The UN peacekeeping agency said UNDOF had launched its own inquiry, with military police collecting evidence and interviewing witnesses, and that a UN board of inquiry would follow."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Reuters · Dec 19",
+                      "href": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
+                    },
+                    {
+                      "label": "CNN · Dec 19",
+                      "href": "https://edition.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Lebanon · Conflict · Verified"
+              },
+              "title": "Israeli drone strike kills two in southern Lebanon as UNIFIL prepares to withdraw",
+              "meta": "Al Jazeera · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "2 killed in vehicle",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Bodies recovered Saturday",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "UNIFIL phased exit · 2027"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Two people were killed in an Israeli drone strike on a vehicle in southern Lebanon on Friday, and emergency workers recovered their bodies on Saturday, Lebanese state media reported. The Israeli military said it targeted two Hezbollah members on a motorcycle near an area under Israeli control, while Lebanon’s National News Agency said the two were travelling by car between Jarmaq and Aishiyeh. The strike came a day after the Security Council adopted a resolution on UNIFIL’s phased withdrawal in 2027."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
+                    },
+                    {
+                      "label": "Times of Israel · Dec 19",
+                      "href": "https://timesofisrael.com/idf-says-it-killed-two-hezbollah-operatives-in-south-lebanon-strike"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1331,8 +1744,8 @@
               "note": "[brechas.es · AEPD](https://brechas.es/estadisticas/)"
             },
             {
-              "value": "440",
-              "label": "Documented breaches in brechas.es across 390 companies as of Dec 19",
+              "value": "441",
+              "label": "Documented breaches in brechas.es across 391 companies as of Dec 19",
               "tone": "accent",
               "note": "[brechas.es · Dec 19](https://brechas.es/)"
             }
@@ -1348,14 +1761,14 @@
           "kicker": {
             "text": "Spain · Breach registry · Led by brechas.es"
           },
-          "title": "Spain’s public breach registry lists 440 documented incidents across 390 companies",
+          "title": "Spain’s public breach registry lists 441 documented incidents across 391 companies",
           "meta": "brechas.es · AEPD · Dec 19",
           "blocks": [
             {
               "type": "impact_row",
               "items": [
                 {
-                  "text": "440 breaches / 390 companies",
+                  "text": "441 breaches / 391 companies",
                   "tone": "down"
                 },
                 {
@@ -1376,7 +1789,7 @@
                 },
                 {
                   "label": "Latest entries",
-                  "text": "Notices dated Dec 18 include Renfe (contact details and protected passwords), Aquaservice (name and DNI), Forus (name, email, DNI and IBAN), Chollometro (email, username and protected password) and GLS (contact and postal address). Dec 17 entries include Agencia Tributaria, Grifols (marked “Alcance por confirmar” and “Datos sin confirmar”), Hoteles RH and Todos Tus Libros; Aena was added Dec 16. The highest-risk cases of the past 30 days are Redsys, HM Hospitales, Sanitas and DomusVi."
+                  "text": "The latest entry, dated Dec 19, is Red.es, marked “Alcance por confirmar” and “Robo de datos sin confirmar” after an El Mundo report. Notices dated Dec 18 include Aquaservice (name and DNI), Chollometro (email, username and protected password), Forus (name, email, DNI and IBAN), GLS (contact and postal address) and Renfe (contact details and protected passwords). Dec 17 entries include Agencia Tributaria, Grifols (marked “Alcance por confirmar” and “Datos sin confirmar”), Hoteles RH and Todos Tus Libros. The highest-risk cases of the past 30 days are Redsys, HM Hospitales, Sanitas and DomusVi."
                 },
                 {
                   "label": "AEPD context & caveat",
@@ -1402,6 +1815,108 @@
                 {
                   "label": "AEPD · official",
                   "href": "https://www.aepd.es/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spain · Public administration · Unconfirmed via brechas.es"
+              },
+              "title": "Red.es intrusion reported by El Mundo is unconfirmed as brechas.es marks scope unknown",
+              "meta": "brechas.es · El Mundo · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Alcance por confirmar",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Datos sin confirmar",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Registry risk estimate: medium"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "El Mundo reported on Dec 19 that Red.es, the public entity that manages .es domains and programmes such as Kit Digital, had suffered an intrusion, without saying when it happened, how attackers got in or whether data was taken. Neither Red.es nor its ministry had confirmed the report that day, and brechas.es marks the entry “Alcance por confirmar” and “Robo de datos sin confirmar.” Its medium rating is the registry’s own risk estimate. Brechas.es notes that Red.es should not be confused with the payment company Redsys."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Red.es",
+                      "href": "https://brechas.es/brecha/redes-2026-12-19/"
+                    },
+                    {
+                      "label": "El Mundo · Dec 19",
+                      "href": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Global · Credential theft · Verified"
+              },
+              "title": "1Password says a fake job interview led to breach of customer data and source code",
+              "meta": "SecurityWeek · 1Password · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Fake job interview lure",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "GitHub CLI OAuth token stolen",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Vault data not accessed"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "1Password said a threat actor posing as a recruiter sent a developer malicious code during a fake job interview in November, then used the developer’s stolen GitHub CLI OAuth token and GitHub App private keys to download source code and customer data and push malicious code to a backend service. The company says names, email addresses, SRP verifiers and invitation and recovery tokens for a subset of US users were taken, but no vault data was accessed or downloaded. 1Password rolled back the service and rotated credentials; SecurityWeek reports the company describes the attack as likely AI-assisted."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 18",
+                      "href": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+                    },
+                    {
+                      "label": "1Password · technical report",
+                      "href": "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
+                    }
+                  ]
                 }
               ]
             }
@@ -1796,6 +2311,59 @@
               ]
             }
           ]
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card",
+            "mt-16"
+          ],
+          "kicker": {
+            "text": "Global · Exploited vulnerability · Verified"
+          },
+          "title": "Microsoft confirms active exploitation of IIS2Bleed as federal patch deadline arrives",
+          "meta": "SecurityWeek · Microsoft · Dec 17–19",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "CVE-2026-145705 · CVSS 7.5",
+                  "tone": "down"
+                },
+                {
+                  "text": "Exploited · federal patch by Dec 19",
+                  "tone": "warn"
+                },
+                {
+                  "text": "Remote memory leak in HTTP.sys"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "variant": "plain",
+              "text": "Microsoft updated its advisory on Dec 16 to say it had reliable evidence that the IIS2Bleed flaw in the Windows HTTP.sys driver was being exploited. Tracked as CVE-2026-145705, the out-of-bounds read lets remote, unauthenticated attackers view memory from a privileged process; researchers published exploit details on Dec 8. CISA added the flaw to its Known Exploited Vulnerabilities catalog and told federal civilian agencies to patch by Dec 19 under BOD 26-04. Organizations that cannot patch should consider disabling HTTP/2 and HTTP/3 in HTTP.sys."
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "SecurityWeek · Dec 17",
+                  "href": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+                },
+                {
+                  "label": "Microsoft MSRC · advisory",
+                  "href": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+                },
+                {
+                  "label": "CISA KEV catalog",
+                  "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1808,35 +2376,35 @@
       "takeaways": [
         {
           "num": "1",
-          "title": "Trump is tying troops and trade across Asia, and Japan is already spending in response",
-          "text": "Trump told South Korea’s president he could pull 28,500 US troops unless Seoul cuts a $90bn trade deficit, while Japan approved a ¥66.3tn five-year defense plan that names China its greatest strategic challenge and targets 3% of GDP by 2031. Both allies face Washington’s demand to pay more for defense and narrow trade gaps, and Beijing is responding to Japan’s buildup as a threat. Watch whether Seoul puts a concrete spending or trade package on paper and whether Trump’s promised Kim Jong-un meeting happens."
+          "title": "Russia’s war is spilling across NATO borders as Ukraine tests holiday truces",
+          "text": "Romania’s president accused Russia of hitting three cargo ships in Romania’s Black Sea waters on Friday, said flight paths showed the drones came from Crimea, and reported that a Romanian F-16 shot down another drone on Saturday. The BBC says 18 commercial ships have been struck in the region recently. Zelensky said three 48-hour ceasefires around Christmas and New Year offered a “good chance” for a lasting truce, while Russia denies targeting merchant shipping. Watch whether the truce windows hold and whether NATO states tighten escort or air-defence rules in the Black Sea."
         },
         {
           "num": "2",
-          "title": "El Niño is producing floods and drought at the same time, with weak relief ahead",
-          "text": "Peru’s Huancavelica landslide killed 21 people and left 11 missing; Ecuador’s floods killed 11 with 12 missing, and Paraguay reports more than 30,000 households displaced. Fiji extended its state of disaster 30 days as 65% of monitored water sources sit at critical levels, with significant rain unlikely before March 2027. These are separate local disasters linked by the same Pacific warming pattern, which stresses food, water, transport and insurance well beyond the flooded streets."
+          "title": "Washington is repricing its Asian alliances through troops and trade",
+          "text": "Trump told South Korea’s president he could pull 28,500 US troops unless Seoul cuts a $90bn trade deficit, while Japan approved a ¥66.3tn five-year defence plan that names China its greatest strategic challenge and targets 3% of GDP by 2031. Both allies face US demands to pay more for defence and narrow trade gaps, and Beijing is responding to Japan’s buildup as a threat. Watch whether Seoul puts a concrete spending or trade package on paper and whether Trump’s promised Kim Jong-un meeting happens."
         },
         {
           "num": "3",
-          "title": "Stocks can rally while oil and 10-year yields keep the macro risk alive",
-          "text": "The S&P 500 rose 1.46% and the Nasdaq jumped 1.92% at Friday’s close, helped by Anthropic’s move above a $2tn market cap and a chip-led rebound. But Brent settled at $90.02 after a fifth-straight weekly gain above 5%, and the 10-year Treasury yield ended near 5% at 4.985%. NY Fed President Williams says AI-driven inflation may require higher rates. If energy stays elevated and yields hold near 5%, the AI-led equity rally faces a tighter discount-rate test."
+          "title": "Markets closed for the weekend, but oil and yields kept the macro risk alive",
+          "text": "At Friday’s close the S&P 500 rose 1.46% to 7,301.33 and the Nasdaq gained 1.92% to 24,888.18, helped by Anthropic’s move above a $2tn market cap and a chip-led rebound. Brent settled at $90.02 after gaining more than 5% on the week as tanker attacks spread, and the 10-year Treasury yield ended near 5% at 4.985%. NY Fed President Williams says AI-driven inflation may require higher rates. With US exchanges closed Saturday, the next test is whether energy stays elevated and yields hold near 5%."
         },
         {
           "num": "4",
-          "title": "Breach notices are rising faster than public confirmation of each incident",
-          "text": "Spain’s brechas.es registry lists 440 breaches across 390 companies, while AEPD notifications reached 7,090 from January to October, already 2.6 times all of 2025. Some reflects compliance and duplicate notices from a single supplier failure, so the total is not a clean attack count. Confirmed notices still vary: Renfe and Chollometro detail exposed fields, while Grifols confirms an incident but brechas.es marks its scope and data unconfirmed. Globally, CISA’s catalog keeps expanding as attackers reuse older flaws and AI-assisted tools, leaving patch deadlines as the clearest defence."
+          "title": "AI faces courts and tighter limits while breach notices keep climbing",
+          "text": "Four state attorneys general sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs, seeking a pause on “high-risk” models until independent monitors verify safety; Anthropic said it agrees on oversight but disputes the claims. Separately, Anthropic said its next Opus model will block LLM pretraining research by default, with a visible fallback to an older Claude. Breach notices also kept rising: brechas.es now lists 441 breaches across 391 companies, with Red.es and Grifols marked unconfirmed, while 1Password disclosed a fake-interview breach and CISA’s IIS2Bleed patch deadline arrived."
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 19–20:** Follow West Bank closures and detention figures after Israel’s overnight deployment; watch whether the UNIFIL phase-out resolution draws a formal Lebanese or Israeli response.",
-          "**Dec 20:** CISA’s federal patch deadline for the PingAM, Barracuda ESG and Drupal flaws added to the Known Exploited Vulnerabilities catalog.",
-          "**Dec 21:** Anthropic is due to join the Nasdaq-100 at the open; watch whether the $2tn AI valuation holds through the index addition.",
-          "**Jan 1, 2027:** CISA’s recommended federal deadline to patch the two exploited Acronis Backup plugin flaws in cPanel/WHM.",
-          "**January 2027:** Spain’s AEPD is expected to publish its next monthly breach notification report and brechas.es will keep adding notices; watch whether Grifols confirms the scope and whether the 440-breach count rises further.",
-          "**Through March 2027:** Fiji expects below-normal rainfall through February and little relief before March; track Peru and Ecuador recovery and any updated El Niño advisories."
+          "**Dec 19–20:** Watch France’s protest weekend after the 70,000-police deployment and Bordeaux curfew for minors, and follow West Bank closures and detention figures after Israel’s overnight deployment.",
+          "**Dec 19–20:** CISA’s federal patch deadlines: Dec 19 for IIS2Bleed in HTTP.sys, and Dec 20 for the PingAM, Barracuda ESG and Drupal flaws added to the Known Exploited Vulnerabilities catalog.",
+          "**Dec 21:** Anthropic is due to join the Nasdaq-100 at the open; watch whether the $2tn valuation holds through the index addition.",
+          "**Dec 24–25, Dec 31–Jan 1 and Jan 6–7:** Russia and Ukraine are due to observe 48-hour ceasefires; Zelensky says they could lead to a lasting truce, while Romania and NATO allies watch Black Sea shipping.",
+          "**Jan 1, 2027:** CISA’s federal deadline for the two exploited Acronis Backup plugin flaws in cPanel/WHM. Also in January, Spain’s AEPD is expected to publish its next monthly breach report; watch whether Red.es and Grifols confirm their scopes and whether the 441-breach count rises.",
+          "**Through March 2027:** Fiji expects little relief before March; track Peru and Ecuador recovery and El Niño advisories, plus the WHO’s truce push for Ebola response in eastern Congo."
         ]
       }
     },
@@ -1858,7 +2426,7 @@
         }
       ],
       "paragraphs": [
-        "**Sources & method.** Generated by the “World news digest — daily at 14:15” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, Guardian, NYT, DW, Al Jazeera, CNBC, Times of Israel, Associated Press, SecurityWeek, TechCrunch, The Hacker News, InfoQ, OpenAI, GitHub and others linked on each card. Market levels are from CNBC quote data at the Dec 18, 2026 close and CNBC’s Dec 18 oil report; they are not investment advice. Rumours, anonymous leaks, social-only claims, content farms and clickbait are excluded. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml) and checked against company notices, the AEPD, INCIBE, CCN-CERT, CISA, SecurityWeek, BleepingComputer, The Hacker News, The Record, SANS NewsBites and KrebsOnSecurity. brechas.es says it cannot guarantee it lists every incident; its dates are notice or publication dates and its risk levels are its own estimates. Entries marked “Alcance por confirmar” or “Datos sin confirmar,” including the Grifols notice, are presented as unconfirmed scope, not established facts. AEPD notification counts are reported with brechas.es’s caveat that one supplier failure can produce separate notices from each affected organization, so the totals are not a direct measure of attack volume. Videos are embedded only after opening the watch page to confirm channel, title, publication date, duration, embeddability and thumbnail; AP and Al Jazeera English videos are used inside the matching Top 5 cards. If no story passes verification in a topic, dated context is retained instead of padding."
+        "**Sources & method.** Generated by the “World news digest — daily at 14:15” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, AP, ABC News, CBS News, NPR, Guardian, NYT, DW, RFI, Al Jazeera, CNBC, Times of Israel, SecurityWeek, TechCrunch, The Hacker News, InfoQ, Node.js, Anthropic, 1Password, OpenAI, GitHub and others linked on each card. Context from the last seven days is dated. Market levels come from CNBC quote data at the Dec 18, 2026 close and CNBC’s Dec 18 oil report, captured Dec 19 at 19:25 CET while US exchanges were closed; they are not investment advice. Rumours, anonymous leaks, social-only claims, content farms and clickbait are excluded. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml) and checked against company notices, the AEPD, INCIBE, CCN-CERT, CISA, SecurityWeek, BleepingComputer, The Hacker News, The Record, SANS NewsBites and KrebsOnSecurity. brechas.es says it cannot guarantee it lists every incident; its dates are notice or publication dates and its risk levels are its own estimates. Entries marked “Alcance por confirmar” or “Datos sin confirmar,” including Red.es and Grifols, are presented as unconfirmed scope, not established facts. AEPD notification counts are reported with brechas.es’s caveat that one supplier failure can produce separate notices from each affected organization, so the totals are not a direct measure of attack volume. Videos are embedded only after opening the watch page to confirm channel, title, publication date, duration, embeddability and thumbnail; AP and Al Jazeera English videos are used inside the matching Top 5 cards. If no story passes verification in a topic, dated context is retained instead of padding."
       ]
     }
   ]
