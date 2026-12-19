@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Assemble the static pages from main-owned templates and daily content files.
+"""Assemble the static pages from main-owned templates and daily data files.
 
 The HTML shell (head, CSS, sidebar, footer, scripts, feature widgets) lives in
-templates/. Daily automations only write content/<page>.html and
-content/<page>.meta.json. This script validates those inputs and builds the
-published pages at the repository root.
+templates/. Report automations only write structured JSON data files at
+content/<page>.json. This script validates those data files, renders their HTML
+deterministically through scripts/render.py and builds the published pages at
+the repository root.
 """
 
 from __future__ import annotations
@@ -15,98 +16,65 @@ import re
 import sys
 from pathlib import Path
 
+import render
+
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "templates"
 CONTENT = ROOT / "content"
-SHARED_CSS = ROOT / "assets" / "site.css"
 
 PAGES = {
     "index.html": {
         "template": "index.html",
-        "body": "index.html",
-        "meta": "index.meta.json",
+        "data": "index.json",
+        "report": "wow-news",
     },
     "metrics.html": {
         "template": "metrics.html",
-        "body": "metrics.html",
-        "meta": "metrics.meta.json",
+        "data": "metrics.json",
+        "report": "wow-metrics",
     },
     "games-workshop.html": {
         "template": "games-workshop.html",
-        "body": "games-workshop.html",
-        "meta": "games-workshop.meta.json",
+        "data": "games-workshop.json",
+        "report": "games-workshop",
     },
     "world-news.html": {
         "template": "world-news.html",
-        "body": "world-news.html",
-        "meta": "world-news.meta.json",
+        "data": "world-news.json",
+        "report": "world-news",
     },
     "videogames.html": {
         "template": "videogames.html",
-        "body": "videogames.html",
-        "meta": "videogames.meta.json",
+        "data": "videogames.json",
+        "report": "videogames",
     },
 }
-
-EXTRA_CLASSES = {
-    "side-nav",
-    "theme-grid",
-    "thread-grid",
-}
-
-INLINE_STYLE_PATTERNS = (
-    re.compile(r"^width:\d+(?:\.\d+)?%$"),
-    re.compile(r"^display:block;width:\d+(?:\.\d+)?%$"),
-    re.compile(r"^background:#[0-9a-fA-F]{6}$"),
-    re.compile(r"^width:\d+(?:\.\d+)?%;background:#[0-9a-fA-F]{6}$"),
-)
-
-FORBIDDEN_BODY_PATTERNS = (
-    (re.compile(r"<!doctype", re.I), "doctype"),
-    (re.compile(r"<html\b", re.I), "<html>"),
-    (re.compile(r"<head\b", re.I), "<head>"),
-    (re.compile(r"<body\b", re.I), "<body>"),
-    (re.compile(r"<style\b", re.I), "<style>"),
-    (re.compile(r"<script\b", re.I), "<script>"),
-    (re.compile(r"<link\b", re.I), "<link>"),
-    (re.compile(r"<meta\b", re.I), "<meta>"),
-    (re.compile(r"\son[a-z]+\s*=", re.I), "inline event handler"),
-)
 
 
 class BuildError(Exception):
     pass
 
 
-def template_classes(template: str) -> set[str]:
-    style = "\n".join(re.findall(r"<style\b[^>]*>(.*?)</style>", template, re.S | re.I))
-    if SHARED_CSS.exists():
-        style += "\n" + SHARED_CSS.read_text()
-    classes = set(re.findall(r"\.([a-zA-Z_][\w-]*)", style))
-    for attr in re.findall(r'class="([^"]*)"', template):
-        classes.update(attr.split())
-    classes.update(EXTRA_CLASSES)
-    return classes
+def validate_meta(page: str, data: dict) -> dict:
+    meta = data.get("meta")
+    if not isinstance(meta, dict):
+        raise BuildError(f"content/{PAGES[page]['data']}: missing meta object")
+    for field in ("title", "eyebrow", "h1", "subtitle"):
+        if not isinstance(meta.get(field), str) or not meta[field].strip():
+            raise BuildError(f"content/{PAGES[page]['data']}: meta.{field} must be a non-empty string")
+    items = meta.get("meta")
+    if not isinstance(items, list) or not items:
+        raise BuildError(f"content/{PAGES[page]['data']}: meta.meta must be a non-empty list")
+    for index, item in enumerate(items):
+        if not isinstance(item, dict) or not isinstance(item.get("text"), str):
+            raise BuildError(f"content/{PAGES[page]['data']}: meta.meta[{index}] needs text")
+    return meta
 
 
-def validate_body(page: str, body: str, template: str, rules: dict) -> None:
+def validate_body(page: str, body: str, rules: dict) -> None:
     errors: list[str] = []
-    for pattern, label in FORBIDDEN_BODY_PATTERNS:
-        if pattern.search(body):
-            errors.append(f"forbidden {label} in content/{rules['body']}")
-    styles = re.findall(r'\sstyle="([^"]*)"', body)
-    for value in styles:
-        if not any(p.match(value) for p in INLINE_STYLE_PATTERNS):
-            errors.append(f"inline style outside the whitelist in content/{rules['body']}: {value}")
-    allowed = template_classes(template)
-    used: set[str] = set()
-    for attr in re.findall(r'class="([^"]*)"', body):
-        used.update(attr.split())
-    unknown = sorted(used - allowed)
-    if unknown:
-        errors.append(f"unknown classes in content/{rules['body']}: {', '.join(unknown)}")
     if "<section" not in body:
-        errors.append(f"content/{rules['body']} has no <section> content")
+        errors.append(f"content/{rules['data']} renders no <section> content")
     if errors:
         raise BuildError("\n".join(errors))
 
@@ -171,22 +139,22 @@ def validate_games_workshop_tooltips(body: str) -> None:
 def validate_games_workshop_media(body: str) -> None:
     if 'class="video-grid"' in body and 'id="gw-videos"' not in body:
         raise BuildError(
-            'content/games-workshop.html has .video-grid without the required <h3 id="gw-videos"> heading'
+            'content/games-workshop.json has a video grid without the required <h3 id="gw-videos"> heading'
         )
     if re.search(r'<a\b[^>]*class="[^"]*\bvideo-card\b', body):
         raise BuildError(
-            'content/games-workshop.html uses direct-link .video-card anchors; use the media-embed facade'
+            'content/games-workshop.json uses direct-link .video-card anchors; use video_grid media facades'
         )
     cards = len(re.findall(r'<[^>]*class="[^"]*\bvideo-card\b[^"]*"', body))
     embeds = re.findall(r'data-media-embed="([A-Za-z0-9_-]{11})"', body)
     if cards > len(embeds):
         raise BuildError(
-            'content/games-workshop.html has .video-card elements without media-embed players'
+            'content/games-workshop.json has .video-card elements without media-embed players'
         )
     for video_id in set(embeds):
-        if f'/vi/{video_id}/' not in body:
+        if f"/vi/{video_id}/" not in body:
             raise BuildError(
-                f'content/games-workshop.html embeds {video_id} without an i.ytimg.com thumbnail'
+                f'content/games-workshop.json embeds {video_id} without an i.ytimg.com thumbnail'
             )
 
 
@@ -205,10 +173,21 @@ def render_meta(meta: dict) -> str:
 
 def build_page(page: str, rules: dict) -> str:
     template = (TEMPLATES / rules["template"]).read_text()
-    body = (CONTENT / rules["body"]).read_text()
-    meta = json.loads((CONTENT / rules["meta"]).read_text())
+    data_path = CONTENT / rules["data"]
+    if not data_path.exists():
+        raise BuildError(f"content/{rules['data']} is missing")
+    try:
+        data = json.loads(data_path.read_text())
+    except json.JSONDecodeError as exc:
+        raise BuildError(f"content/{rules['data']} is invalid JSON: {exc}") from exc
 
-    validate_body(page, body, template, rules)
+    meta = validate_meta(page, data)
+    try:
+        body = render.render_report(rules["report"], data)
+    except render.RenderingError as exc:
+        raise BuildError(f"content/{rules['data']}: {exc}") from exc
+
+    validate_body(page, body, rules)
     if page == "games-workshop.html":
         validate_games_workshop_tooltips(body)
         validate_games_workshop_media(body)

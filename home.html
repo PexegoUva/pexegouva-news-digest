@@ -268,10 +268,10 @@
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Home</div>
     <h1>Today’s Top News</h1>
-    <p class="subtitle">Four desks, one screen. Up to five top stories from each section, pulled straight from the latest <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> pages.</p>
+    <p class="subtitle">Four desks, one screen. Up to five top stories from each section, read from the latest <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> report data files.</p>
     <div class="meta-row">
       <span class="pill official">Top 5 per desk</span>
-      <span class="pill community">Live from section pages</span>
+      <span class="pill community">Read from report data</span>
       <span class="pill">4 desks · visual briefing</span>
     </div>
   </header>
@@ -384,7 +384,7 @@
   <button class="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
   <footer>
-    PexegoUva News Digest · Home · Top stories are read live from the section pages when this page opens.<br>
+    PexegoUva News Digest · Home · Top stories are read live from the report data files when this page opens.<br>
     <a href="home.html">Home</a> · <a href="index.html">WoW News</a> · <a href="metrics.html">WoW Metrics</a> · <a href="videogames.html">Videogames</a> · <a href="games-workshop.html">Games Workshop</a> · <a href="world-news.html">World News</a><br>
     Published by <a href="https://github.com/PexegoUva" target="_blank" rel="noopener noreferrer">PexegoUva</a> · <a href="https://github.com/PexegoUva/pexegouva-news-digest" target="_blank" rel="noopener noreferrer">GitHub repository</a>
   </footer>
@@ -396,40 +396,55 @@ const FEEDS = [
     id: 'wow-news',
     desk: 'wow',
     page: 'index.html',
+    file: 'content/index.json',
     empty: 'No WoW: Forever news stories found.',
-    select(doc) {
-      return Array.from(doc.querySelectorAll('#team .card'));
+    extract(data) {
+      const team = (data.content || []).find((block) => block.type === 'section' && block.id === 'team');
+      const cards = [];
+      collectCards((team && team.blocks) || [], cards);
+      return cards.slice(0, 5).map((card) => storyFromCard(card, this.page));
     }
   },
   {
     id: 'videogames-news',
     desk: 'vg',
     page: 'videogames.html',
+    file: 'content/videogames.json',
     empty: 'No Videogames news stories found.',
-    select(doc) {
-      const summary = Array.from(doc.querySelectorAll('#vg-summary .tl-card'));
-      if (summary.length) return summary;
-      return Array.from(doc.querySelectorAll('#mmo-pulse .game-card'));
+    extract(data) {
+      const summary = (data.content || []).find((block) => block.type === 'summary');
+      return ((summary && summary.tiles) || []).slice(0, 5).map((tile) => tileStory(tile, this.page));
     }
   },
   {
     id: 'gw-news',
     desk: 'gw',
     page: 'games-workshop.html',
+    file: 'content/games-workshop.json',
     empty: 'No Games Workshop news stories found.',
-    select(doc) {
-      return Array.from(doc.querySelectorAll('.card')).filter((card) =>
-        !card.closest('.competitive-section, #gw-community, #gw-deep-summary')
-      );
+    extract(data) {
+      const excluded = new Set(['competitive-40k', 'competitive-aos', 'gw-community']);
+      const cards = [];
+      for (const block of data.content || []) {
+        if (block.type === 'section') {
+          if (!excluded.has(block.id)) collectCards(block.blocks || [], cards);
+        } else {
+          collectCards([block], cards);
+        }
+      }
+      return cards.slice(0, 5).map((card) => storyFromCard(card, this.page));
     }
   },
   {
     id: 'world-news',
     desk: 'world',
     page: 'world-news.html',
+    file: 'content/world-news.json',
     empty: 'No World News stories found.',
-    select(doc) {
-      return Array.from(doc.querySelectorAll('#world-top .card'));
+    extract(data) {
+      const top = (data.content || []).find((block) => block.type === 'section' && block.id === 'world-top');
+      const top5 = ((top && top.blocks) || []).find((block) => block.type === 'top5');
+      return ((top5 && top5.items) || []).slice(0, 5).map((card) => storyFromCard(card, this.page));
     }
   }
 ];
@@ -451,9 +466,15 @@ const TYPE_LABELS = {
 };
 const BADGE_KINDS = ['live', 'scheduled', 'announced', 'debate', 'neutral', 'official', 'community', 'datamined', 'good', 'bad'];
 const KIND_ALIASES = { datamined: 'announced' };
+const LINK_RE = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 
-function cleanText(text) {
-  return (text || '').replace(/\s+/g, ' ').trim();
+function plain(value) {
+  return String(value || '')
+    .replace(LINK_RE, '$1')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\*(.+?)\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 function truncate(text, max = 230) {
@@ -466,114 +487,137 @@ function truncate(text, max = 230) {
   return trimmed + '…';
 }
 
-function cardTitle(card) {
-  const heading = card.querySelector('h4, h3');
-  if (!heading) return '';
-  const clone = heading.cloneNode(true);
-  clone.querySelectorAll('.game-logo, .rank-badge').forEach((el) => el.remove());
-  return cleanText(clone.textContent);
-}
-
-function cardType(card) {
-  for (const type of TYPES) {
-    if (card.classList.contains(type)) return type;
+function markdownLinks(value) {
+  const found = [];
+  const re = new RegExp(LINK_RE.source, 'g');
+  let match;
+  while ((match = re.exec(String(value || '')))) {
+    found.push({ label: plain(match[1]), href: match[2] });
   }
-  return '';
-}
-
-function cardKicker(card, type) {
-  const kicker = card.querySelector('.card-kicker');
-  if (kicker && cleanText(kicker.textContent)) return cleanText(kicker.textContent);
-  const badge = card.querySelector('.status-badge');
-  if (badge && cleanText(badge.textContent)) return cleanText(badge.textContent);
-  const pill = card.querySelector('.pill');
-  if (pill && cleanText(pill.textContent)) return cleanText(pill.textContent);
-  return type ? TYPE_LABELS[type] || '' : '';
-}
-
-function cardKind(card, type) {
-  if (type) return type.replace('-card', '');
-  for (const node of card.querySelectorAll('.status-badge, .pill')) {
-    for (const kind of BADGE_KINDS) {
-      if (node.classList.contains(kind)) return KIND_ALIASES[kind] || kind;
-    }
-  }
-  return 'neutral';
-}
-
-function cardMeta(card, kicker) {
-  const date = card.querySelector('.source-date');
-  if (date && cleanText(date.textContent)) {
-    const text = cleanText(date.textContent);
-    if (text !== kicker) return text;
-  }
-  const logo = card.querySelector('.game-logo');
-  if (logo && cleanText(logo.textContent)) return cleanText(logo.textContent);
-  const pill = card.querySelector('.pill');
-  if (pill && cleanText(pill.textContent) !== kicker) return cleanText(pill.textContent);
-  return '';
-}
-
-function cardSummary(card, max = 230) {
-  for (const paragraph of card.querySelectorAll('p')) {
-    if (paragraph.classList.contains('small')) continue;
-    const text = cleanText(paragraph.textContent);
-    if (text) return truncate(text, max);
-  }
-  const listItem = card.querySelector('li');
-  if (listItem) {
-    const text = cleanText(listItem.textContent);
-    if (text) return truncate(text, max);
-  }
-  return '';
-}
-
-function cardChips(card, max = 4) {
-  const chips = [];
-  for (const node of card.querySelectorAll('.fact-chip, .impact-chip, .delta-chip, .metric')) {
-    const text = cleanText(node.textContent);
-    if (!text || chips.includes(text)) continue;
-    chips.push(truncate(text, 58));
-    if (chips.length >= max) break;
-  }
-  return chips;
+  return found;
 }
 
 function resolveHref(href, page) {
   if (!href) return '';
-  if (/^https?:\/\//i.test(href)) return href;
+  if (/^(https?:|mailto:)/i.test(href)) return href;
   if (href.startsWith('#')) return page + href;
   return href;
 }
 
-function cardUrl(card) {
-  for (const link of card.querySelectorAll('a[href]')) {
-    const href = link.getAttribute('href') || '';
-    if (/^https?:\/\//i.test(href)) return href;
+function collectCards(blocks, out) {
+  for (const block of blocks || []) {
+    if (!block || typeof block !== 'object') continue;
+    if (block.type === 'card') out.push(block);
+    else if (block.type === 'cards') collectCards(block.items || [], out);
+    else if (block.type === 'top5' || block.type === 'mmo_board') collectCards(block.items || [], out);
+  }
+}
+
+function cardBlocks(card) {
+  return card.blocks || [];
+}
+
+function firstSummary(card) {
+  const blocks = cardBlocks(card);
+  for (const block of blocks) {
+    if (block.type === 'paragraph' && block.variant !== 'small-muted' && block.variant !== 'source-line') return plain(block.text);
+    if (block.type === 'quote') return plain(block.text);
+  }
+  for (const block of blocks) {
+    if (block.type === 'tile_list' && block.items && block.items.length) return plain(block.items[0].text);
+    if (block.type === 'bullets' && block.items && block.items.length) return plain(block.items[0]);
   }
   return '';
 }
 
-function cardSources(card, page, limit = 3) {
+function cardChips(card) {
+  const chips = [];
+  const add = (value) => {
+    const label = plain(value);
+    if (label && !chips.includes(label)) chips.push(truncate(label, 58));
+  };
+  for (const block of cardBlocks(card)) {
+    if (block.type === 'fact_chips') (block.items || []).forEach(add);
+    if (block.type === 'impact_row') (block.items || []).forEach((item) => add(item.text));
+    if (block.type === 'delta_strip') (block.items || []).forEach((item) => add(item.label ? item.label + ' ' + (item.value || '') : item.text));
+  }
+  return chips.slice(0, 4);
+}
+
+function cardSources(card, page, max = 3) {
   const found = [];
   const seen = new Set();
   const add = (link) => {
-    const href = resolveHref(link.getAttribute('href'), page);
+    if (!link || !link.href) return;
+    const href = resolveHref(link.href, page);
     if (!href || /^javascript:/i.test(href) || seen.has(href)) return;
     seen.add(href);
-    found.push({ href, label: cleanText(link.textContent) || 'Source' });
+    found.push({ href, label: plain(link.label) || 'Source' });
   };
-  card.querySelectorAll('.source-row a, .small.muted a').forEach(add);
-  if (!found.length) card.querySelectorAll('a[href]').forEach(add);
-  return found.slice(0, limit);
+  for (const block of cardBlocks(card)) {
+    if (block.type === 'source_row') (block.links || []).forEach(add);
+    if (block.type === 'source_line') markdownLinks(block.text).forEach(add);
+  }
+  if (!found.length) {
+    if (card.meta) markdownLinks(card.meta).forEach(add);
+    for (const block of cardBlocks(card)) {
+      for (const value of Object.values(block)) {
+        if (typeof value === 'string') markdownLinks(value).forEach(add);
+      }
+    }
+  }
+  return found.slice(0, max);
 }
 
 function cardImage(card) {
-  const img = card.querySelector('.media-frame img, .media-embed img');
-  if (!img) return null;
-  const src = img.getAttribute('src') || '';
-  if (!src) return null;
-  return { src, alt: img.getAttribute('alt') || '' };
+  for (const block of cardBlocks(card)) {
+    if (block.type === 'media' && block.id) {
+      return { src: 'https://i.ytimg.com/vi/' + block.id + '/maxresdefault.jpg', alt: '' };
+    }
+  }
+  return null;
+}
+
+function storyFromCard(card, page) {
+  const classes = card.classes || [];
+  const type = TYPES.find((item) => classes.includes(item)) || '';
+  const kicker = (card.kicker && card.kicker.text) || (card.badge && card.badge.text) || TYPE_LABELS[type] || '';
+  let kind = (card.badge && card.badge.tone) || (card.kicker && card.kicker.tone) || (type ? type.replace('-card', '') : 'neutral');
+  if (!kind) kind = 'neutral';
+  const sources = cardSources(card, page, 3);
+  const url = (sources.find((source) => /^https?:\/\//i.test(source.href)) || {}).href || '';
+  return {
+    type,
+    title: plain(card.title || ''),
+    kicker,
+    kind,
+    meta: plain(card.meta),
+    summary: firstSummary(card),
+    chips: cardChips(card),
+    sources,
+    url,
+    page,
+    image: cardImage(card)
+  };
+}
+
+function tileStory(tile, page) {
+  const links = (tile.links || []).map((link) => ({ href: resolveHref(link.href, page), label: plain(link.label) }));
+  const url = (links.find((link) => /^https?:\/\//i.test(link.href)) || {}).href || '';
+  return {
+    type: '',
+    title: plain(tile.title || ''),
+    kicker: tile.label || '',
+    kind: BADGE_KINDS.includes(tile.status) ? KIND_ALIASES[tile.status] || tile.status : 'neutral',
+
+    meta: '',
+    summary: plain(tile.text),
+    chips: [],
+    sources: links.slice(0, 3),
+    url,
+    page,
+    image: null
+  };
 }
 
 function renderSkeletons(feed) {
@@ -591,7 +635,7 @@ function renderSkeletons(feed) {
   }
 }
 
-function makeSources(sources, page) {
+function makeSources(sources) {
   const row = document.createElement('div');
   row.className = 'story-sources';
   for (const source of sources) {
@@ -607,18 +651,14 @@ function makeSources(sources, page) {
   return row;
 }
 
-function renderStoryCard(feed, card, index, isLead) {
-  const type = cardType(card);
-  const kicker = cardKicker(card, type);
-  const kind = cardKind(card, type);
-  const meta = cardMeta(card, kicker);
-  const summary = cardSummary(card, isLead ? 250 : 155);
-  const chips = cardChips(card, isLead ? 4 : 3);
-  const sources = cardSources(card, feed.page, isLead ? 3 : 2);
-  const url = cardUrl(card);
+function renderStoryCard(feed, story, index, isLead) {
+  const summaryText = truncate(story.summary || '', isLead ? 250 : 155);
+  const chips = (story.chips || []).slice(0, isLead ? 4 : 3);
+  const sources = (story.sources || []).slice(0, isLead ? 3 : 2);
+  const url = story.url || '';
 
   const article = document.createElement('article');
-  article.className = `story-card ${isLead ? 'lead' : 'compact'}${type ? ' ' + type : ''}`.trim();
+  article.className = `story-card ${isLead ? 'lead' : 'compact'}${story.type ? ' ' + story.type : ''}`.trim();
   if (url) {
     article.classList.add('has-link');
     article.addEventListener('click', (event) => {
@@ -631,12 +671,11 @@ function renderStoryCard(feed, card, index, isLead) {
   const content = document.createElement('div');
   content.className = isLead ? 'lead-main' : 'story-body';
 
-  const image = cardImage(card);
-  if (image) {
+  if (story.image) {
     const frame = document.createElement('div');
     frame.className = isLead ? 'story-media' : 'story-thumb';
     const img = document.createElement('img');
-    img.src = image.src;
+    img.src = story.image.src;
     img.alt = '';
     img.loading = 'lazy';
     img.decoding = 'async';
@@ -652,10 +691,10 @@ function renderStoryCard(feed, card, index, isLead) {
   rank.className = 'story-rank';
   rank.textContent = String(index + 1).padStart(2, '0');
   top.append(rank);
-  if (kicker) {
+  if (story.kicker) {
     const kickerEl = document.createElement('span');
-    kickerEl.className = `story-kicker ${kind}`;
-    kickerEl.textContent = kicker;
+    kickerEl.className = `story-kicker ${story.kind || 'neutral'}`;
+    kickerEl.textContent = plain(story.kicker);
     top.append(kickerEl);
   }
   content.append(top);
@@ -669,21 +708,21 @@ function renderStoryCard(feed, card, index, isLead) {
   } else {
     titleLink.href = feed.page;
   }
-  titleLink.textContent = cardTitle(card);
+  titleLink.textContent = plain(story.title || '');
   heading.append(titleLink);
   content.append(heading);
 
-  if (meta) {
+  if (story.meta) {
     const metaLine = document.createElement('div');
     metaLine.className = 'story-meta';
-    metaLine.textContent = meta;
+    metaLine.textContent = story.meta;
     content.append(metaLine);
   }
 
-  if (summary) {
+  if (summaryText) {
     const summaryLine = document.createElement('p');
     summaryLine.className = 'story-summary';
-    summaryLine.textContent = summary;
+    summaryLine.textContent = summaryText;
     content.append(summaryLine);
   }
 
@@ -715,7 +754,7 @@ function renderStoryCard(feed, card, index, isLead) {
         const label = document.createElement('span');
         label.className = 'lead-label';
         label.textContent = 'Open sources';
-        group.append(label, makeSources(sources, feed.page));
+        group.append(label, makeSources(sources));
         aside.append(group);
       }
       article.append(aside);
@@ -738,7 +777,7 @@ function renderStoryCard(feed, card, index, isLead) {
         }
         aside.append(chipRow);
       }
-      if (sources.length) aside.append(makeSources(sources, feed.page));
+      if (sources.length) aside.append(makeSources(sources));
       article.append(aside);
     } else {
       article.classList.add('single-column');
@@ -748,14 +787,14 @@ function renderStoryCard(feed, card, index, isLead) {
   return article;
 }
 
-function renderFeed(feed, doc) {
+function renderFeed(feed, data) {
   const section = document.getElementById(feed.id);
   const grid = section.querySelector('.story-grid');
   const sub = section.querySelector('.column-sub');
-  const subtitle = doc.querySelector('.hero .subtitle');
-  if (subtitle && cleanText(subtitle.textContent)) sub.textContent = cleanText(subtitle.textContent);
+  const subtitle = data && data.meta && plain(data.meta.subtitle);
+  if (subtitle) sub.textContent = subtitle;
 
-  const stories = feed.select(doc).filter((card) => cardTitle(card)).slice(0, 5);
+  const stories = (feed.extract(data) || []).filter((story) => story.title).slice(0, 5);
   grid.replaceChildren();
 
   if (!stories.length) {
@@ -766,8 +805,8 @@ function renderFeed(feed, doc) {
     return;
   }
 
-  stories.forEach((card, index) => {
-    grid.append(renderStoryCard(feed, card, index, index === 0));
+  stories.forEach((story, index) => {
+    grid.append(renderStoryCard(feed, story, index, index === 0));
   });
 }
 
@@ -775,16 +814,15 @@ async function loadFeed(feed) {
   renderSkeletons(feed);
   const section = document.getElementById(feed.id);
   try {
-    const response = await fetch(feed.page);
+    const response = await fetch(feed.file, { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const html = await response.text();
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    renderFeed(feed, doc);
+    const data = await response.json();
+    renderFeed(feed, data);
   } catch (error) {
     const grid = section.querySelector('.story-grid');
     const message = document.createElement('p');
     message.className = 'load-error';
-    message.textContent = `Could not load the latest stories from ${feed.page}. `;
+    message.textContent = `Could not load the latest stories from ${feed.file}. `;
     const link = document.createElement('a');
     link.href = feed.page;
     link.textContent = 'Open the full section →';

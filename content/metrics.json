@@ -1,0 +1,516 @@
+{
+  "report": "wow-metrics",
+  "meta": {
+    "title": "WoW: Forever Metrics — PexegoUva News Digest — December 19, 2026",
+    "eyebrow": "PexegoUva News Digest · Azeroth Intelligence Briefing",
+    "h1": "WoW: Forever Metrics",
+    "subtitle": "Population, level distribution and raid completion — the server pulse side of the daily digest, refreshed daily alongside the news.",
+    "meta": [
+      {
+        "text": "Independent fan censuses",
+        "class": "pill community"
+      },
+      {
+        "text": "Characters ≠ unique players",
+        "class": "pill datamined"
+      },
+      {
+        "text": "Last updated Dec 19, 2026 · 15:40 CET",
+        "class": "pill",
+        "id": "last-updated"
+      },
+      {
+        "text": "Updated daily · 14:00 CET",
+        "class": "pill good"
+      }
+    ],
+    "footer_date": "December 19, 2026"
+  },
+  "content": [
+    {
+      "type": "section",
+      "id": "stats",
+      "variant": "stats",
+      "aria_labelledby": "stats-title",
+      "blocks": [
+        {
+          "type": "stats_head",
+          "number": "Server pulse",
+          "title": "Azeroth by the Numbers",
+          "subtitle": "Independent community censuses: where characters are leveling, how many tracked guilds have cleared the first raids, and who is showing up at level 60.",
+          "title_id": "stats-title",
+          "sources": [
+            {
+              "label": "Population & levels · DistillNote",
+              "href": "https://distillnote.com/meta/population",
+              "title": "Page data read Dec 19, 2026; main census dated Dec 17"
+            },
+            {
+              "label": "Raid clears · WoW Forever Progress",
+              "href": "https://wowforeverprogress.com/en/raids",
+              "title": "Raid data read Dec 19, 2026 at 15:40 CET"
+            },
+            {
+              "label": "Class mix · WoW Forever Progress",
+              "href": "https://wowforeverprogress.com/en/class-distribution",
+              "title": "Roster data read Dec 19, 2026 at 15:40 CET"
+            }
+          ],
+          "pill": {
+            "text": "Census read Dec 17 · Page data read Dec 19 · Raid/roster read Dec 19, 2026",
+            "tone": "community"
+          }
+        },
+        {
+          "type": "kpi_grid",
+          "items": [
+            {
+              "value": "10.25M",
+              "label": "characters tracked across all realms & rulesets",
+              "tone": "accent"
+            },
+            {
+              "value": "9.9%",
+              "label": "of tracked characters are level 60"
+            },
+            {
+              "value": "24",
+              "label": "median character level"
+            },
+            {
+              "value": "3,065",
+              "label": "tracked guilds with at least one raid kill"
+            }
+          ]
+        },
+        {
+          "type": "chart_grid",
+          "items": [
+            {
+              "type": "chart_card",
+              "title": "Characters by level band",
+              "subtitle": "Share of 10,253,882 tracked characters, level 10+",
+              "wide": true,
+              "pill": "Census · Dec 17",
+              "blocks": [
+                {
+                  "type": "bar_chart",
+                  "items": [
+                    {
+                      "label": "10–19",
+                      "width": "37.6%",
+                      "classes": [],
+                      "value": "37.6%",
+                      "count": "3.86M"
+                    },
+                    {
+                      "label": "20–29",
+                      "width": "23.8%",
+                      "classes": [],
+                      "value": "23.8%",
+                      "count": "2.44M"
+                    },
+                    {
+                      "label": "30–39",
+                      "width": "13.9%",
+                      "classes": [],
+                      "value": "13.9%",
+                      "count": "1.42M"
+                    },
+                    {
+                      "label": "40–49",
+                      "width": "9.2%",
+                      "classes": [],
+                      "value": "9.2%",
+                      "count": "943K"
+                    },
+                    {
+                      "label": "50–59",
+                      "width": "5.5%",
+                      "classes": [],
+                      "value": "5.5%",
+                      "count": "569K"
+                    },
+                    {
+                      "label": "**60**",
+                      "width": "9.9%",
+                      "classes": [
+                        "highlight"
+                      ],
+                      "value": "9.9%",
+                      "count": "1.02M"
+                    }
+                  ],
+                  "aria_label": "Level distribution: 10–19 is 37.6%, 20–29 is 23.8%, 30–39 is 13.9%, 40–49 is 9.2%, 50–59 is 5.5%, level 60 is 9.9%."
+                }
+              ]
+            },
+            {
+              "type": "chart_card",
+              "title": "Who has finished the first raids?",
+              "subtitle": "Full-clear rate among tracked guilds with a kill in that raid, plus boss-by-boss kills",
+              "wide": true,
+              "pill": "Live · Dec 19",
+              "blocks": [
+                {
+                  "type": "raid_chart",
+                  "bars": [
+                    {
+                      "label": "Barrow Deeps",
+                      "width": "15.0%",
+                      "classes": [
+                        "red",
+                        "nonzero"
+                      ],
+                      "value": "15.0%",
+                      "count": "422 / 2,807",
+                      "target": "raid-panel-barrow-deeps",
+                      "aria_label": "Show Barrow Deeps bosses: 15.0%, 422 of 2,807 guilds cleared"
+                    },
+                    {
+                      "label": "Hyjal Summit",
+                      "width": "22.7%",
+                      "classes": [
+                        "violet",
+                        "nonzero"
+                      ],
+                      "value": "22.7%",
+                      "count": "650 / 2,863",
+                      "target": "raid-panel-hyjal-summit",
+                      "aria_label": "Show Hyjal Summit bosses: 22.7%, 650 of 2,863 guilds cleared"
+                    },
+                    {
+                      "label": "Onyxia’s Lair",
+                      "width": "100%",
+                      "classes": [
+                        "green"
+                      ],
+                      "value": "100%",
+                      "count": "2,155 / 2,155",
+                      "target": "raid-panel-onyxias-lair",
+                      "aria_label": "Show Onyxia’s Lair boss: 100%, 2,155 of 2,155 guilds cleared"
+                    }
+                  ],
+                  "raids": [
+                    {
+                      "id": "barrow-deeps",
+                      "name": "Barrow Deeps",
+                      "meta": "8 bosses · 15.0% cleared",
+                      "summary": [
+                        {
+                          "value": "422",
+                          "text": "guilds cleared"
+                        },
+                        {
+                          "value": "2,807",
+                          "text": "guilds with a kill"
+                        },
+                        {
+                          "text": "First clear: **ice bear** (8/8)"
+                        }
+                      ],
+                      "bosses": [
+                        {
+                          "id": "chillhowl",
+                          "name": "Chillhowl",
+                          "number": "#1",
+                          "kills": "2706",
+                          "world_first": "Rhapsody · Dec 10",
+                          "image": "assets/bosses/chillhowl-figur.webp"
+                        },
+                        {
+                          "id": "elder-tangleclaw",
+                          "name": "Elder Tangleclaw",
+                          "number": "#2",
+                          "kills": "2620",
+                          "world_first": "show face · Dec 10",
+                          "image": "assets/bosses/elder-tangleclaw-figur.webp"
+                        },
+                        {
+                          "id": "khalith-the-dreadspinner",
+                          "name": "Khalith the Dreadspinner",
+                          "number": "#3",
+                          "kills": "2609",
+                          "world_first": "Rename · Dec 10",
+                          "image": "assets/bosses/khalith-the-dreadspinner-figur.webp"
+                        },
+                        {
+                          "id": "well-of-sorrow",
+                          "name": "Well of Sorrow",
+                          "number": "#4",
+                          "kills": "2538",
+                          "world_first": "Asphalt · Dec 10",
+                          "image": "assets/bosses/well-of-sorrow-figur.webp"
+                        },
+                        {
+                          "id": "amethrax",
+                          "name": "Amethrax",
+                          "number": "#5",
+                          "kills": "2612",
+                          "world_first": "Rename · Dec 10",
+                          "image": "assets/bosses/amethrax-figur.webp"
+                        },
+                        {
+                          "id": "dellynar-songwood",
+                          "name": "Del’lynar Songwood",
+                          "number": "#6",
+                          "kills": "1433",
+                          "world_first": "ice bear · Dec 15",
+                          "fallback_mark": "DS"
+                        },
+                        {
+                          "id": "ravus-and-darlissa",
+                          "name": "Ravus and Darlissa",
+                          "number": "#7",
+                          "kills": "1337",
+                          "world_first": "Disband · Dec 15",
+                          "image": "assets/bosses/ravus-and-darlissa-figur.webp"
+                        },
+                        {
+                          "id": "sonya-darkhallow",
+                          "name": "Sonya Darkhallow",
+                          "number": "#8",
+                          "kills": "428",
+                          "world_first": "ice bear · Dec 15",
+                          "fallback_mark": "SD"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "hyjal-summit",
+                      "name": "Hyjal Summit",
+                      "meta": "13 bosses · 22.7% cleared",
+                      "summary": [
+                        {
+                          "value": "650",
+                          "text": "guilds cleared"
+                        },
+                        {
+                          "value": "2,863",
+                          "text": "guilds with a kill"
+                        },
+                        {
+                          "text": "First clear: **Vexillum** (13/13)"
+                        }
+                      ],
+                      "bosses": [
+                        {
+                          "id": "bandalar",
+                          "name": "Bandalar",
+                          "number": "#1",
+                          "kills": "2645",
+                          "world_first": "who · Dec 10",
+                          "image": "assets/bosses/bandalar-figur.webp"
+                        },
+                        {
+                          "id": "ancient-of-decay",
+                          "name": "Ancient of Decay",
+                          "number": "#2",
+                          "kills": "2580",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/ancient-of-decay-figur.webp"
+                        },
+                        {
+                          "id": "time-lost-battalion",
+                          "name": "Time-Lost Battalion",
+                          "number": "#3",
+                          "kills": "2417",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/time-lost-battalion-figur.webp"
+                        },
+                        {
+                          "id": "sylvestris-dusksong",
+                          "name": "Sylvestris Dusksong",
+                          "number": "#4",
+                          "kills": "2306",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/sylvestris-dusksong-figur.webp"
+                        },
+                        {
+                          "id": "old-gloomlurker",
+                          "name": "Old Gloomlurker",
+                          "number": "#5",
+                          "kills": "2508",
+                          "world_first": "Welcome Forever · Dec 10",
+                          "image": "assets/bosses/old-gloomlurker-figur.webp"
+                        },
+                        {
+                          "id": "gharalis-the-abyssal",
+                          "name": "Gharalis the Abyssal",
+                          "number": "#6",
+                          "kills": "2372",
+                          "world_first": "Welcome Forever · Dec 10",
+                          "image": "assets/bosses/gharalis-the-abyssal-figur.webp"
+                        },
+                        {
+                          "id": "kathris-the-haunted",
+                          "name": "Kathris the Haunted",
+                          "number": "#7",
+                          "kills": "2154",
+                          "world_first": "who · Dec 10",
+                          "image": "assets/bosses/kathris-the-haunted-figur.webp"
+                        },
+                        {
+                          "id": "anara-chillwind",
+                          "name": "Anara Chillwind",
+                          "number": "#8",
+                          "kills": "2137",
+                          "world_first": "Numen · Dec 10",
+                          "image": "assets/bosses/anara-chillwind-figur.webp"
+                        },
+                        {
+                          "id": "elder-minderel",
+                          "name": "Elder Minderel",
+                          "number": "#9",
+                          "kills": "1510",
+                          "world_first": "Numen · Dec 10",
+                          "image": "assets/bosses/elder-minderel-figur.webp"
+                        },
+                        {
+                          "id": "tracker-stillwind",
+                          "name": "Tracker Stillwind",
+                          "number": "#10",
+                          "kills": "1301",
+                          "world_first": "Numen · Dec 10",
+                          "image": "assets/bosses/tracker-stillwind-figur.webp"
+                        },
+                        {
+                          "id": "council-of-thorns",
+                          "name": "Council of Thorns",
+                          "number": "#11",
+                          "kills": "874",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/council-of-thorns-figur.webp"
+                        },
+                        {
+                          "id": "nythus-the-dreambound",
+                          "name": "Nythus the Dreambound",
+                          "number": "#12",
+                          "kills": "789",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/nythus-the-dreambound-figur.webp"
+                        },
+                        {
+                          "id": "the-wild-king",
+                          "name": "The Wild King",
+                          "number": "#13",
+                          "kills": "667",
+                          "world_first": "Vexillum · Dec 10",
+                          "image": "assets/bosses/the-wild-king-figur.webp"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "onyxias-lair",
+                      "name": "Onyxia’s Lair",
+                      "meta": "1 boss · 100% cleared",
+                      "summary": [
+                        {
+                          "value": "2,155",
+                          "text": "guilds cleared"
+                        },
+                        {
+                          "value": "2,155",
+                          "text": "guilds with a kill"
+                        },
+                        {
+                          "text": "First clear: **Hanterbart** (1/1)"
+                        }
+                      ],
+                      "bosses": [
+                        {
+                          "id": "onyxia",
+                          "name": "Onyxia",
+                          "number": "#1",
+                          "kills": "2155",
+                          "world_first": "Hanterbart · Dec 10",
+                          "image": "assets/bosses/onyxia.webp"
+                        }
+                      ]
+                    }
+                  ],
+                  "aria_label": "Raid full-clear rate. Choose a raid to show its boss breakdown.",
+                  "note": "Raid data is tracker-observed, not a Blizzard official clear rate. All 22 listed raid bosses have recorded first kills. At the Dec 19, 2026 15:40 CET capture, WoW Forever Progress tracked 422 guilds cleared in Barrow Deeps (8/8, 2,807 guilds with a kill), 650 in Hyjal Summit (13/13, 2,863 with a kill) and 2,155 Onyxia kills, with 3,065 guilds holding at least one raid kill. Boss cards show tracked guilds with a kill on each boss, its first kill and date, and figurine renders from WoW Forever Progress (Del’lynar Songwood and Sonya Darkhallow have no render on the source yet). Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill. A hidden ninth Barrow Deeps boss, Umbrinoth, is tracked separately by Warcraft Logs and excluded from this 22-boss count."
+                }
+              ]
+            },
+            {
+              "type": "chart_card",
+              "title": "Class mix at level 60",
+              "subtitle": "166,531 level-60 characters in 2,995 tracked guilds",
+              "wide": true,
+              "pill": "Roster data · Dec 19",
+              "blocks": [
+                {
+                  "type": "class_stack",
+                  "aria_label": "Level-60 class share: Paladin 13.4%, Druid 13.2%, Warrior 12.5%, Shaman 12.4%, Priest 10.9%, Hunter 10.8%, Rogue 9.4%, Mage 8.9%, Warlock 8.6%.",
+                  "items": [
+                    {
+                      "name": "Paladin",
+                      "percent": "13.4%",
+                      "width": "13.4%",
+                      "color": "#b58900"
+                    },
+                    {
+                      "name": "Druid",
+                      "percent": "13.2%",
+                      "width": "13.2%",
+                      "color": "#859900"
+                    },
+                    {
+                      "name": "Warrior",
+                      "percent": "12.5%",
+                      "width": "12.5%",
+                      "color": "#cb4b16"
+                    },
+                    {
+                      "name": "Shaman",
+                      "percent": "12.4%",
+                      "width": "12.4%",
+                      "color": "#2aa198"
+                    },
+                    {
+                      "name": "Priest",
+                      "percent": "10.9%",
+                      "width": "10.9%",
+                      "color": "#268bd2"
+                    },
+                    {
+                      "name": "Hunter",
+                      "percent": "10.8%",
+                      "width": "10.8%",
+                      "color": "#6c71c4"
+                    },
+                    {
+                      "name": "Rogue",
+                      "percent": "9.4%",
+                      "width": "9.4%",
+                      "color": "#d33682"
+                    },
+                    {
+                      "name": "Mage",
+                      "percent": "8.9%",
+                      "width": "8.9%",
+                      "color": "#dc322f"
+                    },
+                    {
+                      "name": "Warlock",
+                      "percent": "8.6%",
+                      "width": "8.6%",
+                      "color": "#839496"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "variant": "data-note",
+          "text": "**How to read this:** Census numbers count characters, not unique players, and Blizzard does not publish official population totals. DistillNote was read on Dec 19, 2026; its page header shows data read 19 Dec, while its main census table is dated Dec 17 (10,253,882 characters). WoW Forever Progress raid and roster pages were read on Dec 19, 2026 at 15:40 CET. DistillNote and WoW Forever Progress are independent fan sites with different samples, so their percentages should not be combined into one player count. The level and class charts describe different populations by design. Sources: [DistillNote population census](https://distillnote.com/meta/population) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [class distribution](https://wowforeverprogress.com/en/class-distribution). This page was generated by the “Daily WoW Forever news digest” automation on December 19, 2026."
+        }
+      ]
+    }
+  ]
+}

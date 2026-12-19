@@ -1,0 +1,805 @@
+{
+  "report": "wow-news",
+  "meta": {
+    "title": "WoW: Forever News — PexegoUva News Digest — December 19, 2026",
+    "eyebrow": "PexegoUva News Digest · Azeroth Intelligence Briefing",
+    "h1": "WoW: Forever",
+    "subtitle": "December 19, 2026 · Covering Dec 18–19: Blizzard says the recent fast patch pace will not be the norm, camping buffs now survive similar effects, and the herb hotfix keeps dividing the player base.",
+    "meta": [
+      {
+        "text": "Official sources checked",
+        "class": "pill official"
+      },
+      {
+        "text": "Community & press checked",
+        "class": "pill community"
+      },
+      {
+        "text": "Generated 2026-12-19",
+        "class": "pill"
+      }
+    ]
+  },
+  "content": [
+    {
+      "type": "summary",
+      "id": "summary",
+      "kicker": "The 30-second brief",
+      "title": "TL;DR",
+      "snapshot": "Dec 19, 2026 snapshot",
+      "tiles": [
+        {
+          "status": "live",
+          "label": "Official",
+          "title": "Blizzard says the recent fast patch pace “will not be the norm going forward”",
+          "text": "The WoW: Forever team says the frequency and size of changes over the past month were an early response to new data and players still leveling and gearing. It promises more talks about future content and systems in the new year. [Official letter · Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)"
+        },
+        {
+          "status": "live",
+          "label": "Hotfix",
+          "title": "Camping buffs now go dormant under similar effects instead of vanishing",
+          "text": "The Dec 18 hotfix makes a Camping buff provide 0 value while a similar non-Camping buff is active, then resume when that effect ends. It also fixes Warrior Iron Will, Blackmaw Hold and Maraudon loot, Barrow Deeps combat and Cache issues, and free riding training for affected Paladins and Warlocks. [Official hotfix notes · Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)"
+        },
+        {
+          "status": "debate",
+          "label": "Economy",
+          "title": "Herb prices and alchemist banks still absorb the 100% yield hotfix",
+          "text": "A forum trader reports herb prices down 40–50% on the US PvP Horde auction house and alchemists describe about 5,000g losses after the Dec 17 buff. Others call the selloff a failed hoarding bet; the debate is now about surprise changes and compensation as well as prices. [AH Flippers · Dec 18–19](https://us.forums.blizzard.com/en/wow/t/ah-flippers/2454866)"
+        },
+        {
+          "status": "debate",
+          "label": "Player mood",
+          "title": "Endgame depth, PvP queues and Hardcore expectations carry the forum load",
+          "text": "“Endgame is so shallow” has 134 posts and “PvP Battlegrounds in This Game Are Dead” has 75, while “Are you excited for Hardcore mode?” reached 52 posts on Dec 19. The official team letter drew 440 replies and 30,510 views, mixing thanks with calls to fix Warriors, PvP and the pace of changes. [Endgame thread · Dec 18–19](https://us.forums.blizzard.com/en/wow/t/2455282) · [PvP thread](https://us.forums.blizzard.com/en/wow/t/2454916)"
+        }
+      ],
+      "tile_layout": "top",
+      "timeline": {
+        "type": "timeline",
+        "label": "This week at a glance",
+        "steps": [
+          {
+            "date": "Dec 15",
+            "status": "done",
+            "event": "Second raid reset opens",
+            "state": "Final Barrow bosses accessible"
+          },
+          {
+            "date": "Dec 16",
+            "status": "done",
+            "event": "All 22 raid bosses cut",
+            "state": "Wild King listed at −60%"
+          },
+          {
+            "date": "Dec 17",
+            "status": "done",
+            "event": "Herbs doubled, Wild King corrected",
+            "state": "40% cut confirmed"
+          },
+          {
+            "date": "Dec 18",
+            "status": "done",
+            "event": "Camping buff hotfix",
+            "state": "Dungeon, raid and riding fixes"
+          },
+          {
+            "date": "Dec 19",
+            "status": "done",
+            "event": "Team letter published",
+            "state": "Fewer and smaller changes promised"
+          },
+          {
+            "date": "Feb 4",
+            "status": "next",
+            "event": "Hardcore launches",
+            "state": "Permanent-death ruleset"
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "variant": "data-note-lead",
+      "text": "**Looking for numbers?** Population, level bands and raid completion → [WoW Metrics](metrics.html) has the latest DistillNote census and WoW Forever Progress tracker reads from capture."
+    },
+    {
+      "type": "section",
+      "id": "team",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 01",
+          "title": "From the WoW: Forever Team"
+        },
+        {
+          "type": "subhead",
+          "title": "Patch Notes & Hotfixes",
+          "id": "patch-notes",
+          "icon": "notes"
+        },
+        {
+          "type": "card",
+          "id": "tuning",
+          "classes": [
+            "official-card"
+          ],
+          "kicker": {
+            "text": "Blizzard hotfix · Live",
+            "tone": "live"
+          },
+          "title": "December 18 hotfix: Camping buffs suppressed instead of removed, Iron Will fixed, dungeon and riding issues cleaned up",
+          "meta": "Blizzard · Dec 18–19",
+          "badge": {
+            "text": "Live",
+            "style": "status-badge",
+            "tone": "live"
+          },
+          "blocks": [
+            {
+              "type": "delta_strip",
+              "items": [
+                {
+                  "label": "Camping buffs",
+                  "text": "Effect paused under similar buff",
+                  "value": "0 value"
+                },
+                {
+                  "label": "Warrior Iron Will",
+                  "text": "Fear and stun reduction",
+                  "value": "Fixed"
+                },
+                {
+                  "label": "Maraudon / Blackmaw",
+                  "text": "Party loot and quest item",
+                  "value": "Shared"
+                },
+                {
+                  "label": "Paladin & Warlock",
+                  "text": "Missing apprentice riding",
+                  "value": "Free training"
+                }
+              ]
+            },
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "Camping buff resumes after overlap",
+                  "tone": "fix"
+                },
+                {
+                  "text": "Iron Will works again",
+                  "tone": "fix"
+                },
+                {
+                  "text": "Barrow Cache unlocked",
+                  "tone": "up"
+                },
+                {
+                  "text": "Gadgetzan spell fix"
+                }
+              ]
+            },
+            {
+              "type": "tile_list",
+              "items": [
+                {
+                  "label": "Camping",
+                  "text": "Camping buffs are no longer lost when a player receives a similar non-Camping buff. Developers’ notes say the Camping buff shifts to provide 0 value while the other buff is active, remains in place, and resumes when that effect expires or is cancelled. Their example: Blessing of Wisdom suppresses an active Mana Well’s 0 mp5 until Blessing of Wisdom is removed, even when the Paladin buff is the weaker effect."
+                },
+                {
+                  "label": "Classes",
+                  "text": "Warrior Iron Will now grants its reduction to fears and stuns as intended. This hotfix does not change the earlier class or raid damage tuning; it repairs the talent’s missing effect."
+                },
+                {
+                  "label": "Dungeons & raids",
+                  "text": "In Blackmaw Hold, multiple party members can loot the quest item for “The Reliquary of Tyr.” Shadowshard Fragments in Maraudon now drop for every group member, and player spells no longer behave erratically in Gadgetzan. In Barrow Deeps, players should no longer get stuck in combat inside the Seat of the Raven after Sonya Darkhallow, and Cache of the Wardens now spawns unlocked and lootable by all encounter participants."
+                },
+                {
+                  "label": "Holidays & items",
+                  "text": "The goblins of Powderfuse Port restored their Winter Wonderform, and a bug preventing some creature-specific Attack Power set bonuses from affecting Ranged Attack Power was fixed."
+                },
+                {
+                  "label": "Mounts",
+                  "text": "Paladins and Warlocks who completed their level 40 class quest but lack the apprentice riding skill can now get the training free from Danitha Morr in Bandarion Keep, Lord Grayson Shadowbreaker in Stormwind Cathedral, Zevrost in Orgrimmar or Ursula Deline at the Slaughtered Lamb in Stormwind, depending on faction and class."
+                }
+              ]
+            },
+            {
+              "type": "source_line",
+              "text": "Sources: [Blizzard forum — WoW: Forever Hotfixes, December 18, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Icy Veins summary — Dec 19](https://www.icy-veins.com/wow-forever/news/campfire-dungeon-raid-fixes-wow-forever-hotfixes-december-18th/) · [Warcraft Tavern — Dec 18](https://www.warcrafttavern.com/forever/news/camping-buffs-no-longer-completely-removed-by-class-buffs-in-wow-forever/)"
+            }
+          ]
+        },
+        {
+          "type": "subhead",
+          "title": "News & Announcements",
+          "icon": "news"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "official-card"
+              ],
+              "kicker": {
+                "text": "Blizzard · Developer letter · Confirmed"
+              },
+              "title": "WoW: Forever team says frequent, sizable changes will not be the norm",
+              "meta": "Blizzard forum · Dec 19",
+              "badge": {
+                "text": "Official · Dec 19",
+                "style": "status-badge",
+                "tone": "live"
+              },
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Pace to settle",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Early-days fixes"
+                    },
+                    {
+                      "text": "More plans in new year"
+                    }
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "“It’s our intention that the magnitude and frequency of changes over the past month will not be the norm going forward.” — Kaivax, WoW: Forever team"
+                },
+                {
+                  "type": "tile_list",
+                  "items": [
+                    {
+                      "label": "What the letter says",
+                      "text": "The team says new content produced a lot of new data, and it wanted to fix issues and make adjustments decisively while most players were still leveling and gearing. It adds that the recent scale and cadence of changes should not be expected to continue."
+                    },
+                    {
+                      "label": "What comes next",
+                      "text": "The team thanks players and says it looks forward to talking more in the new year about future content, systems and other topics. The letter sets no date for the next content patch or raid and contains no specific class or economy changes."
+                    }
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Official letter · Dec 19",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660"
+                    },
+                    {
+                      "label": "Icy Veins · Dec 19",
+                      "href": "https://www.icy-veins.com/wow-forever/news/a-letter-from-the-wow-forever-team-fewer-changes-will-be-the-norm/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "id": "pvp-gear",
+              "classes": [
+                "community-card"
+              ],
+              "kicker": {
+                "text": "Context · Episode 10 gear pitch",
+                "tone": "community"
+              },
+              "title": "Horizontal gear proposal still frames the endgame and PvP reward argument",
+              "meta": "Blizzard podcast · Dec 17–18",
+              "badge": {
+                "text": "Proposal · not live",
+                "style": "status-badge",
+                "tone": "neutral"
+              },
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Gear changes abilities"
+                    },
+                    {
+                      "text": "Bag-space worry",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Old dungeons stay relevant"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The WoW Forever Podcast Episode 10 floated horizontal progression items that alter an ability or add a talent point past its normal cap: a Rogue poison that spreads, a shorter Frost Nova that damage does not break, or Thunder Clap usable in Berserker Stance. The pitch says such gear could drop in old dungeons and newer raids. A community reply argues that keeping a different item for every boss could turn progression into bag clutter; none of this is live or dated."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [Official podcast thread — Dec 17](https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059) · [WoW Forever News — Dec 18](https://wow-forever.news/articles/wow-forever-episode-10-community-critique-of-class-design-philosophy-afece1363c6b)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "subhead",
+          "title": "Watch & Listen on YouTube",
+          "id": "videos",
+          "icon": "video"
+        },
+        {
+          "type": "video_grid",
+          "items": [
+            {
+              "id": "J8ylOW_H2iQ",
+              "title": "Wow Forever Huge News & Dev Letter!",
+              "meta": "Kaghoegaming · Dec 19, 2026 · ~5.8K views · Reporting",
+              "why": "Eleven-minute roundup whose chapters move from the official team letter to the Dec 18 hotfixes and close with final thoughts. The description and chapter list track the Blizzard forum posts rather than leaks or unnamed sources."
+            },
+            {
+              "id": "rhq_xdOiHlc",
+              "title": "Blizzard Just Changed the Economy FOREVER! | Today in WoW Forever - No-Nonsense News",
+              "meta": "RampageWoW · Dec 18, 2026 · ~8.7K views · Reporting",
+              "why": "Eight-minute news brief with chapters on herbalism, doubled mana potion drops, the Wild King correction, raid fixes and camping changes. The description labels its PvP gear segment as datamined, keeping that part separate from confirmed hotfix notes."
+            },
+            {
+              "id": "3Rdc0cDODok",
+              "title": "WOW FOREVER CAMBIA, Todas las NOVEDADES",
+              "meta": "Jabo · Dec 18, 2026 · ~43K views · Reporting",
+              "why": "Spanish-language roundup with chapters for the raid cuts, economy changes, Umbrinoth, PvP gear, classes, mounts and Hardcore. The description links Blizzard’s official hotfix notes and separates the recap from the creator’s closing opinion question."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "variant": "data-note",
+          "text": "**How videos are screened:** each watch page’s title, description and chapter list were checked, and only videos citing official notes or named data and avoiding leaks, reuploads and pure rage-bait are listed. The cards above are Reporting; view counts are approximate at capture on Dec 19, 2026."
+        },
+        {
+          "type": "subhead",
+          "title": "Developer Insights",
+          "icon": "insights"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "official-card"
+              ],
+              "kicker": {
+                "text": "Blizzard · Patch cadence"
+              },
+              "title": "The team’s letter sets a slower default and points toward new-year details",
+              "meta": "Blizzard · Dec 19",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "“It has been important that we fix issues and make adjustments decisively in these early days, while most players are still working their way through leveling and gearing up their characters.” — WoW: Forever team"
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The letter closes a month of rapid, large adjustments, including raid health cuts, class passes and the herb economy buff. It says the team intends to return to a more measured pace and will discuss future content and systems in the new year. For players, the practical signal is that the next balance or economy change is not promised at the same daily cadence, while unresolved PvP, loot and endgame complaints still have no scheduled fix in this letter. Whether the quieter period arrives before the holidays or another hotfix lands will be the first test of the message."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Source: [Blizzard — A Letter From the WoW Forever Team, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "official-card"
+              ],
+              "kicker": {
+                "text": "Blizzard · Hotfix design"
+              },
+              "title": "Camping buffs show a preference for suppression over removal",
+              "meta": "Blizzard · Dec 18–19",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "“Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expires or is cancelled.” — Blizzard Developers’ notes"
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Dec 18 fix answers complaints that a stronger class buff could wipe a player’s Camping benefit entirely. Blizzard chose a dormant state instead of deleting the buff, so Mana Well returns after Blessing of Wisdom ends. The same hotfix repairs Iron Will, group loot in Blackmaw Hold and Maraudon, Barrow Deeps combat and Cache access, Powderfuse Port’s Winter Wonderform, ranged Attack Power bonuses, and free riding training for class-quest Paladins and Warlocks. It shows the team is still actively cleaning up early-system edge cases even as it promises fewer broad changes."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Source: [Blizzard — WoW: Forever Hotfixes, Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "players",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 02",
+          "title": "What the Player Base Thinks"
+        },
+        {
+          "type": "subhead",
+          "title": "Top Themes",
+          "id": "themes",
+          "icon": "chat"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "theme-grid"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 01 · Team letter",
+                "tone": "community"
+              },
+              "title": "Players welcome the communication and ask whether the pace will hold",
+              "badge": {
+                "text": "440 replies",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The official letter thread reached 440 posts, 30,510 views and 1,680 likes by capture. Replies range from “I’m having a blast!” and “Appreciate the heads up. Definitely felt different from my past experience” to “Now address and fix warriors,” “Not sure if I enjoy seeing pugs steamroll the end game content,” and a request to “let it cook before releasing it” with no major raid rollbacks going forward. Another player asks for an update on East Coast disconnects and DDoS issues. The letter answers the cadence question only in general terms, so players are treating it as a test of follow-through."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [Letter thread — Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/2) · [“let it cook” reply — Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/9)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 02 · Herb economy",
+                "tone": "community"
+              },
+              "title": "Cheaper consumables meet a trust fight over surprise market losses",
+              "badge": {
+                "text": "Angry / divided",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "“AH Flippers” reports herb prices down 40–50% on the US PvP Horde side after the Dec 17 yield buff, calling the scale of the drop far beyond normal supply growth. In “Why the Dec 17 Herb Hotfix Broke the Social Contract,” a trader says about 5,000g in inventory vanished overnight; replies split between players calling it a failed hoarding bet and others saying the team moved too hard without warning. A separate “Herbalism Changes are a bit too much” thread and “Blizzard please crash the crusader enchant formula market” show the argument now covers compensation and communication as well as prices. The Dec 18 patch notes do not change herb yields or add compensation."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [“AH Flippers” — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/ah-flippers/2454866) · [“Social Contract” thread — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/2455268)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 03 · Endgame",
+                "tone": "community"
+              },
+              "title": "The horizontal-progression argument is now about what players do between raid nights",
+              "badge": {
+                "text": "134–357 posts",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "“Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” (134 posts, 1,721 views) asks what remains if raiding, dungeons and PvP are removed for a month; defenders answer that the current Classic-style loop is what they bought, while critics call horizontal progression only a slogan. The longer-running “Now what? It’s just dying” thread has 357 posts and 6,943 views. Episode 10’s gear pitch gives the debate concrete examples, and a Dec 19 thread calling hyper-specific Biome and Enemy type bonuses a good idea drew 13 replies in 30 minutes, split between agreement and dismissal."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [“Endgame is so shallow” — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/2455282) · [“Now what? It’s just dying” — Dec 16–19](https://us.forums.blizzard.com/en/wow/t/2452703) · [Biome bonuses reply — Dec 19](https://us.forums.blizzard.com/en/wow/t/2455966)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 04 · PvP",
+                "tone": "community"
+              },
+              "title": "Long queues and premade mismatch keep PvP complaints separate from hotfix news",
+              "badge": {
+                "text": "Frustrated",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "“PvP Battlegrounds in This Game Are Dead” (75 posts, 875 views) describes Alliance groups with roughly 4K–5K health meeting Horde premades at 8K–10K health; Horde posters answer that WSG queues are rough for them too. “WoW Forever PvP Is Broken – 3-Hour Queues Just to Get Farmed by Premades?” says AP and Darkshore Islands waits approached three hours, and “90% of all WSG as horde is vs Ally premade” argues solo players keep meeting coordinated groups. The Dec 18 hotfix has no PvP queue or matchmaking changes, and the team letter names no PvP fix."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [“PvP Battlegrounds… Dead” — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/2454916) · [“3-Hour Queues” — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/2454832) · [“90% of WSG” — Dec 19](https://us.forums.blizzard.com/en/wow/t/2455860)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 05 · Loot rules",
+                "tone": "community"
+              },
+              "title": "Need-versus-greed disputes revive calls for optional Personal Loot",
+              "badge": {
+                "text": "Contested",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "“Personal Loot” has 175 posts, 1,613 views and 194 likes, with the author arguing that loot distribution is harder than bosses for PUGs and guilds and proposing Personal Loot as a quality-of-life option. Replies warn it is “inherently anti-social” in a game built around reputation, while a simpler “Bind on Need” rule draws support. The Dec 19 “Instance rolling” thread (72 posts, 361 views) describes a low-level rogue rolling need on a hunter weapon in a dungeon and blames megaservers for eroding community trust. The current game uses group need/greed; no Personal Loot change has been announced."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [“Personal Loot” — Dec 18–19](https://us.forums.blizzard.com/en/wow/t/personal-loot/2454800) · [“Instance rolling” — Dec 19](https://us.forums.blizzard.com/en/wow/t/2455906)"
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card",
+                "theme-card"
+              ],
+              "kicker": {
+                "text": "Theme 06 · Hardcore",
+                "tone": "community"
+              },
+              "title": "Hardcore draws real interest and a resource-cost backlash before Feb 4",
+              "badge": {
+                "text": "Split",
+                "style": "pill",
+                "tone": "community"
+              },
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Dec 19 “Are you excited for Hardcore mode?” thread (52 posts, 316 views) has players planning careful roads to 60 and looking forward to death logs again, while other replies tell them to hit 60 on normal first. The older “Hardcore is a waste of resources” thread has 142 posts, 2,445 views and 246 likes, arguing class bugs and balance need attention more than a niche mode and questioning character restorations. Blizzard’s official Hardcore date remains Feb 4; no new Hardcore details arrived in the Dec 18 hotfix or Dec 19 letter."
+                },
+                {
+                  "type": "source_line",
+                  "text": "Sources: [“Are you excited…” — Dec 19](https://us.forums.blizzard.com/en/wow/t/2455903) · [“Waste of resources” — Dec 17–19](https://us.forums.blizzard.com/en/wow/t/2453469) · [Blizzard · Hardcore Feb 4](https://worldofwarcraft.blizzard.com/en-gb/news/24319210)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "deep_summary",
+          "id": "deep-summary",
+          "title_id": "deep-summary-title",
+          "title": "Deep Summary — A Slower Patch Promise Meets a Still-Restless Player Base",
+          "intro": "The Dec 18 hotfix and Dec 19 team letter mark a turn from emergency tuning toward cleanup and expectation-setting. The forums show that trust, endgame purpose and PvP fairness will not be settled by a quieter calendar alone. [Blizzard team letter, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Dec 18 hotfix notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [WoW: Forever Metrics](metrics.html)",
+          "takeaways": [
+            {
+              "num": "01",
+              "title": "The letter lowers expectations for daily changes without withdrawing Blizzard’s right to hotfix.",
+              "text": "The team says the magnitude and frequency of changes over the past month will not be the norm, framing them as necessary fixes while most players leveled and geared. That gives raiders and traders a reason to expect fewer whiplash adjustments, but it is not a freeze: the letter contains no promise to stop hotfixes, and the Dec 18 hotfix published early Dec 19 CET. The practical test is whether the next balance or economy issue is handled with more notice and a narrower scope. Players who cheered “Appreciate the heads up” and those asking the team to “let it cook” are asking the same thing: predictable changes matter as much as the changes themselves. [Official letter, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
+              "tag": "Patch cadence"
+            },
+            {
+              "num": "02",
+              "title": "Cheaper consumables help raiders, while surprise implementation leaves gatherers and traders exposed.",
+              "text": "The Dec 17 herb changes doubled ordinary node yields, added a 1–3% bonus Black Lotus chance on high-level herbs and doubled mana potion drops, with eight cooking recipes and the Enchant Bracer - Agility formula made easier to get. Those levers lower raid costs, but they also cut the value of stock players already held. A trader reports 5,000g vanishing overnight, and another sees herb prices fall 40–50% on one auction house. Supporters call that a normal market correction; critics see a communication failure. The Dec 18 camping-buff fix protects buff value, not inventory value, so Blizzard will need to decide whether better advance notice or compensation is part of its slower, steadier approach. [Icy Veins hotfix summary](https://www.icy-veins.com/wow-forever/news/campfire-dungeon-raid-fixes-wow-forever-hotfixes-december-18th/) · [AH Flippers thread](https://us.forums.blizzard.com/en/wow/t/ah-flippers/2454866)",
+              "tag": "Economy trust"
+            },
+            {
+              "num": "03",
+              "title": "Faster raid clears shift the retention question to what players do outside lockouts.",
+              "text": "With raid bosses cut and the tracker showing thousands of guilds logging kills, the complaint has shifted from “we cannot clear” to “there is nothing else to do.” The 134-post endgame thread and the 357-post “Now what?” thread ask for horizontal goals, while Episode 10 proposes situational gear that changes abilities and keeps old dungeons useful. The counterargument is inventory burden and the Classic-style loop players expected. The Dec 19 letter says future systems will be discussed in the new year, so the immediate risk is a holiday lull before concrete plans arrive. Hardcore on Feb 4 offers one answer to the content gap, but it targets a different audience than level-60 raiders asking for progression. [Endgame thread](https://us.forums.blizzard.com/en/wow/t/2455282) · [Episode 10 podcast thread](https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059)",
+              "tag": "Endgame purpose"
+            },
+            {
+              "num": "04",
+              "title": "PvP fairness remains detached from the PvE tuning cycle.",
+              "text": "The Dec 18 hotfix repairs PvE dungeon and raid bugs, and the letter addresses the broad pace of PvE and economy changes. PvP threads describe a different game: 3-hour queues, solo players meeting coordinated premades, gear gaps and AFK teammates. Those complaints appear in multiple active threads rather than one, which makes them harder to dismiss as a single unhappy group. Until matchmaking or premade rules change, PvP players have little in the letter to act on beyond the promise of more communication. If Hardcore and the next content patch take developer attention, PvP frustration is likely to stay the loudest unresolved issue on the forum. [3-hour queue thread](https://us.forums.blizzard.com/en/wow/t/2454832) · [“PvP Battlegrounds… Dead”](https://us.forums.blizzard.com/en/wow/t/2454916)",
+              "tag": "PvP divide"
+            },
+            {
+              "num": "05",
+              "title": "Five signals for the holiday window and the new-year plans.",
+              "text": "Watch whether Blizzard follows the letter with a quiet week or another hotfix, and whether any blue post answers the PvP queue or premade threads. Track herb, flask and mana potion prices plus auction-house listings to see whether the 40–50% price drop settles and whether alchemists keep pressing for compensation. Watch whether the team responds to Personal Loot and Instance rolling threads or clarifies loot etiquette, and whether Episode 10’s horizontal-gear pitch returns with concrete bag or reward safeguards in the new-year content talks. Finally, track Hardcore’s Feb 4 launch details, the next raid reset clear counts on the [Metrics dashboard](metrics.html), and whether the East Coast disconnect reports receive an official update. [Dec 18 hotfix](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Team letter](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
+              "tag": "What to watch next"
+            }
+          ]
+        },
+        {
+          "type": "feedback_grid",
+          "columns": [
+            {
+              "subhead": {
+                "type": "subhead",
+                "title": "Praise",
+                "id": "praise-title",
+                "icon": "check"
+              },
+              "card": {
+                "type": "card",
+                "classes": [
+                  "positive"
+                ],
+                "blocks": [
+                  {
+                    "type": "bullets",
+                    "items": [
+                      "Players thanked the team for direct communication on the Dec 19 letter: replies included “I’m having a blast!”, “Appreciate the heads up. Definitely felt different from my past experience.” and “Thanks for the update blizzard! We all appreciate the hard work you guys are putting into this game!” [Letter thread, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
+                      "“Thank you for restoring dungeon xp. This is great news.” appears in the same thread, highlighting appreciation for recent dungeon experience changes even as players debate raid nerfs. [Reply, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/5)",
+                      "The Dec 18 hotfix makes Camping buffs survive overlapping class buffs instead of disappearing, and fixes Iron Will, group quest loot in Blackmaw Hold, Maraudon shard drops and Barrow Deeps Cache access. [Official hotfix notes, Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)",
+                      "Some players support horizontal ideas: “I actually think hyper-specific ‘Biome’ and ‘Enemy type’ bonuses are a great idea” drew agreement for rewards that make old zones matter, even as others rejected the pitch. [Biome bonuses thread, Dec 19](https://us.forums.blizzard.com/en/wow/t/2455966)",
+                      "Hardcore interest stays visible: players in the Dec 19 thread say they plan careful leveling runs and look forward to death logs returning, while others recommend finishing a normal level-60 first. [Hardcore thread, Dec 19](https://us.forums.blizzard.com/en/wow/t/2455903)"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "subhead": {
+                "type": "subhead",
+                "title": "Complaints & Concerns",
+                "id": "concerns-title",
+                "icon": "alert"
+              },
+              "card": {
+                "type": "card",
+                "classes": [
+                  "negative"
+                ],
+                "blocks": [
+                  {
+                    "type": "bullets",
+                    "items": [
+                      "Economy whiplash: “AH Flippers” reports herbs down 40–50% and “Why the Dec 17 Herb Hotfix Broke the Social Contract” describes a 5,000g loss, with players asking why a 100% yield change arrived without notice or compensation. [AH Flippers, Dec 18–19](https://us.forums.blizzard.com/en/wow/t/ah-flippers/2454866) · [Social Contract thread](https://us.forums.blizzard.com/en/wow/t/2455268)",
+                      "Endgame direction: “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” (134 posts) and “Now what? It’s just dying” (357 posts) say raids, dungeons and PvP leave little to do between lockouts. [Endgame thread](https://us.forums.blizzard.com/en/wow/t/2455282) · [“Now what?” thread](https://us.forums.blizzard.com/en/wow/t/2452703)",
+                      "PvP wait and premades: “PvP Battlegrounds in This Game Are Dead” (75 posts), “WoW Forever PvP Is Broken – 3-Hour Queues…” and “90% of all WSG as horde is vs Ally premade” report long queues, gear gaps and coordinated opponents against solo players. [Battlegrounds thread](https://us.forums.blizzard.com/en/wow/t/2454916) · [Queue thread](https://us.forums.blizzard.com/en/wow/t/2454832)",
+                      "Loot trust: “Personal Loot” (175 posts) and “Instance rolling” (72 posts) describe ninja rolls, megaserver anonymity and need/greed disputes; replies disagree over whether optional Personal Loot or a Bind-on-Need rule is the fix. [Personal Loot thread](https://us.forums.blizzard.com/en/wow/t/personal-loot/2454800) · [Instance rolling thread](https://us.forums.blizzard.com/en/wow/t/2455906)",
+                      "Pace and persistent bugs: replies to the team letter ask for fixes to Warriors, East Coast disconnects and PvP, and warn against major raid rollbacks; “Hardcore is a waste of resources” (142 posts) argues bug fixes should come first. [Letter thread](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Hardcore resources thread](https://us.forums.blizzard.com/en/wow/t/2453469)"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "id": "sentiment"
+        },
+        {
+          "type": "subhead",
+          "title": "Notable Threads / Posts",
+          "id": "threads",
+          "icon": "thread"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "thread-grid"
+          ],
+          "items": [
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
+              "pill": {
+                "text": "Official forum",
+                "tone": "official"
+              },
+              "title": "“A Letter From the WoW Forever Team”",
+              "meta": "WoW: Forever forum · Dec 19 · 440 posts · 30,510 views · 1,680 likes — the team says recent change volume will not be the norm and promises new-year talks; replies mix thanks with Warrior, PvP and pacing requests."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/ah-flippers/2454866",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“AH Flippers”",
+              "meta": "WoW: Forever forum · Dec 18–19 · 86 posts · 1,758 views · 80 likes — players track a 40–50% herb price drop on the US PvP Horde auction house after the Dec 17 yield hotfix."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2455268",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Why the Dec 17 Herb Hotfix Broke the Social Contract (Blizzard vs. Locke & Hobbes)”",
+              "meta": "WoW: Forever forum · Dec 18–19 · 139 posts · 2,271 views · 287 likes — a trader describes 5,000g lost overnight while replies debate surprise changes versus market risk."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2455282",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Endgame is so shallow, where is the horizonal progression Bilzz sold us on?”",
+              "meta": "WoW: Forever forum · Dec 18–19 · 134 posts · 1,721 views · 148 likes — asks what players do outside raids and dungeons, with defenders calling the Classic loop enough."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/personal-loot/2454800",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Personal Loot”",
+              "meta": "WoW: Forever forum · Dec 18–19 · 175 posts · 1,613 views · 194 likes — proposes optional Personal Loot for PUGs; replies warn it undercuts reputation and suggest Bind-on-Need instead."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2454916",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“PvP Battlegrounds in This Game Are Dead”",
+              "meta": "WoW: Forever forum · Dec 18–19 · 75 posts · 875 views · 41 likes — describes 4K–5K health Alliance PUGs against 8K–10K Horde premades, with both factions trading queue complaints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "id": "sources",
+      "paragraphs": [
+        "**Official & confirmed:** Blizzard’s pinned WoW: Forever hotfix thread supplied the December 18 changes and exact Developers’ notes; the official “A Letter From the WoW Forever Team” topic supplied the December 19 letter and direct quotations. **Community & press:** Icy Veins, Warcraft Tavern and WoW Forever News supplied summaries and context for the hotfix, letter, Episode 10 horizontal-gear discussion and mount report; the official WoW: Forever forum threads supplied player sentiment with post, view and like counts read at capture. **Rumours, datamined and speculation:** no anonymous leak or datamined claim is presented as confirmed; the Episode 10 gear pitch is an announced design discussion, not live content, and the linked video that mentions datamined PvP gear labels it as such. Forum counts are approximate at capture time on December 19, 2026. YouTube watch pages were screened by title, description and chapter list; all three listed videos are classified Reporting and their view counts are approximate at capture. Raid, population and class statistics belong to the separate [WoW: Forever Metrics](metrics.html) page and are not presented here as news. This page was generated by the “Daily WoW Forever news digest” automation on December 19, 2026 (captured 15:40 CET)."
+      ]
+    }
+  ]
+}

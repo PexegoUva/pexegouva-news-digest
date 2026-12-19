@@ -8,11 +8,14 @@ import sys
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import render  # noqa: E402
+
 WH40K_BASE = "https://wahapedia.ru/wh40k11ed/"
 AOS_BASE = "https://wahapedia.ru/aos4/"
 ROOT = Path(__file__).resolve().parent.parent
 OUT_FILE = ROOT / "data" / "wahapedia.js"
-CONTENT_FILE = ROOT / "content" / "games-workshop.html"
+CONTENT_FILE = ROOT / "content" / "games-workshop.json"
 
 UNITS_40K = [
     ("Beastboss on Squigosaur", "ORK"),
@@ -297,7 +300,8 @@ AOS_FACTIONS = [
 def extract_unit_chip_labels():
     if not CONTENT_FILE.exists():
         return []
-    markup = CONTENT_FILE.read_text(encoding="utf-8")
+    data = json.loads(CONTENT_FILE.read_text(encoding="utf-8"))
+    markup = render.render_report("games-workshop", data)
     labels = []
     for raw in re.findall(r'<span class="unit-chip[^"]*"[^>]*>(.*?)</span>', markup, re.S):
         text = re.sub(r"<[^>]+>", "", raw)

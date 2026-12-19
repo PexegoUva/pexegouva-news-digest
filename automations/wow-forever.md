@@ -1,0 +1,227 @@
+# Daily WoW Forever report
+
+Build today's World of Warcraft: Forever report by replacing **only** these two
+data files in `/Users/pexegouva/OwnRepositories/wow-forever-digest`:
+
+1. `content/index.json` (`report: "wow-news"`) → renders `index.html`
+2. `content/metrics.json` (`report: "wow-metrics"`) → renders `metrics.html`
+
+Cover only the current run's news window (last 24 hours, with verified context
+where useful). This is a latest-only report: each run fully replaces both JSON
+files. Do not create archives, dated copies, backups or extra files.
+
+## Data contract
+
+Read `docs/CONTENT-SCHEMA.md` and copy the shapes in the current
+`content/index.json` and `content/metrics.json`. The site shell, CSS, layout,
+filter, boss modal, hero and footer live in `templates/`, `assets/` and
+`scripts/render.py`. Never edit `templates/`, `scripts/`, `assets/`, root HTML
+pages, `home.html`, `data/*.js`, `sw.js`, `manifest.json` or another report's
+JSON. The only non-JSON write allowed is running
+`python3 scripts/sync-boss-details.py` when refreshing boss detail data.
+
+Run `python3 scripts/build.py` after writing the JSON. It must exit 0. The
+build validates every block, rich-text link, percentage, required section ID
+and template anchor.
+
+Keep both reports completely WoW: Forever-scoped. Do not mix in Games
+Workshop, World News or Videogames content. Stats belong only in
+`metrics.json`, news only in `index.json`.
+
+## `content/index.json` (WoW News)
+
+Meta fields:
+
+- `title`: `WoW: Forever News — PexegoUva News Digest — <run date>`
+- `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
+- `h1`: `WoW: Forever`
+- `subtitle`: `<run date> · Covering <window>: <short lead sentences>`
+- `meta`: pills such as
+  `{"class":"pill official","text":"Official sources checked"}`,
+  `{"class":"pill community","text":"Community & press checked"}`,
+  `{"class":"pill","text":"Generated <YYYY-MM-DD>"}`.
+
+Required content anchors (the template sidebar links to them):
+`summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
+`themes`, `sentiment`, `threads`, `deep-summary`, `sources`.
+
+Structure:
+
+1. `summary` block (`id: "summary"`, `tile_layout: "top"`): `The 30-second
+   brief` / `TL;DR` with 3–5 `tiles` (`live`, `scheduled`, `announced` or
+   `debate`), each with status label, headline, concise summary and inline
+   source links in `text` or `links`. Add a short `This week at a glance`
+   `timeline` when useful.
+2. A `paragraph` with `variant: "data-note-lead"` linking to `metrics.html`
+   (`Population, level bands and raid completion → WoW Metrics ...`).
+3. `section` `id: "team"` (`Section 01`, `From the WoW: Forever Team`):
+   - `subhead` `id: "patch-notes"`, `icon: "notes"`,
+     `title: "Patch Notes & Hotfixes"`, then a `card` (id `tuning`,
+     `official-card`) with kicker, title, badge/meta, `delta_strip` or
+     `impact_row`, `tile_list` grouping changes by topic/class, and a source
+     line/row.
+   - `subhead` `icon: "news"`, `title: "News & Announcements"`, then a
+     `cards` two-column grid with `official-card`/`community-card` cards; give
+     the horizontal-progression/context card `id: "pvp-gear"`.
+   - `subhead` `id: "videos"`, `icon: "video"`,
+     `title: "Watch & Listen on YouTube"`, then a `video_grid` with 2–5
+     screened videos, followed by a `paragraph` (`variant: "data-note"`)
+     explaining screening. Videos use `video_grid` (click-to-play
+     `media-embed` facade); never use direct-link video cards.
+   - `subhead` `icon: "insights"`, `title: "Developer Insights"`, then a
+     `cards` two-column grid of notable dev notes/quotes and what they signal.
+4. `section` `id: "players"` (`Section 02`, `What the Player Base Thinks`):
+   - `subhead` `id: "themes"`, `icon: "chat"`, `title: "Top Themes"`, then a
+     `cards` grid (`layout: "two"`, `classes: ["theme-grid"]`) of 3–6 theme
+     cards with evidence and links.
+   - `deep_summary` `id: "deep-summary"`, `title_id: "deep-summary-title"`:
+     4–5 substantial synthesized takeaways (not restated theme bullets), each
+     on meaning, stakes, who is affected and how themes connect. Put
+     `What to watch next` (3–5 concrete signals) in `watch_next`.
+   - `feedback_grid` `id: "sentiment"` with two columns: Praise
+     (`praise-title`) and Complaints & Concerns (`concerns-title`), each a
+     `positive`/`negative` card with a `bullets` list.
+   - `subhead` `id: "threads"`, `icon: "thread"`, `title: "Notable Threads /
+     Posts"`, then `cards` (`layout:"two"`, `classes:["thread-grid"]`) of
+     `thread_card` items: title, forum/subreddit, direct link, rough
+     engagement and one-line takeaway.
+5. `note` `id: "sources"`: paragraphs separating official/confirmed sources,
+   community & press, and rumours/datamined/speculation. Cite every claim with
+   a direct dated link. Use empty states instead of padding.
+
+## `content/metrics.json` (WoW Metrics)
+
+Meta fields:
+
+- `title`: `WoW: Forever Metrics — PexegoUva News Digest — <refresh date>`
+- `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
+- `h1`: `WoW: Forever Metrics`
+- `subtitle`: standard subtitle (`Population, level distribution and raid
+  completion — the server pulse side of the daily digest, refreshed daily
+  alongside the news.`)
+- `meta`: pills including
+  `{"class":"pill community","text":"Independent fan censuses"}`,
+  `{"class":"pill datamined","text":"Characters ≠ unique players"}`,
+  `{"class":"pill","id":"last-updated","text":"Last updated <date/time>"}`,
+  `{"class":"pill good","text":"Updated daily · 14:00 CET"}`
+- `footer_date`: `<Month D, YYYY>`
+
+Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
+`Azeroth by the Numbers`) containing:
+
+1. `stats_head` with number `Server pulse`, title `Azeroth by the Numbers`
+   (`title_id: "stats-title"`), subtitle, source chips (DistillNote
+   population, WoW Forever Progress raids and class distribution) and a pill
+   with read dates.
+2. `kpi_grid` with 4 KPIs: total tracked characters, share at level 60,
+   median level, tracked guilds with at least one raid kill.
+3. `chart_grid` with three `chart_card` items (all `wide: true`):
+   - `Characters by level band` (`bar_chart`): 10–19, 20–29, 30–39, 40–49,
+     50–59, 60 with percentages and counts; highlight level 60. Use the latest
+     DistillNote census.
+   - `Who has finished the first raids?` (`raid_chart`): raid clear bars
+     (Barrow Deeps, Hyjal Summit, Onyxia's Lair) plus tabs/panels and boss
+     cards (guilds killed, world first and date) matching `data/bosses.js`
+     boss IDs. Include the tracker data note. Run
+     `python3 scripts/sync-boss-details.py` if boss details are refreshed.
+   - `Class mix at level 60` (`class_stack`): all nine classes with
+     percentages and Solarized palette colors; include the legend data.
+   End with a `paragraph` (`variant: "data-note"`) explaining how to read the
+   censuses: characters ≠ unique players, independent fan sites with different
+   samples, as-of/read dates, and not official Blizzard population totals.
+
+If every stats source fails, retain the previous metrics numbers with their
+original as-of label and update only the refresh attempt time/pills in the
+data files. Never invent numbers or edit templates/root pages.
+
+## YouTube screening protocol (both reports)
+
+1. Open the video watch page and inspect actual title, description, chapters
+   and transcript/captions when available. Judge title AND content; never rely
+   only on a search snippet or thumbnail.
+2. Prefer the official World of Warcraft/Blizzard channel, established
+   outlets/creators doing original reporting, and videos citing Blizzard
+   posts, patch notes, build IDs/dates, in-game tests, Warcraft Logs or direct
+   developer quotes.
+3. Exclude fabricated patch notes/leaks with no primary source, AI-slop,
+   reuploads/compilations, rage-bait, misleading titles, claims contradicted
+   by official sources, speculation presented as fact and videos that only
+   cite another video.
+4. Treat ALL CAPS, `WARNING`, `INSANE`, `BROKEN`, `YOU WON'T BELIEVE`, `THIS
+   CHANGES EVERYTHING`, `EXPOSED`, `FAKE`, `SCAM`, `SECRET`, `NOBODY`, excessive
+   punctuation, `100%` and `must see` as yellow flags requiring stronger
+   evidence.
+5. Classify each included video as Official, Reporting, Analysis/Opinion or
+   Community reaction; label opinion/reaction clearly.
+6. Verify the YouTube ID, title, channel, date and approximate views. The
+   renderer uses `https://i.ytimg.com/vi/<id>/maxresdefault.jpg`; verify it
+   exists and set `"thumbnail": "hqdefault"` only when maxres is missing.
+   Never invent video IDs, view counts or quotes. Fewer good videos is better
+   than one fake or clickbait link.
+
+## Sources to check
+
+Official WoW Forever team:
+
+- Blizzard News / World of Warcraft feed: https://news.blizzard.com/en-us/feed/world-of-warcraft
+- https://worldofwarcraft.blizzard.com/en-us/news
+- Official WoW US/EU forums, blue posts and Drustvar Blue Tracker: https://drustvar.com/blue-tracker
+- Official World of Warcraft YouTube channel
+
+Community and press:
+
+- Reddit r/wowforever and r/classicwow
+- Wowhead, Icy Veins, Warcraft Tavern (https://www.warcrafttavern.com/forever/news/), MMO-Champion, Blizzard Watch, Massively Overpowered, GamesRadar/PC Gamer, Vice
+- WoW Forever News https://wow-forever.news/, halfbakedwarcraft.com, foreverchanges.pro, maxdps.com/forever/patch-notes/unlisted (label datamined/unconfirmed)
+- YouTube creators covering Forever news, reactions, raids, guides and sentiment — every candidate must pass the screening protocol
+- Interviews with Blizzard leadership
+
+Statistics (fetch fresh each daily run):
+
+- https://distillnote.com/meta/population
+- https://wowforeverprogress.com/en/raids
+- https://wowforeverprogress.com/en/class-distribution
+
+Treat official Blizzard sources as authoritative. Never invent video IDs, view
+counts, stats, quotes or sources. For stats, record each site's as-of/read
+date and keep datasets separate.
+
+## Humanizer editing pass (mandatory)
+
+Before building, load and apply `.opencode/skills/humanizer/SKILL.md` to all
+reader-facing prose strings in both JSON files: headings, tiles, paragraphs,
+chips, labels, takeaways, watch-next signals, notes, empty states and
+human-readable meta values. Edit prose only: do not invent facts, quotes,
+links, dates, numbers, names or conclusions; preserve every claim, attribution,
+date, uncertainty label and link target exactly. Do not change structure, block
+types, IDs or required labels. Never mention the humanizer, AI or editing pass
+in page copy. Re-run `python3 scripts/build.py` after editing.
+
+## Publishing
+
+1. Sync the repo first:
+
+   ```bash
+   cd /Users/pexegouva/OwnRepositories/wow-forever-digest
+   git fetch origin
+   git checkout main
+   git pull --ff-only origin main
+   ```
+
+   If checkout fails because of local changes, stop and report; do not discard
+   files.
+2. Write only `content/index.json` and `content/metrics.json` (plus optionally
+   run `python3 scripts/sync-boss-details.py` when refreshing bosses), then run
+   `python3 scripts/build.py`.
+3. After the build passes:
+
+   ```bash
+   ./scripts/publish.sh wow "Daily WoW Forever digest $(date '+%Y-%m-%d %H:%M')"
+   ```
+
+   This stages the two JSON data files, generated `index.html` and
+   `metrics.html`, and `data/bosses.js` when changed, pushes an `update/*`
+   branch, and GitHub Actions checks the build and opens/merges the PR. Do not
+   push directly to `main`, use `gh` locally or merge manually.
+4. Reply briefly with paths changed and whether the branch was pushed
+   successfully (workflow URL if available).

@@ -1,0 +1,1865 @@
+{
+  "report": "world-news",
+  "meta": {
+    "title": "World News — PexegoUva News Digest — December 19, 2026",
+    "eyebrow": "PexegoUva News Digest · Global Intelligence Briefing",
+    "h1": "World News",
+    "subtitle": "December 19, 2026 · Top 5 world stories, verified videos, investments, AI & LLMs, software development, global-shaping news and cybersecurity breaches. Includes a dedicated Cybersecurity & Data Breaches section led by brechas.es. Visual-first, verified reporting refreshed daily at 14:15 CET.",
+    "meta": [
+      {
+        "class": "pill official",
+        "text": "Verified sources only"
+      },
+      {
+        "class": "pill community",
+        "text": "Fake news & clickbait screened out"
+      },
+      {
+        "class": "pill",
+        "text": "Updated 2026-12-19 · 15:50 CET"
+      },
+      {
+        "class": "pill good",
+        "text": "Refreshes daily · 14:15 CET"
+      }
+    ]
+  },
+  "content": [
+    {
+      "type": "summary",
+      "id": "world-summary",
+      "title": "World News TL;DR",
+      "subtitle": "Scan the tiles. Tap the source chips to open the original reporting.",
+      "tiles": [
+        {
+          "status": "live",
+          "label": "South Korea",
+          "title": "Trump ties US troop presence to trade deficit in Mar-a-Lago talks",
+          "text": "Trump told President Lee Jae Myung the US could pull its 28,500 troops unless Seoul cuts the trade deficit; he cited $90bn and said he plans to meet Kim Jong-un next year. Lee said South Korea is moving toward 3.5% of GDP on defense.",
+          "links": [
+            {
+              "label": "Guardian · Dec 19",
+              "href": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            },
+            {
+              "label": "Al Jazeera · Dec 19",
+              "href": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+            }
+          ]
+        },
+        {
+          "status": "live",
+          "label": "Japan",
+          "title": "Japan approves ¥66.3tn defense plan and calls China its greatest challenge",
+          "text": "The cabinet's five-year plan raises defense spending 54% from 2022 and targets 3% of GDP by 2031, with 75% domestic weapons production and more drones and AI. Beijing called the strategy a threat to regional peace.",
+          "links": [
+            {
+              "label": "BBC · Dec 19",
+              "href": "https://www.bbc.com/news/articles/c804w4evprzko"
+            },
+            {
+              "label": "NYT · Dec 18",
+              "href": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+            }
+          ]
+        },
+        {
+          "status": "live",
+          "label": "West Bank",
+          "title": "Israel closes 50+ West Bank checkpoints in a large-scale operation",
+          "text": "The army raised readiness overnight and deployed reinforcements after an intelligence alert; it says it likely disrupted a “complex” attack. Al Jazeera and Wafa report closures across Ramallah, Nablus, Qalqilya, Salfit and Tubas; 230 people were detained over the past week.",
+          "links": [
+            {
+              "label": "Al Jazeera · Dec 19",
+              "href": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+            },
+            {
+              "label": "Times of Israel · Dec 19",
+              "href": "https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/"
+            }
+          ]
+        },
+        {
+          "status": "live",
+          "label": "El Niño",
+          "title": "El Niño drives deadly floods in Peru and Ecuador and a drought emergency in Fiji",
+          "text": "A landslide in Huancavelica killed 21 in Peru while floods in Ecuador killed 11 and left 12 missing; Paraguay reports more than 30,000 households displaced. Fiji extended its state of disaster 30 days with over 65% of monitored water sources at critical levels.",
+          "links": [
+            {
+              "label": "Guardian · Dec 19",
+              "href": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+            },
+            {
+              "label": "BBC · Dec 19",
+              "href": "https://www.bbc.com/news/articles/cknv4v5pg1leo"
+            },
+            {
+              "label": "Al Jazeera · Dec 19",
+              "href": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+            }
+          ]
+        },
+        {
+          "status": "live",
+          "label": "Markets",
+          "title": "Oil posts more than 5% weekly gain as Iran widens tanker attacks",
+          "text": "Brent rose 36 cents to close at $90.02 and WTI settled at $81.25; both gained more than 5% on the week. Iran hit at least eight tankers in 24 hours, and Verisk Maplecroft says more than half of December's recorded attacks occurred outside the Strait of Hormuz.",
+          "links": [
+            {
+              "label": "CNBC · Dec 18",
+              "href": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+            },
+            {
+              "label": "Al Jazeera · Dec 18",
+              "href": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+            }
+          ]
+        }
+      ],
+      "tile_layout": "direct"
+    },
+    {
+      "type": "update_banner",
+      "strong": "Updated December 19, 2026 at 15:50 CET.",
+      "text": "Refreshes daily at 14:15 CET · captures the previous 24 hours (Dec 18 15:50 to Dec 19 15:50 CET) with verified context from the last 7 days · tap sources for the full story."
+    },
+    {
+      "type": "section",
+      "id": "world-top",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 01",
+          "title": "Top 5 World News"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "The five stories shaping the global picture. Each card is confirmed by primary sources, wire reporting or established newsrooms."
+        },
+        {
+          "type": "stat_grid",
+          "items": [
+            {
+              "value": "$90bn",
+              "label": "US trade deficit with South Korea cited by Trump at Mar-a-Lago",
+              "tone": "down",
+              "note": "[Al Jazeera · Dec 19](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit)"
+            },
+            {
+              "value": "¥66.3tn",
+              "label": "Japan's five-year defense spending plan, up 54% from 2022",
+              "tone": "accent",
+              "note": "[BBC · Dec 19](https://www.bbc.com/news/articles/c804w4evprzko)"
+            },
+            {
+              "value": "21",
+              "label": "Deaths in the Huancavelica landslide in Peru, with 11 still missing",
+              "tone": "down",
+              "note": "[Guardian · Dec 19](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)"
+            },
+            {
+              "value": "$90.02",
+              "label": "Brent crude Friday close, up 36 cents and over 5% on the week",
+              "tone": "warn",
+              "note": "[CNBC · Dec 18](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)"
+            }
+          ],
+          "aria_label": "Global snapshot"
+        },
+        {
+          "type": "top5",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "rank": "01",
+              "kicker": {
+                "text": "South Korea · Trade & security · Verified"
+              },
+              "title": "Trump threatens to pull US troops from South Korea unless Seoul cuts the trade deficit",
+              "meta": "Guardian · Al Jazeera · AP · Dec 19",
+              "blocks": [
+                {
+                  "type": "media",
+                  "id": "OsNFtsF7elU",
+                  "title": "Trump threatens to pull US troops from South Korea 'if they can't pay us'",
+                  "meta": "Video · Associated Press · Dec 19 · 1:30 · [YouTube](https://www.youtube.com/watch?v=OsNFtsF7elU)"
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "At Mar-a-Lago on Friday, Trump told President Lee Jae Myung the US could withdraw its 28,500 troops unless Seoul reduces the US trade deficit and pays more of the military cost. He cited a $90bn deficit and said: “Hopefully we can work something out. And if we can’t, we’ll have to leave.” Lee said South Korea is moving toward a 3.5% of GDP defense target, and Trump said he planned to meet North Korea’s Kim Jong-un “sometime next year.”"
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**28,500** US troops in South Korea",
+                    "**$90bn** trade deficit cited by Trump",
+                    "**3.5%** GDP defense target cited by Lee"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · Dec 19",
+                      "href": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+                    },
+                    {
+                      "label": "AP video · Dec 19",
+                      "href": "https://www.youtube.com/watch?v=OsNFtsF7elU"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "rank": "02",
+              "kicker": {
+                "text": "Japan · Defense strategy · Verified"
+              },
+              "title": "Japan approves record ¥66.3tn defense plan and names China its greatest strategic challenge",
+              "meta": "BBC · NYT · Dec 18–19",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Japan's cabinet approved a revised national security strategy on Friday that names China its “greatest strategic challenge” and raises five-year defense spending to ¥66.3tn, a 54% increase over the 2022 plan. Prime Minister Sanae Takaichi cited a “strong sense of crisis”; the plan targets 3% of GDP by 2031, 75% domestic weapons production, and more combat drones and AI. Beijing said Tokyo was threatening regional peace."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**¥66.3tn** five-year defense plan",
+                    "**+54%** over the 2022 budget",
+                    "**3% of GDP** target by 2031"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 19",
+                      "href": "https://www.bbc.com/news/articles/c804w4evprzko"
+                    },
+                    {
+                      "label": "NYT · Dec 18",
+                      "href": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "rank": "03",
+              "kicker": {
+                "text": "Occupied West Bank · Conflict · Verified"
+              },
+              "title": "Israel closes more than 50 West Bank checkpoints and deploys reinforcements overnight",
+              "meta": "Al Jazeera · Times of Israel · Dec 19",
+              "blocks": [
+                {
+                  "type": "media",
+                  "id": "yg-sjJ67eVk",
+                  "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+                  "meta": "Video · Al Jazeera English · Dec 19 · 1:00 · [YouTube](https://www.youtube.com/watch?v=yg-sjJ67eVk)"
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Israel's military raised Central Command readiness overnight and sent additional troops across the West Bank after an intelligence alert of a potential attack. Al Jazeera and Wafa reported more than 50 checkpoints shut in Ramallah, Nablus, Qalqilya, Salfit and Tubas on Saturday morning. The army said it likely disrupted a “complex” terror plot and denied rumors of a large-scale attack; the Times of Israel says 230 people were detained over the past week in operations against Hamas and Islamic Jihad."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**50+** checkpoints closed",
+                    "**230** detained over the past week",
+                    "**“complex”** attack alert cited by IDF"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+                    },
+                    {
+                      "label": "Times of Israel · Dec 19",
+                      "href": "https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "rank": "04",
+              "kicker": {
+                "text": "Latin America & Pacific · Humanitarian · Verified"
+              },
+              "title": "El Niño brings deadly Peru and Ecuador floods and a Fiji drought emergency",
+              "meta": "Guardian · BBC · Al Jazeera · Dec 18–19",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "A burst water pipe on saturated ground sent mud and rocks through Huancavelica in Peru, killing 21 people and leaving 11 missing; 350 residents moved to shelters. Floods in San Vicente and Manta, Ecuador, killed at least 11 with 12 missing, and Paraguay reports more than 30,000 households displaced. Fiji extended its state of disaster 30 days, with 65% of monitored water sources at critical levels and significant relief unlikely before March 2027."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**21 dead** in Huancavelica, Peru",
+                    "**11 dead / 12 missing** in Ecuador floods",
+                    "**65%** of Fiji water sources critical"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · Dec 19",
+                      "href": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+                    },
+                    {
+                      "label": "BBC · Dec 19",
+                      "href": "https://www.bbc.com/news/articles/cknv4v5pg1leo"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "rank": "05",
+              "kicker": {
+                "text": "Energy & shipping · Markets · Verified"
+              },
+              "title": "Oil gains more than 5% on the week as Iran's tanker attacks spread beyond Hormuz",
+              "meta": "CNBC · Al Jazeera · Dec 18",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Brent crude rose 36 cents to close at $90.02 a barrel on Friday, while WTI fell 26 cents to settle at $81.25; both finished the week up more than 5% after a surge in tanker attacks. Iran hit at least eight oil tankers in a 24-hour span, Reuters reported, the highest single-day tally since the war began on Feb 28. Verisk Maplecroft says more than half of December's recorded attacks were outside the Strait of Hormuz."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**$90.02** Brent crude Friday close",
+                    "**8+** tankers hit in 24 hours",
+                    "**>5%** weekly gain for Brent and WTI"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 18",
+                      "href": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 18",
+                      "href": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "investments",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 02",
+          "title": "Investments"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "US market levels at the Friday Dec 18 close, captured Dec 19, 2026; oil at Friday's settlement. Not investment advice."
+        },
+        {
+          "type": "stat_grid",
+          "items": [
+            {
+              "value": "7,301.33",
+              "label": "S&P 500, +1.46% at Dec 18 close",
+              "tone": "up",
+              "note": "[CNBC · Dec 18 close](https://www.cnbc.com/quotes/.SPX)"
+            },
+            {
+              "value": "24,888.18",
+              "label": "Nasdaq Composite, +1.92% at Dec 18 close",
+              "tone": "up",
+              "note": "[CNBC · Dec 18 close](https://www.cnbc.com/quotes/.IXIC)"
+            },
+            {
+              "value": "49,574.63",
+              "label": "Dow Jones Industrial Average, +1.23% at Dec 18 close",
+              "tone": "up",
+              "note": "[CNBC · Dec 18 close](https://www.cnbc.com/quotes/.DJI)"
+            },
+            {
+              "value": "4.985%",
+              "label": "US 10-year Treasury yield, +0.014 points at Dec 18 close",
+              "tone": "warn",
+              "note": "[CNBC · Dec 18 close](https://www.cnbc.com/quotes/US10Y)"
+            }
+          ],
+          "aria_label": "Markets snapshot"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "US equities · Verified"
+              },
+              "title": "Wall Street closes higher as AI shares rebound and the 10-year yield holds near 5%",
+              "meta": "CNBC · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "S&P 500 +1.46%",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Nasdaq +1.92%",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "10Y 4.985%",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The S&P 500 rose 1.46% to 7,301.33, the Nasdaq Composite gained 1.92% to 24,888.18 and the Dow added 1.23% to 49,574.63 at Friday's close. The 10-year Treasury yield ended at 4.985%, up 0.014 points, as investors weighed a chip-led rebound against borrowing costs near 5%."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · S&P 500",
+                      "href": "https://www.cnbc.com/quotes/.SPX"
+                    },
+                    {
+                      "label": "CNBC · Nasdaq",
+                      "href": "https://www.cnbc.com/quotes/.IXIC"
+                    },
+                    {
+                      "label": "CNBC · 10-year yield",
+                      "href": "https://www.cnbc.com/quotes/US10Y"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Federal Reserve · Rates · Verified"
+              },
+              "title": "NY Fed's Williams says AI-driven inflation may require higher interest rates",
+              "meta": "CNBC · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "AI inflation risk",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Higher rates possible"
+                    },
+                    {
+                      "text": "Dot plot rethink"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "New York Fed President John Williams said AI-driven inflation likely will require higher interest rates, CNBC reported Friday. His view puts him at odds with the White House, which argues supply shocks from the Iran war and tariffs are fading. Separately, CNBC reported the Fed is debating what could replace the quarterly “dot plot” as its rate-signal tool."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Williams",
+                      "href": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+                    },
+                    {
+                      "label": "CNBC · Dot plot",
+                      "href": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card",
+            "mt-16"
+          ],
+          "kicker": {
+            "text": "Oil & shipping · Verified"
+          },
+          "title": "Brent settles at $90.02 as tanker attacks spread beyond the Strait of Hormuz",
+          "meta": "CNBC · Al Jazeera · Dec 18",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "Brent $90.02",
+                  "tone": "warn"
+                },
+                {
+                  "text": "WTI $81.25"
+                },
+                {
+                  "text": "Weekly gain over 5%",
+                  "tone": "up"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "variant": "plain",
+              "text": "Brent crude for February delivery rose 36 cents to settle at $90.02 a barrel, while January WTI fell 26 cents to $81.25. Both contracts finished the week up more than 5% after Iran hit at least eight oil tankers across the Middle East in 24 hours, Reuters reported, the highest single-day tally since the war began Feb 28. Verisk Maplecroft says more than half of December's recorded attacks on vessels happened outside the Strait of Hormuz, a shift from October and November."
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "CNBC · Dec 18",
+                  "href": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+                },
+                {
+                  "label": "Al Jazeera · Dec 18",
+                  "href": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "ai",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 03",
+          "title": "AI & LLMs"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "Models, agents, AI business and policy. Company claims are attributed to the company or outlet."
+        },
+        {
+          "type": "impact_row",
+          "items": [
+            {
+              "text": "Gemini Helium",
+              "tone": "fix"
+            },
+            {
+              "text": "GPT-Live-1.2 video"
+            },
+            {
+              "text": "Anthropic $2tn",
+              "tone": "up"
+            },
+            {
+              "text": "DeepMind resignation",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI business · Verified"
+              },
+              "title": "Anthropic closes above $2tn market cap and joins the Nasdaq-100 on Monday",
+              "meta": "CNBC · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Shares +12% Friday",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Market cap above $2tn",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Nasdaq-100 Monday"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Anthropic shares closed up 12% on Friday, lifting its market capitalization above $2 trillion for the first time after a six-day rally. The company debuted in November with a $1.8 trillion market cap after a record IPO and is set to join the Nasdaq-100 when markets open Monday. CNBC says investors are also rewarding its enterprise position and tools for hardening systems against AI-enabled attacks."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 18",
+                      "href": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Model release · Company claim"
+              },
+              "title": "Google launches Gemini Helium for coding and office tasks; GitHub Copilot adds it same day",
+              "meta": "CNBC · GitHub · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "20–30% lower coding cost claim",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Gemini Hydrogen 2× speed claim"
+                    },
+                    {
+                      "text": "Copilot GA"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Google released Gemini Helium on Friday, saying it can cut the cost of some coding tasks by 20% to 30% and complete coding turns up to twice as fast as Gemini Hydrogen. Those figures are Google's own estimates from internal tests. The model targets bug fixing and multistep office work and arrived two days after Google's limited-access Gemini Titanium security model. GitHub made Helium generally available in Copilot the same day, billed at provider list pricing."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 18",
+                      "href": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+                    },
+                    {
+                      "label": "GitHub Changelog · Dec 18",
+                      "href": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Voice & video agents · Company claim"
+              },
+              "title": "OpenAI adds live video to ChatGPT with GPT-Live-1.2",
+              "meta": "OpenAI · TechCrunch · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Full-duplex video",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Camera only when enabled"
+                    },
+                    {
+                      "text": "15 new voices"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "OpenAI introduced GPT-Live-1.2, a voice model that can listen, speak and see at the same time, letting ChatGPT users point a phone camera at objects for step-by-step guidance or translation. OpenAI says the camera is active only when live video is turned on. GPT-Live-1.2 is the default voice model for Plus, Pro, Business and Enterprise, while the Quip variant serves Free and Go users; the company also added 15 voices and API access."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "OpenAI · Dec 18",
+                      "href": "https://openai.com/index/introducing-gpt-live-1-2"
+                    },
+                    {
+                      "label": "TechCrunch · Dec 18",
+                      "href": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI safety · Verified"
+              },
+              "title": "Google DeepMind researcher resigns, warning of an “AI Chernobyl”",
+              "meta": "Guardian · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Resigned Thursday",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "“AI Chernobyl” warning",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Calls for slowdown"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Neel Nanda, a staff research scientist and lead on Google DeepMind's mechanistic interpretability team, resigned on Thursday after joining in 2023. He told the Guardian the industry is advancing too fast and risks losing the ability to monitor how models operate, warning: “What the industry should be more worried about is that they're going to cause some AI Chernobyl.” In a companion op-ed he called for slower AI development."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · Dec 18",
+                      "href": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+                    },
+                    {
+                      "label": "Guardian · Nanda op-ed",
+                      "href": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "software",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 04",
+          "title": "Software Development"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "Platform changelogs, developer tooling, engineering practice and security. Official changelogs and engineering blogs are preferred; urgent security items carry warn or down chips."
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card"
+          ],
+          "kicker": {
+            "text": "Platform changelog · Verified"
+          },
+          "title": "GitHub adds Gemini Helium to Copilot, retires older models, and lets Apps trust Actions workflows",
+          "meta": "GitHub Changelog · Dec 18",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "Gemini Helium GA in Copilot",
+                  "tone": "fix"
+                },
+                {
+                  "text": "Models deprecated Dec 18",
+                  "tone": "warn"
+                },
+                {
+                  "text": "GitHub Apps OIDC preview"
+                }
+              ]
+            },
+            {
+              "type": "tile_list",
+              "items": [
+                {
+                  "label": "Copilot",
+                  "text": "Gemini Helium is now generally available in GitHub Copilot for agentic coding and tool-assisted workflows across the Copilot app, CLI and VS Code. It is billed at provider list pricing under usage-based billing on Pro, Pro+, Max, Business and Enterprise plans; annual plans using premium requests do not include it. GitHub also deprecated several Copilot models on Dec 18, including Kimi K3, and says administrators may need to enable alternatives."
+                },
+                {
+                  "label": "Actions security",
+                  "text": "GitHub Apps added workload federation support for Actions workflows in public preview. A trusted workflow can exchange its OpenID Connect token at runtime for an installation access token, removing the need to store and rotate a GitHub App private key in repository secrets. App managers configure a policy scoping the repository, workflow file, branch and events."
+                }
+              ]
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "GitHub · Helium in Copilot",
+                  "href": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+                },
+                {
+                  "label": "GitHub · Model deprecations",
+                  "href": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+                },
+                {
+                  "label": "GitHub · Apps OIDC",
+                  "href": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Cloud spending · Verified"
+              },
+              "title": "Cloudflare adds spending limits for Workers and Durable Objects in beta",
+              "meta": "InfoQ · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Spending caps in beta",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Alerts at thresholds"
+                    },
+                    {
+                      "text": "Billable activity pauses",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Cloudflare launched Spend Management in beta, letting pay-as-you-go customers set spending limits and receive alerts for Workers and Durable Objects. When a cap is reached, Cloudflare blocks new billable invocations for the affected product while non-billable services such as static asset delivery continue. Service resumes if a customer raises the limit, disables the policy, or waits for the next billing cycle."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 19",
+                      "href": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Security engineering · Verified"
+              },
+              "title": "Microsoft moves post-quantum cryptography target to 2027 after NSA warning",
+              "meta": "CNBC · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "PQC target moved to 2027",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Was 2029"
+                    },
+                    {
+                      "text": "NSA guidance"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Microsoft now aims to protect its products and services against quantum attacks on encryption by the end of 2027, moving up a 2029 target after the National Security Agency advised vendors to accelerate post-quantum cryptography adoption. Microsoft is developing quantum computers and backed the guidance. CEO Satya Nadella wrote: “As we advance the AI frontier, we must advance safety and security with equal urgency.”"
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 18",
+                      "href": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card",
+            "mt-16"
+          ],
+          "kicker": {
+            "text": "Healthcare software · Security incident"
+          },
+          "title": "AdvancedMD keeps EHR systems offline for a second day over a “security concern”",
+          "meta": "TechCrunch · Dec 18",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "All systems offline",
+                  "tone": "down"
+                },
+                {
+                  "text": "~65,000 practitioners affected",
+                  "tone": "warn"
+                },
+                {
+                  "text": "14,000+ medical practices",
+                  "tone": "down"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "variant": "plain",
+              "text": "Cloud-based healthcare software company AdvancedMD entered a second day with all systems offline over a “security concern,” TechCrunch reported Dec 18. The outage affects electronic health records, e-prescribing, telehealth, patient portals and scheduling for about 65,000 practitioners across more than 14,000 U.S. medical practices, according to figures on the company's website. The company had not said whether a cyberattack caused the outage."
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "TechCrunch · Dec 18",
+                  "href": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "global",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 05",
+          "title": "Global-Shaping News"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "Diplomacy, conflict, trade, displacement and humanitarian developments that change the wider global picture."
+        },
+        {
+          "type": "stat_grid",
+          "items": [
+            {
+              "value": "7,500",
+              "label": "UNIFIL peacekeepers from 45 countries as the mission phases out",
+              "tone": "accent",
+              "note": "[BBC · Dec 18](https://www.bbc.com/news/articles/c65y1yde4ke1o)"
+            },
+            {
+              "value": "11,500",
+              "label": "Soldiers in the renewed UN peacekeeping mission in DR Congo",
+              "note": "[Al Jazeera · Dec 19](https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year)"
+            },
+            {
+              "value": "4,440+",
+              "label": "Somali refugees the White House says are affected by a US removal order",
+              "tone": "warn",
+              "note": "[BBC · Dec 19](https://www.bbc.com/news/articles/c60qjqldx1kxo)"
+            },
+            {
+              "value": "47",
+              "label": "Companies added to the US trade blacklist, including Megaspeed Indonesia",
+              "tone": "down",
+              "note": "[CNBC · Dec 18](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html)"
+            }
+          ],
+          "aria_label": "Global watchlist"
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Lebanon · UNIFIL · Verified"
+              },
+              "title": "Security Council approves phased UNIFIL withdrawal over the next year",
+              "meta": "BBC · Al Jazeera · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Mandate ends Dec 31",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Phased withdrawal · one year"
+                    },
+                    {
+                      "text": "60 villages destroyed · 200,000 displaced",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Security Council adopted a French-drafted resolution allowing UNIFIL to carry out limited activities, including de-mining, during a phased withdrawal over a year after the mandate ends Dec 31. The force has 7,500 peacekeepers from 45 countries. Lebanon had sought an extension; the US and Israel opposed it, while France brokered the compromise. In Israeli-occupied southern Lebanon, 60 villages have been destroyed and 200,000 people remain displaced."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 18",
+                      "href": "https://www.bbc.com/news/articles/c65y1yde4ke1o"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 18",
+                      "href": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "DR Congo · Peacekeeping · Verified"
+              },
+              "title": "Security Council unanimously extends UN mission in DR Congo to Dec 2027",
+              "meta": "Al Jazeera · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Resolution 2845"
+                    },
+                    {
+                      "text": "Until Dec 20, 2027"
+                    },
+                    {
+                      "text": "M23 offensive · Rwanda urged to withdraw",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Security Council voted unanimously to extend the UN peacekeeping mission in the Democratic Republic of the Congo for another year under Resolution 2845, adopted Friday. The mandate runs to Dec 20, 2027 and authorizes 11,500 soldiers, 600 military observers and 1,713 international police, up from about 10,500 personnel at the end of June. The text urges the Rwanda-backed M23 group to halt its offensive and calls on Rwanda to withdraw its troops; a new base in South Kivu targets the ADF."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "United States · Migration · Verified"
+              },
+              "title": "US clears removal of thousands of Somali refugees without permanent status",
+              "meta": "BBC · Al Jazeera · Dec 19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "4,440+ affected",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Removal operations cleared",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "~8,600 recent arrivals unaffected"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Secretary of State Marco Rubio issued an order Friday clearing the way to deport Somali refugees who lack permanent resident status, citing “serious adverse foreign policy consequences” and a “persistent terrorist threat.” The White House says more than 4,440 Somali nationals are affected; a refugee nonprofit says roughly 8,600 resettled since October 2022 are not covered. The order allows the Department of Homeland Security to begin removal operations against those who have not acquired green cards."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 19",
+                      "href": "https://www.bbc.com/news/articles/c60qjqldx1kxo"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 19",
+                      "href": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Trade enforcement · Verified"
+              },
+              "title": "US adds 47 companies, including Megaspeed Indonesia, to trade blacklist",
+              "meta": "CNBC · NYT · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "47 companies added",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Megaspeed Indonesia",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Follows Lutnick hearing"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The Commerce Department added 47 companies, including Megaspeed's Indonesia operation, to its Entity List on national security grounds, CNBC reported Friday. The move came a day after Commerce Secretary Howard Lutnick testified to the Senate Banking Committee about advanced Nvidia chips being diverted to China in violation of export restrictions. CNBC noted that some of the companies added are located in China, and the New York Times also reported that dozens of companies were added."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 18",
+                      "href": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+                    },
+                    {
+                      "label": "NYT · Dec 18",
+                      "href": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "id": "cybersecurity",
+      "blocks": [
+        {
+          "type": "section_head",
+          "number": "Section 06",
+          "title": "Cybersecurity & Data Breaches"
+        },
+        {
+          "type": "paragraph",
+          "variant": "topic-note",
+          "text": "Dedicated breach and cybersecurity coverage, led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting. Dates are notice or publication dates; registry entries can be incomplete or unconfirmed."
+        },
+        {
+          "type": "stat_grid",
+          "items": [
+            {
+              "value": "7,090",
+              "label": "Breach notifications to Spain’s AEPD from January to October 2026, 2.6× all of 2025",
+              "tone": "down",
+              "note": "[brechas.es · AEPD Oct 2026 report](https://brechas.es/estadisticas/)"
+            },
+            {
+              "value": "1,576",
+              "label": "Notifications to the AEPD in October 2026, 68% more than September",
+              "tone": "warn",
+              "note": "[brechas.es · AEPD](https://brechas.es/estadisticas/)"
+            },
+            {
+              "value": "80%",
+              "label": "Of 1,520 October notifications had a malicious origin",
+              "note": "[brechas.es · AEPD](https://brechas.es/estadisticas/)"
+            },
+            {
+              "value": "440",
+              "label": "Documented breaches in brechas.es across 390 companies as of Dec 19",
+              "tone": "accent",
+              "note": "[brechas.es · Dec 19](https://brechas.es/)"
+            }
+          ],
+          "aria_label": "Breach and cybersecurity snapshot"
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card"
+          ],
+          "kicker": {
+            "text": "Spain · Breach registry · Led by brechas.es"
+          },
+          "title": "Spain’s public breach registry lists 440 documented incidents across 390 companies",
+          "meta": "brechas.es · AEPD · Dec 19",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "440 breaches / 390 companies",
+                  "tone": "down"
+                },
+                {
+                  "text": "1,576 AEPD notices in October",
+                  "tone": "warn"
+                },
+                {
+                  "text": "RSS · CSV · JSON data"
+                }
+              ]
+            },
+            {
+              "type": "tile_list",
+              "items": [
+                {
+                  "label": "What brechas.es is",
+                  "text": "A public registry of security breaches and personal-data exposure in Spain created by developer Miguel Ángel Durán (midudev). Entries are dated by notice or publication, link to company notices and reporting, and carry the registry’s own risk estimates. It publishes an RSS feed and downloadable CSV/JSON data, and states it cannot guarantee that it lists every incident."
+                },
+                {
+                  "label": "Latest entries",
+                  "text": "Notices dated Dec 18 include Renfe (contact details and protected passwords), Aquaservice (name and DNI), Forus (name, email, DNI and IBAN), Chollometro (email, username and protected password) and GLS (contact and postal address). Dec 17 entries include Agencia Tributaria, Grifols (marked “Alcance por confirmar” and “Datos sin confirmar”), Hoteles RH and Todos Tus Libros; Aena was added Dec 16. The highest-risk cases of the past 30 days are Redsys, HM Hospitales, Sanitas and DomusVi."
+                },
+                {
+                  "label": "AEPD context & caveat",
+                  "text": "Brechas.es summarizes AEPD’s October 2026 report: 1,576 notifications that month, 7,090 from January to October, and an estimated 4.6 million people informed in October. It notes a single supplier failure can generate separate notifications from each affected organization, so rising notice counts do not by themselves prove more attacks; the figures reflect compliance and reporting too."
+                }
+              ]
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "brechas.es · registry",
+                  "href": "https://brechas.es/"
+                },
+                {
+                  "label": "brechas.es · RSS",
+                  "href": "https://brechas.es/rss.xml"
+                },
+                {
+                  "label": "brechas.es · AEPD stats",
+                  "href": "https://brechas.es/estadisticas/"
+                },
+                {
+                  "label": "AEPD · official",
+                  "href": "https://www.aepd.es/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spain · Transport · Verified via brechas.es"
+              },
+              "title": "Renfe confirms theft of registered users’ data after a Dec 14 intrusion",
+              "meta": "brechas.es · Renfe · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Intrusion began Dec 11",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Data extracted Dec 13",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Email, phone, card number, hashed password"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Renfe Viajeros detected unauthorised access on Dec 14 and confirmed data from users registered on its website was extracted Dec 13. Exposed fields include email, phone, the número de la tarjeta Más Renfe and a hashed password. Renfe says it has no evidence bank cards or identity documents were affected and has not disclosed how many people are affected. It notified the AEPD, the CCN and the Guardia Civil."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Renfe",
+                      "href": "https://brechas.es/brecha/renfe-2026-12-18/"
+                    },
+                    {
+                      "label": "Renfe · notice",
+                      "href": "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas"
+                    },
+                    {
+                      "label": "Infobae / EFE · Dec 18",
+                      "href": "https://www.infobae.com/espana/agencias/2026/12/18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-confirma-el-robo-de-datos-de-usuarios/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spain · E-commerce · Verified via brechas.es"
+              },
+              "title": "Chollometro says a supplier tool exposed usernames, emails and hashed passwords",
+              "meta": "brechas.es · Chollometro · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Access began Dec 3–4",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Hashed passwords copied",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Bavarian DPA notified"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "During a Dec 16 audit, Chollometro found an intruder had accessed its systems through a third-party supplier tool; access began the night of Dec 3–4 and copied user-database data. Notices went to affected users Dec 18 without a count. The data includes username, email, internal user ID and a hashed password that the site warns could be guessed for weak passwords; no payment or postal data is mentioned. Chollometro disabled the tool, changed credentials and notified Bavaria’s data protection authority."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Chollometro",
+                      "href": "https://brechas.es/brecha/chollometro-2026-12-18/"
+                    },
+                    {
+                      "label": "Chollometro · notice",
+                      "href": "https://www.chollometro.com/temas/aviso-importante-de-seguridad-por-un-acceso-no-autorizado-a-datos-de-usuarios-de-chollometro-2122111"
+                    },
+                    {
+                      "label": "Xataka · Dec 18",
+                      "href": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spain · Fitness · Verified via brechas.es"
+              },
+              "title": "Forus says customer names, DNI and IBAN may have been exposed",
+              "meta": "brechas.es · El Español · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Alleged access known Nov 11",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Name, email, DNI, IBAN",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "AEPD notified"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Gym and sports-centre chain Forus learned of a possible unauthorised access to one of its platforms on Nov 11, 2026; customers learned of the email notice on Dec 18. It has not said which platform was involved or how many people are affected. Brechas.es lists name, surname, email, DNI and IBAN as potentially exposed. Forus says it contained the incident, notified the AEPD and reported it to police, and is still investigating with outside specialists."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Forus",
+                      "href": "https://brechas.es/brecha/forus-2026-12-18/"
+                    },
+                    {
+                      "label": "El Español · Dec 18",
+                      "href": "https://www.elespanol.com/invertia/empresas/20261218/cadena-gimnasios-forus-sufre-ciberataque-logrado-robar-numeros-cuenta-dni-nombres/1003744500629_0.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spain · Pharma · Scope unconfirmed · brechas.es"
+              },
+              "title": "Grifols confirms a cyber incident, but brechas.es marks the scope as unconfirmed",
+              "meta": "brechas.es · El Español · El Folio · Dec 17–19",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Alcance por confirmar",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Datos sin confirmar",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Registry risk estimate: medium"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Grifols confirmed a cybersecurity incident on Dec 17, saying its initial assessment pointed to limited data exposure with no sensitive data and that operations continued normally. It has not said when the incident happened, what information was involved or whom it belongs to. Brechas.es explicitly marks the entry “Alcance por confirmar” and “Datos sin confirmar”; it also notes the Vortex group claimed the attack, which Grifols has not confirmed. Grifols says it contained the incident and is cooperating with authorities."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Grifols",
+                      "href": "https://brechas.es/brecha/grifols-2026-12-17/"
+                    },
+                    {
+                      "label": "El Español · Dec 17",
+                      "href": "https://www.elespanol.com/invertia/observatorios/sanidad/20261217/grifols-sufre-ciberataque-provoca-exposicion-limitada-datos-no-afecta-operaciones/1003744499306_0.html"
+                    },
+                    {
+                      "label": "El Folio · Dec 17",
+                      "href": "https://elfolio.es/ciberataque-a-grifols-exposicion-de-datos/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "two",
+          "classes": [
+            "mt-16"
+          ],
+          "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Global · Payroll breach · Verified"
+              },
+              "title": "Deloitte payroll breach affects nearly 390,000 people",
+              "meta": "SecurityWeek · Dec 18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "389,450 people",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Names, birth dates, SSNs, financial accounts",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Detected Sep 21"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Breach-notification data cited by SecurityWeek shows that 389,450 people were affected by the breach of Deloitte’s employee payroll records, which the company detected on Sept 21. Compromised information may include names, dates of birth, Social Security numbers and financial account details. The same roundup notes Booking.com warnings about identity-verification records held by a supplier and a Barnes & Noble Press outage after an attack on partner systems."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 18",
+                      "href": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+                    },
+                    {
+                      "label": "SecurityWeek · Deloitte",
+                      "href": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+                    },
+                    {
+                      "label": "Texas notification filing",
+                      "href": "https://breachtally.com/notice/tx-ag/BR-0005615"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Global · Exploited flaws · Verified"
+              },
+              "title": "CISA adds 21 flaws to its exploited catalog, including PingAM, Barracuda ESG and Drupal",
+              "meta": "CISA · The Hacker News · Dec 17–18",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "PingAM CVE-2026-133146 · 9.5",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Barracuda ESG CVE-2026-151754 · 9.2",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Drupal CVE-2026-154269",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "CISA added 21 flaws to its Known Exploited Vulnerabilities catalog, The Hacker News reported Dec 18. They include PingAM CVE-2026-133146 (CVSS 9.5), Barracuda ESG CVE-2026-151754 (9.2) and Drupal JSON:API CVE-2026-154269, with federal agencies urged to patch by Dec 20. CISA also removed two PingIDM flaws after finding insufficient evidence. The other 18 additions, tied by Italy’s CSIRT to AI-assisted exploitation campaigns, cover Zyxel, Apache Tomcat, Liferay, Grafana, Next.js Vercel, Adobe Experience Manager, F5 BIG-IP, Veeam and others."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CISA alert · Dec 17",
+                      "href": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+                    },
+                    {
+                      "label": "The Hacker News · Dec 18",
+                      "href": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+                    },
+                    {
+                      "label": "CISA KEV catalog",
+                      "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "classes": [
+            "verified-card",
+            "compact-card",
+            "mt-16"
+          ],
+          "kicker": {
+            "text": "Global · Hosting security · Verified"
+          },
+          "title": "CISA flags two exploited Acronis Backup plugin flaws in cPanel and WHM",
+          "meta": "CISA · Acronis · The Hacker News · Dec 18–19",
+          "blocks": [
+            {
+              "type": "impact_row",
+              "items": [
+                {
+                  "text": "CVE-2026-152070 · CVSS 8.8",
+                  "tone": "down"
+                },
+                {
+                  "text": "CVE-2026-152079 · CVSS 8.8",
+                  "tone": "down"
+                },
+                {
+                  "text": "Exploited in the wild",
+                  "tone": "warn"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "variant": "plain",
+              "text": "CISA added two high-severity flaws in the Acronis Backup plugin for cPanel and WHM on Linux to its KEV catalog on Dec 18 after Canada’s cyber centre reported them exploited in the wild. CVE-2026-152070 and CVE-2026-152079 both allow local privilege escalation; they affect versions before build 1.9.3.1039 and were patched in 1.9.3 HF5. Acronis advises customers running 1.9.4 to downgrade to 1.9.3 to apply the hotfix; U.S. federal agencies are urged to patch by Jan 1, 2027."
+            },
+            {
+              "type": "source_row",
+              "links": [
+                {
+                  "label": "CISA alert · Dec 18",
+                  "href": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+                },
+                {
+                  "label": "Acronis · advisory",
+                  "href": "https://security-advisory.acronis.com/updates/UPD-2612-c862-3fbe"
+                },
+                {
+                  "label": "The Hacker News · Dec 19",
+                  "href": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "deep_summary",
+      "id": "world-deep",
+      "title_id": "world-deep-title",
+      "title": "Big picture: four threads connecting today’s news",
+      "intro": "What the tiles mean when read together.",
+      "takeaways": [
+        {
+          "num": "1",
+          "title": "Trump is tying troops and trade across Asia, and Japan is already spending in response",
+          "text": "Trump told South Korea’s president he could pull 28,500 US troops unless Seoul cuts a $90bn trade deficit, while Japan approved a ¥66.3tn five-year defense plan that names China its greatest strategic challenge and targets 3% of GDP by 2031. Both allies face Washington’s demand to pay more for defense and narrow trade gaps, and Beijing is responding to Japan’s buildup as a threat. Watch whether Seoul puts a concrete spending or trade package on paper and whether Trump’s promised Kim Jong-un meeting happens."
+        },
+        {
+          "num": "2",
+          "title": "El Niño is producing floods and drought at the same time, with weak relief ahead",
+          "text": "Peru’s Huancavelica landslide killed 21 people and left 11 missing; Ecuador’s floods killed 11 with 12 missing, and Paraguay reports more than 30,000 households displaced. Fiji extended its state of disaster 30 days as 65% of monitored water sources sit at critical levels, with significant rain unlikely before March 2027. These are separate local disasters linked by the same Pacific warming pattern, which stresses food, water, transport and insurance well beyond the flooded streets."
+        },
+        {
+          "num": "3",
+          "title": "Stocks can rally while oil and 10-year yields keep the macro risk alive",
+          "text": "The S&P 500 rose 1.46% and the Nasdaq jumped 1.92% at Friday’s close, helped by Anthropic’s move above a $2tn market cap and a chip-led rebound. But Brent settled at $90.02 after a fifth-straight weekly gain above 5%, and the 10-year Treasury yield ended near 5% at 4.985%. NY Fed President Williams says AI-driven inflation may require higher rates. If energy stays elevated and yields hold near 5%, the AI-led equity rally faces a tighter discount-rate test."
+        },
+        {
+          "num": "4",
+          "title": "Breach notices are rising faster than public confirmation of each incident",
+          "text": "Spain’s brechas.es registry lists 440 breaches across 390 companies, while AEPD notifications reached 7,090 from January to October, already 2.6 times all of 2025. Some reflects compliance and duplicate notices from a single supplier failure, so the total is not a clean attack count. Confirmed notices still vary: Renfe and Chollometro detail exposed fields, while Grifols confirms an incident but brechas.es marks its scope and data unconfirmed. Globally, CISA’s catalog keeps expanding as attackers reuse older flaws and AI-assisted tools, leaving patch deadlines as the clearest defence."
+        }
+      ],
+      "watch_next": {
+        "type": "watch_next",
+        "title": "What to watch next",
+        "items": [
+          "**Dec 19–20:** Follow West Bank closures and detention figures after Israel’s overnight deployment; watch whether the UNIFIL phase-out resolution draws a formal Lebanese or Israeli response.",
+          "**Dec 20:** CISA’s federal patch deadline for the PingAM, Barracuda ESG and Drupal flaws added to the Known Exploited Vulnerabilities catalog.",
+          "**Dec 21:** Anthropic is due to join the Nasdaq-100 at the open; watch whether the $2tn AI valuation holds through the index addition.",
+          "**Jan 1, 2027:** CISA’s recommended federal deadline to patch the two exploited Acronis Backup plugin flaws in cPanel/WHM.",
+          "**January 2027:** Spain’s AEPD is expected to publish its next monthly breach notification report and brechas.es will keep adding notices; watch whether Grifols confirms the scope and whether the 440-breach count rises further.",
+          "**Through March 2027:** Fiji expects below-normal rainfall through February and little relief before March; track Peru and Ecuador recovery and any updated El Niño advisories."
+        ]
+      }
+    },
+    {
+      "type": "note",
+      "id": "world-sources",
+      "trust": [
+        {
+          "tone": "verified",
+          "text": "**Verified:** primary sources + two outlets"
+        },
+        {
+          "tone": "analysis",
+          "text": "**Analysis:** labelled separately"
+        },
+        {
+          "tone": "context",
+          "text": "**Context:** dated when older"
+        }
+      ],
+      "paragraphs": [
+        "**Sources & method.** Generated by the “World news digest — daily at 14:15” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, Guardian, NYT, DW, Al Jazeera, CNBC, Times of Israel, Associated Press, SecurityWeek, TechCrunch, The Hacker News, InfoQ, OpenAI, GitHub and others linked on each card. Market levels are from CNBC quote data at the Dec 18, 2026 close and CNBC’s Dec 18 oil report; they are not investment advice. Rumours, anonymous leaks, social-only claims, content farms and clickbait are excluded. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml) and checked against company notices, the AEPD, INCIBE, CCN-CERT, CISA, SecurityWeek, BleepingComputer, The Hacker News, The Record, SANS NewsBites and KrebsOnSecurity. brechas.es says it cannot guarantee it lists every incident; its dates are notice or publication dates and its risk levels are its own estimates. Entries marked “Alcance por confirmar” or “Datos sin confirmar,” including the Grifols notice, are presented as unconfirmed scope, not established facts. AEPD notification counts are reported with brechas.es’s caveat that one supplier failure can produce separate notices from each affected organization, so the totals are not a direct measure of attack volume. Videos are embedded only after opening the watch page to confirm channel, title, publication date, duration, embeddability and thumbnail; AP and Al Jazeera English videos are used inside the matching Top 5 cards. If no story passes verification in a topic, dated context is retained instead of padding."
+      ]
+    }
+  ]
+}
