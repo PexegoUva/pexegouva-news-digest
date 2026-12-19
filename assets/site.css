@@ -124,12 +124,12 @@ body.drawer-open { overflow: hidden; }
 .sidebar::-webkit-scrollbar { width: 6px; }
 .sidebar::-webkit-scrollbar-thumb { background: var(--base01); border-radius: 999px; }
 .sidebar-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
-.brand { display: flex; align-items: center; gap: 9px; min-width: 0; text-decoration: none; color: var(--base3); }
+.brand { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; text-decoration: none; color: var(--base3); }
 .brand:hover { color: var(--base3); }
-.brand-mark { flex: 0 0 auto; color: var(--yellow); font-size: .82rem; line-height: 1; }
+.brand:hover .brand-logo { filter: brightness(1.06); }
+.brand-logo { display: block; width: 186px; max-width: 100%; height: auto; border-radius: 10px; transition: filter .15s ease; }
 .brand-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.15; }
-.brand-text strong { color: var(--base3); font-size: .92rem; letter-spacing: -.01em; }
-.brand-text small { margin-top: 2px; color: var(--muted); font-size: .66rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.brand-text small { margin-top: 0; color: var(--muted); font-size: .66rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .sidebar-close {
   display: none; flex: 0 0 auto; width: 36px; height: 36px; padding: 0;
   align-items: center; justify-content: center; cursor: pointer;
