@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">PexegoUva</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16a3a7"/>
+      <stop offset=".55" stop-color="#0a858c"/>
+      <stop offset="1" stop-color="#006b75"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8ffdb"/>
+      <stop offset=".38" stop-color="#82ffb1"/>
+      <stop offset="1" stop-color="#35e884"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <g id="mark"><rect x="146" y="102" width="176" height="44"/><rect x="146" y="146" width="44" height="44"/><rect x="322" y="146" width="44" height="44"/><rect x="146" y="190" width="44" height="44"/><rect x="322" y="190" width="44" height="44"/><rect x="146" y="234" width="176" height="44"/><rect x="146" y="278" width="44" height="44"/><rect x="146" y="322" width="44" height="44"/><rect x="146" y="366" width="44" height="44"/></g>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <use href="#mark" fill="#30ff96" opacity=".35" filter="url(#glow)"/>
+  <use href="#mark" fill="#003b44" opacity=".35" transform="translate(0 10)"/>
+  <use href="#mark" fill="url(#ink)"/>
+</svg>
