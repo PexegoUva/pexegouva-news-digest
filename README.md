@@ -57,7 +57,7 @@ python3 scripts/build.py          # rebuild the five HTML pages from content/*.j
 python3 scripts/build.py --check  # fail if the root HTML is out of sync
 ```
 
-`scripts/render.py` owns all HTML markup and validates the JSON contract: unknown block types, missing fields, raw HTML in text values, invalid links/percentages/colors and invalid class variants fail the build. `scripts/build.py` also checks template anchors and the Games Workshop tooltip/video rules.
+`scripts/render.py` owns all HTML markup and validates the JSON contract: unknown block types, missing fields, raw HTML in text values, invalid links/percentages/colors and invalid class variants fail the build. It also renders progressive-disclosure folds: secondary report sections are collapsed by default with stat-tile previews in their summaries, deep summaries and Sources & method notes are closed by default, and every game card is a compact icon/status/fact tile whose detail opens on demand. `scripts/build.py` also checks template anchors and the Games Workshop tooltip/video rules.
 
 ### What daily automations may write
 
@@ -83,7 +83,7 @@ See [docs/CONTENT-SCHEMA.md](docs/CONTENT-SCHEMA.md) for the complete JSON block
 The frontend shell is split so every page uses the same design system and behaviour:
 
 - `assets/site.css` owns the shared design tokens, editorial layout, navigation/sidebar, filter, cards, media facades, charts, TL;DR tiles, timeline, responsive rules, focus states and reduced-motion/print modes.
-- `assets/site.js` owns the shared sidebar drawer and focus trap, reading progress, back-to-top, active TOC highlighting, digest filter, click-to-play media facades, editorial card enhancements (lead story layout, media detection, collapsible long paragraphs, broken-image fallbacks) and service-worker registration. `templates/index.html` opts into the richer WoW video action bar with `<body data-media-actions="on">`.
+- `assets/site.js` owns the shared sidebar drawer and focus trap, reading progress, back-to-top, active TOC highlighting, digest filter, click-to-play media facades, editorial card enhancements (lead story layout, media detection, collapsible long paragraphs, broken-image fallbacks), progressive-disclosure folds (auto-opening folded sections for hash targets and filter matches) and service-worker registration. `templates/index.html` opts into the richer WoW video action bar with `<body data-media-actions="on">`.
 - Each template keeps only its page-specific CSS (for example Games Workshop playbooks/Wahapedia/battlefield guides/game logos, WoW spec cards, boss modals on Metrics, and the MMO board on Videogames). Page-specific scripts live in `assets/wow-media.js` (WoW video action bar), `assets/metrics.js` (raid tabs + boss modal) and `assets/games-workshop.js` (battlefield guides + Wahapedia tooltips + official game logo injection). `home.html` keeps only its live dashboard CSS and feed renderer, which reads the report JSON files directly.
 - `scripts/publish.sh` stages only the files a report owns (plus synced data files); `site` stages the shared presentation files. `sw.js` caches the shell, data files and assets under the bumped cache version.
 - See [ADR 0005 — Shared design system and editorial component layer](docs/adr/0005-shared-design-system.md) and [ADR 0007 — Report JSON data files and deterministic renderer](docs/adr/0007-report-json-data-and-deterministic-renderer.md).

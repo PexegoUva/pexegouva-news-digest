@@ -14,11 +14,21 @@
   /* Videogames-specific card and MMO board layouts */
   .mmo-board { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
   .game-card {
-    position: relative; min-width: 0; padding: 15px 15px 13px;
+    position: relative; min-width: 0; padding: 0;
     border: 1px solid rgba(147, 161, 161, .28); border-left: 3px solid var(--cyan);
     border-radius: 14px; background: linear-gradient(160deg, rgba(10, 63, 77, .74), rgba(0, 43, 54, .72));
-    box-shadow: 0 10px 26px rgba(0, 0, 0, .16);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .16); overflow: hidden;
   }
+  .game-summary { display: block; padding: 14px 15px 13px; cursor: pointer; list-style: none; }
+  .game-summary::-webkit-details-marker { display: none; }
+  .game-summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: -2px; border-radius: 12px; }
+  .game-summary:hover .game-name { color: var(--cyan); }
+  .game-summary .fold-chevron { flex: 0 0 24px; width: 24px; height: 24px; }
+  .game-summary .fact-chips { margin-top: 9px; }
+  .game-body { padding: 0 15px 13px; }
+  .game-card[open] .game-summary { padding-bottom: 0; }
+  .game-card:not([open]) .game-summary .fact-chips { margin-bottom: 0; }
+  .game-top-right { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
   .game-card.final-fantasy { border-left-color: var(--violet); }
   .game-card.elder-scrolls { border-left-color: var(--yellow); }
   .game-card.guild-wars { border-left-color: var(--green); }
@@ -43,7 +53,6 @@
   .game-list li { position: relative; margin: 0; padding-left: 14px; color: var(--base1); font-size: .8rem; line-height: 1.48; }
   .game-list li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 5px; height: 5px; border-radius: 50%; background: var(--yellow); }
   .game-card .source-row { margin-top: 10px; }
-  .game-card .fact-chips { margin-top: 10px; }
   .game-card .bar-list { margin-top: 10px; }
   .game-card .bar-row { grid-template-columns: 92px minmax(0, 1fr) 76px; gap: 8px; }
   .game-card .source-note { margin: 10px 0 0; color: var(--muted); font-size: .76rem; line-height: 1.45; }

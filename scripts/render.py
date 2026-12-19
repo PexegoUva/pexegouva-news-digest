@@ -62,6 +62,20 @@ PARAGRAPH_VARIANTS = {
     "source-note": "source-note",
 }
 
+DEFAULT_COLLAPSED_SECTIONS = {
+    "investments",
+    "ai",
+    "software",
+    "global",
+    "cybersecurity",
+    "patch-radar",
+    "mmo-pulse",
+    "players",
+    "competitive-40k",
+    "competitive-aos",
+    "gw-community",
+}
+
 
 class RenderingError(Exception):
     pass
@@ -619,6 +633,66 @@ def render_kpi_grid(block, where: str) -> str:
     return '<div class="kpi-grid">' + "".join(cells) + "</div>"
 
 
+def count_stories(blocks) -> int:
+    total = 0
+    for block in blocks:
+        if not isinstance(block, dict):
+            continue
+        kind = block.get("type")
+        if kind in {"card", "thread_card", "game_card", "playbook_card"}:
+            total += 1
+        if kind == "video_grid" and isinstance(block.get("items"), list):
+            total += len(block["items"])
+        for key in ("blocks", "items", "columns"):
+            value = block.get(key)
+            if isinstance(value, list):
+                total += count_stories(value)
+    return total
+
+
+def compact_preview_label(value: str) -> str:
+    plain = re.sub(r"\*\*(.+?)\*\*|\*(.+?)\*", lambda m: m.group(1) or m.group(2), value)
+    plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", plain)
+    plain = " ".join(plain.split())
+    for separator in (" · ", " — ", " – ", ", "):
+        head = plain.split(separator)[0].strip()
+        if len(head) >= 10 and len(head) < len(plain):
+            plain = head
+            break
+    if len(plain) > 42:
+        cut = plain[:42]
+        if " " in cut:
+            cut = cut.rsplit(" ", 1)[0]
+        plain = cut.rstrip(" ,;:") + "…"
+    return plain
+
+
+def render_section_preview(blocks, where: str) -> str:
+    stats = next((block for block in blocks if isinstance(block, dict) and block.get("type") == "stat_grid"), None)
+    if stats and isinstance(stats.get("items"), list):
+        chips = []
+        for index, item in enumerate(stats["items"][:4]):
+            if not isinstance(item, dict):
+                continue
+            tone = item.get("tone")
+            classes = "preview-stat"
+            if tone in {"accent", "up", "down", "warn"}:
+                classes += f" {tone}"
+            value = esc(item.get("value", ""))
+            raw_label = item.get("label", "")
+            expect(isinstance(raw_label, str), f"{where}.preview[{index}].label: expected text")
+            label = esc(compact_preview_label(raw_label))
+            title = esc(" ".join(raw_label.split()))
+            chips.append(f'<span class="{classes}" title="{title}"><b>{value}</b><span>{label}</span></span>')
+        if chips:
+            return '<span class="section-preview" aria-hidden="true">' + "".join(chips) + "</span>"
+    count = count_stories(blocks)
+    if count:
+        noun = "story" if count == 1 else "stories"
+        return f'<span class="section-preview section-preview-count" aria-hidden="true"><span class="preview-count">{count} {noun}</span></span>'
+    return ""
+
+
 def render_section_head(block, where: str) -> str:
     number = text(block.get("number"), f"{where}.number")
     title = text(block.get("title"), f"{where}.title")
@@ -739,18 +813,18 @@ def render_game_card(block, where: str) -> str:
     bullets = block.get("bullets")
     expect(isinstance(bullets, list) and bullets, f"{where}.bullets: expected non-empty list")
     list_html = "".join(f"<li>{render_rich(item, f'{where}.bullets[{i}]')}</li>" for i, item in enumerate(bullets))
+    facts_html = render_fact_chips({"items": block["facts"]}, where + ".facts") if block.get("facts") else ""
     parts = [
-        f'<article class="game-card{classes}"><div class="game-top">'
-        f'<h4 class="game-name">{logo_html}{esc(name)}</h4>{status_html}</div>'
-        f'<ul class="game-list">{list_html}</ul>'
+        f'<details class="game-card fold{classes}"><summary class="game-summary">'
+        f'<div class="game-top"><h4 class="game-name">{logo_html}{esc(name)}</h4>'
+        f'<span class="game-top-right">{status_html}<span class="fold-chevron" aria-hidden="true"></span></span></div>'
+        f'{facts_html}</summary><div class="game-body"><ul class="game-list">{list_html}</ul>'
     ]
-    if block.get("facts"):
-        parts.append(render_fact_chips({"items": block["facts"]}, where + ".facts"))
     if block.get("source_note"):
         parts.append(f'<p class="source-note">{render_rich(block["source_note"], where + ".source_note")}</p>')
     if block.get("sources"):
         parts.append(render_links(block["sources"], where + ".sources"))
-    parts.append("</article>")
+    parts.append("</div></details>")
     return "".join(parts)
 
 
@@ -1039,16 +1113,27 @@ def render_deep_summary(block, where: str) -> str:
             f'<p>{render_rich(item.get("text"), f"{iw}.text")}</p></div></div>'
         )
     watch = render_watch_next(block["watch_next"], where + ".watch_next") if block.get("watch_next") else ""
+    noun = "takeaway" if len(takeaways) == 1 else "takeaways"
     return (
-        f'<section id="{esc(ident)}" class="deep-summary" aria-labelledby="{esc(title_id)}">'
-        f'<h3 id="{esc(title_id)}">{esc(title)}</h3><p>{intro}</p>'
-        f'<div class="takeaway-grid">{"".join(cards)}</div>{watch}</section>'
+        f'<details id="{esc(ident)}" class="deep-summary fold deep-fold">'
+        f'<summary class="deep-summary-summary"><span class="summary-kicker">Analysis</span>'
+        f'<span class="deep-title" id="{esc(title_id)}" role="heading" aria-level="3">{esc(title)}</span>'
+        f'<span class="fold-hint">{len(takeaways)} {noun}</span>'
+        f'<span class="fold-chevron" aria-hidden="true"></span></summary>'
+        f'<div class="deep-summary-body"><p>{intro}</p>'
+        f'<div class="takeaway-grid">{"".join(cards)}</div>{watch}</div></details>'
     )
 
 
 def render_note(block, where: str) -> str:
     ident = text(block.get("id"), f"{where}.id")
-    parts = [f'<section id="{esc(ident)}" class="note">']
+    parts = [
+        f'<details id="{esc(ident)}" class="note fold note-fold">'
+        '<summary class="note-summary"><span class="note-title">Sources &amp; method</span>'
+        '<span class="fold-hint">Reference</span>'
+        '<span class="fold-chevron" aria-hidden="true"></span></summary>'
+        '<div class="note-body">'
+    ]
     trust = block.get("trust")
     if trust:
         expect(isinstance(trust, list), f"{where}.trust: expected list")
@@ -1068,7 +1153,7 @@ def render_note(block, where: str) -> str:
         expect(isinstance(sources_list, list), f"{where}.sources_list: expected list")
         rows = "".join(f"<li>{render_rich(item, f'{where}.sources_list[{i}]')}</li>" for i, item in enumerate(sources_list))
         parts.append(f'<ul class="sources-list">{rows}</ul>')
-    parts.append("</section>")
+    parts.append("</div></details>")
     return "".join(parts)
 
 
@@ -1147,6 +1232,18 @@ def render_section(block, where: str) -> str:
     aria_attr = f' aria-labelledby="{esc(aria)}"' if aria else ""
     blocks = block.get("blocks")
     expect(isinstance(blocks, list) and blocks, f"{where}.blocks: expected non-empty list")
+    first = blocks[0]
+    if isinstance(first, dict) and first.get("type") == "section_head" and "game-head" != first.get("variant"):
+        open_attr = "" if ident in DEFAULT_COLLAPSED_SECTIONS else " open"
+        preview = render_section_preview(blocks[1:], where + ".preview")
+        body = render_blocks(blocks[1:], where + ".blocks")
+        return (
+            f'<section id="{esc(ident)}"{class_name}{aria_attr}>\n'
+            f'<details class="section-fold fold"{open_attr}>'
+            f'<summary class="section-summary">{render_section_head(first, where + ".blocks[0]")}{preview}'
+            f'<span class="fold-chevron" aria-hidden="true"></span></summary>'
+            f'<div class="section-body">{body}</div></details></section>'
+        )
     return f'<section id="{esc(ident)}"{class_name}{aria_attr}>\n' + render_blocks(blocks, where + ".blocks") + "\n</section>"
 
 

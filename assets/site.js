@@ -149,6 +149,31 @@
     requestTocUpdate();
   }
 
+  const openTargetDetails = (target) => {
+    if (!target) return;
+    let node = target;
+    while (node) {
+      if (node.tagName === 'DETAILS' && node.classList.contains('fold')) node.open = true;
+      node = node.parentElement;
+    }
+    if (target.matches('section')) {
+      const direct = target.querySelector(':scope > details.fold');
+      if (direct) direct.open = true;
+    }
+  };
+  const openHashTarget = () => {
+    const hash = decodeURIComponent((location.hash || '').slice(1));
+    if (!hash) return;
+    openTargetDetails(document.getElementById(hash));
+  };
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const hash = decodeURIComponent((link.getAttribute('href') || '').slice(1));
+    if (hash) openTargetDetails(document.getElementById(hash));
+  });
+  window.addEventListener('hashchange', openHashTarget);
+
   const TARGET_SELECTOR = '.card, .video-card, .takeaway, .game-card, .tl-card, .stat-tile, .chart-card, .thread-card, .spec-card, .ilvl-tile, .kpi';
   const WRAPPER_SELECTOR = '.grid, .video-grid, .deep-summary, .tl-grid, .mmo-board, .stat-grid, .chart-grid, .top5-grid, .takeaway-grid, .spec-grid, .ilvl-grid, .thread-grid, .vg-two, .playbook-stack, .feedback-grid';
   const filterInput = document.getElementById('digest-filter');
@@ -161,10 +186,13 @@
     const targets = all(TARGET_SELECTOR);
     const wrappers = all(WRAPPER_SELECTOR);
     const headings = all('h3').filter((heading) => !heading.closest('.card, .video-card, .deep-summary, .game-card, .tl-card'));
-    const sectionHeads = all('.section-head');
+    const sectionHeads = all('.section-head').filter((head) => !head.closest('summary'));
     const sections = all('main > section').filter((section) => section.querySelector(TARGET_SELECTOR));
     const summaries = all('.summary');
     const notes = all('.data-note, .note');
+    const foldDetails = all('details.fold');
+    const foldState = new Map();
+    let filterWasActive = false;
 
     const targetsIn = (node) => {
       if (node.matches(TARGET_SELECTOR)) return [node];
@@ -175,6 +203,10 @@
       const query = filterInput.value.trim().toLowerCase();
       const active = query.length > 0;
       document.body.classList.toggle('is-filtering', active);
+      if (active && !filterWasActive) {
+        foldState.clear();
+        foldDetails.forEach((details) => foldState.set(details, details.open));
+      }
 
       targets.forEach((el) => {
         el.hidden = active && !el.textContent.toLowerCase().includes(query);
@@ -242,6 +274,17 @@
         const inner = all(TARGET_SELECTOR, section);
         section.hidden = inner.length > 0 && inner.every((el) => el.hidden || el.closest('[hidden]'));
       });
+
+      if (active) {
+        foldDetails.forEach((details) => {
+          if (details.hidden || details.closest('[hidden]')) return;
+          const inner = targetsIn(details);
+          if (inner.some((el) => !el.hidden && !el.closest('[hidden]'))) details.open = true;
+        });
+      } else if (filterWasActive) {
+        foldState.forEach((open, details) => { details.open = open; });
+      }
+      filterWasActive = active;
 
       const count = targets.filter((el) => !el.hidden && !el.closest('[hidden]')).length;
       if (clearButton) clearButton.hidden = !active;
@@ -371,6 +414,8 @@
     makeCollapsible(paragraph, 420);
     if (paragraph.classList.contains('is-clamped')) paragraph.classList.add('is-clamped-long');
   });
+
+  openHashTarget();
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
