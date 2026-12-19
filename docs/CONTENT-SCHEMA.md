@@ -19,6 +19,15 @@ page. `home.html` reads the same JSON files for its top-story feeds.
 The JSON files are the report database: replace the whole file on each run.
 Do not create archives, backups or dated copies.
 
+## Progressive disclosure
+
+The renderer owns all folding; content JSON never adds `<details>` or toggle markup.
+
+- Top-level `section` blocks whose first block is a `section_head` render as a native `<details>` fold. When it has a `stat_grid`, the collapsed summary shows up to four stat-value previews; otherwise it shows a story count. `investments`, `ai`, `software`, `global`, `cybersecurity`, `patch-radar`, `mmo-pulse`, `players`, `competitive-40k`, `competitive-aos` and `gw-community` start collapsed; `world-top`, `steam-charts`, `launches` and `team` start open.
+- `deep_summary` and `note` blocks render as closed-by-default folds with their ids preserved for anchors and the sidebar TOC.
+- `game_card` blocks render as closed compact tiles (logo, name, status and fact chips); opening one reveals its bullets, source note and sources.
+- All ids, anchors and filter behaviour are unchanged: hash links and digest-filter matches auto-open the folds that contain them.
+
 ## Rules
 
 - Write only the report JSON file(s) assigned to the automation. Never edit
