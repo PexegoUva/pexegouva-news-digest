@@ -1,10 +1,10 @@
 {
   "report": "games-workshop",
   "meta": {
-    "title": "Games Workshop News — PexegoUva News Digest — December 19, 2026",
+    "title": "Games Workshop News — PexegoUva News Digest — December 20, 2026",
     "eyebrow": "PexegoUva News Digest · Games Workshop Intelligence Briefing",
     "h1": "Games Workshop: Warhammer News",
-    "subtitle": "December 19, 2026 · Covering Dec 18–19, with context from Dec 5–19 across Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl.",
+    "subtitle": "December 20, 2026 · Covering Dec 19–20, with context from Dec 6–20 across Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl.",
     "meta": [
       {
         "class": "pill official",
@@ -20,7 +20,7 @@
       },
       {
         "class": "pill",
-        "text": "Updated 2026-12-19 · 19:20 CET"
+        "text": "Updated 2026-12-20 · 17:46 CET"
       }
     ]
   },
@@ -30,101 +30,97 @@
       "id": "gw-summary",
       "kicker": "The 30-second brief",
       "title": "Games Workshop TL;DR",
-      "snapshot": "Dec 19, 2026 snapshot",
+      "snapshot": "Dec 20, 2026 snapshot",
       "tiles": [
         {
-          "status": "scheduled",
+          "status": "live",
           "label": "Astartes II",
-          "title": "Astartes II is out on Warhammer TV; Day 5 adds Brother Sollex and Part 2 is teased for next week",
-          "text": "The first episode is live for Warhammer+ subscribers, closing a five-man Deathwatch Terminator squad with Brother Sollex of the Sons of Medusa, armed with an assault cannon and power fist. GW also published a 22-second “Part 2 Coming Soon” teaser on Dec 18 and followed with Countdown 19’s free Astartes II wallpapers on Dec 19; no new 40k rules arrived, so the Dec 9 dataslate and MFM v1.7 remain current.",
+          "title": "Astartes II Part 1 is out on Warhammer TV; official teaser says Part 2 arrives next week",
+          "text": "Part 1 is live on Warhammer TV, closing the five-man Deathwatch squad with Day 5’s Brother Sollex of the Sons of Medusa. GW’s 0:22 teaser on Dec 18 says only that a second part is “coming next week”; no exact date has been confirmed. Christmas Countdown 19 added Astartes II wallpapers on Dec 19, and no new 40k rules arrived: v1.7 and the Dec 9 MFM remain current.",
           "links": [
             {
-              "label": "Warhammer Community · Dec 18",
+              "label": "Warhammer Community · Watch now",
               "href": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/"
             },
             {
               "label": "Part 2 teaser · Dec 18",
-              "href": "https://www.warhammer-community.com/en-gb/articles/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
-            },
-            {
-              "label": "Countdown 19 wallpapers · Dec 19",
-              "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
-            }
-          ]
-        },
-        {
-          "status": "announced",
-          "label": "The Old World",
-          "title": "Countdown 18 shares the first chapter of Wolves of Norsca",
-          "text": "GW posted a free extract from Gav Thorpe’s next Old World novel, revealed at Black Library Live, with pre-orders still to be announced and no rules attached. Countdown 17’s Ravening Hordes Armies of Infamy remain the latest rules drop, and they are Battle March-only.",
-          "links": [
-            {
-              "label": "Warhammer Community · Dec 18",
-              "href": "https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract/"
-            },
-            {
-              "label": "Countdown 17 · Dec 17",
-              "href": "https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/"
-            }
-          ]
-        },
-        {
-          "status": "debate",
-          "label": "Age of Sigmar",
-          "title": "AoS has no new official article; the first post-Battlescroll sample is tiny and still live",
-          "text": "No official Age of Sigmar article appeared on Dec 18–19 at capture, and Countdown 19 says Dec 20 heads to the Mortal Realms for new AoS fiction. Woehammer’s Dec 15 baseline (84 events, 13,726 games) still has Sylvaneth top at 55.9% and Sons of Behemat bottom at 33.5%, while Listhammer now logs one in-progress 48-player event, Les Joutes de la Confrérie in France, with about 32 games entered: Idoneth Deepkin are 3-0, Ogor Mawtribes 5-6 over 11 games and Sylvaneth 2-2 over four.",
-          "links": [
-            {
-              "label": "Official Battlescroll · Dec 16",
-              "href": "https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/"
-            },
-            {
-              "label": "Listhammer AoS · checked Dec 19",
-              "href": "https://listhammer.info/aos-stats"
+              "href": "https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
             },
             {
               "label": "Countdown 19 · Dec 19",
               "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
+            }
+          ]
+        },
+        {
+          "status": "scheduled",
+          "label": "Age of Sigmar",
+          "title": "Christmas Countdown 20: The Winter Gods is a free Age of Sigmar short story",
+          "text": "GW’s Dec 20 Countdown entry is a free AoS tavern tale set in Shyish around Hallowswatch and the village of Dhrath, about the “Winter Gods,” Sigmar and Nagash. It carries no rules or download. The Countdown hub says daily treats continue to Dec 24, capped by an extra special reveal on Christmas Day; the Dec 16 Battlescroll remains the latest AoS rules update.",
+          "links": [
+            {
+              "label": "Countdown 20 · Dec 20",
+              "href": "https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/"
+            },
+            {
+              "label": "Countdown hub",
+              "href": "https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/"
+            },
+            {
+              "label": "Dec 16 Battlescroll",
+              "href": "https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/"
             }
           ]
         },
         {
           "status": "live",
-          "label": "40k meta",
-          "title": "Orks lead Infinite Archive’s W49 index while Templars sit 24th; the live weekend sample is still small",
-          "text": "Infinite Archive puts Orks #1 of 28 (composite +1.507; 51.8% this week over 501 games, 53.3% patch over 5,559) and Black Templars #24 (−0.639; 39% this week over 127 games, 48.4% patch over 1,030). Listhammer’s live Dec 17–22 sample at capture had Orks 27.8% over 18 games (9 players, 0 X-0) and Templars 60% over 10 games (6 players, 0 X-0); five GTs and no Majors run this weekend, led by the 72-player AZ 40K League Fall ’26 Champs on Dec 19–20.",
-          "links": [
-            {
-              "label": "Infinite Archive · Orks",
-              "href": "https://www.infinitearchive.org/factions/orks"
-            },
-            {
-              "label": "Infinite Archive · Templars",
-              "href": "https://www.infinitearchive.org/factions/black-templars"
-            },
-            {
-              "label": "FLG Weekend Watch · Dec 18",
-              "href": "https://store.frontlinegaming.org/blogs/news/weekend-watch-40k-gts-december-19-2026"
-            }
-          ]
-        },
-        {
-          "status": "scheduled",
-          "label": "Events & promos",
-          "title": "Astartes II, Saturday pre-orders and holiday promotions fill a light official Saturday",
-          "text": "GW’s Dec 19 Saturday Pre-orders post says there are no new pre-orders today, with Kill Team’s The Red Terror, Exodite Dragon Masters and Kill Team: Armageddon on shelves while stocks last, plus the new White Dwarf and gift vouchers. Warhammer+ pushes 12 months for nine alongside Astartes II; Da Red Gobbo’s £12 blind box and the Combat Cards HAPPYHOLIDAYS code (until Jan 16, 2027) remain live. AoS and Blood Bowl pages stayed quiet, and Countdown 19 shared free Astartes II wallpapers.",
+          "label": "Pre-orders",
+          "title": "No new pre-orders Dec 19; The Red Terror, Exodite Dragon Masters and Kill Team: Armageddon reach shelves",
+          "text": "GW’s Dec 19 Saturday Pre-orders post explicitly says “There are no new pre-orders today.” It highlights Kill Team releases available in stores while stocks last: The Red Terror, Exodite Dragon Masters and the Kill Team: Armageddon boxed set. The latest White Dwarf dropped Dec 18, with 12-month subscriptions and virtual gift vouchers promoted.",
           "links": [
             {
               "label": "Saturday Pre-orders · Dec 19",
               "href": "https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/"
+            }
+          ]
+        },
+        {
+          "status": "debate",
+          "label": "40k competitive",
+          "title": "Holiday-lull GTs: Deathwatch 7-0 and Custodes 5-0; Orks and Templars split on partial samples",
+          "text": "Travis Finell’s Deathwatch went 7-0 at the 72-player AZ 40K League Fall ’26 Champs, and Tim Neal’s Custodes won the Grim Series GT 5-0 in Australia. Three GTs were still live at capture. FLG’s partial current-week sample (2 events, 185 games) has Orks 44.1% and Black Templars 42.9%; Listhammer’s wider partial pool has Orks 45.0% over 60 games and Templars 56.3% over 32, so both are early-round noise.",
+          "links": [
+            {
+              "label": "FLG live tracker · Dec 20",
+              "href": "https://storage.googleapis.com/flg-stats-public/40k/live.json"
             },
             {
-              "label": "Countdown 19 · Dec 19",
-              "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
+              "label": "Listhammer AZ event",
+              "href": "https://listhammer.info/events/a7ed08176ce69032fb"
             },
             {
-              "label": "Blind buy · Dec 17",
-              "href": "https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza/"
+              "label": "Listhammer Grim event",
+              "href": "https://listhammer.info/events/a853537679de2a7c3c"
+            }
+          ]
+        },
+        {
+          "status": "live",
+          "label": "AoS competitive",
+          "title": "Slaves to Darkness take Les Joutes de la Confrérie 5-0 as post-Battlescroll data begins",
+          "text": "Jb Gallet’s Slaves to Darkness went 5-0 with 330 VP at the 48-player Les Joutes de la Confrérie in France; Olivier Porte’s Ogor Mawtribes also went 5-0 with 307 VP and Michael Attali’s Soulblight Gravelords finished 4-1. Lumineth went 14-7 across five players and Idoneth 7-3 across two, but these are tiny samples; Woehammer’s Dec 15 baseline still has Sylvaneth at 55.9% and Sons of Behemat at 33.5%.",
+          "links": [
+            {
+              "label": "FLG AoS event report · Dec 20",
+              "href": "https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json"
+            },
+            {
+              "label": "Listhammer AoS stats",
+              "href": "https://listhammer.info/aos-stats"
+            },
+            {
+              "label": "Woehammer stats",
+              "href": "https://woehammer-stats.pages.dev/aos-v2/overview/"
             }
           ]
         }
@@ -133,7 +129,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 19, 2026 at 19:20 CET.",
+      "strong": "Updated December 20, 2026 at 17:46 CET.",
       "text": "Refreshes daily at 14:30 CET · covers the last 24 hours with context from the last 14 days · tap sources for the full story."
     },
     {
@@ -158,47 +154,47 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Official release"
+            "text": "Warhammer 40,000 · Animation · Official"
           },
-          "title": "Astartes II launches on Warhammer TV with Part 2 teased for next week",
-          "meta": "Warhammer Community · Dec 18",
+          "title": "Astartes II Part 1 is live; official teaser says Part 2 arrives next week",
+          "meta": "Warhammer Community · Dec 18–19",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "*Astartes II* is now available to watch on Warhammer TV, following the classic animation with a Deathwatch Terminator squad fighting a xenos threat. Access requires a Warhammer+ subscription, and GW is promoting 12 months for the price of nine on annual plans. On the same day, an official 22-second teaser announced that Part 2 arrives next week."
+              "text": "**Astartes II Part 1** is available to watch now on Warhammer TV, requiring a Warhammer+ subscription. The five-day squad reveal closed with Day 5’s **Brother Sollex** of the Sons of Medusa, completing the Deathwatch Terminator squad: Rykas (Scythes of the Emperor), Obael (Mortifactors), Kohren (Retributors), Dario (Blood Angels) and Sollex."
             },
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "The release closes a five-day profile run that introduced Sergeant Rykas (Scythes of the Emperor), Brother Obael (Mortifactors), Brother Kohren (Retributors), Brother Dario (Blood Angels) and Brother Sollex (Sons of Medusa). A day later, Christmas Countdown 19 turned Part 1’s scenes into free desktop and mobile wallpapers."
+              "text": "GW’s official **0:22 teaser** published Dec 18 says only: “There’s a second part of Astartes II coming next week!” No exact date is officially confirmed. Christmas Countdown 19 followed on Dec 19 with six desktop and six mobile wallpapers from Part 1, while Warhammer+ promotes a 12-months-for-9 annual offer."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**Out now** Dec 18",
-                "**Part 2** next week",
-                "**Countdown 19** wallpapers Dec 19",
-                "**12 months for 9** Warhammer+ annual"
+                "**Part 1 live** on Warhammer TV",
+                "**Part 2** officially “next week”; no exact date",
+                "**5-man squad** complete with Sollex",
+                "**6+6 wallpapers** in Countdown 19"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Watch Astartes II — Dec 18",
+                  "label": "Official · Watch Astartes II",
                   "href": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/"
                 },
                 {
-                  "label": "Day 5: Brother Sollex — Dec 18",
+                  "label": "Official · Part 2 teaser",
+                  "href": "https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
+                },
+                {
+                  "label": "Official · Day 5 Sollex",
                   "href": "https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5/"
                 },
                 {
-                  "label": "Part 2 Coming Soon — Dec 18",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
-                },
-                {
-                  "label": "Countdown 19 wallpapers — Dec 19",
+                  "label": "Official · Countdown 19",
                   "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
                 }
               ]
@@ -211,40 +207,35 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Official release"
+            "text": "Warhammer 40,000 · Pre-orders · Official"
           },
-          "title": "Saturday Pre-orders brings The Red Terror and Exodite Dragon Masters; Countdown 19 shares Astartes II wallpapers",
+          "title": "No new pre-orders on Dec 19 as The Red Terror and Exodite Dragon Masters reach stores",
           "meta": "Warhammer Community · Dec 19",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "GW’s Dec 19 Saturday Pre-orders post leads with the last push before Christmas: there are no new pre-orders today, but Kill Team releases are available now at Warhammer stores and independent retailers. The Red Terror and Exodite Dragon Masters are on shelves, alongside Kill Team: Armageddon while stocks last. The post also notes the new White Dwarf issue arrived on Dec 18 and points to 12-month White Dwarf subscriptions, last-minute store stock and Virtual Gift Vouchers."
+              "text": "GW’s **Saturday Pre-orders** post for Dec 19 says plainly: **“There are no new pre-orders today.”** It instead highlights Kill Team releases available in stores while stocks last: **The Red Terror**, **Exodite Dragon Masters** and the **Kill Team: Armageddon** boxed set."
             },
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "Christmas Countdown 19 uses the day after the Astartes II premiere for free desktop and mobile wallpapers drawn from Part 1, repeats the 12-months-for-nine Warhammer+ offer and says the Countdown heads to the Mortal Realms on Dec 20 for new Warhammer Age of Sigmar fiction."
+              "text": "The latest **White Dwarf** issue dropped Dec 18, and the post promotes 12-month subscriptions and virtual gift vouchers. It did not announce new 40k rules, a codex or a release date."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**No new pre-orders** Dec 19",
-                "**The Red Terror** + Exodite Dragon Masters",
-                "**Kill Team: Armageddon** while stocks last",
-                "**Countdown 20** AoS fiction"
+                "**No new pre-orders** on Dec 19",
+                "**The Red Terror** · Exodite Dragon Masters · Kill Team: Armageddon",
+                "**White Dwarf** out Dec 18"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Saturday Pre-orders — Dec 19",
+                  "label": "Official · Saturday Pre-orders",
                   "href": "https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/"
-                },
-                {
-                  "label": "Countdown 19 — Dec 19",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
                 }
               ]
             }
@@ -255,7 +246,7 @@
     {
       "type": "paragraph",
       "variant": "data-note",
-      "text": "**40k rules status:** no new Warhammer 40,000 rules update or FAQ article appeared on Dec 18–19 at capture. The **December 9 Balance Dataslate** and Munitorum Field Manual remain the live matched-play ruleset; the official rules site was on **v1.7** when checked Dec 19 at 19:20 CET. [GW Xenos update — Dec 9](https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies/) · [Warhammer 40,000: Rules, Updates and Points](https://40k-rules.warhammer-community.com/en)"
+      "text": "**40k rules status:** no new Warhammer 40,000 rules, FAQ, balance dataslate or MFM article appeared on Dec 19–20 at capture. The latest rules-site update remains the **Dec 9** release (v1.7), with the December MFM and core-rules changes already live and the official app updated. Context: the Dec 7 core-rules preview covered Strategic Commander CP sharing, Ignores Cover no longer bypassing Stealth cover, monsters/vehicles moving through friendly monsters/vehicles, and Super-heavy Walkers moving through enemy models except Titanic. Always verify points and rules in the official Warhammer 40,000 app."
     },
     {
       "type": "section_head",
@@ -270,43 +261,48 @@
         "official-card"
       ],
       "kicker": {
-        "text": "Window check"
+        "text": "Age of Sigmar · Countdown · Official"
       },
-      "title": "No new official Age of Sigmar article or rules update in the Dec 18–19 window",
-      "meta": "Window check · Dec 18–19 · checked Dec 19 19:20 CET",
+      "title": "Christmas Countdown 20: The Winter Gods is a free Age of Sigmar short story",
+      "meta": "Warhammer Community · Dec 20",
       "blocks": [
         {
           "type": "paragraph",
           "variant": "plain",
-          "text": "Warhammer Community’s front page, Christmas Countdown hub and Age of Sigmar topic page carried no fresh AoS article on Dec 18–19 at capture; Countdown 19 was Astartes II wallpapers and says Dec 20 will bring new AoS fiction. The latest official ruleset remains the **Dec 16 Quarterly Battlescroll** (context, not a new release), with Goonhammer’s Dec 17 analysis confirming its Scourge of Aqshy drops are intended for Matched Play. See the Competitive AoS section below for the Battlescroll details, reaction and the first live early-round sample."
+          "text": "GW’s **Christmas Countdown 20** is a free Warhammer Age of Sigmar short story, **The Winter Gods**, set in Shyish around Hallowswatch and the village of Dhrath. It is a tavern tale about the “Winter Gods,” Sigmar and Nagash; the post contains no new rules, warscroll or download."
+        },
+        {
+          "type": "paragraph",
+          "variant": "plain",
+          "text": "The **Christmas Countdown hub** says daily treats run until **Dec 24**, capped by an **“extra special reveal on Christmas Day.”** The latest AoS rules release remains the **Dec 16 Quarterly Battlescroll** and its Scourge of Aqshy Matched Play drops, covered in the Competitive AoS section below."
         },
         {
           "type": "fact_chips",
           "items": [
-            "**No new article** Dec 18–19",
-            "**Dec 16** Battlescroll",
-            "**Matched Play** Scourge drops confirmed",
-            "**Dec 20** AoS fiction promised"
+            "**Free AoS short story** Dec 20",
+            "**No rules or download** in Countdown 20",
+            "**Countdown runs to Dec 24**, extra reveal Dec 25",
+            "**Dec 16 Battlescroll** latest rules"
           ]
         },
         {
           "type": "source_row",
           "links": [
             {
-              "label": "Official Battlescroll — Dec 16",
+              "label": "Official · Countdown 20",
+              "href": "https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/"
+            },
+            {
+              "label": "Official · Countdown hub",
+              "href": "https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/"
+            },
+            {
+              "label": "Official · Battlescroll Dec 16",
               "href": "https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/"
             },
             {
-              "label": "Age of Sigmar downloads checked Dec 19",
+              "label": "Age of Sigmar downloads",
               "href": "https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/"
-            },
-            {
-              "label": "Goonhammer Scourge legality analysis — Dec 17",
-              "href": "https://www.tabletopbattles.com/aos-scourge-of-aqshy-christmas-countdown-drops/"
-            },
-            {
-              "label": "Countdown 19 — Dec 19",
-              "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
             }
           ]
         }
@@ -329,38 +325,42 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Official news"
+            "text": "The Old World · Window check"
           },
-          "title": "Christmas Countdown 18 shares the first chapter of Wolves of Norsca",
-          "meta": "Warhammer Community · Dec 18",
+          "title": "No new official Old World article on Dec 19–20; Countdown 18’s Wolves of Norsca extract is latest",
+          "meta": "Warhammer Community · Dec 18–20",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "GW published a free first-chapter extract from *Wolves of Norsca*, the next Warhammer: The Old World novel by Gav Thorpe, first revealed at Black Library Live. The scene follows Ragnithr aboard a Norscan longship as a storm gathers and a dragonhead speaks of omens; GW says the novel will be available to pre-order soon."
+              "text": "Warhammer Community’s front page and Countdown hub showed no new Old World article or rules file on Dec 19–20 at capture. The latest Old World item remains **Christmas Countdown 18**, published Dec 18: a free first-chapter extract from **Wolves of Norsca** by Gav Thorpe, revealed at Black Library Live, with no rules and no pre-order date attached."
             },
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "It contains no rules. The article closes by promoting *Blood of the Bastion* in hardback, eBook and audiobook, and says Countdown day 19 follows tomorrow."
+              "text": "The latest Old World rules release remains **Countdown 17’s Battle March Armies of Infamy – Ravening Hordes** PDF (Dec 17), which is Battle March-only. The Countdown hub says more daily treats follow through Dec 24 and an extra special reveal on Dec 25."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**Dec 18** extract",
-                "**Wolves of Norsca** Gav Thorpe",
-                "**Pre-order** to be announced"
+                "**No new Old World article** Dec 19–20",
+                "**Wolves of Norsca** extract Dec 18; no rules",
+                "**Ravening Hordes** Dec 17; Battle March-only"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Warhammer Community — Dec 18",
+                  "label": "Official · Countdown 18 extract",
                   "href": "https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract/"
                 },
                 {
-                  "label": "The Old World downloads checked Dec 19",
+                  "label": "Official · Countdown 17 Armies of Infamy",
+                  "href": "https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/"
+                },
+                {
+                  "label": "Old World downloads",
                   "href": "https://www.warhammer-community.com/en-gb/downloads/warhammer-the-old-world/"
                 }
               ]
@@ -373,38 +373,43 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Context · Dec 17"
+            "text": "The Old World · Rules status"
           },
-          "title": "Countdown 17 adds Ravening Hordes Armies of Infamy for Black Orcs, Ruinous Cults and Centigors",
-          "meta": "Warhammer Community · Dec 17",
+          "title": "No new Old World rules or model release arrived with the Dec 20 Countdown story",
+          "meta": "Warhammer Community · Dec 20",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "GW’s latest Old World rules release remains Dec 17’s three free **Armies of Infamy** for Battle March games, all requiring the *Ravening Hordes* book: Black Orc Brawlerz, Ruinous Cults and Centigor Warherds. The Black Orc rule trades a one-game +1 to wound for granting enemies +1 to hit them, Ruinous Cults grant Gaze of the Gods to a Marauder champion joined by an Exalted Sorcerer, and Centigors can swap Drunken for Furious Charge and Impetuous. Countdown 19 stayed in Warhammer 40,000 with Astartes II wallpapers and points to AoS fiction on Dec 20."
+              "text": "The Dec 20 Countdown post moved to Age of Sigmar fiction, not The Old World. No new Old World FAQ, errata, PDF or pre-order was published on Dec 19–20 at capture; teams should keep using the Dec 17 Ravening Hordes Armies of Infamy files and check the official downloads page before events."
+            },
+            {
+              "type": "paragraph",
+              "variant": "plain",
+              "text": "Community activity stayed hobby-led: r/WarhammerOldWorld’s fan-made **New world map** post drew 147 points and 7 comments on Dec 20, with praise and disappointment that it was unofficial. A Rules query thread, **Combat Result/Unusual Situation**, also opened Dec 20."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**3** Armies of Infamy",
-                "**Ravening Hordes** book required",
-                "**Battle March** games only"
+                "**No new rules** Dec 19–20",
+                "**Dec 17** Ravening Hordes latest PDF",
+                "**Fan map** 147 pts on r/WarhammerOldWorld"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Warhammer Community — Dec 17",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/"
-                },
-                {
-                  "label": "The Old World downloads checked Dec 19",
+                  "label": "Old World downloads",
                   "href": "https://www.warhammer-community.com/en-gb/downloads/warhammer-the-old-world/"
                 },
                 {
-                  "label": "Countdown 19 — Dec 19",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
+                  "label": "Official · Countdown hub",
+                  "href": "https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/"
+                },
+                {
+                  "label": "Reddit · New world map",
+                  "href": "https://www.reddit.com/r/WarhammerOldWorld/comments/1ypbvt2/new_world_map/"
                 }
               ]
             }
@@ -425,38 +430,43 @@
         "official-card"
       ],
       "kicker": {
-        "text": "Window check"
+        "text": "Blood Bowl · Window check"
       },
-      "title": "No new official Blood Bowl article, FAQ or roster update in the Dec 18–19 window",
-      "meta": "Window check · Dec 18–19 · checked Dec 19 19:20 CET",
+      "title": "No new official Blood Bowl article on Dec 19–20; Dec 9 errata and Designer’s Commentary remain latest",
+      "meta": "Warhammer Community · Dec 19–20",
       "blocks": [
         {
           "type": "paragraph",
           "variant": "plain",
-          "text": "Warhammer Community’s front page and Blood Bowl topic page showed no new Blood Bowl article or rules file on Dec 18–19 at capture; the latest official update remains the **Dec 9 FAQ and roster update** (context only). On the community side, NuffleZone reports the NAF World Cup Malta 2027 rules pack draft v3.2 was posted on the official event site on Dec 16; it remains a draft, with the final ruleset due in Q1 2027 for the Sep 16–19, 2027 event at MFCC, Ta’ Qali."
+          "text": "Warhammer Community’s front page and Blood Bowl topic page showed no new Blood Bowl article, FAQ or roster file on Dec 19–20 at capture. The latest official update remains the **Dec 9 errata and Designer’s Commentary** article (file dated Nov 26), which cut the **Deathroller by 50,000** and adjusted Orc Big Un Blockers, Bretonnian Grail Knights and Bullseye/Steady Footing rules."
+        },
+        {
+          "type": "paragraph",
+          "variant": "plain",
+          "text": "Community posts on r/bloodbowl mostly showed painted teams: Tomb Kings Sevens (66 pts), Orcland Raiders prototype colours (49 pts), a Skaven team (32 pts) and a Night Goblins in Sevens discussion (7 comments). No fresh NAF or tournament rules announcement appeared at capture."
         },
         {
           "type": "fact_chips",
           "items": [
-            "**No new article** Dec 18–19",
-            "**Dec 9** FAQ and roster update",
-            "**NAF Malta 2027** draft v3.2"
+            "**No new official article** Dec 19–20",
+            "**Dec 9** errata and Designer’s Commentary",
+            "**Deathroller −50,000** in latest errata"
           ]
         },
         {
           "type": "source_row",
           "links": [
             {
-              "label": "Official December update — Dec 9",
+              "label": "Official · December update Dec 9",
               "href": "https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/"
             },
             {
-              "label": "Blood Bowl downloads checked Dec 19",
+              "label": "Blood Bowl downloads",
               "href": "https://www.warhammer-community.com/en-gb/downloads/blood-bowl/"
             },
             {
-              "label": "NuffleZone — Dec 16",
-              "href": "https://nufflezone.com/en/blood-bowl-news-en/naf-world-cup-malta-2027-rules-pack-draft-v3-2/"
+              "label": "Reddit · Tomb Kings Sevens",
+              "href": "https://www.reddit.com/r/bloodbowl/comments/1yoxosx/tomb_kings_sevens_team/"
             }
           ]
         }
@@ -478,33 +488,34 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor",
-            "tone": "rumor"
+            "text": "Unconfirmed rumor"
           },
-          "title": "“The Last World” and an Age of Sigmar 5th-edition reset chatter resurfaces",
+          "title": "Spikey Bits claims Astartes II Part 2 arrives Dec 24; GW’s own teaser says only “next week”",
+          "meta": "Spikey Bits · Dec 18–20",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "Spikey Bits published a Dec 17 rumor roundup claiming Age of Sigmar 5th edition points toward an End Times-style reboot called “The Last World” that would merge the Mortal Realms into a darker setting. Games Workshop has **not confirmed** any 5th edition, setting reset or release date; no official AoS article appeared on Dec 18–19, and the only official tease remains the Dec 11 Secret Level Season 2 trailer. Treat “Last World” claims as unconfirmed speculation."
+              "text": "Spikey Bits’ animation guide claims **Astartes II Part 2** arrives **Dec 24, 2026** and describes Part 1 as roughly 15 minutes. GW’s own Dec 18 teaser confirms only that Part 2 is “coming next week”; it does not give Dec 24 or a runtime, so the exact date remains unconfirmed."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**Not confirmed** by Games Workshop",
-                "**Dec 11** official Secret Level teaser"
+                "**GW:** Part 2 “next week”",
+                "**Spikey Bits:** claims Dec 24",
+                "**Exact date not confirmed**"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Spikey Bits rumor roundup — Dec 17",
-                  "href": "https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/"
+                  "label": "Official · Part 2 teaser",
+                  "href": "https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
                 },
                 {
-                  "label": "Official Secret Level teaser — Dec 11",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer/"
+                  "label": "Spikey Bits · report",
+                  "href": "https://spikeybits.com/astartes-2-animation-guide/"
                 }
               ]
             }
@@ -516,42 +527,34 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor",
-            "tone": "rumor"
+            "text": "Unconfirmed rumor"
           },
-          "title": "Tau codex, 2027 New Year’s Preview and store stock-outs feed unconfirmed chatter",
+          "title": "T’au codex in January 2027 and new battlesuit chatter remains unannounced by GW",
+          "meta": "Spikey Bits · Dec 16–20",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "Spikey Bits’ Dec 17 Tau rumor says T’au could be the fourth 11th-edition codex in January 2027 and lists speculation about new Crisis, Broadside, Impact and generic Warmaker battlesuits; the same post notes the Broadside and T’au Combat Patrol went out of stock on GW’s US webstore on Dec 16, and its Dec 19 roundup repeats those stock-outs. A separate Dec 17 piece expects GW to return to a big New Year’s Preview for 2027. No Warhammer Community announcement of a Tau codex, new models or a 2027 preview date appeared on Dec 18–19 at capture. The latest official Rumour Engine remains Dec 15’s unnamed horned beast."
+              "text": "Spikey Bits says T’au stock shortages and a battlesuit image in *Try Warhammer* magazine point to a January 2027 T’au codex and new Crisis, Broadside, Impact and generic Warmaker suits. GW has not announced a T’au codex, models or release date; treat the claims as speculation."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**No official announcement** Dec 18–19",
-                "**Jan 2027** Tau codex speculation",
-                "**Rumour Engine** Dec 15 unnamed"
+                "**Rumored:** T’au codex Jan 2027",
+                "**Unverified:** new battlesuit designs",
+                "**GW has not announced**"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Spikey Bits Tau rumor — Dec 17",
+                  "label": "Spikey Bits · codex rumor",
                   "href": "https://spikeybits.com/rumors-new-40k-tau-codex-and-models/"
                 },
                 {
-                  "label": "Spikey Bits Dec 19 roundup",
-                  "href": "https://spikeybits.com/warhammer-tts-is-broken-gws-fomo-backfires-40k-tau-purge-latest/"
-                },
-                {
-                  "label": "Spikey Bits preview speculation — Dec 17",
-                  "href": "https://spikeybits.com/gw-going-all-in-on-2027-warhammer-new-years-preview/"
-                },
-                {
-                  "label": "Official Rumour Engine — Dec 15",
-                  "href": "https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december/"
+                  "label": "Spikey Bits · battlesuit rumor",
+                  "href": "https://spikeybits.com/new-tau-battlesuit-leak-hints-at-generic-warmaker-suits/"
                 }
               ]
             }
@@ -563,34 +566,38 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor",
-            "tone": "rumor"
+            "text": "Unconfirmed rumor"
           },
-          "title": "Tone Pro Wave 2 paint rumor points to 50 missing product codes",
+          "title": "Age of Sigmar 5th-edition “Last World” reset and 2027 preview talk stay unconfirmed",
+          "meta": "Spikey Bits · Coop Board Games · Dec 15–20",
           "blocks": [
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "Spikey Bits reported on Dec 19 that 50 gaps in Tone Pro product codes might leave room for 10 more five-tone colour families after GW launched the range on Oct 24 with 150 paints across 30 families. The article says the gaps match retailer listings and speculates about metallics, premixed shades or shelf pressure on stores; Games Workshop has not announced a second wave, those colours or a date. Treat the list as unconfirmed rumor."
+              "text": "Spikey Bits circulated a claim from a deleted community post that Age of Sigmar fifth edition will merge the Eight Realms into one “Last World.” GW has not confirmed any AoS reset. Separately, Coop Board Games expects a New Year preview to reveal a 2027 40k codex roadmap, noting GW has confirmed Codex: Blood Angels for spring 2027 but has not announced a 2027 preview show."
             },
             {
               "type": "fact_chips",
               "items": [
-                "**50 gaps** in product codes",
-                "**Oct 24** Tone Pro launch",
-                "**Not confirmed** by Games Workshop"
+                "**Unconfirmed:** AoS “Last World” reset",
+                "**Confirmed by GW:** Blood Angels codex spring 2027",
+                "**No 2027 preview show announced**"
               ]
             },
             {
               "type": "source_row",
               "links": [
                 {
-                  "label": "Spikey Bits Tone Pro rumor — Dec 19",
-                  "href": "https://spikeybits.com/warhammer-tone-pro-wave-2-rumors-point-to-50-new-paints/"
+                  "label": "Spikey Bits · Last World rumor",
+                  "href": "https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/"
                 },
                 {
-                  "label": "Warhammer Community checked Dec 19",
-                  "href": "https://www.warhammer-community.com/en-gb/"
+                  "label": "Coop Board Games · 2027 preview expectation",
+                  "href": "https://coopboardgames.com/updates/warhammer-new-years-preview-expected-to-reveal-2027-40k-codex-roadmap"
+                },
+                {
+                  "label": "Official · Dec 15 Rumour Engine",
+                  "href": "https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december/"
                 }
               ]
             }
@@ -608,35 +615,35 @@
       "type": "video_grid",
       "items": [
         {
-          "id": "Mh3dht25iDk",
-          "title": "Astartes II – Part 2 Coming Soon! | Warhammer+",
-          "meta": "Warhammer 40,000 (official) · Dec 18, 2026 · ~97.5K views · Official · [YouTube](https://www.youtube.com/watch?v=Mh3dht25iDk)",
-          "why": "Official 22-second teaser confirming Part 2 arrives next week and pointing viewers to Part 1 on Warhammer TV; it also promotes the 12-months-for-nine Warhammer+ annual offer."
-        },
-        {
-          "id": "JyCXQW9lplM",
-          "title": "Astartes II Clip – Alert! | Warhammer+",
-          "meta": "Warhammer 40,000 (official) · Dec 18, 2026 · ~392K views · Official · [YouTube](https://www.youtube.com/watch?v=JyCXQW9lplM)",
-          "why": "Official 15-second release-day clip announcing “Astartes is BACK” and linking to the full episode on Warhammer+; short promo, not a review or rules video."
-        },
-        {
-          "id": "FE2zxGSXWlg",
-          "title": "ASTARTES 2 Episode 1 BREAKDOWN and EXPLAINED!",
-          "meta": "Chapter Master Valrak · Dec 18, 2026 · ~163K views · Analysis/Opinion · [YouTube](https://www.youtube.com/watch?v=FE2zxGSXWlg)",
-          "why": "Chaptered episode breakdown (1:02 breakdown, 13:30 thoughts) from an established 40k creator. The all-caps title is a yellow flag, but the description and chapters match a scene-by-scene discussion, not a leak or fake reveal; label it opinion/analysis, not official."
-        },
-        {
           "id": "WQ6Sq4BcsWM",
           "title": "Astartes 2 Released - What Happened?",
-          "meta": "Auspex Tactics · Dec 19, 2026 · ~58.9K views · Analysis/Opinion · [YouTube](https://www.youtube.com/watch?v=WQ6Sq4BcsWM)",
-          "why": "Release-day commentary on the build-up to Astartes II and its first episode from an established 40k news channel; it is a recap and opinion piece, not official rules or a source for new reveals."
+          "meta": "Auspex Tactics · Dec 19, 2026 · ~132K views · Analysis/Opinion · [YouTube](https://www.youtube.com/watch?v=WQ6Sq4BcsWM)",
+          "why": "Auspex Tactics’ 13-minute explainer covers the Astartes II Part 1 release, build-up and audience reaction. It is commentary and recap, not official rules or a source for a Part 2 date."
+        },
+        {
+          "id": "yxLiEQERM2g",
+          "title": "Warhammer: The Old World | Old World Feel Good Factor, A New Novel & More Free Rules",
+          "meta": "Miniature Realms · Dec 19, 2026 · ~12.9K views · Reporting · [YouTube](https://www.youtube.com/watch?v=yxLiEQERM2g)",
+          "why": "A 15-minute Old World roundup tying the Countdown 18 Wolves of Norsca extract and free Old World rules into one hobby-news segment; claims are framed around GW’s published Countdown posts."
+        },
+        {
+          "id": "qgkljBYgGqM",
+          "title": "What’s coming in 2027 for Warhammer?!",
+          "meta": "Mediocre Hobbies · Dec 19, 2026 · ~9.2K views · Analysis/Opinion · [YouTube](https://www.youtube.com/watch?v=qgkljBYgGqM)",
+          "why": "An 18-minute 2027 wishlist and speculation video spanning 40k, Age of Sigmar, Horus Heresy and Middle-earth. No confirmed roadmap; label its predictions as speculation rather than fact."
+        },
+        {
+          "id": "1ZDR_WdtXFA",
+          "title": "WORST and BEST Miniatures of 2026 - 40K Miniatures Ranked by Your Vote!",
+          "meta": "Auspex Tactics · Dec 20, 2026 · ~36.8K views · Community reaction · [YouTube](https://www.youtube.com/watch?v=1ZDR_WdtXFA)",
+          "why": "A 26-minute year-end ranking driven by community votes, not an official GW award or tournament result. Useful for sentiment on 2026 40k model releases; treat rankings as opinion."
         }
       ]
     },
     {
       "type": "paragraph",
       "variant": "data-note",
-      "text": "**How videos are screened:** title and content are checked, primary sources preferred, fake leaks/rage-bait excluded, and official/reporting/analysis clearly labeled. View counts are approximate at capture time."
+      "text": "**How videos are screened:** each watch page’s title, description/chapters and channel were checked, and only official, reporting, analysis or community-reaction videos tied to dated Warhammer news are listed. View counts are approximate at capture at 16:40 UTC (17:40 CET) on Dec 20, 2026. The 2027 video is speculation and the miniature ranking is community opinion, not Games Workshop data."
     },
     {
       "type": "section",
@@ -657,14 +664,14 @@
             "text": "Competitive play"
           },
           "title": "Meta pulse — the short version",
-          "meta": "Dec 9 update · data through Dec 19 · checked Dec 19 19:20 CET",
+          "meta": "Dec 9 update · data through Dec 19 · checked Dec 20 19:20 CET",
           "blocks": [
             {
               "type": "bullets",
               "items": [
-                "**Latest completed headline:** Clint Ozbirn’s Black Templars went 6-0 at Mad Alpacalypse 2026 (86 players on FLG; 81 on Listhammer) on Dec 12, while Orks logged three 5-0s and two event wins in Listhammer’s Dec 10–15 window. FLG’s Dec 18 Weekend Watch recaps the first post-dataslate weekend (two Majors, ten GTs and 735 players), led by Genestealer Cults at 60.4% over 77 games and Emperor’s Children at 58.1% over 99, with Adeptus Custodes winning three of 12 big events. Five GTs and no Majors run this weekend: the 72-player AZ 40K League Fall ’26 Champs (Dec 19–20) leads a list that also includes The Fight Before Christmas 2026 (49, Dec 19–21), OWN’s Breaking Point GT (49, Dec 19–20), Warhammer 40k Gálaverseny 2026 (43, Dec 19–20) and the 2026 Grim Series GT (38, Dec 18–20). No qualifiers from this weekend had completed by Dec 19 19:20 CET. [FLG Weekend Watch · Dec 18](https://store.frontlinegaming.org/blogs/news/weekend-watch-40k-gts-december-19-2026) · [Listhammer Templars · checked Dec 19](https://listhammer.info/factions/black-templars)",
-                "**December update impact:** FLG Stats’ first post-dataslate weekend (Dec 9–13; 6,280 games, 3,753 players, 231 events) shows Chaos beating Space Marine chapters 56.4% (up from 48.9%), Space Marines falling to 45.2% (from 51.8%), Orks at 52.2% over 241 games and Black Templars at 46.7% over 67 games. FLG’s Dec 18 Weekend Watch, filtering to GTs and Majors from Dec 9–15, puts Genestealer Cults 60.4% (77 games) and Emperor’s Children 58.1% (99) on top, with Chaos Space Marines 52.8%, Chaos Knights 52.3%, and T’au Empire and Tyranids 54.5%; Space Marines sit 49.9% over 348 games (down from 54.7%), Space Wolves 39.4% (from 51.2%), Adepta Sororitas 45.5% and Death Guard 46.1%. War Council’s 60-day live table (Oct 20–Dec 19; 17,536 games, 175 events) puts Orks at 51.1% (+2.3 points, 7.1% of the field) and Space Marines at 53.1%; Infinite Archive’s W49 dossier puts Orks **#1 of 28** (composite +1.507; 51.8% this week over 501 games, 53.3% patch over 5,559) and Black Templars **#24** (composite −0.639; 39% this week over 127 games, 48.4% patch over 1,030). [FLG Stats · Dec 14](https://store.frontlinegaming.org/blogs/news/chaos-is-back-first-weekend-new-dataslate-40k-stats) · [FLG Weekend Watch · Dec 18](https://store.frontlinegaming.org/blogs/news/weekend-watch-40k-gts-december-19-2026) · [War Council · Dec 19](https://warcouncil.co/meta) · [Infinite Archive Orks](https://www.infinitearchive.org/factions/orks) · [Templars](https://www.infinitearchive.org/factions/black-templars)",
-                "**Where Orks and Black Templars sit now:** Listhammer’s latest completed Dec 10–15 window (5+ round / 16+ player majors, mirrors excluded) has **Orks at 55.6% over 284 games** (61 players, 3 X-0, 10 X-1, 2 event wins; 1.49x overrep) and **Black Templars at 44.9% over 98 games** (21 players, 1 X-0, 1 X-1, 1 event win; 1.08x overrep). Its live Dec 17–22 sample at capture was still small: Orks 27.8% over 18 games (9 players, 0 X-0, 0 X-1) and Templars 60% over 10 games (6 players, 0 X-0, 0 X-1). r/WarhammerCompetitive’s Dec 14 Sunday Night Stats split the mixed-rules Dec 11–13 weekend: new-rules events put Orks at 49.2% over 181 games and Templars at 50% over 46, while the old-rules/unclear chart had Orks 57.4% over 129 and Templars 38.5% over 52. Different filters explain the gaps, so treat every small sample as early-round noise. [Listhammer Orks · checked Dec 19](https://listhammer.info/factions/orks) · [Listhammer Black Templars · checked Dec 19](https://listhammer.info/factions/black-templars) · [Sunday Night Stats · Dec 14](https://www.reddit.com/r/WarhammerCompetitive/comments/1ykeqeo/)"
+                "**Latest completed headline:** Travis Finell’s Deathwatch (Devastator Brethren) went 7-0 at the 72-player AZ 40K League Fall ’26 Champs (Dec 19–20); Tim Neal’s Adeptus Custodes (Guardians of the Throne) won the 2026 Grim Series GT 5-0 in Australia (38 players on FLG, 35 on Listhammer). Three GTs were still live at capture: The Fight Before Christmas (50), OWN’s Breaking Point GT (50) and Gálaverseny 2026 (43), plus 4up Invuln’s 28-player event. [FLG live tracker · Dec 20](https://storage.googleapis.com/flg-stats-public/40k/live.json) · [Listhammer AZ event](https://listhammer.info/events/a7ed08176ce69032fb) · [Listhammer Grim event](https://listhammer.info/events/a853537679de2a7c3c)",
+                "**December update impact:** FLG’s first post-dataslate weekend (Dec 9–13; 6,280 games, 3,753 players, 231 events) put Orks at 52.2% over 241 games and Black Templars at 46.7% over 67, with Chaos beating Marine chapters 56.4%. War Council’s live 60-day table updated Dec 20 (21 Oct–20 Dec; 177 events, 17,723 games) puts Space Marines 53.1% over 9,203 games and Orks 51.0% over 2,503; Adeptus Mechanicus lead at 53.4% over 1,071 games. [FLG Stats · Dec 14](https://frontlinegaming.org/2026/12/14/chaos-is-back-first-weekend-new-dataslate-40k-stats/) · [War Council 40k · Dec 20](https://warcouncil.co/40k/factions)",
+                "**Where Orks and Black Templars sit now:** FLG’s partial current week (week of Dec 16, updated Dec 20; 2 events, 185 games, 102 entries) has **Orks 44.1%** over 17 games and **Black Templars 42.9%** over 7, both 0 event wins. Listhammer’s wider partial Dec 17–22 pool (11 qualifying events at fetch) has **Orks 45.0%** over 60 games (21 players, 0 X-0, 0 X-1, 0 wins, 1.33× overrep) and **Black Templars 56.3%** over 32 games (9 players, 0 X-0, 0 X-1, 0 wins). Both are small moving samples; Listhammer’s last completed Dec 10–15 window had Orks 55.6% over 284 games and Templars 44.9% over 98. [FLG Stats cube · Dec 20](https://storage.googleapis.com/flg-stats-public/40k/cube.json) · [Listhammer Orks](https://listhammer.info/factions/orks) · [Listhammer Templars](https://listhammer.info/factions/black-templars)"
               ]
             }
           ]
@@ -672,7 +679,7 @@
         {
           "type": "paragraph",
           "variant": "data-note",
-          "text": "**Focus:** the rest of this section goes deep on two Ork list families and two Black Templars list families: the latest completed qualifying 5-0/6-0 lists from the Dec 12 weekend, why they work, how to build them with the current MFM, and how to pilot them. No newer completed qualifying weekend lists had been posted by Dec 19 19:20 CET; Listhammer’s live Dec 17–22 event data is still in progress and excluded from the list picks. Points shown are from Listhammer event exports checked Dec 19 against the December 9 MFM/Spritehammer changes; verify final costs in the official Warhammer 40,000 app before submitting a list. Tournament stats are unofficial community trackers and single-event or early-round samples can swing wildly."
+          "text": "**Focus:** the rest of this section goes deep on two Ork list families and two Black Templars list families: the latest completed qualifying 5-0/6-0 lists from the Dec 12 weekend, why they work, how to build them with the current MFM, and how to pilot them. No newer completed qualifying weekend lists had been posted by Dec 20 17:46 CET; the Dec 19–20 AZ and Grim events and other in-progress GTs are excluded from list picks until final standings post. Points shown are from Listhammer event exports checked Dec 20 against the December 9 MFM/Spritehammer changes; verify final costs in the official Warhammer 40,000 app before submitting a list. Tournament stats are unofficial community trackers and single-event or early-round samples can swing wildly."
         },
         {
           "type": "subhead",
@@ -962,7 +969,7 @@
                   "href": "https://listhammer.info/list/3f43e39d1a945d8aed"
                 },
                 {
-                  "label": "Listhammer Orks meta — Dec 10–15, checked Dec 19",
+                  "label": "Listhammer Orks meta — Dec 10–15, checked Dec 20",
                   "href": "https://listhammer.info/factions/orks"
                 },
                 {
@@ -1254,7 +1261,7 @@
                   "href": "https://listhammer.info/list/0dd4913adf7e8b05b9"
                 },
                 {
-                  "label": "Listhammer Orks meta — Dec 10–15, checked Dec 19",
+                  "label": "Listhammer Orks meta — Dec 10–15, checked Dec 20",
                   "href": "https://listhammer.info/factions/orks"
                 },
                 {
@@ -1564,7 +1571,7 @@
                   "href": "https://listhammer.info/list/78445f379bb524ce0e"
                 },
                 {
-                  "label": "Listhammer Black Templars meta — Dec 10–15, checked Dec 19",
+                  "label": "Listhammer Black Templars meta — Dec 10–15, checked Dec 20",
                   "href": "https://listhammer.info/factions/black-templars"
                 },
                 {
@@ -1935,11 +1942,11 @@
               "type": "watch_next",
               "title": "Quick comparison & what to watch — Orks vs Black Templars",
               "items": [
-                "**Pick Orks if…** you want volume, hulls and multi-angle pressure. The Blitz/Flyboyz/Green Tide Gunwagon air-dakka list dodges most December hikes and overwhelms with 30 Boyz, Ghazghkull, Painboy bricks and two Wazboms; the Bully Boyz Meganobz pincer is the more direct melee hammer. Orks are the healthier stat story (55.6% Listhammer Dec 10–15 over 284 games; 52.2% FLG Dec 9–13 over 241 games), though both windows are small and unofficial.",
-                "**Pick Black Templars if…** you prefer objective play, Vow flexibility and melee counter-punching. Fist + Vow lets 20-model Crusader bricks surge onto objectives and choose Uphold/Accept/Abhor per matchup; Assault Brethren + Ironstorm trades some Vow flexibility for double Assault Doctrine, vehicle re-rolls and Sword Brethren pressure. Templars sit lower in averages (44.9% Listhammer; 46.7% FLG), but Clint Ozbirn’s 6-0 shows the ceiling is still a Major title.",
-                "**Signal 1:** Wrap-up of the Dec 19–20 weekend: FLG lists five GTs and no Majors, led by the 72-player AZ 40K League Fall ’26 Champs. Watch whether Orks stay near Infinite Archive’s 51.8% weekly rate and Warcouncil’s 51.1% 60-day mark, whether Templars rebound from Infinite Archive’s 39% week/48.4% patch, whether the early Listhammer sample (Orks 27.8% over 18 games, Templars 60% over 10) grows into a meaningful sample.",
-                "**Signal 2:** Ork detachment mix. Blitz Brigade led the Dec 10–15 weekend (60% WR on 32.8% of Ork lists per Listhammer) alongside Green Tide (64.9% WR) and Bully Boyz (52.3%); watch whether Wreckas (48.5% WR) rebounds after the Grab It! errata and whether War Horde/Green Tide lists keep posting 5-0s.",
-                "**Signal 3:** Black Templars build split. Assault Brethren is the most common BT detachment (81% field, 44.2% WR in the Dec 10–15 sample) while Vow-sworn Crusaders (38.1% field, 51.2% WR) and Fist of the God-Emperor (14.3% field, 56.3% WR) overperform; watch whether the Fist/Vow Crusader tide and Assault Brethren/Ironstorm builds rise after the hero discounts."
+                "**Pick Orks if…** you want volume, hulls and multi-angle pressure. The Blitz/Flyboyz/Green Tide Gunwagon air-dakka list dodges most December hikes and overwhelms with 30 Boyz, Ghazghkull, Painboy bricks and two Wazboms; the Bully Boyz Meganobz pincer is the more direct melee hammer. Orks are still the healthier broad stat story (51.0% War Council 60-day over 2,503 games; 55.6% Listhammer Dec 10–15 over 284), while the live Dec 17–22 partial sample sits at 45.0% over 60 games and FLG’s tiny current week at 44.1% over 17 — early-round noise both ways.",
+                "**Pick Black Templars if…** you prefer objective play, Vow flexibility and melee counter-punching. Fist + Vow lets 20-model Crusader bricks surge onto objectives and choose Uphold/Accept/Abhor per matchup; Assault Brethren + Ironstorm trades some Vow flexibility for double Assault Doctrine, vehicle re-rolls and Sword Brethren pressure. Templars sat lower in completed samples (44.9% Listhammer Dec 10–15; 46.7% FLG Dec 9–13), but the live Dec 17–22 Listhammer pool has them at 56.3% over 32 games and Clint Ozbirn’s 6-0 shows the ceiling.",
+                "**Signal 1:** Wrap-up of the Dec 19–20 weekend after final standings post from The Fight Before Christmas, OWN’s Breaking Point GT and Gálaverseny, and settlement of the AZ 40K League (Deathwatch 7-0) and Grim Series (Custodes 5-0) results. Watch whether FLG’s current-week Orks 44.1%/Templars 42.9% and Listhammer’s Orks 45.0%/Templars 56.3% converge as more rounds finish.",
+                "**Signal 2:** Ork detachment mix. In Listhammer’s partial Dec 17–22 pool, Blitz Brigade (19% field) posts 60% WR, Green Tide 52.6%, Brute Bosses 52.4%, War Horde 27.3% and Bully Boyz 46.2%; compare with the completed Dec 10–15 mix before changing lists.",
+                "**Signal 3:** Black Templars build split. In the partial pool, Ironstorm and Vow-sworn Crusaders each post 60% WR while Assault Brethren (55.6% field) is 56.3% and Marshal’s Household 50%; watch whether the Fist/Vow Crusader tide and Assault Brethren/Ironstorm builds hold after the holiday events finish."
               ]
             }
           ]
@@ -1968,37 +1975,42 @@
               "kicker": {
                 "text": "Competitive play"
               },
-              "title": "Tomasz Mucha’s Sylvaneth win the 2026 World Championship on tiebreaks",
-              "meta": "Worlds of Warhammer · Barcelona · Dec 3–6 · checked Dec 19",
+              "title": "Jb Gallet’s Slaves to Darkness go 5-0 at Les Joutes de la Confrérie; Ogor Mawtribes second",
+              "meta": "FLG Stats · updated Dec 20 16:40 UTC",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "In a 325-player field, **Tomasz Mucha** (Sylvaneth, Glade Defenders) finished 8-0-1 with 605 VP and beat **Pedromancer Lechado**’s Nighthaunt (Quicksilver Gheists) in the final; the score finished **51–51** and Mucha took the title on tiebreaks. Listhammer’s standings list **Nicolas Tassone** (Lumineth Realm-Lords, Aelementor Guardians, 8-1, 600 VP) second and Lechado third (575 VP), with Antoine Picart (Soulblight Gravelords, 7-2) fourth."
+                  "text": "At **Les Joutes de la Confrérie** in Sermaises, France (48 players, five rounds, 120 games), **Jb Gallet** took first with **Slaves to Darkness, 5-0, 330 VP**. **Olivier Porte** finished second with **Ogor Mawtribes, 5-0, 307 VP**, and **Michael Attali** was third with **Soulblight Gravelords, 4-1, 340 VP**. Lumineth Realm-Lords placed four players at 4-1 (14-7 across five players), with Idoneth Deepkin 4-1 and Kharadron Overlords 4-1 also in the top eight."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "**Top lists in the final picture:** Mucha’s Sylvaneth Glade Defenders, Lechado’s Nighthaunt Quicksilver Gheists, Tassone’s Lumineth Aelementor Guardians and Picart’s Soulblight Gravelords; the full event lists and standings are on Listhammer’s [WCW AoS results page](https://listhammer.info/wcw-2026-aos)."
+                  "text": "**Faction records were tiny samples:** Slaves to Darkness 100% (1 player, 5-0), Kharadron 80% (one player, 4-1), Idoneth 70% (2 players, 7-3), Lumineth 66.7% (5 players, 14-7), Sylvaneth 61.1% (4 players, 11-7), Ogor Mawtribes 52.6% (8 players, 20-18), Soulblight 50% (4, 10-10); Stormcast Eternals and Ironjawz sat at 30%, Cities of Sigmar and Sons of Behemat at 20%. FLG also logged smaller completed events on Dec 19: NCO 2026 Grand Final Invitational (Idoneth Deepkin), Torneo Navideño Jupiter Castellon (Slaves to Darkness) and AoS Warpfire RTT (Gloomspite Gitz). Listhammer’s AoS stats still showed an event being played at capture."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**8-0-1** · 605 VP",
-                    "**51–51** final",
-                    "**325** players"
+                    "**1st:** Jb Gallet, Slaves to Darkness, 5-0, 330 VP",
+                    "**48 players · 5 rounds · 120 games**",
+                    "**Tiny sample:** Slaves 100% on one player",
+                    "**Ogor Mawtribes** second at 5-0, 307 VP"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Official live blog — Dec 6",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates/"
+                      "label": "FLG · Les Joutes event report",
+                      "href": "https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json"
                     },
                     {
-                      "label": "Listhammer WCW AoS results — checked Dec 19",
-                      "href": "https://listhammer.info/wcw-2026-aos"
+                      "label": "FLG · AoS events",
+                      "href": "https://storage.googleapis.com/flg-stats-public/aos/events.json"
+                    },
+                    {
+                      "label": "Listhammer · AoS stats",
+                      "href": "https://listhammer.info/aos-stats"
                     }
                   ]
                 }
@@ -2013,7 +2025,7 @@
                 "text": "Competitive play"
               },
               "title": "Meta snapshot: Sylvaneth lead at 55.9% pre-Battlescroll; Sons of Behemat bottom at 33.5%",
-              "meta": "Woehammer dashboard updated Dec 15 · reviewed Dec 16 · checked Dec 19 19:20 CET",
+              "meta": "Woehammer dashboard updated Dec 15 · reviewed Dec 16 · checked Dec 20 17:46 CET",
               "blocks": [
                 {
                   "type": "stat_grid",
@@ -2131,7 +2143,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "**Woehammer (dashboard updated Dec 15; reviewed Dec 16):** 84 GT/GT+ events, 2,592 tournament runs, 2,240 players and 13,726 games since the September Battlescroll; RTTs, teams, doubles, narrative and online events excluded. 20 of 26 factions sat within the 45–55% band, while four were below 45%: Gloomspite Gitz 43.9%, Fyreslayers 43.8%, Hedonites of Slaanesh 43.2% and Sons of Behemat 33.5%. Khazalite Holds 53.1%, Kharadron Overlords 52.8%, Blades of Khorne 52.6%, Lumineth Realm-lords 52.5% and Soulblight Gravelords 52.0% followed the top five."
+                  "text": "**Fresh Dec 19–20 event signal (FLG event report updated 16:40 UTC Dec 20):** Les Joutes de la Confrérie, 48 players, five rounds, 120 games — Jb Gallet (Slaves to Darkness) 5-0, 330 VP; Olivier Porte (Ogor Mawtribes) 5-0, 307 VP; Michael Attali (Soulblight Gravelords) 4-1, 340 VP; Lumineth 14-7 over five players, Sylvaneth 11-7 over four, Idoneth 7-3 over two. Those samples are too small to overturn Woehammer’s Dec 15 baseline; Listhammer’s AoS board still showed an event in progress at capture."
                 },
                 {
                   "type": "source_row",
@@ -2145,11 +2157,11 @@
                       "href": "https://woehammer-stats.pages.dev/aos-v2/overview/"
                     },
                     {
-                      "label": "WoElo methodology",
-                      "href": "https://woehammer.com/2026/10/07/introducing-woelo-v2/"
+                      "label": "FLG AoS event report — Dec 20",
+                      "href": "https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json"
                     },
                     {
-                      "label": "Listhammer AoS meta — checked Dec 19",
+                      "label": "Listhammer AoS meta — checked Dec 20",
                       "href": "https://listhammer.info/aos-stats"
                     }
                   ],
@@ -2173,7 +2185,7 @@
             "text": "Competitive play"
           },
           "title": "Battlescroll impact: 251 points changes, roughly 76% cuts, after Sons hit 33.5%",
-          "meta": "Official Dec 16 · Woehammer/Goonhammer Dec 16–17 · checked Dec 19 19:20 CET",
+          "meta": "Official Dec 16 · Woehammer/Goonhammer Dec 16–17 · checked Dec 20 19:20 CET",
           "blocks": [
             {
               "type": "tile_list",
@@ -2192,7 +2204,7 @@
                 },
                 {
                   "label": "Scourge of Aqshy",
-                  "text": "Goonhammer’s Dec 17 article says the Battlescroll confirms the Christmas Scourge of Aqshy drops are legal and intended for Matched Play: the Scorched Earth battle tactic, three universal artefacts (Tinderbox Charge, Magma-Tunnel Map, Rage Runes) and updated Universal Manifestation Lores. Its Dec 16 hot take calls the pass a set of radical changes for the strongest and weakest armies. No completed post-Dec 16 tournament event had been posted by Dec 19 19:20 CET; Listhammer’s live board records one in-progress 48-player event, Les Joutes de la Confrérie, with only about 32 games entered and no final standings yet."
+                  "text": "Goonhammer’s Dec 17 article says the Battlescroll confirms the Christmas Scourge of Aqshy drops are legal and intended for Matched Play: the Scorched Earth battle tactic, three universal artefacts (Tinderbox Charge, Magma-Tunnel Map, Rage Runes) and updated Universal Manifestation Lores. Its Dec 16 hot take calls the pass a set of radical changes for the strongest and weakest armies. No completed post-Dec 16 tournament event had been posted by Dec 20 17:46 CET; Listhammer’s live board records one in-progress 48-player event, Les Joutes de la Confrérie, with only about 32 games entered and no final standings yet."
                 }
               ]
             },
@@ -2275,13 +2287,13 @@
                       "href": "https://www.tabletopbattles.com/aos-scourge-of-aqshy-christmas-countdown-drops/"
                     },
                     {
-                      "label": "Listhammer AoS meta — checked Dec 19",
+                      "label": "Listhammer AoS meta — checked Dec 20",
                       "href": "https://listhammer.info/aos-stats"
                     }
                   ]
                 }
               ],
-              "meta": ""
+              "meta": "Woehammer · Goonhammer · checked Dec 20"
             },
             {
               "type": "card",
@@ -2290,11 +2302,10 @@
                   "type": "watch_next",
                   "title": "What to watch next — AoS competitive",
                   "items": [
-                    "The first completed post-Dec 16 events and the next Woehammer/FLG/Listhammer updates: Listhammer’s Les Joutes de la Confrérie (48 players, France) is the first in-progress event; does Sylvaneth’s 55.9% baseline fall after the Glamourweave change once completed results arrive, and do Nighthaunt’s 55.7% and Daughters’ 54.9% hold on larger samples?",
-                    "Whether the bottom climbs: Sons of Behemat (33.5%) now have points and momentum-dice reliability fixes; Gitz (43.9%), Fyreslayers (43.8%), Hedonites (43.2%) and Ossiarch Bonereapers (45.0%) got targeted changes or points help and need results.",
-                    "Adoption of the Scourge of Aqshy drops now confirmed for Matched Play: Scorched Earth, Tinderbox Charge, Magma-Tunnel Map, Rage Runes and the rewritten Universal Manifestation Lores.",
-                    "Exact per-faction values in the AoS downloads/app for factions not detailed in the official whistlestop article, plus any official FAQ or clarification on the new artefacts/manifestations.",
-                    "Any official GW comment on the unconfirmed “Last World”/5th-edition chatter; keep those claims as speculation until Warhammer Community confirms."
+                    "Les Joutes de la Confrérie (48 players) is the first completed post-Battlescroll event: did Slaves to Darkness’ 5-0 on one player and Ogor Mawtribes’ 5-0 hold up, and do Lumineth (14-7 over five) and Idoneth (7-3 over two) become real risers once more events post?",
+                    "Whether Sylvaneth’s 55.9% baseline and Sons of Behemat’s 33.5% bottom from Woehammer’s Dec 15 dashboard shift after the Battlescroll and holiday events; Sons received points and reliability help, while Sylvaneth lost some chain flexibility.",
+                    "The next Woehammer, FLG and Listhammer data refresh after Dec 20; check sample sizes before reading any faction above or below the 45–55% band.",
+                    "GW’s Countdown daily drops through Dec 24 and the extra reveal on Dec 25: watch for any official AoS rules clarification or FAQ, and keep the unconfirmed “Last World”/5th-edition chatter labelled speculation."
                   ]
                 }
               ]
@@ -2327,42 +2338,29 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Community theme",
-                "tone": "community"
+                "text": "Theme 01 · Official culture"
               },
-              "title": "Astartes II arrives: five-man Deathwatch squad complete, Part 2 teased and wallpapers follow",
-              "badge": {
-                "text": "Hype / subscription push",
-                "style": "pill",
-                "tone": "community"
-              },
+              "title": "Astartes II and Countdown 20 anchor a hobby-heavy holiday weekend",
+              "meta": "Warhammer Community · Dec 18–20",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Astartes II is live on Warhammer TV after five daily profiles, with Brother Sollex of the Sons of Medusa closing the Deathwatch Terminator squad as its assault-cannon heavy. GW’s official 15-second “Astartes is BACK” clip drew about 392,000 views in its first day, the 22-second Part 2 teaser about 97,500, and Countdown 19 added free Astartes II wallpapers on Dec 19. Chapter Master Valrak (about 163,000 views) and Auspex Tactics (about 58,900) posted breakdowns. The excitement is real, but access requires Warhammer+ and the 12-months-for-nine annual offer turns the release into a subscription pitch; on r/Warhammer some viewers also said the sequel feels different from the original, while others defended the trailer edit."
+                  "text": "Astartes II Part 1 is live on Warhammer TV and the official 0:22 teaser says Part 2 comes “next week,” without an exact date. Countdown 19 added six desktop and six mobile wallpapers, and Countdown 20 moved to a free Age of Sigmar short story, The Winter Gods. Community discussion is split between excitement for the Deathwatch squad and questions about the Warhammer+ paywall."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Official release — Dec 18",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/"
+                      "label": "Official · Part 2 teaser",
+                      "href": "https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/"
                     },
                     {
-                      "label": "Countdown 19 — Dec 19",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
+                      "label": "Official · Countdown 20",
+                      "href": "https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/"
                     },
                     {
-                      "label": "Valrak breakdown — Dec 18",
-                      "href": "https://www.youtube.com/watch?v=FE2zxGSXWlg"
-                    },
-                    {
-                      "label": "Auspex recap — Dec 19",
-                      "href": "https://www.youtube.com/watch?v=WQ6Sq4BcsWM"
-                    },
-                    {
-                      "label": "r/Warhammer reaction — Dec 19",
+                      "label": "Reddit · Astartes 2 reaction",
                       "href": "https://www.reddit.com/r/Warhammer/comments/1yj230y/is_it_me_or_astartes_2_feels_different/"
                     }
                   ]
@@ -2375,43 +2373,30 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Community theme",
-                "tone": "community"
+                "text": "Theme 02 · Community mood"
               },
-              "title": "40k data splits: Orks lead broad indexes while Templars lag, but fresh samples stay small",
-              "badge": {
-                "text": "Data-hungry / cautious",
-                "style": "pill",
-                "tone": "community"
-              },
+              "title": "Painting and conversions dominate Reddit while lore and value debates run alongside",
+              "meta": "Reddit · Dec 19–20",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Infinite Archive’s W49 dossier puts Orks #1 of 28 (composite +1.507; 51.8% this week, 501 games; 53.3% patch, 5,559 games) and Black Templars #24 (−0.639; 39% this week, 127 games; 48.4% patch, 1,030). War Council’s 60-day table through Dec 19 has Orks at 51.1% over 17,536 games and Space Marines at 53.1%. Against that, Listhammer’s live Dec 17–22 sample at capture was still small: Orks 27.8% over 18 games and Templars 60% over 10. r/WarhammerCompetitive’s Dec 14 Sunday Night Stats split the mixed-rules Dec 11–13 weekend: new-rules events put Orks at 49.2% over 181 games and Templars at 50% over 46, while the old-rules/unclear chart had Orks at 57.4% and Templars at 38.5%. FLG’s Weekend Watch lists five GTs and no Majors this weekend. Players want a fuller second weekend before treating any number as a trend."
+                  "text": "Painting posts drew the strongest responses: r/Warhammer40k’s Night Lords Talos conversion **Preysight** reached 2,102 points, r/ageofsigmar’s Light of Eltharion paint job reached 801 points, and r/Warhammer’s Thanatar Calix conversion drew 189 points. Lore threads also stayed lively: r/Warhammer’s Darktide cherub-lore post reached 2,715 points and r/Warhammer40k’s “Does the Emperor have free will?” reached 643 points and 84 comments. r/WarhammerOldWorld’s fan-made map had 147 points; r/bloodbowl stayed mostly hobby showcases."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Infinite Archive Orks — W49",
-                      "href": "https://www.infinitearchive.org/factions/orks"
+                      "label": "Reddit · Preysight Talos",
+                      "href": "https://www.reddit.com/r/Warhammer40k/comments/1yoxb8u/p_r_e_y_s_i_g_h_t/"
                     },
                     {
-                      "label": "Infinite Archive Templars — W49",
-                      "href": "https://www.infinitearchive.org/factions/black-templars"
+                      "label": "Reddit · Eltharion paint job",
+                      "href": "https://www.reddit.com/r/ageofsigmar/comments/1yp2myp/our_lord_and_savior/"
                     },
                     {
-                      "label": "War Council — Dec 19",
-                      "href": "https://warcouncil.co/meta"
-                    },
-                    {
-                      "label": "FLG Weekend Watch — Dec 18",
-                      "href": "https://store.frontlinegaming.org/blogs/news/weekend-watch-40k-gts-december-19-2026"
-                    },
-                    {
-                      "label": "Sunday Night Stats — Dec 14",
-                      "href": "https://www.reddit.com/r/WarhammerCompetitive/comments/1ykeqeo/"
+                      "label": "Reddit · Darktide cherub lore",
+                      "href": "https://www.reddit.com/r/Warhammer/comments/1yov0u3/darktides_most_recent_lore_shows_the_traitors/"
                     }
                   ]
                 }
@@ -2423,123 +2408,30 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Community theme",
-                "tone": "community"
+                "text": "Theme 03 · Value and access"
               },
-              "title": "Age of Sigmar: the Battlescroll awaits completed events; the first live sample is tiny",
-              "badge": {
-                "text": "Waiting / skeptical",
-                "style": "pill",
-                "tone": "community"
-              },
+              "title": "Warhammer+ value and a separate subscription model draw fresh questions",
+              "meta": "Reddit · Dec 19–20",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "With no new official AoS article on Dec 18–19 (Countdown 19 says AoS fiction arrives Dec 20), discussion stays on the Dec 16 Battlescroll and its Scourge of Aqshy rules. Woehammer’s Dec 15 baseline (84 GT/GT+ events, 13,726 games) still shows 20 of 26 factions inside 45–55% but Sons of Behemat at 33.5% and four factions below 45%. Listhammer’s live Dec 17–22 board now has one in-progress 48-player event, Les Joutes de la Confrérie in France, with about 32 games entered; early leaders include Idoneth Deepkin 3-0 and Kharadron Overlords 2-0, while Ogor Mawtribes are 5-6 over 11 and Sylvaneth 2-2 over four. Players welcome the 251 points changes and the Sons’ momentum-dice fix, while skeptics ask whether cheaper giants solve durability and real-money cost or whether Sylvaneth’s Glamourweave change trims the top enough."
+                  "text": "With Astartes II behind Warhammer+, r/Warhammer40k asked why GW runs a separate Warhammer+ subscription rather than a YouTube membership model. Replies split between critics pointing to platform/revenue cuts and defenders citing the Warhammer Vault, miniatures, vouchers and app list-building. An r/40k meme thread about the Astartes II trailer also turned into paywall and streaming-deal debate; GW’s current promotion is 12 months for the price of 9."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Official Battlescroll — Dec 16",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/"
+                      "label": "Reddit · Warhammer+ thread",
+                      "href": "https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/"
                     },
                     {
-                      "label": "Listhammer AoS — checked Dec 19",
-                      "href": "https://listhammer.info/aos-stats"
+                      "label": "Reddit · Astartes II reaction",
+                      "href": "https://www.reddit.com/r/40k/comments/1yj2oqp/my_reaction_to_astertes_2_traile/"
                     },
                     {
-                      "label": "Goonhammer — Dec 17",
-                      "href": "https://www.tabletopbattles.com/aos-scourge-of-aqshy-christmas-countdown-drops/"
-                    },
-                    {
-                      "label": "Countdown 19 — Dec 19",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "community-card"
-              ],
-              "kicker": {
-                "text": "Community theme",
-                "tone": "community"
-              },
-              "title": "The Old World: Countdown 18 shifts from rules to Wolves of Norsca fiction",
-              "badge": {
-                "text": "Curious / rules-hungry",
-                "style": "pill",
-                "tone": "community"
-              },
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "Countdown 18 is a free first-chapter extract from Gav Thorpe’s *Wolves of Norsca*, the next Old World novel revealed at Black Library Live, with pre-orders still to be announced. Hobbyists enjoy the fiction and a free sample, but it adds no rules; the latest rules remain Countdown 17’s Ravening Hordes Armies of Infamy, which require Ravening Hordes and are Battle March-only. Countdown 19 stayed in Warhammer 40,000 with Astartes II wallpapers and points to AoS fiction on Dec 20, so the persistent complaint is that standard 2,000-point Old World players still wait for equivalent support while the Countdown mixes lore, rules and holiday promotions."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "Countdown 18 — Dec 18",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract/"
-                    },
-                    {
-                      "label": "Countdown 17 rules — Dec 17",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/"
-                    },
-                    {
-                      "label": "r/WarhammerOldWorld — Dec 19",
-                      "href": "https://www.reddit.com/r/WarhammerOldWorld/comments/1yj7y6v/wolves_of_norsca/"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "community-card"
-              ],
-              "kicker": {
-                "text": "Community theme",
-                "tone": "community"
-              },
-              "title": "Saturday pre-orders, Warhammer+ and holiday promos carry a quiet official day",
-              "badge": {
-                "text": "Value-watch / FOMO",
-                "style": "pill",
-                "tone": "community"
-              },
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "With AoS, Blood Bowl and 40k rules pages quiet on Dec 18–19, GW’s visible push is commercial: Astartes II requires Warhammer+ (12 months for nine), Dec 19 Saturday Pre-orders says no new pre-orders today but points to Kill Team’s The Red Terror, Exodite Dragon Masters and Kill Team: Armageddon while stocks last, the new White Dwarf and gift vouchers. Da Red Gobbo’s £12 blind character box remains UK/Europe-only while stocks last, and the Newsletter Supply Drop Combat Cards code HAPPYHOLIDAYS runs to Jan 16, 2027. Players call the value good but dislike deadlines, regional limits and random boxes."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "Saturday Pre-orders — Dec 19",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/"
-                    },
-                    {
-                      "label": "Astartes II / Warhammer+ — Dec 18",
+                      "label": "Official · Watch Astartes II",
                       "href": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/"
-                    },
-                    {
-                      "label": "Blind buy — Dec 17",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza/"
-                    },
-                    {
-                      "label": "Supply Drop — Dec 17",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/2zkr3awe/newsletter-supply-drop/"
                     }
                   ]
                 }
@@ -2551,43 +2443,104 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Community theme",
-                "tone": "community"
+                "text": "Theme 04 · 40k competitive"
               },
-              "title": "Rumour mill: Last World, Tau, Tone Pro and a 2027 Preview remain officially unconfirmed",
-              "badge": {
-                "text": "Curious / wary",
-                "style": "pill",
-                "tone": "community"
-              },
+              "title": "Holiday-lull 40k events: Deathwatch and Custodes win as Orks/Templars samples stay partial",
+              "meta": "FLG · Listhammer · Dec 19–20",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Spikey Bits’ Dec 17–19 posts keep several unconfirmed storylines alive: an Age of Sigmar 5th-edition “Last World”/End Times reset, a Warhammer 40,000 Tau codex and model rumor with US store stock-outs, a Tone Pro Wave 2 paint rumor pointing to 50 missing product codes, and speculation about a big 2027 New Year’s Preview. No Warhammer Community announcement appeared on Dec 18–19 at capture; the only official AoS tease remains the Dec 11 Secret Level Season 2 trailer, and the latest official Rumour Engine (Dec 15) shows an unnamed horned beast. Players are engaged but wary of rumor-as-fact as holiday FOMO and preorder deadlines stack up."
+                  "text": "Travis Finell’s Deathwatch won the AZ 40K League Fall ’26 Champs 7-0 (72 players), and Tim Neal’s Custodes won the Grim Series GT 5-0 (38 players on FLG, 35 on Listhammer). Three GTs were still live at capture. FLG’s partial current week has Orks 44.1% and Black Templars 42.9%; Listhammer’s wider partial pool has Orks 45.0% over 60 games and Templars 56.3% over 32, showing how much early-round samples can disagree."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Spikey Bits Last World — Dec 17",
-                      "href": "https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/"
+                      "label": "FLG live tracker · Dec 20",
+                      "href": "https://storage.googleapis.com/flg-stats-public/40k/live.json"
                     },
                     {
-                      "label": "Spikey Bits Tau — Dec 17",
-                      "href": "https://spikeybits.com/rumors-new-40k-tau-codex-and-models/"
+                      "label": "Listhammer AZ event",
+                      "href": "https://listhammer.info/events/a7ed08176ce69032fb"
                     },
                     {
-                      "label": "Spikey Bits Tone Pro — Dec 19",
-                      "href": "https://spikeybits.com/warhammer-tone-pro-wave-2-rumors-point-to-50-new-paints/"
+                      "label": "Listhammer Orks",
+                      "href": "https://listhammer.info/factions/orks"
                     },
                     {
-                      "label": "Official Secret Level — Dec 11",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer/"
+                      "label": "Listhammer Templars",
+                      "href": "https://listhammer.info/factions/black-templars"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card"
+              ],
+              "kicker": {
+                "text": "Theme 05 · AoS competitive"
+              },
+              "title": "Age of Sigmar Battlescroll gets its first completed event sample at Les Joutes",
+              "meta": "FLG Stats · Dec 20",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Jb Gallet’s Slaves to Darkness went 5-0 (330 VP) at the 48-player Les Joutes de la Confrérie, with Olivier Porte’s Ogor Mawtribes also 5-0 (307 VP) and Michael Attali’s Soulblight 4-1. Lumineth went 14-7 across five players and Idoneth 7-3 across two. Woehammer’s Dec 15 baseline remains Sylvaneth 55.9% top and Sons of Behemat 33.5% bottom; one event cannot settle the post-Battlescroll meta."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "FLG · Les Joutes report",
+                      "href": "https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json"
                     },
                     {
-                      "label": "Rumour Engine — Dec 15",
-                      "href": "https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december/"
+                      "label": "Woehammer dashboard",
+                      "href": "https://woehammer-stats.pages.dev/aos-v2/overview/"
+                    },
+                    {
+                      "label": "Listhammer AoS",
+                      "href": "https://listhammer.info/aos-stats"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card"
+              ],
+              "kicker": {
+                "text": "Theme 06 · Hobby sidelines"
+              },
+              "title": "Old World map talk and Blood Bowl painting fill the holiday sidelines",
+              "meta": "Reddit · Dec 19–20",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "With no new official Old World or Blood Bowl article on Dec 19–20, hobby posts carried the conversation. r/WarhammerOldWorld’s fan-made New world map drew 147 points, with commenters wishing GW would support Dark Elves officially. r/bloodbowl showed Tomb Kings Sevens (66 points), Orcland Raiders prototype colours (49 points) and a Skaven team, plus a Night Goblins in Sevens rules chat. GW’s latest official updates remain the Dec 17 Ravening Hordes Armies of Infamy PDF and Dec 9 Blood Bowl errata."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Reddit · Old World fan map",
+                      "href": "https://www.reddit.com/r/WarhammerOldWorld/comments/1ypbvt2/new_world_map/"
+                    },
+                    {
+                      "label": "Reddit · Tomb Kings Sevens",
+                      "href": "https://www.reddit.com/r/bloodbowl/comments/1yoxosx/tomb_kings_sevens_team/"
+                    },
+                    {
+                      "label": "Reddit · Orcland Raiders",
+                      "href": "https://www.reddit.com/r/bloodbowl/comments/1ypd8xl/orcland_raiders_prototype_colours/"
                     }
                   ]
                 }
@@ -2599,44 +2552,49 @@
           "type": "deep_summary",
           "id": "gw-deep-summary",
           "title_id": "gw-deep-summary-title",
-          "title": "Games Workshop Deep Summary — Astartes II Lands, a Quiet Saturday, and Tiny First Weekend Samples",
-          "intro": "The Dec 18–19 window was led by Astartes II’s release, a free Old World novel extract, Saturday Kill Team shelves and a quiet official Saturday for AoS and Blood Bowl. Competitive discussion now runs on fresh tracker updates, one live in-progress AoS event and a still-small second weekend of 40k events. [Astartes II release, Dec 18](https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/) · [Countdown 19, Dec 19](https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/) · [War Council meta, Dec 19](https://warcouncil.co/meta)",
+          "title": "Games Workshop Deep Summary — Astartes II Leads a Hobby-Mode Holiday, With Partial Competitive Samples",
+          "intro": "Official Games Workshop news is in holiday mode: Astartes II Part 1 is out, Part 2 is promised only for “next week,” Countdown 20 is Age of Sigmar fiction, and no new rules or pre-orders arrived on Dec 19–20. Competition continues under the surface, with small post-Battlescroll events and partial tracker samples that disagree with each other. [Official Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/) · [Astartes II Part 2 teaser](https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/)",
           "takeaways": [
             {
               "num": "01",
-              "title": "Astartes II moved from daily previews to a subscription event, and Part 2 is already queued.",
-              "text": "The five-day Deathwatch squad reveal closed with Brother Sollex, then the full episode went live on Warhammer TV with a 12-months-for-nine annual push and a 22-second Part 2 teaser. Countdown 19 kept the release in the calendar with free wallpapers on Dec 19. Official clips drew about 392,000 and 97,500 views in the first day, while Chapter Master Valrak and Auspex Tactics posted breakdowns and r/Warhammer split between excitement and doubts about the sequel’s feel. The constraint is access: the full episode sits behind Warhammer+, so the release doubles as a subscriber-acquisition campaign before Part 2 arrives next week."
+              "title": "Astartes II is the weekend’s cultural centre of gravity, and Part 2’s date is still vague.",
+              "text": "Part 1 is live on Warhammer TV and the five-day reveal completed the Deathwatch squad with Sollex of the Sons of Medusa. GW’s 0:22 teaser on Dec 18 confirms a second part is coming “next week” but gives no date or runtime; Spikey Bits’ claim of Dec 24 remains unconfirmed. Countdown 19’s wallpapers and the Countdown hub’s Christmas Day reveal give the community more official material to track while Warhammer+ value threads surface. Watch whether GW confirms Part 2 for Christmas week and whether the subscription offer converts new viewers. [Official teaser](https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/) · [Countdown 19](https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/)",
+              "tag": "Astartes II"
             },
             {
               "num": "02",
-              "title": "Orks look strong and Templars weak in broad indexes, but the live weekend sample is still small.",
-              "text": "Infinite Archive’s W49 dossier ranks Orks first of 28 and Black Templars 24th, while War Council has Orks at 51.1% over 60 days. Those broad samples fit the post-dataslate story of durable Ork hulls and expensive Templar vehicles. Yet Listhammer’s in-progress Dec 17–22 sample had only 18 Ork games (27.8%) and 10 Templar games (60%) at capture, and a Dec 14 Reddit split of the mixed-rules Dec 11–13 weekend shows how filter choices move the numbers: Orks 49.2% in new-rules events vs 57.4% in the old-rules/unclear chart, Templars 50% vs 38.5%. Five GTs with no Majors this weekend will add data, but one small weekend should not overturn the broader picture or the proven ceilings of the four list families below."
+              "title": "Official channels are on holiday time, not rules time.",
+              "text": "No new 40k, Age of Sigmar, Old World or Blood Bowl rules article or FAQ appeared on Dec 19–20 at capture. Countdown 20 is a free AoS short story, The Winter Gods, with no rules. The latest releases remain 40k v1.7 and the December MFM (Dec 9), the AoS Quarterly Battlescroll (Dec 16), Old World Ravening Hordes Armies of Infamy (Dec 17) and Blood Bowl errata (Dec 9). The next meaningful rules test will come after the holidays, not from the weekend’s fiction and wallpaper drops. [Countdown 20](https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/) · [40k rules update log](https://40k-rules.warhammer-community.com/en/update-log)",
+              "tag": "Official cadence"
             },
             {
               "num": "03",
-              "title": "Age of Sigmar’s Battlescroll remains theorycraft until completed post-update events arrive.",
-              "text": "No new official AoS article appeared on Dec 18–19 (Countdown 19 points to AoS fiction on Dec 20), and Listhammer’s live Dec 17–22 board has one in-progress 48-player event, Les Joutes de la Confrérie in France, with only about 32 games entered. Early leaders include Idoneth Deepkin 3-0 and Kharadron Overlords 2-0, while Ogor Mawtribes are 5-6 over 11 and Sylvaneth are 2-2 over four. Woehammer’s Dec 15 baseline therefore remains the reference: Sylvaneth top at 55.9%, Sons of Behemat bottom at 33.5%, and four factions below 45% before the Dec 16 changes. The 251 points changes and Scourge of Aqshy’s Matched Play confirmation are broad, but none of that proves the bottom tier rises; completed events and the next Woehammer, FLG and Listhammer updates are the first real test."
+              "title": "Competitive readings are noisy: holiday events are partial and trackers do not agree.",
+              "text": "FLG’s current week shows both Orks (44.1% over 17 games) and Black Templars (42.9% over 7 games) below 45%, while Listhammer’s wider partial pool has Orks 45.0% over 60 games and Templars 56.3% over 32. Neither should override completed samples: FLG’s Dec 9–13 weekend had Orks 52.2% and Templars 46.7%; Listhammer’s Dec 10–15 window had Orks 55.6% and Templars 44.9%; War Council’s 60-day table has Orks 51.0% over 2,503 games. Deathwatch’s 7-0 at AZ and Custodes’ 5-0 at Grim show elite lists still have high ceilings, while three GTs were still live at capture. [FLG live tracker](https://storage.googleapis.com/flg-stats-public/40k/live.json) · [Listhammer Orks](https://listhammer.info/factions/orks) · [War Council](https://warcouncil.co/40k/factions)",
+              "tag": "40k data"
             },
             {
               "num": "04",
-              "title": "The Old World Countdown now trades rules for fiction while the standard-play gap persists.",
-              "text": "Countdown 18 offers a free first chapter of Gav Thorpe’s Wolves of Norsca, a sensible holiday sample for Black Library and the Old World setting, with pre-orders still to be announced. It adds no rules; the latest rules drop remains Countdown 17’s three Ravening Hordes Armies of Infamy for Battle March only. Countdown 19 stayed in Warhammer 40,000 with Astartes II wallpapers and points to AoS fiction on Dec 20, so the Countdown has not returned to standard Old World play since day 17. The question is whether later days mix more fiction with actual standard-play rules or Blood Bowl support before Christmas."
+              "title": "AoS gets its first post-Battlescroll event result, but one 48-player GT is only a signal.",
+              "text": "Les Joutes de la Confrérie finished with Jb Gallet’s Slaves to Darkness 5-0 (330 VP) and Olivier Porte’s Ogor Mawtribes 5-0 (307 VP), while Lumineth went 14-7 across five players and Idoneth 7-3 across two. Slaves to Darkness 100% on one player is not a meta trend. Woehammer’s Dec 15 baseline still puts Sylvaneth on top at 55.9% and Sons of Behemat last at 33.5%; the real question is whether Sylvaneth fall after losing chain flexibility and whether Sons climb after points and reliability help as more post-Dec 16 events finish. [FLG Les Joutes](https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json) · [Woehammer](https://woehammer-stats.pages.dev/aos-v2/overview/)",
+              "tag": "AoS data"
             },
             {
               "num": "05",
-              "title": "Holiday promotions and rumor pressure fill the gaps left by a quiet rules Saturday.",
-              "text": "Astartes II’s Warhammer+ paywall, the 12-for-9 annual offer, Dec 19 Saturday Pre-orders’ Kill Team shelf stock (The Red Terror, Exodite Dragon Masters and Kill Team: Armageddon while stocks last), Da Red Gobbo’s UK/Europe-only £12 blind box and the Combat Cards HAPPYHOLIDAYS code through Jan 16 all push holiday spending and deadlines. None is a tabletop rules release, and no new official Rumour Engine appeared after Dec 15. Meanwhile Spikey Bits keeps Last World, Tau stock-outs, a Tone Pro Wave 2 paint rumor and a 2027 New Year’s Preview in circulation without GW confirmation. Readers should treat those as speculation, separate them from official Astartes II and Countdown posts, and judge promotions by models they want instead of deadline pressure."
+              "title": "Community mood is mostly hobby joy, with subscription value and rumours as the side arguments.",
+              "text": "Painting and conversion posts dominate Reddit: Preysight’s Talos conversion at 2,102 points, Eltharion at 801, Darktide cherub lore at 2,715 and a Thanatar Calix at 189. Warhammer+ value questions returned with Astartes II behind the subscription, and r/WarhammerCompetitive also flagged a Force.org outage without a confirmed cause. Rumour chatter about a Dec 24 Part 2, a January T’au codex, an AoS “Last World” reset and a 2027 preview remains unconfirmed until Games Workshop announces it. [Warhammer+ thread](https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/) · [Last World rumour](https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/)",
+              "tag": "Community"
             }
           ],
           "watch_next": {
             "type": "watch_next",
             "title": "What to watch next",
             "items": [
-              "**Dec 19–20:** Five 40k GTs and no Majors, led by the 72-player AZ 40K League Fall ’26 Champs; watch FLG Stats and Listhammer for whether Orks stay near 52–53% and Black Templars recover from Infinite Archive’s 39% week / 48.4% patch, while the live Listhammer sample sits at Orks 27.8% over 18 games and Templars 60% over 10.",
-              "**Next week:** Astartes II Part 2 arrives on Warhammer TV with no announced date beyond “next week”; watch fan reaction after r/Warhammer’s mixed first-episode thread and whether the Warhammer+ annual offer sustains sign-ups after the launch spike.",
-              "**Dec 19–22:** Les Joutes de la Confrérie in France (48 players) is the first live post-Battlescroll AoS event, about 32 games in; check whether early Idoneth Deepkin and Kharadron Overlords starts hold once completed results post, whether Sylvaneth fall from 55.9% and Sons of Behemat rise from 33.5%.",
-              "**Countdown day 20:** Warhammer Community says Dec 20 brings new Age of Sigmar fiction; watch later days for standard-play Old World rules or Blood Bowl support, and for any official confirmation of Last World, Tau, Tone Pro or a 2027 preview date.",
-              "**Jan 16, 2027:** The Combat Cards HAPPYHOLIDAYS code expires at 23:59 GMT; watch also whether Da Red Gobbo’s blind boxes sell out and whether GW dates a 2027 New Year’s Preview."
+              "**Dec 20–24:** Astartes II Part 2 is officially due “next week” with no exact date; Countdown daily drops continue to Dec 24. Watch whether GW confirms a Christmas week date, whether the annual Warhammer+ offer draws new subscribers, and whether the final pre-Christmas Countdown posts include any rules or FAQ.",
+              "**Dec 20–22:** Final results from The Fight Before Christmas (50 players), OWN’s Breaking Point GT (50) and Gálaverseny 2026 (43), then tracker settlement. Watch whether Orks and Black Templars move from the partial FLG/Listhammer samples and whether Deathwatch and Custodes convert their 7-0/5-0 wins into more top-table representation.",
+              "**After Dec 20:** More completed post-Battlescroll AoS events to test Woehammer’s Sylvaneth 55.9% top and Sons of Behemat 33.5% bottom baselines; one 48-player Les Joutes event is not enough to confirm change.",
+              "**Late December–January:** Keep the rumoured Dec 24 Astartes II Part 2 date, January T’au codex/battlesuits, AoS “Last World” reset and a 2027 New Year preview in the unconfirmed column; watch for official GW announcements instead of treating Spikey Bits or Coop Board Games as confirmation.",
+              "**Dec 25 and New Year:** GW promises an extra special Countdown reveal on Christmas Day and has confirmed Codex: Blood Angels for spring 2027; no 2027 preview show or AoS reset has been announced."
             ]
           }
         },
@@ -2653,11 +2611,10 @@
             {
               "type": "bullets",
               "items": [
-                "**Astartes II is finally out:** the full first episode is live on Warhammer TV, the five-man Deathwatch Terminator squad is complete with Brother Sollex, an official Part 2 teaser confirms more next week, and Countdown 19 added free wallpapers. [Official release — Dec 18](https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/) · [Day 5 — Dec 18](https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5/) · [Countdown 19 — Dec 19](https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/)",
-                "**Free Old World fiction:** Countdown 18 shares the first chapter of Gav Thorpe’s Wolves of Norsca at no cost while pre-orders approach. [Official extract — Dec 18](https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract/)",
-                "**AoS matched-play clarity:** the Dec 16 Battlescroll’s broad points pass and Goonhammer’s Dec 17 confirmation that the Scourge of Aqshy tactic, artefacts and manifestations are legal give list builders a clear new baseline, and Listhammer’s live event board is now collecting the first early-round data. [Official Battlescroll — Dec 16](https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/) · [Goonhammer — Dec 17](https://www.tabletopbattles.com/aos-scourge-of-aqshy-christmas-countdown-drops/) · [Listhammer AoS — checked Dec 19](https://listhammer.info/aos-stats)",
-                "**Fast community breakdowns:** Chapter Master Valrak (about 163,000 views) and Auspex Tactics (about 58,900) posted chaptered Astartes II discussions within hours, giving viewers analysis alongside the official release. [Valrak — Dec 18](https://www.youtube.com/watch?v=FE2zxGSXWlg) · [Auspex — Dec 19](https://www.youtube.com/watch?v=WQ6Sq4BcsWM)",
-                "**Holiday value for subscribers and hobbyists:** the 12-months-for-nine Warhammer+ annual offer, the Dec 19 Saturday Pre-orders shelf availability of The Red Terror, Exodite Dragon Masters and Kill Team: Armageddon while stocks last, the £12 blind character box and the free Combat Cards code give fans cheaper entry points while stocks and deadlines last. [Warhammer+ / Astartes II — Dec 18](https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/) · [Saturday Pre-orders — Dec 19](https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/) · [Blind buy — Dec 17](https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza/)"
+                "Painting and conversion work draws the biggest reactions: r/Warhammer40k’s Night Lords Talos **Preysight** conversion reached 2,102 points, r/ageofsigmar’s Light of Eltharion paint job 801 points, and r/Warhammer’s Thanatar Calix conversion 189 points. [Preysight](https://www.reddit.com/r/Warhammer40k/comments/1yoxb8u/p_r_e_y_s_i_g_h_t/) · [Eltharion](https://www.reddit.com/r/ageofsigmar/comments/1yp2myp/our_lord_and_savior/)",
+                "Astartes II Part 1 is live and the Deathwatch squad reveal closed with Sollex; Countdown 19 provided free wallpapers and Countdown 20 a free AoS story. Warhammer+ defenders cite the Vault, miniatures, vouchers and app list-building alongside the 12-months-for-9 offer. [Official teaser](https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer/) · [Warhammer+ thread](https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/)",
+                "Holiday competition produced clear winners: Travis Finell’s Deathwatch went 7-0 at the 72-player AZ 40K League Fall ’26 Champs and Tim Neal’s Custodes 5-0 at the Grim Series GT. Jb Gallet’s Slaves to Darkness also started the post-Battlescroll AoS weekend with a 5-0 at Les Joutes. [FLG live tracker](https://storage.googleapis.com/flg-stats-public/40k/live.json) · [FLG AoS event](https://storage.googleapis.com/flg-stats-public/aos/events/twhhJlL9HKre.json)",
+                "Rumour and hobby threads kept the weekend busy without official rules: the fan-made Old World map drew 147 points, Tomb Kings Sevens 66 and Orcland Raiders 49, while the official Dec 15 Rumour Engine teased a horned beast with no name or army. [Old World map](https://www.reddit.com/r/WarhammerOldWorld/comments/1ypbvt2/new_world_map/) · [Rumour Engine](https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december/)"
               ]
             }
           ]
@@ -2675,12 +2632,10 @@
             {
               "type": "bullets",
               "items": [
-                "**Warhammer+ paywall and deadline pressure:** Astartes II’s full episode requires a subscription, with 12-months-for-nine pricing and Tacticus/Space Marine 2 perk redemption deadlines adding FOMO around a holiday release; r/Warhammer also questioned the sequel’s atmosphere and r/WarhammerMemes users swapped stories of Warhammer TV access or support trouble. [Official release — Dec 18](https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/) · [Warhammer+ round-up — Dec 15](https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv/) · [r/Warhammer — Dec 19](https://www.reddit.com/r/Warhammer/comments/1yj230y/is_it_me_or_astartes_2_feels_different/) · [r/WarhammerMemes — Dec 19](https://www.reddit.com/r/WarhammerMemes/comments/1yj2q1j/my_reaction_to_astertes_2_trailer/)",
-                "**Black Templars’ weak averages:** Infinite Archive ranks Templars 24th of 28 with a 39% week and 48.4% patch over 1,030 games, even as specialist Dec 12 lists won events; the small live Listhammer sample (60% over 10 games) does not change that gap between average and ceiling. [Infinite Archive — W49](https://www.infinitearchive.org/factions/black-templars) · [Listhammer Templars — checked Dec 19](https://listhammer.info/factions/black-templars)",
-                "**AoS waits for proof and more official news:** no new AoS article appeared Dec 18–19 and the first post-Dec 16 sample is only one in-progress 48-player event with about 32 games entered; bottom-tier doubts about points-only fixes for Sons of Behemat remain. [Official Battlescroll — Dec 16](https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates/) · [Listhammer AoS — checked Dec 19](https://listhammer.info/aos-stats)",
-                "**Old World scope and pace:** Countdown 18 is fiction without rules and the novel has no pre-order date yet; Countdown 19 moved to 40k wallpapers and Dec 20 is AoS fiction, while Countdown 17’s free Armies of Infamy remain Battle March-only, leaving standard play waiting. [Countdown 18 — Dec 18](https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract/) · [Countdown 17 — Dec 17](https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes/) · [Countdown 19 — Dec 19](https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii/)",
-                "**Quiet official day and rumor churn:** AoS and Blood Bowl pages had no new official article on Dec 18–19, while Last World, Tau stock-outs, Tone Pro Wave 2 and 2027 Preview speculation circulate without confirmation; the latest official Rumour Engine is still Dec 15’s unnamed beast. [Rumour Engine — Dec 15](https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december/) · [Spikey Bits — Dec 17](https://spikeybits.com/gw-rebooting-age-of-sigmar-into-last-world/) · [Spikey Bits — Dec 19](https://spikeybits.com/warhammer-tone-pro-wave-2-rumors-point-to-50-new-paints/)",
-                "**Blood Bowl’s December changes and app wishes:** r/bloodbowl commenters argued the Big Un Blocker change makes Orcs harder to build, called the Team Captain fix a missed chance to open it to all teams, and asked for an official tracking app; no new Blood Bowl article appeared Dec 18–19. [Official Dec 9 update](https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/) · [r/bloodbowl thread](https://www.reddit.com/r/bloodbowl/comments/1ygprct/blood_bowl_december_update_gives_deathrollers/)"
+                "Warhammer+ value: r/Warhammer40k’s thread asking why GW runs a separate subscription instead of a YouTube membership model drew critics citing platform cuts and defenders citing the Vault, minis, vouchers and app. With Astartes II Part 1 behind the paywall, the value question remains live. [Reddit thread](https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/)",
+                "Opaque rules and event timing: no new official 40k, AoS, Old World or Blood Bowl rules appeared on Dec 19–20, while Warhammer Community’s Sunday schedule had no fresh Sunday Preview at capture and Countdown 20 was fiction only. Players waiting on FAQs or holiday clarifications have no new official answer yet. [Countdown 20](https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods/)",
+                "Competitive data whiplash: FLG’s partial week has Orks 44.1% and Templars 42.9%, while Listhammer’s wider partial pool has Orks 45.0% and Templars 56.3%; three GTs were still live. Small samples make army evaluation frustrating until results settle. [FLG cube](https://storage.googleapis.com/flg-stats-public/40k/cube.json) · [Listhammer Orks](https://listhammer.info/factions/orks)",
+                "Tools and rumour fatigue: r/WarhammerCompetitive flagged Force.org as down on Dec 19; the cause was not verified. Meanwhile unconfirmed chatter about a Dec 24 Astartes II Part 2 date, a January T’au codex and an AoS “Last World” reset keeps circulating without GW confirmation. [Force.org thread](https://www.reddit.com/r/WarhammerCompetitive/comments/1yonvqf/forceorg_down/) · [T’au rumour](https://spikeybits.com/rumors-new-40k-tau-codex-and-models/)"
               ]
             }
           ]
@@ -2696,50 +2651,50 @@
               "type": "threads_inline",
               "items": [
                 {
-                  "title": "[“Is it me or Astartes 2 feels.... Different”](https://www.reddit.com/r/Warhammer/comments/1yj230y/is_it_me_or_astartes_2_feels_different/)",
-                  "meta": "r/Warhammer · Dec 19 — Viewers praise the animation but debate the atmosphere, armor and shaky camera against the original; others suggest the trailer edit is responsible.",
+                  "title": "[“Darktide’s most recent lore shows the Traitors using the horrible existence of cherubs to justify their cause”](https://www.reddit.com/r/Warhammer/comments/1yov0u3/darktides_most_recent_lore_shows_the_traitors/)",
+                  "meta": "r/Warhammer · Dec 19 · 2,715 pts · 193 comments — satire and lore debate over Moebian traitors, cherubs and 40k’s grimdark tone.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“Wolves of Norsca”](https://www.reddit.com/r/WarhammerOldWorld/comments/1yj7y6v/wolves_of_norsca/)",
-                  "meta": "r/WarhammerOldWorld · Dec 19 — Hype for Gav Thorpe’s next Old World novel after the Countdown 18 first chapter; the post recaps its premise and links to the Black Library Live reveal.",
+                  "title": "[“🦇 P R E Y S I G H T 🩸”](https://www.reddit.com/r/Warhammer40k/comments/1yoxb8u/p_r_e_y_s_i_g_h_t/)",
+                  "meta": "r/Warhammer40k · Dec 19 · 2,102 pts · 40 comments — custom Night Lords Talos conversion; commenters praise it and are surprised it is not a 3D print.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“AoS Battlescroll December 2026: every points and rules change”](https://www.reddit.com/r/ageofsigmar/comments/1ymdohu/)",
-                  "meta": "r/ageofsigmar · Dec 16–19 — Community summary of the Battlescroll’s points and rules changes; it counts 274 points changes and 28 rules updates, with cheaper Sons of Behemat, Flesh-eater Courts and Stormcast.",
+                  "title": "[“Can someone please explain why Warhammer + a separate service rather than Youtube membership model?”](https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/)",
+                  "meta": "r/Warhammer40k · Dec 20 · 23 comments — mixed value debate over Warhammer+ platform economics, Vault, minis and app features as Astartes II launches.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“Sunday Night Stats: The Transition Weekend (December 11th–13th)”](https://www.reddit.com/r/WarhammerCompetitive/comments/1ykeqeo/)",
-                  "meta": "r/WarhammerCompetitive · Dec 14 — Splits new-rules from old/unclear events: Orks 49.2% vs 57.4% and Templars 50% vs 38.5%, a clear warning about small-sample filters.",
+                  "title": "[“Our lord and savior”](https://www.reddit.com/r/ageofsigmar/comments/1yp2myp/our_lord_and_savior/)",
+                  "meta": "r/ageofsigmar · Dec 20 · 801 pts · 18 comments — Lumineth Light of Eltharion paint job draws heavy praise, with one complaint about model complexity.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“December 9th Dataslate got CSM completely backwards—buffing a 57% winrate faction is a massive mistake”](https://www.reddit.com/r/WarhammerCompetitive/comments/1ykpi6j/december_9th_dataslate_got_csm_completely/)",
-                  "meta": "r/WarhammerCompetitive · Dec 14 — Critical thread argues Chaos Space Marines already sat near 57% and did not need points cuts plus detachment-point reductions.",
+                  "title": "[“New world map!”](https://www.reddit.com/r/WarhammerOldWorld/comments/1ypbvt2/new_world_map/)",
+                  "meta": "r/WarhammerOldWorld · Dec 20 · 147 pts · 7 comments — fan-made map praised, with commenters asking for official Dark Elf support.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“My reaction to Astertes 2 traile”](https://www.reddit.com/r/40k/comments/1yj2oqp/my_reaction_to_astertes_2_traile/)",
-                  "meta": "r/40k · Dec 19 — Reaction meme about Astartes II prompts debate over the Warhammer+ paywall and a wider streaming deal.",
+                  "title": "[“Tomb Kings Sevens team”](https://www.reddit.com/r/bloodbowl/comments/1yoxosx/tomb_kings_sevens_team/)",
+                  "meta": "r/bloodbowl · Dec 19 · 66 pts · 1 comment — painted Sevens team during a quiet official Blood Bowl weekend.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“Blood Bowl December Update gives Deathrollers and dashing knights new life”](https://www.reddit.com/r/bloodbowl/comments/1ygprct/blood_bowl_december_update_gives_deathrollers/)",
-                  "meta": "r/bloodbowl · Dec 9–19 — Commenters debate Big Un Blockers losing general secondary skills, the Team Captain change and calls for an official app.",
+                  "title": "[“Finding a list that works”](https://www.reddit.com/r/WarhammerCompetitive/comments/1yp01g3/finding_a_list_that_works/)",
+                  "meta": "r/WarhammerCompetitive · Dec 19 · 12 comments — practical advice to play 3 feeler games then 10–20 with a list before judging it.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 },
                 {
-                  "title": "[“Christmas Countdown 12: New Armies of Infamy march on the Old World”](https://www.reddit.com/r/WarhammerOldWorld/comments/1yj6yiu/)",
-                  "meta": "r/WarhammerOldWorld · Dec 12–19 — Mixed reaction to Battle March-only Armies of Infamy; Countdown 17’s Ravening Hordes sets carry the same restriction and Countdown 18 added fiction, not rules.",
+                  "title": "[“Force.org down?”](https://www.reddit.com/r/WarhammerCompetitive/comments/1yonvqf/forceorg_down/)",
+                  "meta": "r/WarhammerCompetitive · Dec 19 · 39 pts · 8 comments — tool outage report; speculated causes remain unverified.",
                   "pill_text": "Reddit",
                   "pill_tone": "community"
                 }
@@ -2767,8 +2722,8 @@
         }
       ],
       "paragraphs": [
-        "**Sources & method.** **Official sources:** Warhammer Community’s front page, Christmas Countdown hub, Age of Sigmar and Blood Bowl topic pages, Saturday Pre-orders and relevant articles were treated as authoritative for rules, downloads, releases and dates, and were checked on Dec 19 at 19:20 CET: Watch Astartes II on Warhammer TV right now, Astartes II – Meet the Squad: Day 5 and the Astartes II – Part 2 Coming Soon video (Dec 18), Saturday Pre-orders – The Red Terror burrows into store and Christmas Countdown 19 – Wallpapers from Astartes II (Dec 19), Christmas Countdown 18: Wolves of Norsca extract (Dec 18), Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes (Dec 17, context), the 2026 Warhammer Heroes and Newsletter Supply Drop posts (Dec 17, context), the Age of Sigmar Quarterly Battlescroll and downloads (Dec 16, context), The Old World and Blood Bowl downloads pages, the December 9 Blood Bowl update and the Warhammer 40,000 Rules, Updates and Points site (v1.7). No new official Age of Sigmar, Blood Bowl or 40k rules article or rules file appeared on Dec 18–19 at capture; Countdown 19 says new AoS fiction follows Dec 20. No new official Rumour Engine appeared after Dec 15. **Community, press, tournament trackers and rumours:** FLG Stats and FLG Weekend Watch (Dec 18 Weekend Watch: five 40k GTs and no Majors Dec 19–20, led by the 72-player AZ 40K League Fall ’26 Champs; last weekend two Majors, ten GTs and 735 players; Genestealer Cults 60.4% over 77 games, Emperor’s Children 58.1% over 99, Adeptus Custodes three event wins; Dec 14 first-weekend data: 6,280 games, 3,753 players, 231 events, Orks 52.2%, Black Templars 46.7%, Chaos 56.4% vs Marine chapters, Space Marines 45.2%), War Council (live 60-day table through Dec 19: 17,536 games, 175 events Oct 20–Dec 19; Orks 51.1%, +2.3, 7.1% of field; Space Marines 53.1%), Infinite Archive (W49 dossiers checked Dec 19: Orks #1 of 28 composite +1.507, 51.8% week over 501 games, 53.3% patch over 5,559; Black Templars #24 composite −0.639, 39% week over 127 games, 48.4% patch over 1,030, 47.4% across 1,494 games), Listhammer (faction pages and event exports checked Dec 19: latest completed Dec 10–15 window Orks 55.6% over 284 games, Black Templars 44.9% over 98; live Dec 17–22 sample at capture Orks 27.8% over 18 games, Templars 60% over 10; AoS live board has one in-progress 48-player event, Les Joutes de la Confrérie, about 32 games entered, no completed post-Dec 16 event), Woehammer (stats dashboard updated Dec 15: 84 GT/GT+ events, 2,592 tournament runs, 2,240 players, 13,726 games; Battlescroll review Dec 16), Goonhammer/Tabletop Battles (Battlescroll hot take Dec 16; Scourge of Aqshy Matched Play analysis Dec 17), Spritehammer (December 2026 points), Lexmechanic (Ork and Space Marine stratagems/detachments), Spikey Bits (Dec 17 Last World and Tau rumor posts, Dec 18 pre-order report, Dec 19 Tone Pro paint rumor and roundup, plus Dec 10 and Dec 14 editorials on the Countdown and FOMO), NuffleZone (Dec 16 NAF World Cup Malta 2027 draft v3.2), Reddit (r/Warhammer40k, r/Warhammer, r/WarhammerCompetitive, r/ageofsigmar, r/WarhammerOldWorld, r/bloodbowl, r/40k, r/WarhammerMemes) and YouTube creators. Tournament percentages are unofficial community data, not Games Workshop statistics; different trackers use different event filters and windows, and single-event or early-round samples can swing sharply. The Ork and Black Templars list guides use top-placing lists from the Dec 12 weekend and current MFM/Spritehammer points checked Dec 19; always confirm final points in the official Warhammer 40,000 app. Rumours, logo speculation and Rumour Engine guesses are isolated in labeled rumor cards and never presented as official. YouTube watch pages were opened on Dec 19 and titles, descriptions, chapters and view counts were checked against primary sources; captions were not retrieved, and view counts are approximate at capture time.",
-        "This page was generated by the “Daily Games Workshop news digest” automation on December 19, 2026 at 19:20 CET."
+        "**Sources & method.** **Official sources:** Warhammer Community’s front page, Christmas Countdown hub, Age of Sigmar/Blood Bowl topic pages, Saturday Pre-orders and Countdown articles were treated as authoritative and checked on Dec 20 at 17:46 CET: Christmas Countdown 20 – The Winter Gods (Dec 20); Saturday Pre-orders – The Red Terror burrows into store and Christmas Countdown 19 – Wallpapers from Astartes II (Dec 19); Watch Astartes II on Warhammer TV right now, Astartes II – Part 2 Coming Soon, Astartes II – Meet the Squad: Day 5 and Christmas Countdown 18: Wolves of Norsca extract (Dec 18); Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes (Dec 17, context); the 40k Rules, Updates and Points site (v1.7, Dec 9), Age of Sigmar Quarterly Battlescroll (Dec 16), Warcry rules update (Dec 16), Blood Bowl errata/Designer’s Commentary (Dec 9), and Kill Team Approved Ops 2026 (updated Dec 9). No new official rules, FAQ, balance dataslate or MFM article appeared on Dec 19–20 at capture; no new Sunday Preview was published on Dec 20, and no new official Rumour Engine appeared after Dec 15. **Community, press, tournament trackers and rumours:** FLG Stats/FLG Weekend Watch and live JSON (Dec 18 preview: five 40k GTs and no Majors; Dec 20 updates for the 72-player AZ 40K League Fall ’26 Champs won 7-0 by Travis Finell’s Deathwatch, the 38-player Grim Series GT won 5-0 by Tim Neal’s Custodes, and partial FLG current-week data: 2 events, 185 games, Orks 44.1%, Black Templars 42.9%), Listhammer (AZ and Grim event pages, faction pages checked Dec 20; partial Dec 17–22 pool: Orks 45.0% over 60 games, Templars 56.3% over 32; last completed Dec 10–15: Orks 55.6% over 284, Templars 44.9% over 98), War Council (updated Dec 20: 177 events, 17,723 games, Oct 21–Dec 20; Space Marines 53.1%, Orks 51.0%, Adeptus Mechanicus 53.4%; Black Templars not listed separately), Woehammer (dashboard updated Dec 15; reviewed Dec 16), FLG AoS event report updated Dec 20 16:40 UTC for Les Joutes de la Confrérie (48 players, 120 games; Slaves to Darkness 5-0, Ogor Mawtribes 5-0, Soulblight 4-1, Lumineth 14-7 over five, Idoneth 7-3 over two) plus NCO 2026, Torneo Navideño Jupiter Castellon and AoS Warpfire RTT, Goonhammer/Tabletop Battles (latest 40k content Dec 18–19; no Dec 20 tournament report), Spikey Bits (rumours labelled unconfirmed), Coop Board Games (2027 preview expectation), Reddit r/Warhammer, r/Warhammer40k, r/WarhammerCompetitive, r/ageofsigmar, r/WarhammerOldWorld, r/bloodbowl and r/40k, and YouTube creators. Tournament percentages are unofficial community data, not Games Workshop statistics; different trackers use different event filters and windows, and single-event or early-round samples can swing sharply. The four Ork and Black Templars list guides use top-placing lists from the Dec 12 weekend and current MFM/Spritehammer points checked Dec 20; always confirm final points in the official Warhammer 40,000 app. Rumours, logo speculation and Rumour Engine guesses are isolated in labelled rumor cards and never presented as official. YouTube watch pages were opened on Dec 20 and titles, descriptions, channels and view counts were checked; captions were not retrieved, and view counts are approximate at capture time. Wahapedia data was refreshed from the unit chips in this file.",
+        "This page was generated by the “Daily Games Workshop news digest” automation on December 20, 2026 at 17:46 CET."
       ]
     }
   ]
