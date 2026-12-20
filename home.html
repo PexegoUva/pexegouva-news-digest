@@ -20,6 +20,20 @@
     display: block; font-size: .66rem; letter-spacing: .16em; text-transform: uppercase;
     color: var(--desk, var(--yellow)); font-weight: 800; margin-bottom: 4px;
   }
+  .column-refresh {
+    display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap;
+    margin: 8px 0 0; padding: 5px 10px;
+    border: 1px solid var(--desk-border, var(--border)); border-radius: 999px;
+    background: var(--desk-soft, rgba(0, 43, 54, .55));
+    color: var(--base2); font-size: .76rem; font-weight: 700;
+    font-variant-numeric: tabular-nums; line-height: 1.35;
+  }
+  .column-refresh b {
+    color: var(--desk, var(--yellow)); font-size: .62rem; font-weight: 800;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .column-refresh span { color: var(--base3); }
+  .column-refresh[hidden] { display: none; }
   .column-sub { margin: 8px 0 0; color: var(--muted); font-size: .85rem; max-width: 720px; min-height: 1.3em; line-height: 1.45; }
   .column-link {
     flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
@@ -294,6 +308,7 @@
           <div>
             <span class="section-kicker">Section 01 of 04</span>
             <h2 id="wow-news-title">WoW: Forever</h2>
+            <p class="column-refresh" data-refresh hidden></p>
             <p class="column-sub">Loading latest WoW: Forever digest…</p>
           </div>
         </div>
@@ -318,6 +333,7 @@
           <div>
             <span class="section-kicker">Section 02 of 04</span>
             <h2 id="videogames-news-title">Videogames</h2>
+            <p class="column-refresh" data-refresh hidden></p>
             <p class="column-sub">Loading latest Videogames digest…</p>
           </div>
         </div>
@@ -342,6 +358,7 @@
           <div>
             <span class="section-kicker">Section 03 of 04</span>
             <h2 id="gw-news-title">Games Workshop</h2>
+            <p class="column-refresh" data-refresh hidden></p>
             <p class="column-sub">Loading latest Games Workshop digest…</p>
           </div>
         </div>
@@ -366,6 +383,7 @@
           <div>
             <span class="section-kicker">Section 04 of 04</span>
             <h2 id="world-news-title">World News</h2>
+            <p class="column-refresh" data-refresh hidden></p>
             <p class="column-sub">Loading latest World News digest…</p>
           </div>
         </div>
@@ -477,6 +495,49 @@ function plain(value) {
     .replace(/\*(.+?)\*/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+function readableDay(iso) {
+  const match = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!match) return '';
+  const month = MONTH_NAMES[Number(match[2]) - 1];
+  if (!month) return '';
+  return `${month} ${Number(match[3])}, ${match[1]}`;
+}
+
+function refreshInfo(meta) {
+  const pills = meta && Array.isArray(meta.meta) ? meta.meta : [];
+  for (const item of pills) {
+    const text = plain(item && item.text);
+    const match = text.match(/^(?:last\s+)?(?:updated|generated|data captured|refreshed)\s+(\d{4}-\d{2}-\d{2})(?:\s*[·•-]\s*(.+))?$/i);
+    if (match) {
+      const day = readableDay(match[1]);
+      if (day) return { day, time: (match[2] || '').trim() };
+    }
+  }
+  const subtitle = plain(meta && meta.subtitle);
+  const fallback = subtitle.match(/([A-Z][a-z]+\s+\d{1,2},\s+\d{4})/);
+  if (fallback) return { day: fallback[1], time: '' };
+  return null;
+}
+
+function renderRefresh(section, meta) {
+  const el = section.querySelector('[data-refresh]');
+  if (!el) return;
+  const info = refreshInfo(meta);
+  if (!info) {
+    el.hidden = true;
+    el.replaceChildren();
+    return;
+  }
+  const label = document.createElement('b');
+  label.textContent = 'Last refresh';
+  const value = document.createElement('span');
+  value.textContent = info.time ? `${info.day} · ${info.time}` : info.day;
+  el.replaceChildren(label, value);
+  el.hidden = false;
 }
 
 function truncate(text, max = 230) {
@@ -793,6 +854,7 @@ function renderFeed(feed, data) {
   const section = document.getElementById(feed.id);
   const grid = section.querySelector('.story-grid');
   const sub = section.querySelector('.column-sub');
+  renderRefresh(section, data && data.meta);
   const subtitle = data && data.meta && plain(data.meta.subtitle);
   if (subtitle) sub.textContent = subtitle;
 
