@@ -1,4 +1,4 @@
-const CACHE = 'pexegouva-news-digest-v27';
+const CACHE = 'pexegouva-news-digest-v28';
 const APP_SHELL = [
   './',
   './home.html',
@@ -14,6 +14,7 @@ const APP_SHELL = [
   './content/videogames.json',
   './assets/site.css',
   './assets/pexegouva-logo.svg',
+  './assets/pexegouva-favicon.svg',
   './assets/pexegouva-p.svg',
   './assets/site.js',
   './assets/wow-media.js',
@@ -26,8 +27,8 @@ const APP_SHELL = [
   './assets/gw/warhammer-the-old-world.svg',
   './assets/gw/blood-bowl.svg',
   './manifest.json',
-  './icons/pexegouva-p-192.png',
-  './icons/pexegouva-p-512.png'
+  './icons/pexegouva-app-192.png',
+  './icons/pexegouva-app-512.png'
 ];
 
 const NETWORK_FIRST = (request, url) =>

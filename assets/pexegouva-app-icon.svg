@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">PexegoUva</title>
+  <title id="title">PexegoUva News</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#16a3a7"/>
@@ -14,7 +14,7 @@
     <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
       <feGaussianBlur stdDeviation="9"/>
     </filter>
-    <g id="mark"><rect x="146" y="102" width="176" height="44"/><rect x="146" y="146" width="44" height="44"/><rect x="322" y="146" width="44" height="44"/><rect x="146" y="190" width="44" height="44"/><rect x="322" y="190" width="44" height="44"/><rect x="146" y="234" width="176" height="44"/><rect x="146" y="278" width="44" height="44"/><rect x="146" y="322" width="44" height="44"/><rect x="146" y="366" width="44" height="44"/></g>
+    <g id="mark"><rect x="171" y="101" width="136" height="34"/><rect x="171" y="135" width="34" height="34"/><rect x="307" y="135" width="34" height="34"/><rect x="171" y="169" width="34" height="34"/><rect x="307" y="169" width="34" height="34"/><rect x="171" y="203" width="136" height="34"/><rect x="171" y="237" width="34" height="34"/><rect x="171" y="271" width="34" height="34"/><rect x="171" y="305" width="34" height="34"/><rect x="151" y="361" width="30" height="10"/><rect x="141" y="371" width="10" height="10"/><rect x="181" y="371" width="10" height="10"/><rect x="141" y="381" width="10" height="10"/><rect x="181" y="381" width="10" height="10"/><rect x="141" y="391" width="10" height="10"/><rect x="181" y="391" width="10" height="10"/><rect x="141" y="401" width="10" height="10"/><rect x="181" y="401" width="10" height="10"/><rect x="211" y="361" width="30" height="10"/><rect x="201" y="371" width="10" height="10"/><rect x="241" y="371" width="10" height="10"/><rect x="201" y="381" width="50" height="10"/><rect x="201" y="391" width="10" height="10"/><rect x="211" y="401" width="30" height="10"/><rect x="261" y="361" width="10" height="10"/><rect x="301" y="361" width="10" height="10"/><rect x="261" y="371" width="10" height="10"/><rect x="301" y="371" width="10" height="10"/><rect x="261" y="381" width="10" height="10"/><rect x="281" y="381" width="10" height="10"/><rect x="301" y="381" width="10" height="10"/><rect x="261" y="391" width="10" height="10"/><rect x="281" y="391" width="10" height="10"/><rect x="301" y="391" width="10" height="10"/><rect x="271" y="401" width="10" height="10"/><rect x="291" y="401" width="10" height="10"/><rect x="331" y="361" width="40" height="10"/><rect x="321" y="371" width="10" height="10"/><rect x="331" y="381" width="30" height="10"/><rect x="361" y="391" width="10" height="10"/><rect x="321" y="401" width="40" height="10"/></g>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
   <use href="#mark" fill="#30ff96" opacity=".35" filter="url(#glow)"/>
