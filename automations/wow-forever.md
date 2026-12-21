@@ -1,10 +1,12 @@
-# Daily WoW Forever report
+# WoW Forever report (three times a day)
 
 Build today's World of Warcraft: Forever report by replacing **only** these two
 data files in `/Users/pexegouva/OwnRepositories/wow-forever-digest`:
 
 1. `content/index.json` (`report: "wow-news"`) → renders `index.html`
 2. `content/metrics.json` (`report: "wow-metrics"`) → renders `metrics.html`
+
+Run three times a day at 09:00, 14:00 and 22:00 CET.
 
 Cover only the current run's news window (last 24 hours, with verified context
 where useful). This is a latest-only report: each run fully replaces both JSON
@@ -87,7 +89,9 @@ Structure:
      engagement and one-line takeaway.
 5. `note` `id: "sources"`: paragraphs separating official/confirmed sources,
    community & press, and rumours/datamined/speculation. Cite every claim with
-   a direct dated link. Use empty states instead of padding.
+   a direct dated link. Use empty states instead of padding. End the
+   sources/method note in both reports with the generated-by line for the
+   `WoW Forever digest — three times a day` automation.
 
 ## `content/metrics.json` (WoW Metrics)
 
@@ -97,13 +101,13 @@ Meta fields:
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever Metrics`
 - `subtitle`: standard subtitle (`Population, level distribution and raid
-  completion — the server pulse side of the daily digest, refreshed daily
+  completion — the server pulse side of the digest, refreshed three times a day
   alongside the news.`)
 - `meta`: pills including
   `{"class":"pill community","text":"Independent fan censuses"}`,
   `{"class":"pill datamined","text":"Characters ≠ unique players"}`,
   `{"class":"pill","id":"last-updated","text":"Last updated <date/time>"}`,
-  `{"class":"pill good","text":"Updated daily · 14:00 CET"}`
+  `{"class":"pill good","text":"Updated 3× daily · 09:00, 14:00, 22:00 CET"}`
 - `footer_date`: `<Month D, YYYY>`
 
 Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
@@ -176,7 +180,7 @@ Community and press:
 - YouTube creators covering Forever news, reactions, raids, guides and sentiment — every candidate must pass the screening protocol
 - Interviews with Blizzard leadership
 
-Statistics (fetch fresh each daily run):
+Statistics (fetch fresh each run):
 
 - https://distillnote.com/meta/population
 - https://wowforeverprogress.com/en/raids

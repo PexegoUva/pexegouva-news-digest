@@ -1,13 +1,13 @@
-# Daily Videogames report
+# Videogames report (three times a day)
 
 Build today's Videogames report by replacing **only**
 `content/videogames.json` (`report: "videogames"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`videogames.html`. Run daily at 14:45 CET; cover the current run's news window
-(last 24 hours with rolling verified context from the last 7 days). Steam
-Charts, review counts, launch data and the latest Nairril transcript are
-captured fresh at run time. Latest-only: fully replace the JSON each run; do not
-create archives, dated copies, backups or extra files.
+`videogames.html`. Run three times a day at 09:45, 14:45 and 22:45 CET; cover
+the current run's news window (last 24 hours with rolling verified context from
+the last 7 days). Steam Charts, review counts, launch data and the latest
+Nairril transcript are captured fresh at run time. Latest-only: fully replace
+the JSON each run; do not create archives, dated copies, backups or extra files.
 
 ## Data contract
 
@@ -132,10 +132,10 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 8. `note` `id: "vg-sources"`: `trust` strip + `paragraphs` starting `**Sources &
    method.**` (Steam capture/review caveats, watchlist scope, no Steam
    profile/library, transcript-as-lead method, PTS pending policy,
-   source-verification exclusions, generated-by automation line) and
-   `sources_list` grouping Additional source (Nairril / Nai News), Steam Charts,
-   Watchlist official news, Game store pages, Official MMO sources and
-   Reporting.
+   source-verification exclusions, and the generated-by line for the
+   `Videogames digest — three times a day` automation) and `sources_list`
+   grouping Additional source (Nairril / Nai News), Steam Charts, Watchlist
+   official news, Game store pages, Official MMO sources and Reporting.
 
 ## Verification and source-checking protocol
 

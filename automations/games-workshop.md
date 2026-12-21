@@ -1,11 +1,12 @@
-# Daily Games Workshop report
+# Games Workshop report (three times a day)
 
 Build today's Games Workshop report by replacing **only**
 `content/games-workshop.json` (`report: "games-workshop"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`games-workshop.html`. Cover the current run's news window (last 24 hours, with
-context from the last 14 days). Latest-only: fully replace the JSON each run; do
-not create archives, dated copies, backups or extra files.
+`games-workshop.html`. Run three times a day at 09:30, 14:30 and 22:30 CET;
+cover the current run's news window (last 24 hours, with context from the last
+14 days). Latest-only: fully replace the JSON each run; do not create archives,
+dated copies, backups or extra files.
 
 ## Data contract
 
@@ -43,8 +44,8 @@ Content order and structure:
    TL;DR`, snapshot date, 3–5 `tl-card` tiles (`live`, `scheduled`, `announced`,
    `debate`) each with status badge, headline, concise summary and source links.
    Immediately after, an `update_banner`: `Updated <date> at <time> CET.` plus
-   `Refreshes daily at 14:30 CET · covers the last 24 hours with context from
-   the last 14 days · tap sources for the full story.`
+   `Refreshes three times a day at 09:30, 14:30 and 22:30 CET · covers the last
+   24 hours with context from the last 14 days · tap sources for the full story.`
 2. `section_head` number `Games Workshop`, title `Official News & Releases`.
 3. Four official game groups, each starting with a `section_head`:
    - `number: "Game 01"`, `variant: "game-head"`, `title: "Warhammer
@@ -136,7 +137,8 @@ Content order and structure:
 10. `note` `id: "gw-sources"`: `trust` strip (verified/analysis/context),
     `paragraphs` starting `**Sources & method.**` separating official sources
     from community/press/tournament trackers/rumours, explaining the list guide
-    method and current MFM, and ending with the generated-by automation line.
+    method and current MFM, and ending with the generated-by line for the
+    `Games Workshop news digest — three times a day` automation.
     Keep every link in the evidence body/metadata, not just here.
 
 ## Competitive data rules
