@@ -1,12 +1,12 @@
-# Daily World News report
+# World News report (three times a day)
 
 Build today's World News report by replacing **only**
 `content/world-news.json` (`report: "world-news"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`world-news.html`. Refreshed daily at 14:15 CET; cover the previous 24 hours
-with verified context from the last 7 days where useful. Latest-only: fully
-replace the JSON each run; do not create archives, dated copies, backups or
-extra files.
+`world-news.html`. Refreshed three times a day at 09:15, 14:15 and 22:15 CET;
+cover the previous 24 hours with verified context from the last 7 days where
+useful. Latest-only: fully replace the JSON each run; do not create archives,
+dated copies, backups or extra files.
 
 ## Data contract
 
@@ -23,11 +23,12 @@ validates blocks, links, required section IDs and template anchors.
 `eyebrow` = `PexegoUva News Digest · Global Intelligence Briefing`;
 `h1` = `World News`; `subtitle` = run date plus short coverage line (Top 5,
 markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led
-by brechas.es, visual-first, verified reporting); `meta` pills e.g.
+by brechas.es, visual-first, verified reporting refreshed three times a day at
+09:15, 14:15 and 22:15 CET); `meta` pills e.g.
 `{"class":"pill official","text":"Verified sources only"}`,
 `{"class":"pill community","text":"Fake news & clickbait screened out"}`,
 `{"class":"pill","text":"Updated <date> · <time> CET"}`,
-`{"class":"pill good","text":"Refreshes daily · 14:15 CET"}`.
+`{"class":"pill good","text":"Refreshes 3× daily · 09:15, 14:15, 22:15 CET"}`.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 `software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
@@ -37,8 +38,9 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 1. `summary` (`id: "world-summary"`): `World News TL;DR` + scan subtitle + 4–6
    `tl-card` tiles (`live`, `scheduled`, `announced`, `debate`) with status
    label, headline, concise summary and 2–3 direct dated source links per tile.
-2. `update_banner`: `Updated <date> at <time> CET.` + refresh cadence and
-   capture window.
+2. `update_banner`: `Updated <date> at <time> CET.` followed by the refresh
+   cadence and capture window, e.g. `Refreshes three times a day at 09:15, 14:15
+   and 22:15 CET · captures the previous 24 hours ...`.
 3. Section `world-top` (`Section 01`, `Top 5 World News`):
    - `topic-note` explaining verification.
    - `stat_grid` with 4 key numbers.
@@ -84,9 +86,10 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
 10. `note` `id: "world-sources"`: `trust` strip (verified/analysis/context)
-    and `paragraphs` starting `**Sources & method.**`, explaining the
-    automation, source priority, market data/not-investment-advice, fake-news
-    exclusion, brechas.es/AEPD caveats and video verification.
+    and `paragraphs` starting `**Sources & method.**`, naming the
+    `World news digest — three times a day` automation, source priority,
+    market data/not-investment-advice, fake-news exclusion, brechas.es/AEPD
+    caveats and video verification.
 
 ## Verification and editorial rules
 
