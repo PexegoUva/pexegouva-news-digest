@@ -380,7 +380,6 @@ const TYPE_LABELS = {
   'community-card': 'Community',
   'competitive-card': 'Competitive',
   'rumor-card': 'Rumour',
-  'verified-card': 'Verified',
   'analysis-card': 'Analysis',
   'context-card': 'Context',
   positive: 'Positive',
@@ -522,6 +521,9 @@ function cardSources(card, page, max = 3) {
 
 function cardImage(card) {
   for (const block of cardBlocks(card)) {
+    if (block.type === 'image' && block.src) {
+      return { src: block.src, alt: plain(block.alt) };
+    }
     if (block.type === 'media' && block.id) {
       return { src: 'https://i.ytimg.com/vi/' + block.id + '/maxresdefault.jpg', alt: '' };
     }
@@ -565,7 +567,7 @@ function tileStory(tile, page) {
     sources: links.slice(0, 3),
     url,
     page,
-    image: null
+    image: tile.image && tile.image.src ? { src: tile.image.src, alt: plain(tile.image.alt) } : null
   };
 }
 
@@ -607,7 +609,7 @@ function renderStoryCard(feed, story, index, isLead) {
     frame.className = isLead ? 'story-media' : 'story-thumb';
     const img = document.createElement('img');
     img.src = story.image.src;
-    img.alt = '';
+    img.alt = plain(story.image.alt || '');
     img.loading = 'lazy';
     img.decoding = 'async';
     img.addEventListener('error', () => frame.remove(), { once: true });

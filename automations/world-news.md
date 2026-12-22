@@ -29,6 +29,14 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
+Photos: when a story has a real lead photo (the article's `og:image` or a photo
+verified on the source page), add an `image` block inside the card:
+`{"type":"image","src":"https://...","alt":"...","caption":"<outlet> · <date>"}`.
+`src` must be an http(s) image URL, `alt` must describe the photo and `caption`
+credits the outlet and date. Never invent image URLs or captions, and skip the
+photo when the card already embeds a video. Summary tiles may include an
+`image` object with the same `src`, `alt` and optional `caption` fields.
+
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 `software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
 
@@ -81,11 +89,10 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 8. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
-9. `note` `id: "world-sources"`: `trust` strip (verified/analysis/context)
-    and `paragraphs` starting `**Sources & method.**`, naming the
-    `World news digest — three times a day` automation, source priority,
-    market data/not-investment-advice, fake-news exclusion, brechas.es/AEPD
-    caveats and video verification.
+9. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
+    naming the `World news digest — three times a day` automation, source
+    priority, market data/not-investment-advice, fake-news exclusion,
+    brechas.es/AEPD caveats and video verification.
 
 ## Verification and editorial rules
 

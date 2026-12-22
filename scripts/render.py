@@ -48,7 +48,6 @@ GAME_CLASSES = {
     "elder-scrolls", "guild-wars", "runescape", "throne-liberty",
 }
 IMPACT_TONES = {"up", "down", "fix", "warn"}
-TRUST_TONES = {"verified", "analysis", "context"}
 PARAGRAPH_VARIANTS = {
     "plain": "",
     "topic-note": "topic-note",
@@ -164,6 +163,28 @@ def youtube_thumbnail(video_id: str, thumbnail, where: str) -> str:
     quality = thumbnail or "maxresdefault"
     expect(quality in {"maxresdefault", "hqdefault"}, f"{where}.thumbnail: expected maxresdefault or hqdefault")
     return f"https://i.ytimg.com/vi/{video_id}/{quality}.jpg"
+
+
+def check_image_url(url: str, where: str) -> str:
+    url = check_url(url, where)
+    expect(
+        url.startswith(("http://", "https://")) or url.startswith(("assets/", "icons/", "data/")),
+        f"{where}: unsupported image URL {url!r}",
+    )
+    return url
+
+
+def render_image(block, where: str, css: str = "card-photo") -> str:
+    expect(isinstance(block, dict), f"{where}: expected object")
+    src = check_image_url(block.get("src"), where + ".src")
+    alt = text(block.get("alt"), where + ".alt")
+    caption = block.get("caption")
+    caption_html = f"<figcaption>{render_rich(caption, where + '.caption')}</figcaption>" if caption else ""
+    return (
+        f'<figure class="{css}">'
+        f'<img src="{esc(src)}" alt="{esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+        f"{caption_html}</figure>"
+    )
 
 
 def render_media(media, where: str) -> str:
@@ -764,6 +785,7 @@ def render_card(block, where: str) -> str:
 
     blocks = block.get("blocks", [])
     expect(isinstance(blocks, list), f"{where}.blocks: expected list")
+    photos = []
     glance = []
     lede = ""
     visible = []
@@ -775,6 +797,8 @@ def render_card(block, where: str) -> str:
         kind = item.get("type")
         if kind == "paragraph" and not lede and item.get("variant", "plain") == "plain":
             lede = f'<p class="story-lede">{render_rich(item.get("text"), bw + ".text")}</p>'
+        elif kind == "image":
+            photos.append(render_block(item, bw))
         elif kind == "impact_row" and glance_chips(item):
             glance.append(render_block(item, bw))
         elif kind in FOLDED_CARD_BLOCKS:
@@ -784,7 +808,7 @@ def render_card(block, where: str) -> str:
             visible.append(render_block(item, bw))
     foldable = bool(lede or extra)
     story = " story" if foldable else ""
-    parts = [f'<article class="card{classes}{story}"{id_attr}>', head, *glance, lede, *visible]
+    parts = [f'<article class="card{classes}{story}"{id_attr}>', head, *photos, *glance, lede, *visible]
     if extra:
         parts.append('<div class="story-extra">' + "\n".join(extra) + "</div>")
     if foldable:
@@ -1066,12 +1090,13 @@ def render_summary(block, where: str) -> str:
         label = text(tile.get("label"), f"{tw}.label")
         tile_title = text(tile.get("title"), f"{tw}.title")
         body = render_rich(tile.get("text"), f"{tw}.text")
+        photo_html = render_image(tile["image"], tw + ".image") if tile.get("image") else ""
         links = tile.get("links")
         extra = f'<div class="story-extra">{render_links(links, f"{tw}.links")}</div>' if links else ""
         toggle = render_story_toggle([])
         tile_html.append(
             f'<article class="tl-card story {status}"><div class="card-eyebrow">{render_label(label, f"card-kicker {status}")}</div>'
-            f'<h3>{esc(tile_title)}</h3><p class="story-lede">{body}</p>{extra}{toggle}</article>'
+            f'{photo_html}<h3>{esc(tile_title)}</h3><p class="story-lede">{body}</p>{extra}{toggle}</article>'
         )
     parts.append('<div class="tl-grid">' + "".join(tile_html) + "</div>")
     if block.get("timeline"):
@@ -1139,17 +1164,6 @@ def render_note(block, where: str) -> str:
         '<span class="fold-chevron" aria-hidden="true"></span></summary>'
         '<div class="note-body">'
     ]
-    trust = block.get("trust")
-    if trust:
-        expect(isinstance(trust, list), f"{where}.trust: expected list")
-        chips = []
-        for index, chip in enumerate(trust):
-            cw = f"{where}.trust[{index}]"
-            expect(isinstance(chip, dict), f"{cw}: expected object")
-            tone = chip.get("tone", "verified")
-            expect(tone in TRUST_TONES, f"{cw}.tone: unsupported {tone!r}")
-            chips.append(f'<span class="trust-chip {tone}">{render_rich(chip.get("text"), f"{cw}.text")}</span>')
-        parts.append('<div class="trust-strip">' + "".join(chips) + "</div>")
     paragraphs = block.get("paragraphs")
     expect(isinstance(paragraphs, list) and paragraphs, f"{where}.paragraphs: expected non-empty list")
     parts.append("<br><br>".join(render_rich(item, f"{where}.paragraphs[{i}]") for i, item in enumerate(paragraphs)))
@@ -1198,6 +1212,7 @@ def render_block(block, where: str) -> str:
         "source_line": render_source_line,
         "quote": lambda b, w: f'<p class="callout-quote">{render_rich(b.get("text"), f"{w}.text")}</p>',
         "media": render_media,
+        "image": render_image,
         "table": render_table,
         "watch_next": render_watch_next,
         "meta_board": render_meta_board,

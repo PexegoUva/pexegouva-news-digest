@@ -29,6 +29,12 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
+Photos: when a story has a real lead photo (from the linked source page or
+`og:image`), add an optional `image` object
+(`{"src":"https://...","alt":"...","caption":"<source> · <date>"}`) to its
+`summary` tile, or an `image` block inside a `card`. Never invent image URLs or
+captions.
+
 Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 `launches`, `vg-deep`, `vg-sources`.
 
@@ -63,8 +69,7 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
   MassivelyOP, MMOHuts, MMORPG); exclude anonymous leaks, social-only claims,
   content farms and clickbait.
 - Keep the page visual-first: stat tiles, bar comparisons, game cards,
-  timelines, trust chips and source chips linking to sources instead of long
-  text.
+  timelines and source chips linking to sources instead of long text.
 - Real game icons in MMO Pulse (MANDATORY): every game card in
   `section id="mmo-pulse"` must use `logo: {"image": "assets/mmo/<file>"}` with
   the existing file: Final Fantasy XIV `final-fantasy-xiv.png`, The Elder
@@ -126,7 +131,7 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 6. `deep_summary` `id: "vg-deep"`, `title_id: "vg-deep-title"`: `Big picture`
    with three threads connecting Steam, the 40k watchlist and the MMO pulse;
    3 substantial `takeaways`; `watch_next` with 4–6 dated signals.
-7. `note` `id: "vg-sources"`: `trust` strip + `paragraphs` starting `**Sources &
+7. `note` `id: "vg-sources"`: `paragraphs` starting `**Sources &
    method.**` (Steam capture/review caveats, watchlist scope, no Steam
    profile/library, transcript-as-lead method, PTS pending policy,
    source-verification exclusions, and the generated-by line for the
