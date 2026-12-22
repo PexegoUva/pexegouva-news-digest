@@ -6,7 +6,7 @@ data files in `/Users/pexegouva/OwnRepositories/wow-forever-digest`:
 1. `content/index.json` (`report: "wow-news"`) → renders `index.html`
 2. `content/metrics.json` (`report: "wow-metrics"`) → renders `metrics.html`
 
-Run three times a day at 09:00, 14:00 and 22:00 CET.
+Run three times a day at 09:00, 14:00 and 18:00 CET.
 
 Cover only the current run's news window (last 24 hours, with verified context
 where useful). This is a latest-only report: each run fully replaces both JSON

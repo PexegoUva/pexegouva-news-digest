@@ -3,7 +3,7 @@
 Build today's Videogames report by replacing **only**
 `content/videogames.json` (`report: "videogames"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`videogames.html`. Run three times a day at 09:45, 14:45 and 22:45 CET; cover
+`videogames.html`. Run three times a day at 09:45, 14:45 and 18:45 CET; cover
 the current run's news window (last 24 hours with rolling verified context from
 the last 7 days). Steam Charts, review counts, launch data and the latest
 Nairril transcript are captured fresh at run time. Latest-only: fully replace
