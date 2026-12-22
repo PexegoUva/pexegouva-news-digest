@@ -58,7 +58,7 @@ python3 scripts/build.py          # rebuild the five HTML pages from content/*.j
 python3 scripts/build.py --check  # fail if the root HTML is out of sync
 ```
 
-`scripts/render.py` owns all HTML markup and validates the JSON contract: unknown block types, missing fields, raw HTML in text values, invalid links/percentages/colors and invalid class variants fail the build. It also renders progressive-disclosure folds: secondary report sections are collapsed by default with stat-tile previews in their summaries, deep summaries and Sources & method notes are closed by default, and every game card is a compact icon/status/fact tile whose detail opens on demand. `scripts/build.py` also checks template anchors and the Games Workshop tooltip/video rules.
+`scripts/render.py` owns all HTML markup and validates the JSON contract: unknown block types, missing fields, raw HTML in text values, invalid links/percentages/colors and invalid class variants fail the build. It also renders progressive disclosure: every story card shows a short kicker, headline, source line and a three-line lede with one "Read more" for the rest; TL;DR tiles are a headline list; community and competitive sections are collapsed by default; deep summaries and Sources & method notes are closed by default; and every game card is a compact icon/status/fact tile whose detail opens on demand. `scripts/build.py` also checks template anchors and the Games Workshop tooltip/video rules.
 
 ### What scheduled automations may write
 

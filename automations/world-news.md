@@ -21,27 +21,23 @@ validates blocks, links, required section IDs and template anchors.
 
 `meta`: `title` = `World News — PexegoUva News Digest — <run date>`;
 `eyebrow` = `PexegoUva News Digest · Global Intelligence Briefing`;
-`h1` = `World News`; `subtitle` = run date plus short coverage line (Top 5,
-markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led
-by brechas.es, visual-first, verified reporting refreshed three times a day at
-09:15, 14:15 and 22:15 CET); `meta` pills e.g.
-`{"class":"pill official","text":"Verified sources only"}`,
-`{"class":"pill community","text":"Fake news & clickbait screened out"}`,
-`{"class":"pill","text":"Updated <date> · <time> CET"}`,
-`{"class":"pill good","text":"Refreshes 3× daily · 09:15, 14:15, 22:15 CET"}`.
+`h1` = `World News`; `subtitle` = the run date only (`<Month D, YYYY>`);
+`meta` = one item, `{"text":"Updated <YYYY-MM-DD> · <HH:MM> CET"}`.
+
+Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or source
+(`Israel & Gaza`, `Blizzard`, `40k competitive`) with no ` · ` suffix, date or
+verification word; a card `badge`, where used, is a 1–3 word status
+(`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 `software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
 
 ## Structure
 
-1. `summary` (`id: "world-summary"`): `World News TL;DR` + scan subtitle + 4–6
-   `tl-card` tiles (`live`, `scheduled`, `announced`, `debate`) with status
-   label, headline, concise summary and 2–3 direct dated source links per tile.
-2. `update_banner`: `Updated <date> at <time> CET.` followed by the refresh
-   cadence and capture window, e.g. `Refreshes three times a day at 09:15, 14:15
-   and 22:15 CET · captures the previous 24 hours ...`.
-3. Section `world-top` (`Section 01`, `Top 5 World News`):
+1. `summary` (`id: "world-summary"`): title `World News TL;DR`, 4–6 tiles
+   (`live`, `scheduled`, `announced`, `debate`) with a short label, headline,
+   concise summary and 2–3 direct dated source links per tile.
+2. Section `world-top` (`Section 01`, `Top 5 World News`):
    - `topic-note` explaining verification.
    - `stat_grid` with 4 key numbers.
    - `top5` with exactly five `card` items (`classes: ["verified-card",
@@ -50,26 +46,26 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
      video inside the matching card), a paragraph, 2–4 `fact_chips` and a
      `source_row` of direct dated links. Use `analysis-card`/`context-card` only
      where labelled and appropriate; keep five verified top stories.
-4. Section `investments` (`Section 02`, `Investments`): `topic-note` with
+3. Section `investments` (`Section 02`, `Investments`): `topic-note` with
    not-investment-advice wording and capture time; `stat_grid` of market levels
    (S&P 500, Nasdaq, Dow, Treasury yield/oil) with source notes; `cards`
    (`compact-card`, `verified-card`) or single compact cards for market stories
    with `impact_row`, paragraphs/`tile_list` and `source_row`. Attribute every
    number and capture time.
-5. Section `ai` (`Section 03`, `AI & LLMs`): topic note; optional `impact_row`;
+4. Section `ai` (`Section 03`, `AI & LLMs`): topic note; optional `impact_row`;
    `cards` of `verified-card`/`compact-card` (or `analysis-card` where
    opinion) for model releases, agents, AI business/policy, each with kicker,
    title, source date, concise paragraph with company-claim attribution,
    `impact_row`, `fact_chips` where useful and `source_row`. No unsupported
    hype.
-6. Section `software` (`Section 04`, `Software Development`): topic note;
+5. Section `software` (`Section 04`, `Software Development`): topic note;
    compact verified cards for platform changelogs, developer tooling,
    engineering practice and security; use `tile_list`, `impact_row`,
    `fact_chips`, `source_row`.
-7. Section `global` (`Section 05`, `Global-Shaping News`): topic note;
+6. Section `global` (`Section 05`, `Global-Shaping News`): topic note;
    `stat_grid` snapshot and `cards` of compact verified cards for diplomacy,
    conflict, trade, climate/displacement and other global-shaping stories.
-8. Section `cybersecurity` (`Section 06`, `Cybersecurity & Data Breaches`):
+7. Section `cybersecurity` (`Section 06`, `Cybersecurity & Data Breaches`):
    topic note explaining brechas.es and unconfirmed registry entries; a
    `stat_grid` snapshot (brechas.es/AEPD/CISA metrics with as-of dates);
    `card`s/`cards` for breach and cybersecurity stories. Lead with
@@ -82,10 +78,10 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
    publication dates and its risk levels are its own estimates; it states it
    cannot guarantee it lists every incident. AEPD notification counts reflect
    reporting/compliance too; one supplier failure can create multiple notices.
-9. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
+8. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
-10. `note` `id: "world-sources"`: `trust` strip (verified/analysis/context)
+9. `note` `id: "world-sources"`: `trust` strip (verified/analysis/context)
     and `paragraphs` starting `**Sources & method.**`, naming the
     `World news digest — three times a day` automation, source priority,
     market data/not-investment-advice, fake-news exclusion, brechas.es/AEPD

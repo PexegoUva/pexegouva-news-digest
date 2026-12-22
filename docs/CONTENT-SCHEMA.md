@@ -23,7 +23,10 @@ Do not create archives, backups or dated copies.
 
 The renderer owns all folding; content JSON never adds `<details>` or toggle markup.
 
-- Top-level `section` blocks whose first block is a `section_head` render as a native `<details>` fold. When it has a `stat_grid`, the collapsed summary shows up to four stat-value previews; otherwise it shows a story count. `investments`, `ai`, `software`, `global`, `cybersecurity`, `patch-radar`, `mmo-pulse`, `players`, `competitive-40k`, `competitive-aos` and `gw-community` start collapsed; `world-top`, `steam-charts`, `launches` and `team` start open.
+- Top-level `section` blocks whose first block is a `section_head` render as a native `<details>` fold; a collapsed fold shows its story count. `players`, `competitive-40k`, `competitive-aos` and `gw-community` start collapsed; every other section starts open. `section_head.number` is validated but not shown.
+- `card` blocks render as glanceable stories: a one-line eyebrow (rank, the first ` · ` segment of `kicker`, the first segment of `badge`), the headline, the `meta` line and the first plain `paragraph` clamped to three lines. One "Read more" button per card reveals the rest (further paragraphs, `quote`, `fact_chips`, `tile_list`, `watch_next`, `source_row`, `source_line`). An `impact_row` stays visible only when every item is at most 28 characters (figures such as `S&P 500 +0.7%`); longer ones fold with the rest.
+- `summary` tiles render as a headline list: the first segment of `label` and the `title`; "Read more" reveals `text` and `links`. `kicker`, `subtitle` and `snapshot` are not shown.
+- The page header shows only `h1`, the date (the first ` · ` segment of `meta.subtitle` when it is a date such as `December 22, 2026`) and the refresh time read from the `meta.meta[]` item that starts with `Updated`, `Generated` or `Data captured`. `eyebrow`, the rest of the subtitle and every other `meta.meta[]` item are not shown. `update_banner` is validated but renders nothing.
 - `deep_summary` and `note` blocks render as closed-by-default folds with their ids preserved for anchors and the sidebar TOC.
 - `game_card` blocks render as closed compact tiles (logo, name, status and fact chips); opening one reveals its bullets, source note and sources.
 - All ids, anchors and filter behaviour are unchanged: hash links and digest-filter matches auto-open the folds that contain them.
@@ -58,10 +61,9 @@ Every report has:
     "title": "World News — PexegoUva News Digest — December 19, 2026",
     "eyebrow": "PexegoUva News Digest · Global Intelligence Briefing",
     "h1": "World News",
-    "subtitle": "December 19, 2026 · ...",
+    "subtitle": "December 19, 2026",
     "meta": [
-      {"class": "pill official", "text": "Verified sources only"},
-      {"class": "pill", "text": "Updated 2026-12-19 · 15:50 CET"}
+      {"text": "Updated 2026-12-19 · 15:50 CET"}
     ]
   },
   "content": []
