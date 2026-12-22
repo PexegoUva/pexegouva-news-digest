@@ -3,7 +3,7 @@
 Build today's World News report by replacing **only**
 `content/world-news.json` (`report: "world-news"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`world-news.html`. Refreshed three times a day at 09:15, 14:15 and 22:15 CET;
+`world-news.html`. Refreshed three times a day at 09:15, 14:15 and 18:15 CET;
 cover the previous 24 hours with verified context from the last 7 days where
 useful. Latest-only: fully replace the JSON each run; do not create archives,
 dated copies, backups or extra files.

@@ -3,7 +3,7 @@
 Build today's Games Workshop report by replacing **only**
 `content/games-workshop.json` (`report: "games-workshop"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`games-workshop.html`. Run three times a day at 09:30, 14:30 and 22:30 CET;
+`games-workshop.html`. Run three times a day at 09:30, 14:30 and 18:30 CET;
 cover the current run's news window (last 24 hours, with context from the last
 14 days). Latest-only: fully replace the JSON each run; do not create archives,
 dated copies, backups or extra files.
