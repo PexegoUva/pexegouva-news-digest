@@ -1,10 +1,12 @@
-# Daily WoW Forever report
+# WoW Forever report (three times a day)
 
 Build today's World of Warcraft: Forever report by replacing **only** these two
 data files in `/Users/pexegouva/OwnRepositories/wow-forever-digest`:
 
 1. `content/index.json` (`report: "wow-news"`) → renders `index.html`
 2. `content/metrics.json` (`report: "wow-metrics"`) → renders `metrics.html`
+
+Run three times a day at 09:00, 14:00 and 22:00 CET.
 
 Cover only the current run's news window (last 24 hours, with verified context
 where useful). This is a latest-only report: each run fully replaces both JSON
@@ -35,8 +37,13 @@ Meta fields:
 - `title`: `WoW: Forever News — PexegoUva News Digest — <run date>`
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever`
-- `subtitle`: `<run date> · Covering <window>: <short lead sentences>`
-- `updated`: `<YYYY-MM-DD> · <HH:MM> CET`.
+- `subtitle`: the run date only (`<Month D, YYYY>`)
+- `meta`: one item, `{"text":"Updated <YYYY-MM-DD> · <HH:MM> CET"}`.
+
+Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or source
+(`Israel & Gaza`, `Blizzard`, `40k competitive`) with no ` · ` suffix, date or
+verification word; a card `badge`, where used, is a 1–3 word status
+(`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
@@ -44,9 +51,8 @@ Required content anchors (the template sidebar links to them):
 
 Structure:
 
-1. `summary` block (`id: "summary"`, `tile_layout: "top"`): `The 30-second
-   brief` / `TL;DR` with 3–5 `tiles` (`live`, `scheduled`, `announced` or
-   `debate`), each with status label, headline, concise summary and inline
+1. `summary` block (`id: "summary"`): title `TL;DR` with 3–5 `tiles` (`live`,
+   `scheduled`, `announced` or `debate`), each with a short label, headline, concise summary and inline
    source links in `text` or `links`. Add a short `This week at a glance`
    `timeline` when useful.
 2. A `paragraph` with `variant: "data-note-lead"` linking to `metrics.html`
@@ -59,11 +65,7 @@ Structure:
      line/row.
    - `subhead` `icon: "news"`, `title: "News & Announcements"`, then a
      `cards` two-column grid with `official-card`/`community-card` cards; give
-     the horizontal-progression/context card `id: "pvp-gear"`. When a source
-     page has a real lead photo, add an `image` block before the paragraphs
-     (`{"type":"image","src":"https://...","alt":"...","caption":"<source> ·
-     <date>"}`); never invent image URLs or captions, and skip it when the
-     card already embeds video.
+     the horizontal-progression/context card `id: "pvp-gear"`.
    - `subhead` `id: "videos"`, `icon: "video"`,
      `title: "Watch & Listen on YouTube"`, then a `video_grid` with 2–5
      screened videos, followed by a `paragraph` (`variant: "data-note"`)
@@ -88,7 +90,9 @@ Structure:
      engagement and one-line takeaway.
 5. `note` `id: "sources"`: paragraphs separating official/confirmed sources,
    community & press, and rumours/datamined/speculation. Cite every claim with
-   a direct dated link. Use empty states instead of padding.
+   a direct dated link. Use empty states instead of padding. End the
+   sources/method note in both reports with the generated-by line for the
+   `WoW Forever digest — three times a day` automation.
 
 ## `content/metrics.json` (WoW Metrics)
 
@@ -98,9 +102,9 @@ Meta fields:
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever Metrics`
 - `subtitle`: standard subtitle (`Population, level distribution and raid
-  completion — the server pulse side of the daily digest, refreshed daily
+  completion — the server pulse side of the digest, refreshed three times a day
   alongside the news.`)
-- `updated`: `<YYYY-MM-DD> · <HH:MM> CET`.
+- `meta`: one item, `{"id":"last-updated","text":"Last updated <date/time>"}`
 - `footer_date`: `<Month D, YYYY>`
 
 Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
@@ -128,8 +132,8 @@ Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
    samples, as-of/read dates, and not official Blizzard population totals.
 
 If every stats source fails, retain the previous metrics numbers with their
-original as-of label and update only the refresh attempt time (`meta.updated`)
-in the data files. Never invent numbers or edit templates/root pages.
+original as-of label and update only the refresh attempt time in the
+data files. Never invent numbers or edit templates/root pages.
 
 ## YouTube screening protocol (both reports)
 
@@ -173,7 +177,7 @@ Community and press:
 - YouTube creators covering Forever news, reactions, raids, guides and sentiment — every candidate must pass the screening protocol
 - Interviews with Blizzard leadership
 
-Statistics (fetch fresh each daily run):
+Statistics (fetch fresh each run):
 
 - https://distillnote.com/meta/population
 - https://wowforeverprogress.com/en/raids

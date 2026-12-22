@@ -313,6 +313,13 @@
 })();
 
 (() => {
+  const updated = document.getElementById('last-updated');
+  const modified = new Date(document.lastModified);
+  if (!Number.isNaN(modified.getTime())) {
+    updated.textContent = 'Last updated ' + modified.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+  }
+})();
+(() => {
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
   if (!tabs.length) return;
   const panels = new Map(tabs.map((tab) => [tab.getAttribute('aria-controls'), document.getElementById(tab.getAttribute('aria-controls'))]));

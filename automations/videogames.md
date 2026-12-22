@@ -1,13 +1,13 @@
-# Daily Videogames report
+# Videogames report (three times a day)
 
 Build today's Videogames report by replacing **only**
 `content/videogames.json` (`report: "videogames"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`videogames.html`. Run daily at 14:45 CET; cover the current run's news window
-(last 24 hours with rolling verified context from the last 7 days). Steam
-Charts, review counts, launch data and the latest Nairril transcript are
-captured fresh at run time. Latest-only: fully replace the JSON each run; do not
-create archives, dated copies, backups or extra files.
+`videogames.html`. Run three times a day at 09:45, 14:45 and 22:45 CET; cover
+the current run's news window (last 24 hours with rolling verified context from
+the last 7 days). Steam Charts, review counts, launch data and the latest
+Nairril transcript are captured fresh at run time. Latest-only: fully replace
+the JSON each run; do not create archives, dated copies, backups or extra files.
 
 ## Data contract
 
@@ -21,8 +21,13 @@ Run `python3 scripts/build.py` after writing the JSON; it must exit 0.
 
 `meta`: `title` = `Videogames — PexegoUva News Digest — <run date>`;
 `eyebrow` = `PexegoUva News Digest · MMOs & Steam Desk`; `h1` = `Videogames`;
-`subtitle` = run date plus MMOs/Return of Reckoning/Steam Charts/releases/
-Nairril/watchlist summary; `updated` = `<YYYY-MM-DD> · <HH:MM> CET`.
+`subtitle` = the run date only (`<Month D, YYYY>`); `meta` = one item,
+`{"text":"Data captured <YYYY-MM-DD> · <HH:MM> CET"}`.
+
+Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or source
+(`Israel & Gaza`, `Blizzard`, `40k competitive`) with no ` · ` suffix, date or
+verification word; a card `badge`, where used, is a 1–3 word status
+(`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
 Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 `launches`, `vg-deep`, `vg-sources`.
@@ -58,11 +63,8 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
   MassivelyOP, MMOHuts, MMORPG); exclude anonymous leaks, social-only claims,
   content farms and clickbait.
 - Keep the page visual-first: stat tiles, bar comparisons, game cards,
-  timelines and source chips linking to sources instead of long text.
-- Photos: when a story has a real lead photo (from the linked source page or
-  `og:image`), add an optional `image` object (`{"src":"https://...","alt":
-  "...","caption":"<source> · <date>"}`) to its `summary` tile, or an `image`
-  block inside a `card`. Never invent image URLs or captions.
+  timelines, trust chips and source chips linking to sources instead of long
+  text.
 - Real game icons in MMO Pulse (MANDATORY): every game card in
   `section id="mmo-pulse"` must use `logo: {"image": "assets/mmo/<file>"}` with
   the existing file: Final Fantasy XIV `final-fantasy-xiv.png`, The Elder
@@ -80,16 +82,14 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 
 ## Structure
 
-1. `summary` (`id: "vg-summary"`): `Videogames TL;DR` + scan subtitle +
-   5–7 `tl-card` tiles covering the day's biggest verified developments (Steam
-   chart reality check, patch radar, MMO pulse, launches, launch-date check),
-   each with status label, headline, 1–2 sentences and 2–3 direct source links.
-2. `update_banner`: `Data captured <Month D, YYYY> at <HH:MM> CET.` plus the
-   caveat that Steam concurrency is a point-in-time snapshot, not total players
-   or subscribers, and Steam-only numbers undercount MMOs with standalone
-   launchers and consoles.
-3. Section `steam-charts` (`Section 01`, `Steam Charts · How MMOs Are Actually
-   Doing`): `topic-note` caveat; `stat_grid` with 4 snapshot numbers;
+1. `summary` (`id: "vg-summary"`): title `Videogames TL;DR`, 5–7 tiles
+   covering the day's biggest verified developments (Steam chart reality
+   check, patch radar, MMO pulse, launches, launch-date check), each with a
+   short label, headline, 1–2 sentences and 2–3 direct source links.
+2. Section `steam-charts` (`Section 01`, `Steam Charts · How MMOs Are Actually
+   Doing`): `topic-note` caveat (Steam concurrency is a point-in-time
+   snapshot, not total players or subscribers, and Steam-only numbers
+   undercount MMOs with standalone launchers and consoles); `stat_grid` with 4 snapshot numbers;
    `chart_grid` with a wide concurrency `bar_chart` card, a regional top-sellers
    `chart_card` with `tile_list` and `source_row`, and a review-health
    `bar_chart` card with `paragraph` (`data-note`) and `source_row`. Re-capture
@@ -97,7 +97,7 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
    previous `content/videogames.json` snapshot clearly labelled with its
    original capture date and report the failure; never invent or silently
    reuse old numbers as new.
-4. Section `patch-radar` (`Section 02`, `Games Desk · Patch Radar`):
+3. Section `patch-radar` (`Section 02`, `Games Desk · Patch Radar`):
    `topic-note` explaining the Warhammer 40,000 / ARPG watchlist and that no
    Steam profile or library is shown or linked; `stat_grid` with 4 snapshot
    tiles; `mmo_board` with 5–6 `game_card` items (classes `healthy`, `caution`,
@@ -106,7 +106,7 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
    optional `facts` and `sources`; optional `card` `analysis-card`/`mt-16` for a
    similar-games extended watchlist (`tile_list` + `source_row`). Verify every
    patch name, date and link.
-5. Section `mmo-pulse` (`Section 03`, `MMO Pulse · Patches, Events and
+4. Section `mmo-pulse` (`Section 03`, `MMO Pulse · Patches, Events and
    Calendar`): `topic-note` linking WoW: Forever daily coverage to
    `index.html`; `stat_grid` snapshot; `mmo_board` with 5–7+ `game_card` items
    across FFXIV, ESO, Guild Wars 2, Old School RuneScape / RuneScape, Throne and
@@ -117,22 +117,22 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
    Return of Reckoning news with PTS and roadmap items labelled Pending. Add a
    `timeline` of the next twelve weeks (`done`/`next`/`pending` steps) and a
    `paragraph` (`variant: "mmo-note"`) linking `index.html`.
-6. Section `launches` (`Section 04`, `Steam Launch Radar`): `topic-note`
+5. Section `launches` (`Section 04`, `Steam Launch Radar`): `topic-note`
    explaining recent PC launches relevant to MMO/ARPG players from Steam store
    pages and Top New Releases; `mmo_board` with 4–5 `game_card` items with
    release status, price in EUR for the Spain store region, review health with
    counts and dates, concise bullets and sources. Do not present Early Access or
    beta as full launch.
-7. `deep_summary` `id: "vg-deep"`, `title_id: "vg-deep-title"`: `Big picture`
+6. `deep_summary` `id: "vg-deep"`, `title_id: "vg-deep-title"`: `Big picture`
    with three threads connecting Steam, the 40k watchlist and the MMO pulse;
    3 substantial `takeaways`; `watch_next` with 4–6 dated signals.
-8. `note` `id: "vg-sources"`: `paragraphs` starting `**Sources &
+7. `note` `id: "vg-sources"`: `trust` strip + `paragraphs` starting `**Sources &
    method.**` (Steam capture/review caveats, watchlist scope, no Steam
    profile/library, transcript-as-lead method, PTS pending policy,
-   source-verification exclusions, generated-by automation line) and
-   `sources_list` grouping Additional source (Nairril / Nai News), Steam Charts,
-   Watchlist official news, Game store pages, Official MMO sources and
-   Reporting.
+   source-verification exclusions, and the generated-by line for the
+   `Videogames digest — three times a day` automation) and `sources_list`
+   grouping Additional source (Nairril / Nai News), Steam Charts, Watchlist
+   official news, Game store pages, Official MMO sources and Reporting.
 
 ## Verification and source-checking protocol
 

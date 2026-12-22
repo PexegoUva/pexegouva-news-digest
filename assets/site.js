@@ -164,7 +164,10 @@
   const openHashTarget = () => {
     const hash = decodeURIComponent((location.hash || '').slice(1));
     if (!hash) return;
-    openTargetDetails(document.getElementById(hash));
+    const target = document.getElementById(hash);
+    if (!target) return;
+    openTargetDetails(target);
+    target.scrollIntoView({ behavior: 'instant' });
   };
   document.addEventListener('click', (event) => {
     const link = event.target.closest('a[href^="#"]');
@@ -366,6 +369,8 @@
 
   all('.card, .tl-card, .game-card, .chart-card, .top-story').forEach((card) => {
     if (card.querySelector('.media-frame img, .media-frame iframe, .media-frame video')) card.classList.add('has-media');
+    const rank = card.querySelector('.rank-badge');
+    if (rank && !card.dataset.rank) card.dataset.rank = rank.textContent.trim();
     all('.media-frame img', card).forEach((img) => {
       if (!img.getAttribute('loading')) img.loading = 'lazy';
       img.decoding = 'async';
@@ -375,15 +380,6 @@
         img.hidden = true;
       }, { once: true });
     });
-  });
-
-  all('.card-photo img').forEach((img) => {
-    if (!img.getAttribute('loading')) img.loading = 'lazy';
-    img.decoding = 'async';
-    img.addEventListener('error', () => {
-      const figure = img.closest('.card-photo');
-      if (figure) figure.remove();
-    }, { once: true });
   });
 
   const makeCollapsible = (paragraph, threshold, className) => {
@@ -410,9 +406,25 @@
     paragraph.insertAdjacentElement('afterend', button);
   };
 
-  all('.card > p:not(.small):not(.callout-quote):not(.data-note), .tl-card > p').forEach((paragraph) => {
-    makeCollapsible(paragraph, 300);
+  const fitToggle = (story) => {
+    const button = one('.story-toggle', story);
+    const lede = one('.story-lede', story);
+    if (!button || !lede || one('.story-extra', story) || story.classList.contains('is-open') || !lede.clientHeight) return;
+    button.hidden = lede.scrollHeight <= lede.clientHeight + 1;
+  };
+  const fitToggles = (root = document) => all('.card.story', root).forEach(fitToggle);
+  fitToggles();
+  window.addEventListener('resize', () => fitToggles());
+  document.addEventListener('toggle', (event) => fitToggles(event.target), true);
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('.story-toggle');
+    const story = button && button.closest('.story');
+    if (!story) return;
+    const open = story.classList.toggle('is-open');
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Show less' : button.dataset.more;
   });
+
   all('.deep-summary .takeaway p').forEach((paragraph) => {
     const clamped = paragraph.classList.contains('is-clamped');
     if (clamped) return;
