@@ -158,17 +158,24 @@ def validate_games_workshop_media(body: str) -> None:
             )
 
 
-def render_meta(meta: dict) -> str:
-    parts = []
-    for item in meta.get("meta", []):
-        attrs = []
-        if item.get("class"):
-            attrs.append(f'class="{html.escape(item["class"], quote=True)}"')
-        if item.get("id"):
-            attrs.append(f'id="{html.escape(item["id"], quote=True)}"')
-        attr_text = (" " + " ".join(attrs)) if attrs else ""
-        parts.append(f"      <span{attr_text}>{html.escape(item.get('text', ''))}</span>")
-    return "\n".join(parts)
+UPDATED_RE = re.compile(r"^(?:last\s+)?(?:updated|generated|data captured|refreshed)\s+(?:\d{4}-\d{2}-\d{2}|[A-Z][a-z]+ \d{1,2},)", re.I)
+DATE_RE = re.compile(r"^[A-Z][a-z]+ \d{1,2}, \d{4}$")
+TIME_RE = re.compile(r"\b\d{1,2}:\d{2}(?:\s+[A-Z]{2,4})?\b")
+
+
+def hero_dateline(meta: dict) -> tuple[str, str]:
+    """Return (subtitle, meta row): the date and refresh time only, never the method pills."""
+    subtitle = meta["subtitle"]
+    updated = [item for item in meta.get("meta", []) if UPDATED_RE.match(item.get("text", "")) or item.get("id")]
+    day = subtitle.split(" · ")[0].strip()
+    if DATE_RE.match(day):
+        time = next((m.group(0) for m in (TIME_RE.search(item["text"]) for item in updated) if m), "")
+        return html.escape(day + (f" · Updated {time}" if time else "")), ""
+    spans = []
+    for item in updated:
+        id_attr = f' id="{html.escape(item["id"], quote=True)}"' if item.get("id") else ""
+        spans.append(f"      <span{id_attr}>{html.escape(item['text'])}</span>")
+    return html.escape(subtitle), "\n".join(spans)
 
 
 def build_page(page: str, rules: dict) -> str:
@@ -192,12 +199,12 @@ def build_page(page: str, rules: dict) -> str:
         validate_games_workshop_tooltips(body)
         validate_games_workshop_media(body)
 
+    hero_subtitle, hero_meta = hero_dateline(meta)
     values = {
         "DOC_TITLE": html.escape(meta["title"]),
-        "HERO_EYEBROW": html.escape(meta["eyebrow"]),
         "HERO_TITLE": html.escape(meta["h1"]),
-        "HERO_SUBTITLE": html.escape(meta["subtitle"]),
-        "HERO_META": render_meta(meta),
+        "HERO_SUBTITLE": hero_subtitle,
+        "HERO_META": hero_meta,
         "CONTENT": body,
     }
     if "FOOTER_DATE" in template:

@@ -63,18 +63,16 @@ PARAGRAPH_VARIANTS = {
 }
 
 DEFAULT_COLLAPSED_SECTIONS = {
-    "investments",
-    "ai",
-    "software",
-    "global",
-    "cybersecurity",
-    "patch-radar",
-    "mmo-pulse",
     "players",
     "competitive-40k",
     "competitive-aos",
     "gw-community",
 }
+
+FOLDED_CARD_BLOCKS = {"paragraph", "quote", "fact_chips", "impact_row", "tile_list", "source_row", "source_line", "watch_next"}
+SOURCE_BLOCKS = {"source_row", "source_line"}
+GLANCE_CHIP_MAX = 28
+LABEL_SPLIT_RE = re.compile(r"\s+[·|—–]\s+")
 
 
 class RenderingError(Exception):
@@ -189,11 +187,21 @@ def render_media(media, where: str) -> str:
     )
 
 
+def short_label(value: str) -> str:
+    return LABEL_SPLIT_RE.split(value.strip(), maxsplit=1)[0]
+
+
+def render_label(label: str, classes: str) -> str:
+    short = short_label(label)
+    title = f' title="{esc(label)}"' if short != label.strip() else ""
+    return f'<span class="{classes}"{title}>{esc(short)}</span>'
+
+
 def render_kicker(value, where: str) -> str:
     if value is None:
         return ""
     if isinstance(value, str):
-        return f'<span class="card-kicker">{esc(value)}</span>'
+        return render_label(text(value, where), "card-kicker")
     expect(isinstance(value, dict), f"{where}: kicker must be text or object")
     label = text(value.get("text"), f"{where}.text")
     tone = value.get("tone")
@@ -201,7 +209,7 @@ def render_kicker(value, where: str) -> str:
     if tone:
         expect(tone in KICKER_TONES, f"{where}.tone: unsupported tone {tone!r}")
         classes += f" {tone}"
-    return f'<span class="{classes}">{esc(label)}</span>'
+    return render_label(label, classes)
 
 
 def render_badge(badge, where: str) -> str:
@@ -218,6 +226,22 @@ def render_badge(badge, where: str) -> str:
         expect(tone in allowed, f"{where}.tone: unsupported tone {tone!r}")
         classes += f" {tone}"
     return f'<span class="{classes}">{esc(label)}</span>'
+
+
+def render_status_label(badge, where: str) -> str:
+    if badge is None:
+        return ""
+    expect(isinstance(badge, dict), f"{where}: expected an object")
+    label = text(badge.get("text"), f"{where}.text")
+    style = badge.get("style", "status-badge")
+    expect(style in {"status-badge", "pill"}, f"{where}.style: unsupported {style!r}")
+    tone = badge.get("tone")
+    classes = "card-status"
+    if tone:
+        allowed = PILL_TONES if style == "pill" else BADGE_TONES
+        expect(tone in allowed, f"{where}.tone: unsupported tone {tone!r}")
+        classes += f" {tone}"
+    return render_label(label, classes)
 
 
 def render_paragraph(block, where: str) -> str:
@@ -650,51 +674,16 @@ def count_stories(blocks) -> int:
     return total
 
 
-def compact_preview_label(value: str) -> str:
-    plain = re.sub(r"\*\*(.+?)\*\*|\*(.+?)\*", lambda m: m.group(1) or m.group(2), value)
-    plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", plain)
-    plain = " ".join(plain.split())
-    for separator in (" · ", " — ", " – ", ", "):
-        head = plain.split(separator)[0].strip()
-        if len(head) >= 10 and len(head) < len(plain):
-            plain = head
-            break
-    if len(plain) > 42:
-        cut = plain[:42]
-        if " " in cut:
-            cut = cut.rsplit(" ", 1)[0]
-        plain = cut.rstrip(" ,;:") + "…"
-    return plain
-
-
 def render_section_preview(blocks, where: str) -> str:
-    stats = next((block for block in blocks if isinstance(block, dict) and block.get("type") == "stat_grid"), None)
-    if stats and isinstance(stats.get("items"), list):
-        chips = []
-        for index, item in enumerate(stats["items"][:4]):
-            if not isinstance(item, dict):
-                continue
-            tone = item.get("tone")
-            classes = "preview-stat"
-            if tone in {"accent", "up", "down", "warn"}:
-                classes += f" {tone}"
-            value = esc(item.get("value", ""))
-            raw_label = item.get("label", "")
-            expect(isinstance(raw_label, str), f"{where}.preview[{index}].label: expected text")
-            label = esc(compact_preview_label(raw_label))
-            title = esc(" ".join(raw_label.split()))
-            chips.append(f'<span class="{classes}" title="{title}"><b>{value}</b><span>{label}</span></span>')
-        if chips:
-            return '<span class="section-preview" aria-hidden="true">' + "".join(chips) + "</span>"
     count = count_stories(blocks)
-    if count:
-        noun = "story" if count == 1 else "stories"
-        return f'<span class="section-preview section-preview-count" aria-hidden="true"><span class="preview-count">{count} {noun}</span></span>'
-    return ""
+    if not count:
+        return ""
+    noun = "story" if count == 1 else "stories"
+    return f'<span class="section-preview" aria-hidden="true">{count} {noun}</span>'
 
 
 def render_section_head(block, where: str) -> str:
-    number = text(block.get("number"), f"{where}.number")
+    text(block.get("number"), f"{where}.number")
     title = text(block.get("title"), f"{where}.title")
     variant = block.get("variant")
     classes = "section-head"
@@ -703,7 +692,7 @@ def render_section_head(block, where: str) -> str:
         classes += " game-head"
     title_id = block.get("title_id")
     id_attr = f' id="{esc(title_id)}"' if title_id else ""
-    return f'<div class="{classes}"><span class="section-num">{esc(number)}</span><h2{id_attr}>{esc(title)}</h2></div>'
+    return f'<div class="{classes}"><h2{id_attr}>{esc(title)}</h2></div>'
 
 
 def render_stats_head(block, where: str) -> str:
@@ -744,38 +733,62 @@ def render_subhead(block, where: str) -> str:
     return f"<h3{id_attr}>{esc(title)}</h3>"
 
 
+def glance_chips(block) -> bool:
+    items = block.get("items")
+    if not isinstance(items, list):
+        return False
+    return all(isinstance(item, dict) and isinstance(item.get("text"), str) and len(item["text"]) <= GLANCE_CHIP_MAX for item in items)
+
+
+def render_story_toggle(extra_blocks) -> str:
+    only_sources = bool(extra_blocks) and all(block.get("type") in SOURCE_BLOCKS for block in extra_blocks)
+    label = "Sources" if only_sources else "Read more"
+    return f'<button type="button" class="story-toggle" aria-expanded="false" data-more="{label}">{label}</button>'
+
+
 def render_card(block, where: str) -> str:
     classes = render_tokens(block.get("classes", []), f"{where}.classes", CARD_CLASSES)
     card_id = block.get("id")
     id_attr = f' id="{esc(card_id)}"' if card_id else ""
-    parts = [f'<article class="card{classes}"{id_attr}>']
     rank = block.get("rank")
+    rank_html = f'<span class="rank-badge">{esc(rank)}</span>' if rank is not None else ""
     kicker = render_kicker(block.get("kicker"), f"{where}.kicker")
+    status = render_status_label(block.get("badge"), f"{where}.badge")
     title = block.get("title")
     title_html = f"<h4>{render_rich(title, f'{where}.title')}</h4>" if title else ""
-    badge = block.get("badge")
-    badge_html = render_badge(badge, f"{where}.badge")
     meta = block.get("meta")
-    meta_html = f'<span class="source-date">{render_rich(meta, f"{where}.meta")}</span>' if meta else ""
-    if rank is not None:
-        parts.append(
-            f'<div class="top-story-head"><span class="rank-badge">{esc(rank)}</span>'
-            f"<div>{kicker}{title_html}{meta_html}</div></div>"
-        )
-    elif kicker or title_html or badge_html or meta_html:
-        right = ""
-        if badge_html and meta_html and badge.get("style", "status-badge") == "status-badge":
-            right = f'<div class="card-meta-col">{badge_html}{meta_html}</div>'
-        elif badge_html and meta_html:
-            right = f'<div class="card-meta-col">{badge_html}{meta_html}</div>'
-        elif badge_html:
-            right = badge_html
-        elif meta_html:
-            right = meta_html
-        parts.append(f'<div class="card-head"><div>{kicker}{title_html}</div>{right}</div>')
+    meta_html = f'<p class="source-date">{render_rich(meta, f"{where}.meta")}</p>' if meta else ""
+    eyebrow = rank_html + kicker + status
+    eyebrow_html = f'<div class="card-eyebrow">{eyebrow}</div>' if eyebrow else ""
+    head = f'<header class="card-head">{eyebrow_html}{title_html}{meta_html}</header>' if eyebrow or title_html or meta_html else ""
+
     blocks = block.get("blocks", [])
     expect(isinstance(blocks, list), f"{where}.blocks: expected list")
-    parts.append(render_blocks(blocks, where + ".blocks"))
+    glance = []
+    lede = ""
+    visible = []
+    extra = []
+    extra_blocks = []
+    for index, item in enumerate(blocks):
+        bw = f"{where}.blocks[{index}]"
+        expect(isinstance(item, dict), f"{bw}: expected object")
+        kind = item.get("type")
+        if kind == "paragraph" and not lede and item.get("variant", "plain") == "plain":
+            lede = f'<p class="story-lede">{render_rich(item.get("text"), bw + ".text")}</p>'
+        elif kind == "impact_row" and glance_chips(item):
+            glance.append(render_block(item, bw))
+        elif kind in FOLDED_CARD_BLOCKS:
+            extra.append(render_block(item, bw))
+            extra_blocks.append(item)
+        else:
+            visible.append(render_block(item, bw))
+    foldable = bool(lede or extra)
+    story = " story" if foldable else ""
+    parts = [f'<article class="card{classes}{story}"{id_attr}>', head, *glance, lede, *visible]
+    if extra:
+        parts.append('<div class="story-extra">' + "\n".join(extra) + "</div>")
+    if foldable:
+        parts.append(render_story_toggle(extra_blocks))
     parts.append("</article>")
     return "".join(parts)
 
@@ -784,7 +797,7 @@ def render_thread_card(block, where: str) -> str:
     href = check_url(block.get("href"), f"{where}.href")
     pill = block.get("pill")
     expect(isinstance(pill, dict), f"{where}.pill: expected object")
-    pill_html = render_badge({"text": pill.get("text"), "tone": pill.get("tone", "community"), "style": "pill"}, f"{where}.pill")
+    pill_html = render_status_label({"text": pill.get("text"), "tone": pill.get("tone", "community"), "style": "pill"}, f"{where}.pill")
     title = render_rich(block.get("title"), f"{where}.title")
     meta = render_rich(block.get("meta"), f"{where}.meta")
     return (
@@ -809,7 +822,9 @@ def render_game_card(block, where: str) -> str:
         logo_html = f'<span class="game-logo">{esc(monogram)}</span>'
     status = block.get("status")
     expect(isinstance(status, dict), f"{where}.status: expected object")
-    status_html = render_badge({"text": status.get("text"), "tone": status.get("tone"), "style": "status-badge"}, f"{where}.status")
+    status_tone = status.get("tone")
+    expect(status_tone is None or status_tone in BADGE_TONES, f"{where}.status.tone: unsupported tone {status_tone!r}")
+    status_html = render_label(text(status.get("text"), f"{where}.status.text"), "status-badge" + (f" {status_tone}" if status_tone else ""))
     bullets = block.get("bullets")
     expect(isinstance(bullets, list) and bullets, f"{where}.bullets: expected non-empty list")
     list_html = "".join(f"<li>{render_rich(item, f'{where}.bullets[{i}]')}</li>" for i, item in enumerate(bullets))
@@ -1008,7 +1023,7 @@ def render_threads_inline(block, where: str) -> str:
     for index, item in enumerate(items):
         iw = f"{where}.items[{index}]"
         expect(isinstance(item, dict), f"{iw}: expected object")
-        pill = render_badge({"text": item.get("pill_text", ""), "tone": item.get("pill_tone", "community"), "style": "pill"}, f"{iw}.pill")
+        pill = render_status_label({"text": item.get("pill_text", ""), "tone": item.get("pill_tone", "community"), "style": "pill"}, f"{iw}.pill")
         rows.append(
             f'<div class="thread"><div><div class="thread-title">{render_rich(item.get("title"), f"{iw}.title")}</div>'
             f'<div class="thread-meta">{render_rich(item.get("meta"), f"{iw}.meta")}</div></div>{pill}</div>'
@@ -1037,17 +1052,7 @@ def render_feedback_grid(block, where: str) -> str:
 def render_summary(block, where: str) -> str:
     ident = text(block.get("id"), f"{where}.id")
     title = text(block.get("title"), f"{where}.title")
-    parts = [f'<section id="{esc(ident)}" class="summary">']
-    if block.get("kicker") or block.get("snapshot"):
-        kicker = f'<span class="summary-kicker">{esc(text(block.get("kicker"), f"{where}.kicker"))}</span>' if block.get("kicker") else ""
-        snapshot = ""
-        if block.get("snapshot"):
-            snapshot = f'<span class="summary-snapshot"><span class="pulse-dot" aria-hidden="true"></span>{esc(block["snapshot"])}</span>'
-        parts.append(f'<div class="summary-head"><div>{kicker}<h2>{esc(title)}</h2></div>{snapshot}</div>')
-    else:
-        parts.append(f"<h2>{esc(title)}</h2>")
-    if block.get("subtitle"):
-        parts.append(f'<p class="summary-sub">{esc(block["subtitle"])}</p>')
+    parts = [f'<section id="{esc(ident)}" class="summary">', f"<h2>{esc(title)}</h2>"]
     tiles = block.get("tiles")
     expect(isinstance(tiles, list) and tiles, f"{where}.tiles: expected non-empty list")
     tile_layout = block.get("tile_layout", "direct")
@@ -1061,13 +1066,13 @@ def render_summary(block, where: str) -> str:
         label = text(tile.get("label"), f"{tw}.label")
         tile_title = text(tile.get("title"), f"{tw}.title")
         body = render_rich(tile.get("text"), f"{tw}.text")
-        badge_html = f'<span class="status-badge {status}">{esc(label)}</span>'
-        if tile_layout == "top":
-            inner = f'<div class="tl-top">{badge_html}</div>'
-        else:
-            inner = badge_html
-        links = render_links(tile.get("links"), f"{tw}.links") if tile.get("links") else ""
-        tile_html.append(f'<article class="tl-card {status}">{inner}<h3>{esc(tile_title)}</h3><p>{body}</p>{links}</article>')
+        links = tile.get("links")
+        extra = f'<div class="story-extra">{render_links(links, f"{tw}.links")}</div>' if links else ""
+        toggle = render_story_toggle([])
+        tile_html.append(
+            f'<article class="tl-card story {status}"><div class="card-eyebrow">{render_label(label, f"card-kicker {status}")}</div>'
+            f'<h3>{esc(tile_title)}</h3><p class="story-lede">{body}</p>{extra}{toggle}</article>'
+        )
     parts.append('<div class="tl-grid">' + "".join(tile_html) + "</div>")
     if block.get("timeline"):
         parts.append(render_timeline(block["timeline"], where + ".timeline"))
@@ -1157,6 +1162,12 @@ def render_note(block, where: str) -> str:
     return "".join(parts)
 
 
+def render_update_banner(block, where: str) -> str:
+    text(block.get("strong"), f"{where}.strong")
+    render_rich(block.get("text", ""), f"{where}.text")
+    return ""
+
+
 def render_blocks(blocks, where: str) -> str:
     expect(isinstance(blocks, list), f"{where}: expected list of blocks")
     rendered = []
@@ -1164,18 +1175,14 @@ def render_blocks(blocks, where: str) -> str:
         bw = f"{where}[{index}]"
         expect(isinstance(block, dict), f"{bw}: expected object")
         rendered.append(render_block(block, bw))
-    return "\n".join(rendered)
+    return "\n".join(part for part in rendered if part)
 
 
 def render_block(block, where: str) -> str:
     kind = block.get("type")
     expected = {
         "summary": render_summary,
-        "update_banner": lambda b, w: (
-            '<div class="update-banner"><span class="pulse-dot" aria-hidden="true"></span>'
-            f'<strong>{esc(text(b.get("strong"), f"{w}.strong"))}</strong> '
-            f'{render_rich(b.get("text", ""), f"{w}.text")}</div>'
-        ),
+        "update_banner": render_update_banner,
         "section": render_section,
         "section_head": render_section_head,
         "stats_head": render_stats_head,

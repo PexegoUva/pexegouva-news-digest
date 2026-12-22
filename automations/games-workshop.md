@@ -27,12 +27,14 @@ WoW, World News or Videogames content, tags, metrics links or copy.
 
 `meta`: `title` = `Games Workshop News — PexegoUva News Digest — <run date>`;
 `eyebrow` = `PexegoUva News Digest · Games Workshop Intelligence Briefing`;
-`h1` = `Games Workshop: Warhammer News`; `subtitle` = run date, covered window
-and context range; `meta` pills:
-`{"class":"pill official","text":"Official Warhammer Community checked"}`,
-`{"class":"pill community","text":"Community & press checked"}`,
-`{"class":"pill datamined","text":"Rumors labeled separately"}`,
-`{"class":"pill","text":"Updated <date> · <time> CET"}`.
+`h1` = `Games Workshop: Warhammer News`; `subtitle` = the run date only
+(`<Month D, YYYY>`); `meta` = one item,
+`{"text":"Updated <YYYY-MM-DD> · <HH:MM> CET"}`.
+
+Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or source
+(`Israel & Gaza`, `Blizzard`, `40k competitive`) with no ` · ` suffix, date or
+verification word; a card `badge`, where used, is a 1–3 word status
+(`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
 Required anchors: `gw-summary`, `gw-40k`, `gw-aos`, `gw-old-world`,
 `gw-blood-bowl`, `gw-videos`, `competitive-40k`, `orks-lists`, `bt-lists`,
@@ -40,12 +42,9 @@ Required anchors: `gw-summary`, `gw-40k`, `gw-aos`, `gw-old-world`,
 
 Content order and structure:
 
-1. `summary` (`id: "gw-summary"`): `The 30-second brief` / `Games Workshop
-   TL;DR`, snapshot date, 3–5 `tl-card` tiles (`live`, `scheduled`, `announced`,
-   `debate`) each with status badge, headline, concise summary and source links.
-   Immediately after, an `update_banner`: `Updated <date> at <time> CET.` plus
-   `Refreshes three times a day at 09:30, 14:30 and 22:30 CET · covers the last
-   24 hours with context from the last 14 days · tap sources for the full story.`
+1. `summary` (`id: "gw-summary"`): title `Games Workshop TL;DR`, 3–5 tiles
+   (`live`, `scheduled`, `announced`, `debate`) each with a short label,
+   headline, concise summary and source links.
 2. `section_head` number `Games Workshop`, title `Official News & Releases`.
 3. Four official game groups, each starting with a `section_head`:
    - `number: "Game 01"`, `variant: "game-head"`, `title: "Warhammer

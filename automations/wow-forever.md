@@ -37,11 +37,13 @@ Meta fields:
 - `title`: `WoW: Forever News — PexegoUva News Digest — <run date>`
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever`
-- `subtitle`: `<run date> · Covering <window>: <short lead sentences>`
-- `meta`: pills such as
-  `{"class":"pill official","text":"Official sources checked"}`,
-  `{"class":"pill community","text":"Community & press checked"}`,
-  `{"class":"pill","text":"Generated <YYYY-MM-DD>"}`.
+- `subtitle`: the run date only (`<Month D, YYYY>`)
+- `meta`: one item, `{"text":"Updated <YYYY-MM-DD> · <HH:MM> CET"}`.
+
+Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or source
+(`Israel & Gaza`, `Blizzard`, `40k competitive`) with no ` · ` suffix, date or
+verification word; a card `badge`, where used, is a 1–3 word status
+(`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
@@ -49,9 +51,8 @@ Required content anchors (the template sidebar links to them):
 
 Structure:
 
-1. `summary` block (`id: "summary"`, `tile_layout: "top"`): `The 30-second
-   brief` / `TL;DR` with 3–5 `tiles` (`live`, `scheduled`, `announced` or
-   `debate`), each with status label, headline, concise summary and inline
+1. `summary` block (`id: "summary"`): title `TL;DR` with 3–5 `tiles` (`live`,
+   `scheduled`, `announced` or `debate`), each with a short label, headline, concise summary and inline
    source links in `text` or `links`. Add a short `This week at a glance`
    `timeline` when useful.
 2. A `paragraph` with `variant: "data-note-lead"` linking to `metrics.html`
@@ -103,11 +104,7 @@ Meta fields:
 - `subtitle`: standard subtitle (`Population, level distribution and raid
   completion — the server pulse side of the digest, refreshed three times a day
   alongside the news.`)
-- `meta`: pills including
-  `{"class":"pill community","text":"Independent fan censuses"}`,
-  `{"class":"pill datamined","text":"Characters ≠ unique players"}`,
-  `{"class":"pill","id":"last-updated","text":"Last updated <date/time>"}`,
-  `{"class":"pill good","text":"Updated 3× daily · 09:00, 14:00, 22:00 CET"}`
+- `meta`: one item, `{"id":"last-updated","text":"Last updated <date/time>"}`
 - `footer_date`: `<Month D, YYYY>`
 
 Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
@@ -135,7 +132,7 @@ Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
    samples, as-of/read dates, and not official Blizzard population totals.
 
 If every stats source fails, retain the previous metrics numbers with their
-original as-of label and update only the refresh attempt time/pills in the
+original as-of label and update only the refresh attempt time in the
 data files. Never invent numbers or edit templates/root pages.
 
 ## YouTube screening protocol (both reports)
