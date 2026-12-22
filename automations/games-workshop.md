@@ -36,12 +36,19 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a story has a real lead photo (the article's `og:image` or a photo
-verified on the source page), add an `image` block inside the card:
+Photos (mandatory when available): check each linked source page's raw HTML for
+`og:image`, `twitter:image` or a verified lead photo before writing cards and
+tiles (fetch the page HTML or use `curl`; markdown conversion strips meta tags).
+Add an `image` block as the first entry in the card's `blocks` when one exists:
 `{"type":"image","src":"https://...","alt":"...","caption":"<source> · <date>"}`.
-Never invent image URLs or captions, and skip the photo when the card already
-embeds a video. Summary tiles may include an `image` object with the same
-`src`, `alt` and optional `caption` fields.
+`src` must be an http(s) image URL taken from the source page or its metadata,
+`alt` must describe the actual photo, and `caption` must credit the outlet and
+story date. Never invent, guess or construct image URLs or captions, and never
+use site logos, placeholders or unrelated stock images. Skip the photo only
+when the card already embeds a video or the source page has no real lead image.
+Add an `image` object (`{"src":"...","alt":"...","caption":"..."}`) to summary
+tiles when their linked story has one. Aim to include a verified photo on the
+official game cards and summary tiles where the source provides one.
 
 Required anchors: `gw-summary`, `gw-40k`, `gw-aos`, `gw-old-world`,
 `gw-blood-bowl`, `gw-videos`, `competitive-40k`, `orks-lists`, `bt-lists`,
@@ -51,7 +58,8 @@ Content order and structure:
 
 1. `summary` (`id: "gw-summary"`): title `Games Workshop TL;DR`, 3–5 tiles
    (`live`, `scheduled`, `announced`, `debate`) each with a short label,
-   headline, concise summary and source links.
+   headline, concise summary, source links and an `image` object when the
+   linked story has a verified lead photo.
 2. `section_head` number `Games Workshop`, title `Official News & Releases`.
 3. Four official game groups, each starting with a `section_head`:
    - `number: "Game 01"`, `variant: "game-head"`, `title: "Warhammer
@@ -63,7 +71,8 @@ Content order and structure:
    official logo into each `.game-head` heading by ID. Under each game, use
    `cards`/`card` blocks (`official-card` for confirmed official items,
    optionally `compact-card`). Each card has a `card-head`-style kicker/title
-   and source-date `meta`, a paragraph or `tile_list`/`bullets`, 2–4
+   and source-date `meta`, an `image` block first when the linked source has a
+   verified lead photo, a paragraph or `tile_list`/`bullets`, 2–4
    `fact_chips` with key numbers already stated in the card, and a `source_row`
    of direct dated links (never a plain `p.small.muted` "Sources:" line unless
    genuinely needed as `source_line`). Separate confirmed official information

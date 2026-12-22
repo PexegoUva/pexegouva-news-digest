@@ -612,7 +612,11 @@ function renderStoryCard(feed, story, index, isLead) {
     img.alt = plain(story.image.alt || '');
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.addEventListener('error', () => frame.remove(), { once: true });
+    img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', () => {
+      frame.remove();
+      article.classList.remove('has-image');
+    }, { once: true });
     frame.append(img);
     content.append(frame);
     article.classList.add('has-image');

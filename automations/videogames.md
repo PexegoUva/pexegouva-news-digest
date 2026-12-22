@@ -29,11 +29,19 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a story has a real lead photo (from the linked source page or
-`og:image`), add an optional `image` object
-(`{"src":"https://...","alt":"...","caption":"<source> · <date>"}`) to its
-`summary` tile, or an `image` block inside a `card`. Never invent image URLs or
-captions.
+Photos (mandatory when available): check each linked source page's raw HTML
+(Steam store/news pages, official studio posts and named outlets) for
+`og:image`, `twitter:image` or the page's real lead image before writing cards
+and tiles (fetch the page HTML or use `curl`; markdown conversion strips meta
+tags). Add an `image` object
+(`{"src":"https://...","alt":"...","caption":"<source> · <date>"}`) to the
+`summary` tile when its linked story has a real lead photo, and/or an `image`
+block as the first entry in a `card`'s `blocks` when that card has one. `src`
+must be an http(s) image URL taken from the source page or its metadata, `alt`
+must describe the actual photo, and `caption` must credit the outlet and story
+date. Never invent, guess or construct image URLs or captions, and never use
+game logos, placeholders or unrelated stock images. Skip the photo when the
+card already embeds a video or the source page has no real lead image.
 
 Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 `launches`, `vg-deep`, `vg-sources`.
@@ -90,7 +98,8 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 1. `summary` (`id: "vg-summary"`): title `Videogames TL;DR`, 5–7 tiles
    covering the day's biggest verified developments (Steam chart reality
    check, patch radar, MMO pulse, launches, launch-date check), each with a
-   short label, headline, 1–2 sentences and 2–3 direct source links.
+   short label, headline, 1–2 sentences, 2–3 direct source links and an `image`
+   object when the linked story has a verified lead photo.
 2. Section `steam-charts` (`Section 01`, `Steam Charts · How MMOs Are Actually
    Doing`): `topic-note` caveat (Steam concurrency is a point-in-time
    snapshot, not total players or subscribers, and Steam-only numbers

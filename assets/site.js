@@ -368,7 +368,7 @@
   });
 
   all('.card, .tl-card, .game-card, .chart-card, .top-story').forEach((card) => {
-    if (card.querySelector('.media-frame img, .media-frame iframe, .media-frame video')) card.classList.add('has-media');
+    if (card.querySelector('.media-frame img, .media-frame iframe, .media-frame video, .card-photo img')) card.classList.add('has-media');
     const rank = card.querySelector('.rank-badge');
     if (rank && !card.dataset.rank) card.dataset.rank = rank.textContent.trim();
     all('.media-frame img', card).forEach((img) => {
@@ -387,7 +387,10 @@
     img.decoding = 'async';
     img.addEventListener('error', () => {
       const figure = img.closest('.card-photo');
-      if (figure) figure.remove();
+      if (!figure) return;
+      const card = figure.closest('.has-media');
+      figure.remove();
+      if (card && !card.querySelector('.media-frame, .card-photo')) card.classList.remove('has-media');
     }, { once: true });
   });
 
