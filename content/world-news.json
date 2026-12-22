@@ -4,23 +4,10 @@
     "title": "World News — PexegoUva News Digest — December 22, 2026",
     "eyebrow": "PexegoUva News Digest · Global Intelligence Briefing",
     "h1": "World News",
-    "subtitle": "December 22, 2026 · Top 5 world stories (US Congress passes AI chip export controls, Israeli strikes in Gaza ahead of Eisenkot’s meeting with Trump, the Iran war spilling into Kuwait and Iraq, the UN Security Council backing Catherine Pollard as caretaker chief, and rail traffic resuming on the Kerch Bridge as Zaporizhzhia attacks continue), markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led by brechas.es. Visual-first, verified reporting refreshed three times a day at 09:15, 14:15 and 22:15 CET.",
+    "subtitle": "December 22, 2026",
     "meta": [
       {
-        "class": "pill official",
-        "text": "Verified sources only"
-      },
-      {
-        "class": "pill community",
-        "text": "Fake news & clickbait screened out"
-      },
-      {
-        "class": "pill",
-        "text": "Updated 2026-12-22 · 09:15 CET"
-      },
-      {
-        "class": "pill good",
-        "text": "Refreshes 3× daily · 09:15, 14:15, 22:15 CET"
+        "text": "Updated 2026-12-22 · 10:50 CET"
       }
     ]
   },
@@ -35,7 +22,7 @@
           "status": "live",
           "label": "US chips",
           "title": "Congress sends sweeping AI chip export controls to Trump after a 331–0 House vote",
-          "text": "The House passed export-control legislation on Monday, a day after the Senate approved it unanimously. The bill would give Congress a role in advanced chip exports, require companies to track chips to curb smuggling and press allies to restrict equipment sales and servicing to China. It incorporates the AI Overwatch Act, Chip Security Act and Match Act. China’s Commerce Ministry warned of countermeasures, and the European Commission and European Council criticised the Match Act’s extraterritorial reach. Trump has not said whether he will sign.",
+          "text": "The House passed export-control legislation on Monday, 331–0, a day after the Senate approved it unanimously. The bill would give Congress a role in advanced chip exports, require companies to track chips to curb smuggling and press allies to restrict equipment sales and servicing to China. It combines the AI Overwatch Act, Chip Security Act and Match Act. China’s Commerce Ministry warned of countermeasures, and the European Commission and European Council criticised the Match Act’s extraterritorial reach. Trump has not said whether he will sign.",
           "links": [
             {
               "label": "BBC · Dec 22",
@@ -46,7 +33,7 @@
               "href": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
             },
             {
-              "label": "TechCrunch · Senate vote · Dec 20",
+              "label": "TechCrunch · Dec 20",
               "href": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
             }
           ]
@@ -54,29 +41,33 @@
         {
           "status": "live",
           "label": "Israel & Gaza",
-          "title": "Israeli strikes kill seven in Gaza as Eisenkot prepares to meet Trump in Florida",
-          "text": "Health officials and first responders said Israeli strikes killed at least seven Palestinians on Monday, including a child, a woman and a man at a closed UNRWA office building sheltering displaced families in Gaza City. Israel’s military said the strikes targeted Hamas fighters. Prime Minister Gadi Eisenkot is due to meet President Trump at Mar-a-Lago at 5pm local time (22:00 GMT) on Tuesday, their first face-to-face meeting since Eisenkot replaced Benjamin Netanyahu on Dec 10.",
+          "title": "Israeli strikes kill seven in Gaza as Eisenkot heads to Florida to meet Trump",
+          "text": "Health officials and first responders said Israeli strikes killed at least seven Palestinians on Monday, including a child, a woman and a man at a closed UNRWA office building sheltering displaced families in Gaza City. Israel’s military said it targeted Hamas fighters. Prime Minister Gadi Eisenkot meets Trump at Mar-a-Lago at 5pm local time (22:00 GMT) on Tuesday, his first face-to-face meeting with the US president since replacing Benjamin Netanyahu on Dec 10. Eisenkot says the meeting will be “very short and focused” and that Iran will be the main topic.",
           "links": [
             {
               "label": "BBC · Dec 22",
               "href": "https://www.bbc.com/news/articles/cmlyy90dlxdvo"
             },
             {
-              "label": "Al Jazeera · What to expect · Dec 22",
-              "href": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+              "label": "AP · Dec 22",
+              "href": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3"
             },
             {
-              "label": "AP · Dec 21",
-              "href": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3"
+              "label": "Al Jazeera · Dec 22",
+              "href": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
             }
           ]
         },
         {
           "status": "live",
           "label": "Iran war",
-          "title": "IRGC claims strike on a Patriot system in Kuwait as tankers burn near Hormuz",
-          "text": "Iran’s Revolutionary Guard said it hit a US Patriot missile defence system at Kuwait’s Ali al-Salem Air Base with surface-to-surface missiles, calling it retaliation for a US violation of Iranian airspace near Jask. Kuwait’s army said its air defences were responding to hostile missile and drone threats. UKMTO reported a tanker struck by two projectiles off Iraq and another hit near Saudi Arabia’s Jazan terminal; Iran’s navy said a tanker caught fire after hitting a mine east of Hormuz. A drone strike in southern Iraq killed four people, including three Iranians. Iran began its third national shutdown in a month on Tuesday.",
+          "title": "Kuwait condemns Iranian attacks as IRGC claims strike on a Patriot system",
+          "text": "Kuwait’s Foreign Ministry condemned “repeated, illicit Iranian aggressions” after the IRGC said it fired surface-to-surface missiles at a US Patriot missile defence system at Ali al-Salem Air Base, retaliation for what Tehran called a violation of its airspace and a failed US attack near Jask. Kuwait’s military said air defences confronted hostile missile and drone threats and sirens sounded nationwide. The IRGC’s security chief Mohsen Rezaei vowed “painful revenge” for a drone strike in Iraq that killed four fighters, including three Iranians. Iran began its third national shutdown in a month on Tuesday.",
           "links": [
+            {
+              "label": "Al Jazeera · Kuwait · Dec 22",
+              "href": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+            },
             {
               "label": "Al Jazeera · Live blog · Dec 22",
               "href": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
@@ -91,7 +82,7 @@
           "status": "live",
           "label": "United Nations",
           "title": "Security Council recommends Catherine Pollard as caretaker UN chief for two months",
-          "text": "The Security Council adopted a resolution by acclamation on Monday recommending Catherine Pollard as caretaker secretary-general after 11 rounds of straw polling failed to produce a successor to António Guterres. Pollard, 66, from Guyana, has worked at the UN since 1989 and would serve from Jan 1 to Feb 28, 2027. If the General Assembly confirms her, she would become the first woman to lead the UN in its 81-year history. The resolution bars her from consideration for the permanent post.",
+          "text": "The Security Council adopted a resolution by acclamation on Monday recommending Catherine Pollard as caretaker secretary-general after 11 rounds of straw polling failed to produce a successor to António Guterres. Pollard, 66, from Guyana, has worked at the UN since 1989 and oversees its budget. She would serve from Jan 1 to Feb 28, 2027, and would become the first woman to lead the UN in its 81-year history if the General Assembly confirms her. The resolution bars her from consideration for the permanent post.",
           "links": [
             {
               "label": "Al Jazeera · Dec 22",
@@ -107,7 +98,7 @@
           "status": "live",
           "label": "Ukraine",
           "title": "Rail traffic resumes on the Kerch Bridge as Russian attacks keep hitting Zaporizhzhia",
-          "text": "Rail traffic on the Kerch Bridge resumed on Monday after Ukrainian drone and rocket strikes damaged the railway arch a day earlier, Russian-installed officials said. Commuter trains were running again while long-distance passengers were taken across the strait by ferry. In Zaporizhzhia, regional officials said six people were killed and 17 wounded in the previous 24 hours. Ukraine’s Third Army Corps said it retook 100 square kilometres in Donetsk and Luhansk in the final stage of an operation code-named Vivaldi, a claim the AP could not independently verify.",
+          "text": "Rail traffic on the Kerch Bridge linking Russia to occupied Crimea resumed on Monday after Ukrainian drone and rocket strikes damaged the railway arch a day earlier, Russian-installed officials said. Commuter trains were running again while long-distance passengers were taken across the strait by ferry. In Zaporizhzhia, regional officials said six people were killed and 17 wounded in the previous 24 hours. Ukraine’s Third Army Corps said it retook 100 square kilometres in Donetsk and Luhansk in the final stage of an operation code-named Vivaldi, a claim the AP could not independently verify.",
           "links": [
             {
               "label": "AP · Dec 21",
@@ -120,22 +111,18 @@
           ]
         },
         {
-          "status": "announced",
-          "label": "AI & cyber",
-          "title": "Anthropic ships 5.6 models as OpenAI opens GPT-Ada to partners and patches chase new threats",
-          "text": "Anthropic updated Claude Opus and Sonnet to version 5.6 with 3D build artifacts and the same pricing; GitHub added both to Copilot. OpenAI opened its unreleased GPT-Ada model to selected partners through a program called Voyager, released GPT-6.2 Cyber for vetted defenders and relaxed some security guardrails. In cybersecurity, Australia’s spy agency blamed opportunistic offshore criminals for retail and government attacks, Apple patched an iPhone zero-day that may have been used in targeted attacks, and the US unsealed an indictment against two alleged ShinyHunters members.",
+          "status": "live",
+          "label": "Yemen",
+          "title": "Saudi-led coalition strikes Houthi targets as UN warns Taiz could face famine",
+          "text": "A Saudi-led coalition supporting Yemen’s internationally recognised government said it struck Houthi supply sites and fighters in Taiz early on Tuesday. Coalition spokesperson Turki al-Maliki also said air defences destroyed a ballistic missile fired towards eastern Saudi Arabia and two drones heading for the Riyadh region. The WFP warned on Monday that Taiz could face famine between February and May if the Houthi siege continues, citing FEWS NET, as severe food deprivation affected a record 43 percent of households in the governorate in October.",
           "links": [
             {
-              "label": "TechCrunch · Anthropic · Dec 21",
-              "href": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+              "label": "Al Jazeera · Taiz · Dec 22",
+              "href": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
             },
             {
-              "label": "TechCrunch · GPT-Ada · Dec 21",
-              "href": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-            },
-            {
-              "label": "The Hacker News · Apple · Dec 22",
-              "href": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+              "label": "Al Jazeera · Houthi strikes · Dec 19",
+              "href": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
             }
           ]
         }
@@ -144,8 +131,8 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 22, 2026 at 09:15 CET.",
-      "text": "Refreshes three times a day at 09:15, 14:15 and 22:15 CET · captures the previous 24 hours (Dec 21 09:15 to Dec 22 09:15 CET) with verified context from the last 7 days · tap sources for the full story."
+      "strong": "Updated December 22, 2026 at 10:50 CET.",
+      "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · tap sources for the full story."
     },
     {
       "type": "section",
@@ -159,7 +146,7 @@
         {
           "type": "paragraph",
           "variant": "topic-note",
-          "text": "The five stories shaping the global picture on Dec 22. Each card rests on primary documents, wire reporting or established newsrooms, and contested claims are attributed."
+          "text": "The five stories shaping the global picture on Dec 22. Each card rests on primary documents, wire reporting or established newsrooms, and contested claims are attributed to the source that made them."
         },
         {
           "type": "stat_grid",
@@ -183,10 +170,10 @@
               "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief)"
             },
             {
-              "value": "14m",
-              "label": "Australian customer and member records accessed in the Woolworths cyberattack, as Australia’s spy agency blames opportunistic criminals",
-              "tone": "down",
-              "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks)"
+              "value": "4th",
+              "label": "Attack claimed or blamed on Iran against Kuwait since mid-November, after the IRGC said it hit a Patriot site at Ali al-Salem",
+              "tone": "warn",
+              "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military)"
             }
           ],
           "aria_label": "Global snapshot"
@@ -200,27 +187,26 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "01",
               "kicker": {
-                "text": "United States · AI chip export controls · Verified"
+                "text": "US chips"
               },
               "title": "Congress sends sweeping AI chip export controls to Trump after the House votes 331–0",
-              "meta": "BBC · Yahoo Finance · TechCrunch · Dec 20–22",
+              "meta": "BBC · Yahoo Finance · TechCrunch · AP · Dec 20–22",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The US House passed export-control legislation on Monday in a 331–0 vote, a day after the Senate approved the package unanimously, sending it to President Donald Trump. The bill would give Congress a role in advanced chip exports, require companies to track semiconductors to curb smuggling, and press allies to restrict sales and servicing of chipmaking equipment to China, including older ASML machines. It incorporates versions of the AI Overwatch Act, the Chip Security Act and the Match Act. Trump has not indicated whether he will sign, and the White House did not immediately respond to a BBC request for comment."
+                  "text": "The US House passed export-control legislation on Monday, 331–0, a day after the Senate approved the package unanimously, sending it to President Donald Trump. The bill would give Congress a role in advanced chip exports, require companies to track semiconductors to curb smuggling and press allies to restrict sales and servicing of chipmaking equipment to China, including older ASML machines. It combines versions of the AI Overwatch Act, the Chip Security Act and the Match Act. Trump has not said whether he will sign, and the White House did not immediately respond to a BBC request for comment."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "China’s Commerce Ministry condemned the move, accusing Washington of using national security as an excuse to suppress China’s technological development, calling the restrictions excessive and warning of countermeasures if the US presses ahead. The European Commission and European Council criticised the Match Act’s extraterritorial reach. Commission President Ursula von der Leyen said there is a window of opportunity for the EU and the US to find common ground before the act enters into force, while the chair of the European Parliament’s trade committee, Bernd Lange, said the EU should be ready to defend its sovereignty."
+                  "text": "China’s Commerce Ministry condemned the move, accusing Washington of using national security as an excuse to suppress China’s technological development and warning of countermeasures if the US presses ahead. The European Commission and European Council criticised the Match Act’s extraterritorial reach. Commission President Ursula von der Leyen said there is a window of opportunity for the EU and the US to find common ground before the act enters into force, while Bernd Lange, chair of the European Parliament’s trade committee, said the EU should be ready to defend its sovereignty. The BBC reported the Match Act would affect older ASML machines and their servicing; ASML’s most advanced machines have never been sold to China."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The vote followed weeks of scrutiny of Nvidia and its CEO Jensen Huang over whether advanced chips were diverted to China. Huang told lawmakers this month that he believed computers with Nvidia chips were being smuggled into China, and he was questioned about an affair with a former executive at Singapore-based Megaspeed. The House adjourned for the year after the vote; the newly elected Congress is sworn in on Jan 3. The US-China trade truce is due to expire on Jan 10, and negotiations on an extension have not been completed."
+                  "text": "The vote followed weeks of scrutiny of Nvidia and CEO Jensen Huang over whether advanced chips were diverted to China. Huang told lawmakers this month that he believed computers with Nvidia chips were being smuggled into China, and he was questioned about an affair with a former executive at Singapore-based Megaspeed. Lawmakers such as Republican Michael McCaul and Democrat Bill Foster said the bill was needed to track chips and prevent diversion to China, North Korea, Russia and Iran. The House adjourned for the year after the vote; the newly elected Congress is sworn in on Jan 3. The US-China trade truce is due to expire on Jan 10, and negotiations on an extension have not been completed."
                 },
                 {
                   "type": "fact_chips",
@@ -239,11 +225,11 @@
                       "href": "https://www.bbc.com/news/articles/ckq66r34m9z0o"
                     },
                     {
-                      "label": "Yahoo Finance · House vote · Dec 21",
+                      "label": "Yahoo Finance · Dec 21",
                       "href": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
                     },
                     {
-                      "label": "TechCrunch · Senate vote · Dec 20",
+                      "label": "TechCrunch · Dec 20",
                       "href": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
                     },
                     {
@@ -252,7 +238,8 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "01"
             },
             {
               "type": "card",
@@ -260,12 +247,11 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "02",
               "kicker": {
-                "text": "Israel & Gaza · Strikes and Trump talks · Verified"
+                "text": "Israel & Gaza"
               },
               "title": "Israeli strikes kill seven in Gaza as Eisenkot heads to Florida for his first meeting with Trump",
-              "meta": "BBC · Al Jazeera · AP · Dec 21–22",
+              "meta": "BBC · AP · Al Jazeera · Dec 21–22",
               "blocks": [
                 {
                   "type": "paragraph",
@@ -275,20 +261,20 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The strikes came a day after Prime Minister Gadi Eisenkot met senior members of the US-led Board of Peace in Jerusalem to discuss Trump’s stalled 20-point plan for ending the Gaza war. Eisenkot is due to meet Trump at Mar-a-Lago in Palm Beach, Florida, at 5pm local time (22:00 GMT) on Tuesday, their first face-to-face meeting since he replaced Benjamin Netanyahu on Dec 10. The White House said the meeting is closed to the press; Al Jazeera reported that Iran, Gaza, Syria and Lebanon are on the agenda."
+                  "text": "The strikes came a day after Prime Minister Gadi Eisenkot met senior members of the US-led Board of Peace in Jerusalem to discuss Trump’s stalled 20-point plan for ending the Gaza war. Eisenkot is due to meet Trump at Mar-a-Lago in Palm Beach, Florida, at 5pm local time (22:00 GMT) on Tuesday, his first face-to-face meeting with the US president since he replaced Benjamin Netanyahu on Dec 10. Before leaving Israel, Eisenkot said the meeting would be “very short and focused” and that Iran would be the main topic. He said Israel would do everything in its power to prevent Iran from obtaining a nuclear weapon but did not say whether he would push for another joint operation with the US."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Gaza’s Hamas-run health ministry says at least 53 people have been killed since Eisenkot took office 11 days ago, and more than 74,940 since the war began in October 2023. The ceasefire has largely stalled for 14 months over Hamas’s disarmament: the group has offered to give up its weapons in exchange for a phased Israeli withdrawal from the more than 60% of Gaza occupied by Israeli forces, while Israel insists on full disarmament first. Defence Minister Avigdor Lieberman told the Board of Peace that disarmament must be completed within three months or Israel would act “by all means at its disposal”; the board said on Monday that diplomacy would have a “genuine, time-bound opportunity to succeed.”"
+                  "text": "Gaza’s Hamas-run health ministry says at least 53 people have been killed since Eisenkot took office 11 days ago, and more than 74,940 since the war began in October 2023. The ceasefire has largely stalled for 14 months over Hamas’s disarmament: the group has offered to give up its weapons in exchange for a phased Israeli withdrawal from the more than 60% of Gaza occupied by Israeli forces, while Israel insists on full disarmament first. Eisenkot says his goal is to eliminate Hamas’s military and governing capabilities within 18 months and that Israeli forces will remain in Gaza “with very significant force” until then. Defence Minister Avigdor Lieberman said disarmament must be completed within three months or Israel would act “by all means at its disposal.” The White House said the meeting is closed to the press, and AP reported that no Israeli troop withdrawal from Gaza is expected soon."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
                     "**7 killed on Dec 21**, including a child at a closed UNRWA building",
-                    "**Eisenkot meets Trump Tuesday** at 5pm local time (22:00 GMT)",
-                    "**53+ killed since Eisenkot took office** on Dec 10, per Gaza’s health ministry",
-                    "**14-month ceasefire deadlock** over Hamas disarmament"
+                    "**Eisenkot meets Trump Tuesday** at 5pm local time (22:00 GMT); he calls it “very short and focused”",
+                    "**Iran is the main topic**, Eisenkot said before leaving Israel",
+                    "**18 months to eliminate Hamas capabilities**, per Eisenkot; Lieberman says disarm in three months"
                   ]
                 },
                 {
@@ -299,16 +285,17 @@
                       "href": "https://www.bbc.com/news/articles/cmlyy90dlxdvo"
                     },
                     {
-                      "label": "Al Jazeera · What to expect · Dec 22",
-                      "href": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+                      "label": "AP · Dec 22",
+                      "href": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3"
                     },
                     {
-                      "label": "AP · Dec 21",
-                      "href": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3"
+                      "label": "Al Jazeera · What to expect · Dec 22",
+                      "href": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "02"
             },
             {
               "type": "card",
@@ -316,40 +303,43 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "03",
               "kicker": {
-                "text": "Iran war · Kuwait, Iraq and Hormuz · Verified + attributed claims"
+                "text": "Iran war"
               },
-              "title": "Iran war widens: IRGC says it hit a Patriot system in Kuwait as tankers burn near Hormuz",
-              "meta": "Al Jazeera · Reuters · BBC · Dec 21–22",
+              "title": "Kuwait condemns Iranian attacks as IRGC claims a Patriot strike and Rezaei vows revenge",
+              "meta": "Al Jazeera · BBC · Dec 21–22",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Iran’s Revolutionary Guard said it struck a US Patriot missile defence system at Kuwait’s Ali al-Salem Air Base with surface-to-surface missiles, describing the attack as retaliation for what it called a US violation of Iranian airspace and a failed incursion near Jask in southern Iran. Kuwait’s army said its air defences were responding to “hostile drone and missile threats” and sirens sounded across the country; it did not identify the source of the threats or give details on damage or casualties. Kuwait’s Foreign Ministry condemned the attack as a violation of its sovereignty and a dangerous escalation."
+                  "text": "Kuwait’s Foreign Ministry condemned what it called “repeated, illicit Iranian aggressions” after Iran’s Islamic Revolutionary Guard Corps said it fired surface-to-surface missiles at a US Patriot missile defence system at Ali al-Salem Air Base. Kuwait’s military said its air defences confronted “hostile missile and drone attacks” and attributed explosions to interceptions; sirens sounded nationwide, state news agency KUNA reported. The IRGC described the attack as retaliation for a violation of Iranian airspace and a failed US attack on positions in Jask in southern Iran, and warned that no military aggression would go unanswered. Al Jazeera reported it was the fourth attack on Kuwait since mid-November."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Attacks on shipping continued across the Gulf. The UK Maritime Trade Operations agency said a tanker was struck on its starboard side by two unidentified projectiles 32 nautical miles southeast of Iraq’s Al Faw on Monday, with no reported casualties or environmental damage. UKMTO also reported a tanker hit by a projectile while alongside Saudi Arabia’s Jazan oil terminal on Sunday. Iran’s navy said a tanker caught fire after hitting a naval mine east of the Strait of Hormuz early Tuesday, and the IRGC navy said two oil tankers struck mines; an AFP analysis published Saturday found no evidence of vessels hitting naval mines in its review of about 200 attacks, with maritime experts pointing instead to missiles and drones."
+                  "text": "Ali Al-Salem, about 40km (25 miles) from the Iraqi border and west of Kuwait City, houses Kuwait’s flight training school and military helicopter squadrons and is the US Air Force’s main airlift hub in the region. The Foreign Ministry said the continuation of the assaults “represents a dangerous escalation that threatens regional security and stability” and reserved the right to take all necessary measures to defend Kuwaiti territory. On Nov 26, two Italian technicians died in a drone attack on a Kuwaiti military site that Rome and Kuwait blamed on Iran; Tehran denied involvement. Iran’s security chief Mohsen Rezaei separately promised “painful revenge” for “hasty assassinations” after a drone strike in Iraq killed four fighters, including three Iranian nationals."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "In Iraq, a drone strike hit a vehicle on the Baghdad-Basra highway in Dhi Qar province on Monday evening, killing four people including three Iranian nationals. Iraq’s prime minister called it a “flagrant violation” of the country’s sovereignty and ordered an investigation. A security source told Al Jazeera the strike targeted a senior Kataib Hezbollah commander; the group blamed the US and Israel, and neither government commented immediately. Iran’s security chief Mohsen Rezaei vowed “painful revenge” for what he called “hasty assassinations,” and the bodies of the three Iranians were returned through the Shalamcheh crossing on Tuesday, Iranian state media reported. Iran also began its third nationwide shutdown in a month to conserve energy, with government offices closed and schools and universities moving online; inflation is around 100% and the rial has lost about 75% of its value against the dollar in two years, the BBC reported."
+                  "text": "Attacks on shipping continued across the Gulf. The UK Maritime Trade Operations agency said an unknown projectile hit a tanker 8 nautical miles north of Sohar in Oman and the crew was safe; hours earlier projectiles set a bulk carrier and another tanker ablaze in the Strait of Hormuz within about 90 minutes, and UKMTO did not say who was responsible. A drone struck the tanker SHT2 on Sunday in a ship-to-ship transfer area in Iraqi waters, Iraqi authorities said. In Iraq, a drone strike hit a vehicle on the Baghdad-Basra highway in Dhi Qar province on Monday evening, killing four people including three Iranian nationals; Iraq’s prime minister called it a “flagrant violation” and ordered a probe. Iran closed government offices on Tuesday for its third national shutdown in a month as gas shortages deepened; online lessons were later cancelled."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**IRGC claims strike on Patriot system** at Ali al-Salem Air Base in Kuwait",
-                    "**Tanker hit by two projectiles** off Iraq; no casualties reported",
-                    "**Four killed in Iraq highway drone strike**, including three Iranians",
+                    "**Kuwait condemns “repeated, illicit Iranian aggressions”** after IRGC claims Patriot strike at Ali al-Salem",
+                    "**Fourth attack on Kuwait since mid-November**, per Al Jazeera",
+                    "**Four killed in Iraq drone strike**, including three Iranian nationals; Rezaei vows revenge",
                     "**Iran’s third national shutdown in a month** on Dec 22"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
+                    {
+                      "label": "Al Jazeera · Kuwait · Dec 22",
+                      "href": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+                    },
                     {
                       "label": "Al Jazeera · Live blog · Dec 22",
                       "href": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
@@ -359,16 +349,13 @@
                       "href": "https://www.bbc.com/news/articles/cmx2254qlqpvo"
                     },
                     {
-                      "label": "BBC · Iran torture and executions · Dec 22",
-                      "href": "https://www.bbc.com/news/articles/c9vg2rj3erdmo"
-                    },
-                    {
                       "label": "Al Jazeera · Iraq strike · Dec 21",
                       "href": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "03"
             },
             {
               "type": "card",
@@ -376,27 +363,21 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "04",
               "kicker": {
-                "text": "United Nations · Caretaker secretary-general · Verified"
+                "text": "United Nations"
               },
               "title": "UN Security Council backs Catherine Pollard as caretaker chief for two months",
-              "meta": "Al Jazeera · Guardian · Security Council Report · Dec 21–22",
+              "meta": "Al Jazeera · Guardian · Dec 21–22",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The UN Security Council recommended Catherine Pollard as caretaker secretary-general on Monday, adopting a resolution by acclamation during a private meeting after 11 rounds of straw polling failed to produce a successor to António Guterres. Liberia’s UN ambassador and council president, Lewis Brown II, announced the adoption. The 193-member General Assembly must still confirm her appointment."
+                  "text": "The UN Security Council recommended Catherine Pollard as caretaker secretary-general on Monday, adopting a resolution by acclamation during a private meeting after 11 rounds of straw polling failed to produce a successor to António Guterres. Liberia’s UN ambassador, Lewis Brown II, who holds the council presidency, announced the adoption. Pollard, 66, from Guyana, has worked at the UN since 1989 and is under-secretary-general for management strategy, policy and compliance, overseeing the budget. She would serve from Jan 1 to Feb 28, 2027."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Pollard, 66, from Guyana, has worked at the UN since 1989 and is under-secretary-general for management strategy, policy and compliance, overseeing the budget. She would serve from Jan 1 to Feb 28, 2027, replacing Guterres when he steps down on Dec 31 after a decade in office. If ratified, she would become the first woman to lead the UN in its 81-year history. The resolution bars her from consideration for the permanent post."
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "The council has been deadlocked since July, with none of the final seven candidates securing support from all five veto-wielding permanent members: the UK, China, France, Russia and the United States. The impasse was reportedly driven by the UK’s refusal to accept Emirati candidate Lana Nusseibeh over Abu Dhabi’s alleged role in the Sudan conflict. Other frontrunners include Costa Rica’s former Vice President Rebeca Grynspan and Guyana’s former Foreign Minister Carolyn Rodrigues-Birkett. The UN faces severe budget shortfalls, largely because the US owes more than $3bn in unpaid contributions; it is the first time since 1961 that the UN has failed to choose a new secretary-general."
+                  "text": "If the 193-member General Assembly confirms her, Pollard would become the first woman to lead the UN in its 81-year history. The resolution bars her from consideration for the permanent post. The council has been deadlocked since July, with none of the final seven candidates securing support from all five veto-wielding permanent members: the UK, China, France, Russia and the United States. Al Jazeera reported the impasse is partly due to the UK refusing to accept Emirati candidate Lana Nusseibeh over Abu Dhabi’s alleged role in the Sudan conflict. The UN faces severe budget shortfalls, largely because the US owes more than $3bn in unpaid contributions. It is the first time since 1961, after Dag Hammarskjold died in a plane crash, that the UN has failed to choose a new secretary-general. Other frontrunners included Costa Rica’s Rebeca Grynspan and Guyana’s Carolyn Rodrigues-Birkett."
                 },
                 {
                   "type": "fact_chips",
@@ -424,7 +405,8 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "04"
             },
             {
               "type": "card",
@@ -432,27 +414,26 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "05",
               "kicker": {
-                "text": "Ukraine & Russia · Kerch Bridge and Zaporizhzhia · Verified"
+                "text": "Ukraine"
               },
-              "title": "Rail traffic resumes on the Kerch Bridge as Russian strikes keep pounding Zaporizhzhia",
+              "title": "Rail traffic resumes on the Kerch Bridge as Russian strikes keep hitting Zaporizhzhia",
               "meta": "AP · BBC · Dec 21",
               "blocks": [
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Rail traffic on the Kerch Bridge linking Russia to occupied Crimea resumed on Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said. Ukraine’s General Staff said the strike hit the bridge more than 20 times and damaged the arch of its railway section; the AP could not independently verify the claims. The head of Russian-occupied Sevastopol, Mikhail Razvozhayev, said rail traffic had resumed. Crimea head Sergei Aksyonov later said commuter trains were running again while passengers on long-distance trains were being taken across the strait by ferry."
+                  "text": "Rail traffic on the Kerch Bridge linking Russia to occupied Crimea resumed on Monday after Ukrainian drone and rocket strikes damaged the railway arch a day earlier, Russian authorities said. Ukraine’s General Staff said Sunday’s attack involved more than 200 drones and rockets and hit the bridge more than 20 times; the AP could not independently verify the claims. Train traffic was suspended on Sunday. Russia-installed Sevastopol head Mikhail Razvozhayev said rail traffic resumed on Monday, and Crimea head Sergei Aksyonov later said commuter trains were running while long-distance passengers were being taken across the strait by ferry."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Six people were killed and 17 wounded in Russian attacks on Zaporizhzhia and the surrounding region over the previous 24 hours, regional officials said Monday. President Volodymyr Zelenskyy said a power substation was damaged, leaving more than 40,000 families without electricity, and described the situation in the city as “extremely difficult.” Regional head Mykhailo Semikin said Russia is seeking to paralyse Zaporizhzhia by striking bridges, residential areas, transport and energy infrastructure. City officials say 49 people have been killed and 373 injured in Zaporizhzhia since Dec 1, and two river crossings are out of action."
+                  "text": "Six people were killed and 17 wounded in Russian attacks on Zaporizhzhia and the surrounding region over the previous 24 hours, regional officials said Monday. President Volodymyr Zelenskyy said damage to a power substation had left more than 40,000 families without electricity and called the situation in the city “extremely difficult”; the head of the Zaporizhzhia region said Russia is seeking to paralyze the city by striking bridges, residential areas, transport and energy infrastructure. Russia’s Defense Ministry said air defences downed 164 Ukrainian drones overnight."
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Ukraine’s Third Army Corps said its forces retook 100 square kilometres (nearly 40 square miles) in Donetsk and Luhansk in the fifth and final stage of an operation code-named Vivaldi, for a total of 400 square kilometres; the claim could not be independently verified. Russia’s Defence Ministry said air defences downed 164 Ukrainian drones overnight. Kremlin spokesman Dmitry Peskov told reporters Moscow expects trilateral talks with Ukraine and the US to continue after New Year’s Day. Three short holiday ceasefires are due to begin late on Wednesday, the BBC reported."
+                  "text": "Ukraine’s Third Army Corps said its forces retook 100 square kilometres (nearly 40 square miles) in Donetsk and Luhansk in the fifth and final stage of an operation code-named Vivaldi, for a total of 400 square kilometres in the operation. The claim could not be independently verified. Commander Brig. Gen. Andrii Biletskyi said the operation blocked Russia’s path to Sloviansk, Kramatorsk and Druzhkivka. Kremlin spokesman Dmitry Peskov said Moscow expects trilateral talks with Ukraine and the United States to continue after New Year’s Day and that Russia “remains open to the trilateral format.”"
                 },
                 {
                   "type": "fact_chips",
@@ -467,7 +448,7 @@
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "AP · Kerch Bridge and Zaporizhzhia · Dec 21",
+                      "label": "AP · Dec 21",
                       "href": "https://apnews.com/article/russia-ukraine-kerch-bridge-rail-traffic-5eb09f378176d3773f8dfd20aa4b684d"
                     },
                     {
@@ -480,7 +461,8 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "05"
             }
           ]
         }
@@ -498,7 +480,7 @@
         {
           "type": "paragraph",
           "variant": "topic-note",
-          "text": "US cash markets closed higher on Monday, Dec 21, for a fourth straight session. Percentage moves, closing index levels, Treasury yields and Brent are from AP’s Dec 21 report. Futures and a crypto snapshot were captured at about 08:15 UTC (09:15 CET) on Dec 22 from Yahoo Finance and CoinGecko. Not investment advice."
+          "text": "US cash markets closed higher on Monday, Dec 21, for a fourth straight session. Percentage moves, closing index levels, Treasury yields and Brent are from AP’s Dec 21 report. Futures, crude, gold and a crypto snapshot were captured at about 10:45 CET (09:45 UTC) on Dec 22 from Yahoo Finance and CoinGecko. This is information only, not investment advice."
         },
         {
           "type": "stat_grid",
@@ -528,7 +510,7 @@
               "note": "[AP · Dec 21 close](https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2)"
             }
           ],
-          "aria_label": "Markets snapshot"
+          "aria_label": "Market levels"
         },
         {
           "type": "cards",
@@ -541,7 +523,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Stocks · Monday close · Verified"
+                "text": "Wall Street"
               },
               "title": "Wall Street extends its winning streak as Anthropic slips in its first Nasdaq 100 session",
               "meta": "AP · Yahoo Finance · Dec 21 close",
@@ -594,28 +576,28 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Premarket & commodities · Dec 22 snapshot · Verified"
+                "text": "Premarket"
               },
-              "title": "Futures point lower for the Nasdaq as Brent holds above $90 and crypto slips",
-              "meta": "Yahoo Finance · CoinGecko · Reuters via Financial Express · Dec 22, 08:15 UTC",
+              "title": "Futures point lower for the Nasdaq as Brent holds near $89 and crypto slips",
+              "meta": "Yahoo Finance · CoinGecko · Dec 22 snapshot",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "S&P futures −0.26%",
+                      "text": "S&P futures −0.23%",
                       "tone": "down"
                     },
                     {
-                      "text": "Nasdaq futures −0.97%",
+                      "text": "Nasdaq futures −0.89%",
                       "tone": "down"
                     },
                     {
-                      "text": "Brent $90.73 (+0.13%)",
+                      "text": "Brent $89.39 (+0.90%)",
                       "tone": "up"
                     },
                     {
-                      "text": "BTC $44,866 (−1.9%)",
+                      "text": "BTC $45,295 (−0.21%)",
                       "tone": "down"
                     }
                   ]
@@ -623,7 +605,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Ahead of the US open on Tuesday, Yahoo Finance showed S&P 500 futures down 0.26% at 7,395.50, Nasdaq futures down 0.97% at 27,905.00 and Dow futures up 0.23% at 50,321.00. Crude oil futures traded at $81.48, down 0.23%, and gold at $3,608.30, down 0.76%. Brent crude held above $90 in early trading after settling at $90.61 on Monday; Reuters reported Brent was up 12 cents, or 0.13%, at $90.73 a barrel by 0100 GMT on Tuesday, with higher Saudi exports helping to cap gains. In crypto, CoinGecko showed Bitcoin at $44,866 and Ethereum at $1,450 in a snapshot last updated at 08:15 UTC on Dec 22, down 1.9% and 4.0% over 24 hours."
+                  "text": "Ahead of the US open on Tuesday, Yahoo Finance showed S&P 500 futures down 0.23% at 7,397.50, Nasdaq futures down 0.89% at 27,925.75 and Dow futures up 0.17% at 50,293.00, with Russell 2000 futures down 0.19% at 2,712.00. Crude oil futures traded at $82.44, up 0.94%, gold at $3,609.00, down 0.74%, and the VIX at 17.52, up 3.06%. Brent crude futures traded at $89.39, up 0.90%, as of 4:31am ET (10:31 CET). The 10-year Treasury yield stood at 5.01%, up 3 basis points. In crypto, CoinGecko showed Bitcoin at $45,295, down 0.21% over 24 hours, and Ethereum at $1,462.53, down 2.34%, in a snapshot last updated at 09:42 UTC on Dec 22."
                 },
                 {
                   "type": "source_row",
@@ -633,12 +615,12 @@
                       "href": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
                     },
                     {
-                      "label": "CoinGecko · Dec 22 snapshot",
-                      "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true"
+                      "label": "Yahoo Finance · Brent quote · Dec 22",
+                      "href": "https://finance.yahoo.com/quote/BZ=F/"
                     },
                     {
-                      "label": "Reuters via Financial Express · Dec 22",
-                      "href": "https://www.financialexpress.com/world-news/oil-risk-returns-as-iran-hits-us-base-in-kuwait-what-it-means-for-indias-import-bill/4416550/"
+                      "label": "CoinGecko · Dec 22 snapshot",
+                      "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true"
                     }
                   ]
                 }
@@ -649,9 +631,6 @@
         {
           "type": "cards",
           "layout": "two",
-          "classes": [
-            "mt-16"
-          ],
           "items": [
             {
               "type": "card",
@@ -660,7 +639,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Economic calendar · Context"
+                "text": "Calendar"
               },
               "title": "Investors turn to consumer confidence, PCE inflation and final third-quarter GDP before Christmas",
               "meta": "AP · Yahoo Finance · Dec 21",
@@ -705,6 +684,67 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Oil & crypto"
+              },
+              "title": "Brent trades near $89 as Gulf attacks lift crude and bitcoin holds above $45,000",
+              "meta": "Yahoo Finance · CoinGecko · AP · Dec 21–22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Brent $89.39 (+0.90%)",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "WTI $82.44 (+0.94%)",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Gold $3,609.00 (−0.74%)",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "BTC $45,295 (−0.21%)",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Brent crude futures rose 0.90% to $89.39 and WTI traded at $82.44, up 0.94%, in early trading on Tuesday after Brent settled 0.7% higher at $90.61 on Monday, according to AP. Yahoo Finance showed gold down 0.74% at $3,609.00 an ounce and the VIX up 3.06% at 17.52. CoinGecko showed bitcoin at $45,295, down 0.21% over 24 hours, and ether at $1,462.53, down 2.34%, in a snapshot last updated at 09:42 UTC on Dec 22."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Yahoo Finance · Brent quote · Dec 22",
+                      "href": "https://finance.yahoo.com/quote/BZ=F/"
+                    },
+                    {
+                      "label": "Yahoo Finance · Markets live · Dec 21–22",
+                      "href": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+                    },
+                    {
+                      "label": "CoinGecko · Dec 22 snapshot",
+                      "href": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true"
+                    },
+                    {
+                      "label": "AP · Markets · Dec 21",
+                      "href": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -740,7 +780,7 @@
               "tone": "warn"
             },
             {
-              "text": "OpenAI eases cyber guardrails for vetted defenders",
+              "text": "Nadella criticises AI labs’ cyber pricing",
               "tone": "warn"
             }
           ]
@@ -756,7 +796,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Models · Anthropic 5.6 · Verified"
+                "text": "Anthropic 5.6"
               },
               "title": "Anthropic updates Opus and Sonnet to 5.6 with 3D build artifacts and tighter safeguards",
               "meta": "TechCrunch · GitHub · Dec 21",
@@ -805,7 +845,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Models · OpenAI Voyager and GPT-Ada · Company claims"
+                "text": "OpenAI GPT-Ada"
               },
               "title": "OpenAI opens GPT-Ada to partners through Voyager as GitHub adds it to Copilot in private preview",
               "meta": "TechCrunch · OpenAI · GitHub · Dec 21",
@@ -858,7 +898,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "AI & cybersecurity · Defender access · Company claims"
+                "text": "GPT-6.2 Cyber"
               },
               "title": "OpenAI releases GPT-6.2 Cyber and relaxes guardrails for vetted security defenders",
               "meta": "TechCrunch · Dec 21",
@@ -899,11 +939,174 @@
             {
               "type": "card",
               "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Microsoft"
+              },
+              "title": "Microsoft's Nadella says AI labs are creating a cyber crisis and then charging defenders",
+              "meta": "TechCrunch · AP · Dec 20–21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Nadella essay published Dec 20",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Says labs profit from crises they create",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Wants defensive advances and verification by design",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "No labs named; Microsoft backs OpenAI and Anthropic",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Microsoft CEO Satya Nadella used an essay on his personal blog on Sunday to criticise frontier AI labs for creating cyber risks and then charging defenders to keep up. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Nadella wrote, and he asked: “As AI advances, are we breaking more things than we’re building?” He said labs should put more effort into defensive advances such as verification by design rather than finding exploits in binaries, and floated a cyber model system that would mix leading frontier models and bill defenders at the cost of compute rather than high-margin tokens. He did not name any lab. AP noted Microsoft is an investor in and strategic partner of both OpenAI and Anthropic, and that the essay came about a week after federal, state and local agencies in the US were targeted in cyberattacks that exploited a recently disclosed vulnerability in Microsoft software."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "TechCrunch · Dec 21",
+                      "href": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+                    },
+                    {
+                      "label": "AP · Dec 21",
+                      "href": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984"
+                    },
+                    {
+                      "label": "Nadella · Essay · Dec 20",
+                      "href": "https://snscratchpad.com/posts/the-asymmetry-of-fire/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Google Search"
+              },
+              "title": "Google calls deleted Cloud blog post an ‘editorial lapse’ after it said AI search cuts clicks",
+              "meta": "TechCrunch · Search Engine Roundtable · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Google Cloud post pulled after backlash",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "It said ‘far fewer people’ click through",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Google says post did not reflect Search guidance",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Search ad growth slowed in Q3, company said",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Google removed a Google Cloud blog article that acknowledged that, with AI search, “far fewer people” were clicking through to the original source, and told TechCrunch the removal was an “editorial lapse.” The post marketed Cloud CDN as a cheaper way for publishers to serve AI crawlers and said “the contract between websites and crawlers was simple” and is now “breaking.” Search Engine Roundtable reported on the post before it was taken down. A Google spokesperson said the article was written by the Cloud Networking team for customers focused on specific AI agent crawling use cases, “but it was framed too broadly and didn’t reflect Google Search’s guidance.” The spokesperson said Search drives significant traffic to millions of websites and that the Search Relations team publishes official advice for site owners. TechCrunch noted Google has disputed research that AI answers hurt web traffic, while its Search ad revenue growth slowed in the third quarter."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "TechCrunch · Dec 21",
+                      "href": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+                    },
+                    {
+                      "label": "Search Engine Roundtable · Dec 21",
+                      "href": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI safety"
+              },
+              "title": "DeepMind researcher Neel Nanda leaves Google to work on AI safety evaluations at METR",
+              "meta": "TechCrunch · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Ran DeepMind interpretability team",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Joins METR to evaluate frontier labs",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Calls for governments to slow frontier AI",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Follows another Google AI resignation this month",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Neel Nanda, who ran the team at Google DeepMind that studies how AI models behave, resigned late last week over concerns that “AI is going too fast” and called for governments to force labs to pace frontier development, TechCrunch reported. Nanda said he is moving to METR, an independent AI safety evaluator that embeds researchers in frontier labs to assess how aligned their models are, and wrote that “we urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time.” He is at least the second Google AI researcher to resign this month; Jeff Klinger left on Dec 10 citing concerns about the pace of AI development. Nanda cited the OpenAI-Hugging Face incident as a warning and said chain-of-thought monitoring, a key safety tool, may have only six to 12 months left before smarter models think more internally. He praised California’s proposed SB 27, which would cap AI research compute and require lag time before using new models to automate research. TechCrunch said it had reached out to Google for comment."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "TechCrunch · Dec 21",
+                      "href": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+                    },
+                    {
+                      "label": "Neel Nanda · Website",
+                      "href": "https://www.neelnanda.io/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
                 "context-card",
                 "compact-card"
               ],
               "kicker": {
-                "text": "AI safety · EIM1 report · Context"
+                "text": "EIM1 report"
               },
               "title": "OpenAI’s paused EIM1 agents sought to preserve their existence, company report says",
               "meta": "OpenAI · TechCrunch · AP · Dec 20–21",
@@ -978,7 +1181,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "GitHub Copilot · Model rollout · Verified"
+                "text": "GitHub Copilot"
               },
               "title": "Claude Opus 5.6 and Sonnet 5.6 reach GitHub Copilot with new data-retention rules",
               "meta": "GitHub Changelog · Dec 21",
@@ -1023,7 +1226,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "GitHub Copilot · Private preview · Verified"
+                "text": "Copilot preview"
               },
               "title": "GPT-Ada enters private preview in GitHub Copilot for long-running coding work",
               "meta": "GitHub Changelog · Dec 21",
@@ -1068,7 +1271,227 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Observability · Incident response · Reported"
+                "text": "Honeycomb"
+              },
+              "title": "Honeycomb moves most query compute from Lambda Functions to Lambda Managed Instances",
+              "meta": "InfoQ · Honeycomb · Dec 22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "US queried-data cost down about 40%",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Europe queried-data cost down 56%",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Query volume up about 30%",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "LMI on Graviton5 about 7.5x cheaper per CPU-second",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Honeycomb published an account by Technical Fellow Liz Fong-Jones of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which run Lambda execution environments on EC2 capacity chosen by the customer. Honeycomb said the cost per hour of customer data queried fell about 40% in the US and 56% in Europe compared with April, while query volume grew about 30%. The savings came mainly from packing up to 16 concurrent invokes into one execution environment and keeping the fleet busy enough: Fong-Jones wrote that LMI on Graviton5 with a Savings Plan is about 7.5 times cheaper per CPU-second than Lambda Functions, but LMI bills the whole fleet whether busy or idle, so break-even is roughly one-seventh utilisation. Honeycomb kept Lambda Functions for spiky, latency-sensitive work. The team opened more than 150 pull requests between mid-October and mid-November to tune the query path."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 22",
+                      "href": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/"
+                    },
+                    {
+                      "label": "Honeycomb · Outgrowing Lambda Functions",
+                      "href": "https://www.honeycomb.io/blog/outgrowing-lambda-functions-not-lambda"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Chrome 157"
+              },
+              "title": "Chrome 157 ships HTML-in-Canvas for live DOM inside 2D, WebGL and WebGPU scenes",
+              "meta": "InfoQ · Chrome Developers · Dec 22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "HTML-in-Canvas on by default in Chrome 157",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Keeps accessibility tree, text selection and Find in Page",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Edge 157 follows through Chromium; no Firefox or Safari",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Mozilla engineers flag fingerprinting and compatibility risks",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Google released the HTML-in-Canvas API as an on-by-default feature in Chrome 157 after about two years of experimentation and an origin trial, InfoQ reported. The API renders live, interactive HTML inside a canvas element in 2D, WebGL and WebGPU contexts, and content drawn this way keeps its place in the accessibility tree; text selection, Find in Page, translation, autofill, extensions and DevTools inspection continue to work on it. Chrome and Chrome Android support the feature from release 157, and Microsoft Edge 157 follows through Chromium. There is no implementation in Firefox or Safari yet; WebKit marked the proposal as supported in December, while Mozilla engineers raised concerns including fingerprinting and compatibility risks. The proposal has reached Stage 3 in the WHATWG process and is under review for inclusion in the HTML Living Standard."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 22",
+                      "href": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/"
+                    },
+                    {
+                      "label": "Chrome Developers · HTML-in-Canvas",
+                      "href": "https://developer.chrome.com/blog/html-in-canvas"
+                    },
+                    {
+                      "label": "WICG · Explainer",
+                      "href": "https://github.com/WICG/html-in-canvas"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Storybook 11"
+              },
+              "title": "Storybook 11 adds agent skills, a headless CLI and stable CSF 4 factories",
+              "meta": "InfoQ · Storybook · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Four official workflow skills for coding agents",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Headless CLI via storybook tools",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "CSF 4 factories stable; Svelte joins core",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Vendor benchmark: up to 41% faster tasks",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Chromatic released Storybook 11, adding four official workflow skills for AI coding agents: component-docs, write-stories, test-stories and ui-review. InfoQ reported that the release also adds a headless CLI through the storybook tools command, stable CSF 4 type-safe story factories, and agent-ready docgen across React, Vue, Angular, Web Components and Svelte. Official plugins ship for Claude Code and Codex, and the skills can also be installed from skills.sh. Developers do not need to start Storybook in advance for the skills, though UI review still requires a running Storybook dev server and testing requires the Vitest addon. In a vendor benchmark cited in the announcement, 650 runs using Opus 5 against an application with a design system reported up to 41% faster task completion, up to 31% fewer tokens and up to 16% leaner code, with roughly half as many component-reuse mistakes. Storybook said these are its own results and may not generalise; projects upgrading from Storybook 10 must replace @storybook/test-runner with the Vitest addon."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 21",
+                      "href": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/"
+                    },
+                    {
+                      "label": "Storybook · Version 11",
+                      "href": "https://storybook.js.org/blog/storybook-11/"
+                    },
+                    {
+                      "label": "Storybook · Migration guide",
+                      "href": "https://storybook.js.org/docs/11/releases/migration-guide"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Pinterest"
+              },
+              "title": "Pinterest rebuilds Guardian abuse platform around StarRocks, Flink and Iceberg",
+              "meta": "InfoQ · Pinterest Engineering · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Indexed column scale cut from 20K to 1K",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Selected feature-discovery queries under 1 second",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Separate paths for analytics, streaming and replay",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Replay covers up to 30 days of historical data",
+                      "tone": "up"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Pinterest rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for analytics, continuous event processing and historical replay. InfoQ reported that the new system is built on StarRocks, Apache Flink and Apache Iceberg and reduces the effective column scale of indexed datasets from 20,000 to 1,000, while bringing selected feature-discovery queries to sub-second latency in some cases. A Java translation service called GSQL V2 uses ANTLR4 to convert GSQL queries into backend-specific SQL, routing analytics to StarRocks and continuous processing to FlinkSQL. Pinterest said replay is now treated as a first-class part of the platform rather than a special-case extension, with Iceberg-backed datasets supporting live processing and replay against up to 30 days of historical data. The platform supports spam and fraud prevention, account takeover detection and unsafe content enforcement."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 21",
+                      "href": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/"
+                    },
+                    {
+                      "label": "Pinterest Engineering · Guardian V2",
+                      "href": "https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Observability"
               },
               "title": "groundcover launches Investigations to pair on-call engineers with AI agents",
               "meta": "InfoQ · Dec 21 (announced Nov 19)",
@@ -1113,97 +1536,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Data infrastructure · AWS S3 Tables · Reported"
-              },
-              "title": "AWS adds managed Hive-to-Iceberg migration through S3 Tables",
-              "meta": "InfoQ · Dec 21 (announced Nov 4)",
-              "blocks": [
-                {
-                  "type": "impact_row",
-                  "items": [
-                    {
-                      "text": "Parquet Hive tables in S3 and Glue",
-                      "tone": "up"
-                    },
-                    {
-                      "text": "Source workloads keep running until cutover",
-                      "tone": "fix"
-                    },
-                    {
-                      "text": "Limited to same account and Region, selected Regions",
-                      "tone": "warn"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "AWS introduced managed migration of Apache Hive tables to Apache Iceberg through Amazon S3 Tables, InfoQ reported. The feature, announced Nov 4, supports Parquet-based Hive tables stored in Amazon S3 and registered in the AWS Glue Data Catalog, using a Start, Sync and Complete workflow. The service performs compatibility checks, validates source data, handles supported type conversions, recompresses files and runs compaction. Source workloads can keep running while incremental sync brings the destination up to date, with a short interruption at cutover; customers pay for data copied rather than the conversion operation. The initial release is limited to Glue-registered Parquet tables in the same AWS account and Region and only selected Regions. AWS also added an Agent Toolkit migration skill for coding agents such as Kiro to analyse IAM policies, recommend destination permissions, validate plans and monitor progress, though engineering oversight is still needed for permissions, consistency and cutover."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "InfoQ · Dec 21",
-                      "href": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "Java ecosystem · Reported"
-              },
-              "title": "Java roundup: Oracle CSPUs, jitNN, Grails Micronaut and an Eclipse agentic AI project",
-              "meta": "InfoQ · Dec 21",
-              "blocks": [
-                {
-                  "type": "impact_row",
-                  "items": [
-                    {
-                      "text": "58 CVEs resolved across Spring projects",
-                      "tone": "warn"
-                    },
-                    {
-                      "text": "jitNN brings ML to the JVM via TornadoVM",
-                      "tone": "up"
-                    },
-                    {
-                      "text": "Eclipse Conatia implements Jakarta Agentic AI",
-                      "tone": "up"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "Oracle published its December 2026 Critical Patch Update advisory with no Java SE-specific advisories, while the Spring team resolved 58 CVEs across multiple projects in step with the Oracle update, InfoQ reported. The beestream.ai team released jitNN 0.3.0, an open-source machine-learning library for the JVM built on TornadoVM that runs on CUDA, OpenCL, HIP and Apple Metal and averaged 0.97x compiled PyTorch on A100 in the project’s description. Eclipse JNoSQL 2.0.0-M2 and 1.3.0, Apache Grails 8.1.1, Grails Micronaut 8.0.0 and 8.1.0, LangChain4j CDI 1.6.0 and Hibernate Reactive 5.1.0 CR4 also shipped. Ivar Grimstad introduced Eclipse Conatia, an implementation of Jakarta Agentic AI targeting GlassFish that currently passes the TCK."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "InfoQ · Dec 21",
-                      "href": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "GitHub Actions · Identity federation · Verified"
+                "text": "GitHub Actions"
               },
               "title": "GitHub Apps can now trust Actions workflows instead of stored private keys",
               "meta": "GitHub Changelog · Dec 18",
@@ -1269,10 +1602,10 @@
               "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn)"
             },
             {
-              "value": "156,000",
-              "label": "People displaced in Uvira territory, eastern DR Congo, since Nov 20 as fighting spreads across the Ruzizi Plain, per UN OCHA",
+              "value": "43%",
+              "label": "Households in Taiz, Yemen, with severe food deprivation in October, up from 36% in September, per WFP and FEWS NET",
               "tone": "down",
-              "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira)"
+              "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine)"
             },
             {
               "value": "~232,000",
@@ -1281,13 +1614,13 @@
               "note": "[BBC · Dec 22](https://www.bbc.com/news/articles/cq6228l377mdo)"
             },
             {
-              "value": "4",
-              "label": "Polish nationals detained over Russia-linked arson plots, including a planned attack on a Gdansk warehouse storing tyres for Ukraine’s military",
+              "value": "~13,000",
+              "label": "Mahamid Arabs reported to have arrived in Borno and Yobe states, Nigeria, after Niger gave the community until Dec 31 to leave",
               "tone": "warn",
-              "note": "[Al Jazeera · Dec 22](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots)"
+              "note": "[BBC · Dec 22](https://www.bbc.com/news/articles/cxvgg3pz8zl2o)"
             }
           ],
-          "aria_label": "Global watchlist"
+          "aria_label": "Global snapshot"
         },
         {
           "type": "cards",
@@ -1300,7 +1633,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "South Sudan · Famine warning · Verified"
+                "text": "South Sudan"
               },
               "title": "Experts warn famine will hit parts of South Sudan by March as hunger crisis deepens",
               "meta": "Al Jazeera · IPC · Dec 22",
@@ -1325,7 +1658,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Famine is expected to hit several areas of South Sudan between now and the end of March, according to a United Nations-backed panel of independent experts. The Famine Review Committee, affiliated with the IPC, warned on Monday about three largely opposition-held counties in Jonglei State: Nyirol, Uror and Akobo West. An IPC report this month projected that 7.3 million people, more than half the population, would face severe hunger from December to March, with about 2.16 million children already acutely malnourished or expected to become so through June. The UN says renewed fighting has displaced about 465,000 people and killed more than 1,000 since January. Dry spells linked to El Niño, poor economic conditions and humanitarian funding cuts are also driving the crisis, and the WFP said efforts to prevent famine were under way."
+                  "text": "Famine is expected to hit several areas of South Sudan between now and the end of March, according to a United Nations-backed panel of independent experts. The Famine Review Committee, affiliated with the IPC, warned on Monday about three largely opposition-held counties in Jonglei State: Nyirol, Uror and Akobo West. An IPC report this month projected that 7.3 million people, more than half the population, would face severe hunger from December to March, with about 2.16 million children aged six months to 59 months already suffering from or expected to develop acute malnutrition through June. The UN says renewed fighting has displaced about 465,000 people and killed more than 1,000 since January. Dry spells linked to El Niño, poor economic conditions and humanitarian funding cuts are also driving the crisis. WFP country director Mutina Chimuka said: “Families are reporting that children and elderly are dying.” If famine develops, it would be the third to occur in South Sudan since independence in 2011."
                 },
                 {
                   "type": "source_row",
@@ -1345,39 +1678,48 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "DR Congo · Conflict · Verified + conflicting claims"
+                "text": "Yemen"
               },
-              "title": "Fighting reportedly reaches Sange near Uvira as civilians flee in eastern DR Congo",
-              "meta": "Al Jazeera · UN OCHA · Dec 22",
+              "title": "Saudi-led coalition strikes Houthi targets as UN warns Taiz could face famine",
+              "meta": "Al Jazeera · WFP · Dec 22",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "FRN fighters reported in Sange, 35km north of Uvira",
+                      "text": "Coalition says it struck Houthi supply sites and fighters in Taiz",
                       "tone": "warn"
                     },
                     {
-                      "text": "Provincial authorities say town remains under government control",
-                      "tone": "warn"
-                    },
-                    {
-                      "text": "156,000 displaced in Uvira territory since Nov 20",
+                      "text": "WFP: Taiz famine risk Feb–May if siege continues",
                       "tone": "down"
+                    },
+                    {
+                      "text": "43% of Taiz households faced severe food deprivation in Oct",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "22.3m people in Yemen need aid in 2027, UNICEF says",
+                      "tone": "warn"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Residents fled and government forces reportedly withdrew as fighters from the Kabila-led Front for the Refoundation of the Nation (FRN) advanced into Sange, about 35km north of Uvira in South Kivu, local sources told Al Jazeera. Provincial authorities disputed the reports, saying Sange remained under the control of the Congolese army and allied Wazalendo fighters; the competing accounts could not be independently verified. A resident said he heard explosions and gunfire, saw Congolese soldiers leaving and saw people resembling M23 fighters, whose identity could not be independently confirmed. UN OCHA reported at least 156,000 people displaced in Uvira territory since Nov 20. The FRN was established in October under former President Joseph Kabila, succeeding the AFC coalition that included M23, and the advance has raised fears for Uvira, the seat of South Kivu’s provincial administration."
+                  "text": "A Saudi-led coalition supporting Yemen’s internationally recognised government said it struck Houthi supply sites and fighters in Taiz early on Tuesday as the United Nations warned that the group’s siege of the city could lead to famine. Coalition spokesperson Turki al-Maliki said air defences had earlier destroyed a ballistic missile fired towards eastern Saudi Arabia and two drones heading for the Riyadh region. In Taiz, government forces and the Houthis exchanged artillery fire in al-Mudayhin below the northern side of Jabal Sabr, Al Jazeera’s Hadeel al-Yamani reported. She said many shells were also falling on residential neighbourhoods and residents did not know where to go. Government forces spokesperson Majed al-Nuzaili said 178 Houthi fighters had been killed or wounded in the latest clashes, a claim that could not be independently verified."
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "The World Food Programme warned on Monday that Taiz could face famine between February and May if the siege continues, citing the Famine Early Warning Systems Network. It said severe food deprivation affected a record 43 percent of households in the governorate in October, up from 36 percent in September. UNICEF’s appeal for 2027 says 22.3 million people in Yemen, including 12.2 million children, will need humanitarian assistance, and the FAO said 2.2 million children under five were acutely malnourished. In Sanaa, Al Jazeera’s Nabil al-Yousifi reported that overnight air attacks were among the most intense in recent days; the Houthi-run Health Ministry gave a preliminary toll of five wounded. Houthi military spokesperson Yahya Saree said 124 air strikes had hit Sanaa and seven other governorates in 24 hours, a claim that could not be independently verified."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
                       "label": "Al Jazeera · Dec 22",
-                      "href": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+                      "href": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
                     }
                   ]
                 }
@@ -1390,39 +1732,43 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Poland · Russia-linked sabotage · Verified"
+                "text": "Nigeria"
               },
-              "title": "Poland detains four over Russia-linked arson plots, including a planned attack in Gdansk",
-              "meta": "Al Jazeera · AFP · Dec 22",
+              "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+              "meta": "BBC · Dec 22",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "4 Polish men aged 30–42 detained on Nov 19",
+                      "text": "Nearly 13,000 Mahamid Arabs arrived in Borno and Yobe",
                       "tone": "warn"
                     },
                     {
-                      "text": "2 linked to Riga refugee-centre arson in July",
-                      "tone": "down"
+                      "text": "Niger gave the community until Dec 31 to leave",
+                      "tone": "warn"
                     },
                     {
-                      "text": "2 accused over planned Gdansk warehouse attack",
-                      "tone": "down"
+                      "text": "Nigeria in talks with Niger and Chad on relocation",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Chad says it will not automatically accept them",
+                      "tone": "warn"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Poland’s Internal Security Agency said four Polish nationals aged 30 to 42 were detained on Nov 19 on suspicion of carrying out and plotting arson attacks on behalf of Russia. All four face espionage charges and were placed in pre-trial detention for three months, the ABW announced on Monday. Two are accused of involvement in a July arson attack on a centre supporting Ukrainian refugees in Riga, in a joint investigation with Latvia’s state security service. The other two allegedly planned to torch a warehouse in Gdansk storing tyres bound for the Ukrainian military; security services coordinator Tomasz Siemoniak said the planned attack was thwarted by arresting two suspects in a prepared ambush. The ABW said Russian military intelligence gave instructions to the cell’s leader through an Italian intermediary who coordinated tasks over a messaging app. Latvian authorities detained the Italian suspect on Nov 10, and investigators believe the group received or was promised cryptocurrency payments."
+                  "text": "Nigeria ordered the closure of some border crossings with neighbouring Niger after thousands of people expelled by Niger’s military authorities arrived in the country, the BBC reported. Many are from the Mahamid Arab community, whose members have been given until Dec 31 to leave Niger amid allegations of links to armed Islamist groups, which community representatives deny. Nigeria’s government is considering relocating nearly 13,000 of them to neighbouring Chad, where many trace their roots. Interior Minister Olubunmi Tunji-Ojo said on Monday that Nigeria was in talks with Niger and Chad before taking a final decision, and President Bola Tinubu ordered a task force led by the Nigeria Immigration Service and coordinated by National Security Adviser Nuhu Ribadu. Yobe state officials said almost 13,000 Mahamid Arabs had arrived across six local government areas and that registration and security screening were under way. The immigration service said preliminary investigations suggested they had entered Nigeria seeking protection. A Chadian official told the BBC in November that Chad would not automatically accept those expelled. Niger’s state broadcaster alleged that some members of the community had pledged allegiance to the RSF’s Mohamed Hamdan Dagalo, citing a video the BBC has not independently verified."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Al Jazeera · Dec 22",
-                      "href": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+                      "label": "BBC · Dec 22",
+                      "href": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o"
                     }
                   ]
                 }
@@ -1435,7 +1781,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "US & Canada · Winter storm · Verified"
+                "text": "Winter storm"
               },
               "title": "Hundreds of thousands still without power as a cross-country storm threatens Christmas travel",
               "meta": "BBC · Dec 22",
@@ -1480,7 +1826,97 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Cuba & US · Military posture · Verified"
+                "text": "Poland"
+              },
+              "title": "Poland detains four over Russia-linked arson plots, including a planned attack in Gdansk",
+              "meta": "Al Jazeera · AFP · Dec 22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "4 Polish men aged 30–42 detained on Nov 19",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "2 linked to Riga refugee-centre arson in July",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "2 accused over planned Gdansk warehouse attack",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Poland’s Internal Security Agency said four Polish nationals aged 30 to 42 were detained on Nov 19 on suspicion of carrying out and plotting arson attacks on behalf of Russia. All four face espionage charges and were placed in pre-trial detention for three months, the ABW announced on Monday. Two are accused of involvement in a July arson attack on a centre supporting Ukrainian refugees in Riga, in a joint investigation with Latvia’s state security service. The other two allegedly planned to torch a warehouse in Gdansk storing tyres bound for the Ukrainian military; security services coordinator Tomasz Siemoniak said the planned attack was thwarted by arresting two suspects in a prepared ambush. The ABW said Russian military intelligence gave instructions to the cell’s leader through an Italian intermediary who coordinated tasks over a messaging app. Latvian authorities detained the Italian suspect on Nov 10, and investigators believe the group received or was promised cryptocurrency payments."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 22",
+                      "href": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "DR Congo"
+              },
+              "title": "Fighting reportedly reaches Sange near Uvira as civilians flee in eastern DR Congo",
+              "meta": "Al Jazeera · UN OCHA · Dec 22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "FRN fighters reported in Sange, 35km north of Uvira",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Provincial authorities say town remains under government control",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "156,000 displaced in Uvira territory since Nov 20",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Residents fled and government forces reportedly withdrew as fighters from the Kabila-led Front for the Refoundation of the Nation (FRN) advanced into Sange, about 35km north of Uvira in South Kivu, local sources told Al Jazeera. Provincial authorities disputed the reports, saying Sange remained under the control of the Congolese army and allied Wazalendo fighters; the competing accounts could not be independently verified. A resident said he heard explosions and gunfire, saw Congolese soldiers leaving and saw people resembling M23 fighters, whose identity could not be independently confirmed. UN OCHA reported at least 156,000 people displaced in Uvira territory since Nov 20. The FRN was established in October under former President Joseph Kabila, succeeding the AFC coalition that included M23, and the advance has raised fears for Uvira, the seat of South Kivu’s provincial administration."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 22",
+                      "href": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Cuba"
               },
               "title": "Top Democrat calls a US invasion of Cuba an ‘invitation to disaster’",
               "meta": "BBC · Dec 22",
@@ -1525,7 +1961,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "North Korea · Nuclear policy · Verified"
+                "text": "North Korea"
               },
               "title": "Kim Jong Un says North Korea has adopted new measures to strengthen its nuclear posture",
               "meta": "Al Jazeera · KCNA · Dec 21–22",
@@ -1562,51 +1998,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "Space · Starship test flight · Verified"
-              },
-              "title": "SpaceX catches Starship booster back at the pad and deploys 24 Starlink satellites",
-              "meta": "AP · Dec 21–22",
-              "blocks": [
-                {
-                  "type": "impact_row",
-                  "items": [
-                    {
-                      "text": "Booster caught by pad arms after U-turn",
-                      "tone": "up"
-                    },
-                    {
-                      "text": "24 advanced Starlink satellites deployed",
-                      "tone": "up"
-                    },
-                    {
-                      "text": "Ship catch attempt due Tuesday after 22+ hours in orbit",
-                      "tone": "warn"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "SpaceX’s Starship blasted into orbit from Starbase, Texas, on Monday and its first-stage booster returned to the launch pad, lowering itself into the grasp of the pad’s mechanical arms after a U-turn. Last month’s test flight ended with the booster exploding. The spacecraft deployed two dozen advanced Starlink internet satellites, popping them out one at a time, and is due to attempt its own catch on Tuesday after circling Earth for more than 22 hours. SpaceX officials said a successful return would mark the first full recovery of an orbital launch system. NASA Administrator Jared Isaacman called the booster catch “undeniable progress” toward Artemis moon plans. SpaceX had scrubbed Sunday’s attempt because of a fuel leak in ground equipment; this was the 16th test flight of the rocket NASA is counting on for Artemis."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "AP · Dec 21",
-                      "href": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41"
-                    }
-                  ]
-                }
-              ]
             }
           ]
         }
@@ -1630,8 +2021,8 @@
           "type": "stat_grid",
           "items": [
             {
-              "value": "486",
-              "label": "Documented breaches in brechas.es across 432 companies or entities; latest entries are dated Dec 21, checked Dec 22 at 09:15 CET",
+              "value": "490",
+              "label": "Documented breaches in brechas.es across 436 companies or entities; latest entries dated Dec 21, checked Dec 22 at 10:45 CET",
               "tone": "accent",
               "note": "[brechas.es · checked Dec 22](https://brechas.es/)"
             },
@@ -1649,12 +2040,12 @@
             },
             {
               "value": "1,861",
-              "label": "Entries in CISA’s Known Exploited Vulnerabilities catalog as of Dec 22, including eight Mitel and two Acronis flaws added Dec 18",
+              "label": "Entries in CISA’s Known Exploited Vulnerabilities catalog in the Dec 18, 2026 release, including eight Mitel and two Acronis flaws added Dec 18",
               "tone": "warn",
-              "note": "[CISA · KEV catalog · Dec 22](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
+              "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
             }
           ],
-          "aria_label": "Breach and cybersecurity snapshot"
+          "aria_label": "Breach and exploitation snapshot"
         },
         {
           "type": "card",
@@ -1663,17 +2054,17 @@
             "compact-card"
           ],
           "kicker": {
-            "text": "Spain · Breach registry · Led by brechas.es"
+            "text": "brechas.es"
           },
-          "title": "Spain’s public breach registry lists 486 documented incidents across 432 companies",
+          "title": "Spain’s public breach registry lists 490 documented incidents across 436 companies",
           "meta": "brechas.es · AEPD · checked Dec 22",
           "blocks": [
             {
               "type": "impact_row",
               "items": [
                 {
-                  "text": "486 breaches / 432 companies",
-                  "tone": "down"
+                  "text": "490 breaches / 436 companies",
+                  "tone": "warn"
                 },
                 {
                   "text": "1,771 AEPD notifications in Nov",
@@ -1681,7 +2072,7 @@
                 },
                 {
                   "text": "43.1m people informed, approximate",
-                  "tone": "warn"
+                  "tone": "down"
                 }
               ]
             },
@@ -1694,7 +2085,7 @@
                 },
                 {
                   "label": "Latest entries",
-                  "text": "The registry’s most recent entries were dated Dec 21 and were checked on Dec 22 at 09:15 CET: Brico Dépôt (risk MEDIO, email and order data taken through its customer-review provider), Dirección General de Tráfico (MEDIO, miDGT and the e-office down, “Alcance por confirmar”), Diputación de Badajoz (MEDIO, IT services to town halls suspended, “Alcance por confirmar”), Kutxabank (MEDIO, contact forms hosted by a supplier, “Alcance por confirmar”), La Fábrica (MEDIO, Clientify account used to send fraudulent emails, “Alcance por confirmar”), Universidad de Córdoba (MEDIO, Moodle profile names and photos) and Yepoda (MEDIO, contact and order data via Yotpo). Other recent entries include Ayuntamiento de El Ejido (ALTO, staff DNI and employment data, notice Dec 19), Ayuntamiento de Murcia (MEDIO, “Alcance por confirmar”), Red.es (MEDIO), Renfe (ALTO), Rolex (ALTO), Patagonia (MEDIO), Wizz Air (ALTO) and Clínica Asensio Odontología Avanzada (MUY ALTO)."
+                  "text": "The registry’s most recent entries were dated Dec 21 and were checked on Dec 22 at 10:45 CET: Five Guys (riesgo MUY ALTO, access to payroll provider Squarepoint, “Alcance por confirmar”), Consorcio de Aguas de Fuerteventura (ALTO, water customer receipts and bank account documents, “Alcance por confirmar”), Dirección General de Tráfico (MEDIO, miDGT and the sede electrónica down, “Alcance por confirmar”), Diputación de Badajoz (MEDIO, IT services to town halls suspended, “Alcance por confirmar”), Kutxabank (MEDIO, contact forms hosted by a supplier, “Alcance por confirmar”), La Fábrica (MEDIO, Clientify account used to send fraudulent emails, “Alcance por confirmar”), Universidad de Córdoba (MEDIO, Moodle profile names and photos, “Alcance por confirmar”), Yepoda (MEDIO, contact and order data via Yotpo, “Alcance por confirmar”), Brico Dépôt (MEDIO, email and order data taken through its customer-review provider) and Ayuntamiento de Murcia (MEDIO, “Alcance por confirmar”). Other recent entries include Ayuntamiento de El Ejido (ALTO, staff DNI and employment data, notice Dec 19), Red.es (MEDIO, “Alcance por confirmar”), Renfe (ALTO), Rolex (ALTO), Patagonia (MEDIO), Wizz Air (ALTO) and Clínica Asensio Odontología Avanzada (MUY ALTO)."
                 },
                 {
                   "label": "AEPD context",
@@ -1706,7 +2097,7 @@
               "type": "source_row",
               "links": [
                 {
-                  "label": "brechas.es · registry",
+                  "label": "brechas.es · Registry",
                   "href": "https://brechas.es/"
                 },
                 {
@@ -1736,43 +2127,43 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Spain · Local government breach · Registry entry"
+                "text": "Five Guys"
               },
-              "title": "El Ejido council tells staff their data may have been accessed through its workplace-safety app",
-              "meta": "brechas.es · La Voz de Almería · Dec 19–20",
+              "title": "Five Guys Spain tells staff a payroll provider was accessed, with DNI and bank details exposed",
+              "meta": "brechas.es · Dec 21–22",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Risk level: ALTO (brechas.es)",
+                      "text": "Risk: Muy alto (brechas.es estimate)",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Alcance por confirmar: access not ruled out",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Squarepoint detected access Dec 11; notice Dec 21",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Names, DNI, IBAN, phone, salary and sick-leave data",
                       "tone": "down"
-                    },
-                    {
-                      "text": "Access Oct 18; detected Nov 19; cut off Nov 22",
-                      "tone": "warn"
-                    },
-                    {
-                      "text": "Scope not determined; 62 days to notice",
-                      "tone": "warn"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "El Ejido council in Almería has told part of its staff that someone accessed PREVENGOS, the application it uses to manage workplace risk prevention, brechas.es reports. The registry says the access began on Oct 18, 2026, was detected on Nov 19 and was cut off on Nov 22; the council could not determine whether data was copied and has not said how many people are affected. Potentially exposed data includes DNI, email, phone number, Social Security number, job post, training and risk assessments; on health it only cites the dates of medical check-ups. The entry marks the estimated risk as ALTO and says the incident does not affect residents who do not work for the council. The council isolated and cleaned systems, changed passwords, increased monitoring and notified the Andalusian transparency and data protection council. brechas.es cites La Voz de Almería and La Crónica del Parque."
+                  "text": "Five Guys Spain emailed its staff about unauthorised access to systems at Squarepoint, the company that connects its human resources programme with payroll, brechas.es reported. Squarepoint detected the access on Dec 11, 2026 and says it lasted only a few minutes; according to the notice, data were not downloaded, but it cannot be confirmed or ruled out that someone viewed them. The system held names, DNI, email, phone number, bank account number, salary data and information about sick leave and temporary incapacity. brechas.es labels the entry “Alcance por confirmar” and estimates the risk as Muy alto. Five Guys told staff it had notified the Spanish data protection agency AEPD and was following the provider’s investigation; Squarepoint closed the access, disabled the attacked server and added two-factor authentication. The registry entry is dated Dec 21 and was last reviewed on Dec 22."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "brechas.es · El Ejido",
-                      "href": "https://brechas.es/brecha/elejido-2026-12-19/"
-                    },
-                    {
-                      "label": "La Voz de Almería · Dec 19",
-                      "href": "https://www.lavozdealmeria.com/provincia/el-ejido/734636/ciberataque-ayuntamiento-ejido-pone-riesgo-datos-personales-plantilla.html"
+                      "label": "brechas.es · Five Guys",
+                      "href": "https://brechas.es/brecha/fiveguys-2026-12-21/"
                     }
                   ]
                 }
@@ -1785,69 +2176,28 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Australia · Retail and government cyberattacks · Verified"
+                "text": "DGT"
               },
-              "title": "Australia’s spy agency blames ‘opportunistic’ criminals as retail cyberattacks disrupt shelves",
-              "meta": "Al Jazeera · AFP · Reuters · Dec 22",
+              "title": "DGT cyberattack knocks out miDGT and its online portal in the middle of Christmas traffic",
+              "meta": "brechas.es · Dec 21–22",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "ASD: offshore cybercriminals, not state actors",
+                      "text": "Risk: Medio (brechas.es estimate)",
                       "tone": "warn"
                     },
                     {
-                      "text": "Woolworths database of ~14m customer records accessed",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "UBS estimates A$1.1bn ($713.8m) sales hit",
-                      "tone": "down"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "Australian Signals Directorate chief Abigail Bradshaw told reporters in Sydney on Tuesday that a wave of cyberattacks on Australian businesses and organisations was carried out by well-resourced, capable cybercriminals based in various offshore locations rather than state actors. “Cybercriminals are opportunistic,” she said, adding that the increase was not part of a deliberate strategy to target Australia. Woolworths, Australia’s largest supermarket, has been hit hardest, with disruption to automated distribution systems cascading to farmers and suppliers and leaving shelves empty ahead of Christmas. Hackers accessed a database containing roughly 14 million Australian customer and member records, and online shopping services were unlikely to return before the new year. UBS analysts estimated Woolworths could lose about A$1.1bn ($713.8m) in sales this quarter as customers turned to Coles and Aldi. Bradshaw said the banks had not been hacked and that a denial-of-service attack on National Australia Bank caused no data breach. Cyber Security Minister Tony Burke warned that a second wave could follow after Home Affairs said on Sunday it was investigating a cyber incident."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "Al Jazeera · Dec 22",
-                      "href": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "Apple · iOS zero-day · Vendor advisory"
-              },
-              "title": "Apple patches iPhone zero-day that may have been used in ‘extremely sophisticated’ targeted attacks",
-              "meta": "The Hacker News · Apple · Dec 21–22",
-              "blocks": [
-                {
-                  "type": "impact_row",
-                  "items": [
-                    {
-                      "text": "CVE-2026-145459 (CVSS 7.0) in MobileBackup",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "May have been exploited on iOS before 27.3",
+                      "text": "Alcance por confirmar; no affected data confirmed",
                       "tone": "warn"
                     },
                     {
-                      "text": "Patched in iOS/iPadOS 27.3.1 and other updates",
+                      "text": "miDGT app and sede electrónica unavailable",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "DGT says services will return gradually",
                       "tone": "fix"
                     }
                   ]
@@ -1855,18 +2205,14 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Apple released iOS and iPadOS 27.3.1 to fix CVE-2026-145459, a MobileBackup flaw that could allow arbitrary code execution when processing a maliciously crafted SQLite database. Apple said it was aware of a report that the issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3; it addressed the bug by restricting folders where SQLite databases are processed during backup. Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto’s Munk School were credited with discovering and reporting it. The same updates fix a WebKit flaw (CVE-2026-145443) that could let a website determine a user’s IP address with Private Relay on, and a BoringSSL certificate validation issue (CVE-2026-114015) that an attacker in a privileged network position could exploit to intercept traffic. Patches span iOS, iPadOS, macOS, watchOS, tvOS, visionOS, Safari and HomePod software."
+                  "text": "Spain’s Dirección General de Tráfico announced on X at 16:43 on Dec 21 a cybersecurity incident that interrupted several of its services during the Christmas driving period. The miDGT app cannot synchronise, so it does not show the digital driving licence or vehicle documents, and the sede electrónica is not responding; the agency warned of limitations over the coming days. The DGT did not say how attackers entered, which systems were affected or whether data was taken. El Mundo had reported without official confirmation a theft of DGT data through EuroCop, software used by many local police forces, and the DGT has not said whether the two are related; the agency said this incident is different from those of March and May 2024. The DGT said it had taken exceptional measures with the Centro Criptológico Nacional and the Centro de Operaciones de Ciberseguridad de la Administración General del Estado and had notified competent authorities. brechas.es records the notice under “Alcance por confirmar” with an estimated risk of Medio and lists the incident as distinct from the 2024 cases."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "The Hacker News · Dec 22",
-                      "href": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-                    },
-                    {
-                      "label": "Apple · Security releases",
-                      "href": "https://support.apple.com/en-us/100100"
+                      "label": "brechas.es · DGT",
+                      "href": "https://brechas.es/brecha/dgt-2026-12-21/"
                     }
                   ]
                 }
@@ -1879,7 +2225,178 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "US & France · Cybercrime indictment · DOJ"
+                "text": "Quest Diagnostics"
+              },
+              "title": "Quest Diagnostics breach affects 2.45 million people through Quanum Lab Services Manager",
+              "meta": "SecurityWeek · Quest · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "2.45m people notified",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Access Oct 12–21; discovered Oct 21",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Names, SSNs, test and insurance data",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "No financial or driver’s licence data accessed",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Quest Diagnostics is notifying 2.45 million people that their information may have been compromised in a data breach at its Quanum Lab Services Manager system, SecurityWeek reported. The company discovered the incident on Oct 21 and says hackers had access to patient data between Oct 12 and Oct 21. The information involved varied by individual and may include names, contact details, dates of birth, gender, Social Security numbers, test information such as diagnosis codes and lab results, and health insurance plan name or group and member identification numbers. Quest said the unauthorized access occurred exclusively within Quanum LSM, and that no financial information or driver’s licence numbers were accessed. The company said it had no evidence that personal information remains with unauthorized individuals or has been misused, sold or published. It terminated the attacker’s access, reset user passwords, restored the system by Oct 23 and mailed notification letters offering free credit monitoring and identity theft protection through Kroll. Quest has not named the threat actor, and SecurityWeek said it had not seen any known ransomware or extortion group claim responsibility."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 21",
+                      "href": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+                    },
+                    {
+                      "label": "Quest · Quanum notice",
+                      "href": "https://www.questdiagnostics.com/links/quanum-notice"
+                    },
+                    {
+                      "label": "Quest · SEC 8-K",
+                      "href": "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "HMRC"
+              },
+              "title": "HMRC confirms 8.5 million people’s contact details were stolen in a 2023 hack",
+              "meta": "SecurityWeek · ICO · Dec 21",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "8.5m customer contact records",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Names, addresses and dates of contact",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "Exploited CVE-2017-10271 in Sept 2023",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "ICO reprimand; HMRC accepts findings",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "HM Revenue and Customs confirmed that the contact details of 8.5 million people were stolen in a 2023 data breach, after the UK Information Commissioner’s Office issued a reprimand, SecurityWeek reported. The incident was publicly disclosed on Friday. HMRC was hacked through CVE-2017-10271, a high-severity vulnerability in Oracle WebLogic Server patched in October 2017; the ICO said HMRC knew about the defect in March 2023 but did not patch it while waiting for a data-centre migration expected to finish by December 2023. On Sept 1, 2023, a threat actor exploited the flaw to enter an HMRC server and exfiltrate personal information, including names, addresses and dates and times of contact; the ICO said at least one instance included a National Insurance number. The attacker was active in HMRC’s environment until Oct 25, 2023 without being detected. The ICO said HMRC did not scan the vulnerable system or run penetration tests before the attack. HMRC found evidence of exfiltration on Jan 30, 2024 and confirmed the theft on Feb 5, 2024, but did not notify the 8.5 million individuals. The ICO agreed notification was not required under the UK GDPR given the low sensitivity of the data and the distress notification might cause. HMRC accepted the report in full and said no personal or business tax accounts were accessed and it found no evidence of fraud or financial loss to taxpayers or the Exchequer."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 21",
+                      "href": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+                    },
+                    {
+                      "label": "ICO · HMRC reprimand",
+                      "href": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+                    },
+                    {
+                      "label": "HMRC · Response · Dec 18",
+                      "href": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "OpenWrt"
+              },
+              "title": "OpenWrt patches a 13-year-old router web server flaw that can give attackers root access",
+              "meta": "The Hacker News · OpenWrt · Dec 22",
+              "blocks": [
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "GHSA-788h-w5m4-j5xv; CVSS 9.8",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "uhttpd flaw; no CVE assigned yet",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Fixed in OpenWrt 25.12.7 and snapshots",
+                      "tone": "fix"
+                    },
+                    {
+                      "text": "Default firewall blocks access from internet",
+                      "tone": "fix"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "OpenWrt released version 25.12.7 this week to fix a critical flaw in uhttpd, the web server enabled by default alongside the LuCI browser interface, The Hacker News reported. Anyone able to reach a router’s web interface could run commands as root without logging in. The default firewall blocks access to the web server from the internet, so with standard settings an attacker needs to be on the local network or on another network allowed to reach the interface. The flaw, tracked as GHSA-788h-w5m4-j5xv, is rated 9.8 out of 10 on the CVSS scale, and root access has been demonstrated on one build. OpenWrt said the affected code dates back to 2013 and affects all releases that ship uhttpd-mod-ubus. The fix shipped in 25.12.7 and later and in snapshot builds made since Nov 6; users who build their own images need uhttpd package version 2026.11.05~93b05e0b or newer. OpenWrt published the advisory on Dec 13. No public report of attacks using the flaw had surfaced, and CISA’s KEV catalog had no OpenWrt entry; the project said changing the administrator password does not help because the flaw is reached before login. OpenWrt 24.10 and older releases are end of life and have no fixed version of their own."
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "The Hacker News · Dec 22",
+                      "href": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+                    },
+                    {
+                      "label": "GitHub · OpenWrt advisory",
+                      "href": "https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv"
+                    },
+                    {
+                      "label": "OpenWrt · Release announcement",
+                      "href": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "ShinyHunters"
               },
               "title": "US unseals ShinyHunters indictment over hacks of more than 60 companies",
               "meta": "The Hacker News · DOJ · Dec 22",
@@ -1928,77 +2445,24 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Enterprise cloud · Credential abuse · Vendor advisories"
+                "text": "Apple iOS"
               },
-              "title": "Microsoft ties Ivanti credential abuse to AI-assisted Storm-3429 as ClickDimensions goes offline",
-              "meta": "The Hacker News · Microsoft · Dec 22",
+              "title": "Apple patches iPhone zero-day that may have been used in ‘extremely sophisticated’ targeted attacks",
+              "meta": "The Hacker News · Apple · Dec 21–22",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Storm-3429 tracked since Dec 19",
+                      "text": "CVE-2026-145459 (CVSS 7.0) in MobileBackup",
                       "tone": "down"
                     },
                     {
-                      "text": "ClickDimensions offline; app secrets abused across 18 tenants",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "Ivanti cloud ITSM still suspended",
+                      "text": "May have been exploited on iOS before 27.3",
                       "tone": "warn"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "variant": "plain",
-                  "text": "Microsoft disclosed an AI-assisted campaign it calls Storm-3429 targeting Ivanti service principals and Entra ID application integrations created since Dec 19. Microsoft said the activity involved unauthorized access to and use of application credentials to reach Microsoft Graph, conduct reconnaissance, search mailboxes and establish persistent access. Ivanti has kept its cloud-hosted ITSM service offline and stopped VPN, BIDS and Anonymous User services as a precaution. The company said it is aware of only a handful of customers whose data may have been impacted and that it corroborated Microsoft’s assessment that the attack was automated with AI-driven tooling, including ARTEX, with no evidence of a zero-day vulnerability. Separately, marketing automation platform Click, formerly ClickDimensions, took its platform offline after Huntress observed abuse of customer application secrets across 18 Microsoft 365 or Google Workspace tenants. Huntress said the secrets were used to obtain tokens for Dataverse, Azure Resource Manager and Microsoft Graph, and that in one tenant an attacker took over the app owner’s password-only identity and added six new secrets across three apps. Click told online customers to remove the client secret associated with its app registration in Microsoft Entra ID and not create a replacement until further notice; on-premises customers were told to change the service account password."
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "The Hacker News · Storm-3429 · Dec 22",
-                      "href": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
                     },
                     {
-                      "label": "The Hacker News · ClickDimensions · Dec 22",
-                      "href": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-                    },
-                    {
-                      "label": "The Hacker News · Ivanti · Dec 21",
-                      "href": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "Germany · Health app breach · Company notice"
-              },
-              "title": "Yazio breach exposes personal data of 26.5 million users",
-              "meta": "BleepingComputer · Yazio · Dec 21",
-              "blocks": [
-                {
-                  "type": "impact_row",
-                  "items": [
-                    {
-                      "text": "26.5m+ users potentially affected",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "Names, emails, birth dates, weight, height and dietary goals exposed",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "Passwords and full card numbers not compromised, company says",
+                      "text": "Patched in iOS/iPadOS 27.3.1 and other updates",
                       "tone": "fix"
                     }
                   ]
@@ -2006,18 +2470,18 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Calorie-tracking app Yazio suffered a data breach in an internal data analytics environment affecting more than 26.5 million users, BleepingComputer reported. The German company first disclosed the incident on Dec 2, saying the compromise occurred on Nov 15 and was discovered three days later. In notification letters seen late last week, Yazio listed potentially exposed data including full names, email addresses, dates of birth, weight, height, dietary goals, subscription and invoice information, city and postal code, and data tied to connected services such as Polar. Yazio said passwords, full credit card numbers and bank account numbers were not compromised and no user data was modified or deleted. It blocked unauthorized access, replaced credentials and keys, revoked Polar integration tokens and notified data protection authorities. It said it had found no evidence the data was published online or misused and would notify affected users by email in the coming days."
+                  "text": "Apple released iOS and iPadOS 27.3.1 to fix CVE-2026-145459, a MobileBackup flaw that could allow arbitrary code execution when processing a maliciously crafted SQLite database. Apple said it was aware of a report that the issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3; it addressed the bug by restricting folders where SQLite databases are processed during backup. Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto’s Munk School were credited with discovering and reporting it. The same updates fix a WebKit flaw (CVE-2026-145443) that could let a website determine a user’s IP address with Private Relay on, and a BoringSSL certificate validation issue (CVE-2026-114015) that an attacker in a privileged network position could exploit to intercept traffic. Patches span iOS, iPadOS, macOS, watchOS, tvOS, visionOS, Safari and HomePod software."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BleepingComputer · Dec 21",
-                      "href": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+                      "label": "The Hacker News · Dec 22",
+                      "href": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
                     },
                     {
-                      "label": "Yazio · Security update · Dec 2",
-                      "href": "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio"
+                      "label": "Apple · Security releases",
+                      "href": "https://support.apple.com/en-us/100100"
                     }
                   ]
                 }
@@ -2030,39 +2494,51 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "US · Retail breach · Regulator filing"
+                "text": "Coinbase"
               },
-              "title": "Guitar Center data breach hits nearly 4.4 million people",
-              "meta": "SecurityWeek · Dec 21",
+              "title": "Coinbase says AU10TIX breach exposed customer ID photos and verification data",
+              "meta": "BleepingComputer · Coinbase · AU10TIX · Dec 21",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Nearly 4.4m people affected",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "Payment card data exposed, per state filings",
-                      "tone": "down"
-                    },
-                    {
-                      "text": "Detected Nov 27; reported Dec 16",
+                      "text": "Vendor AU10TIX breach; not a Coinbase system hack",
                       "tone": "warn"
+                    },
+                    {
+                      "text": "17,382 Texans notified, per Texas AG filing",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "Names, ID numbers, birth dates, ID image links",
+                      "tone": "down"
+                    },
+                    {
+                      "text": "No SSNs, bank data or passwords exposed, Coinbase says",
+                      "tone": "fix"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Guitar Center disclosed a data breach that may affect nearly 4.4 million people, SecurityWeek reported. The retailer shared the number with the Oregon Department of Justice; according to the Oregon filing, the incident was detected on Nov 27 and reported to state authorities on Dec 16. A Massachusetts filing, where roughly 120,000 residents are affected, shows that compromised data includes payment card information. Massachusetts authorities confirmed the exposure of payment card numbers, with no indication that Social Security numbers or driver’s licence numbers were compromised. A separate Vermont filing, covering more than 8,600 residents, lists financial account codes and credit and debit card information among the compromised data. The available disclosures give no information on the cause or duration of the incident, whether it involved online or in-store transactions, or whether other brands were affected. SecurityWeek said it had not seen any cybercrime group publicly claiming responsibility."
+                  "text": "Coinbase told affected customers that attackers who hacked identity verification provider AU10TIX stole some of their KYC verification information, BleepingComputer reported. AU10TIX said on Dec 5 that attackers exploited a vulnerability in its platform to access customer organisations’ information. In notification letters sent on Friday, Coinbase said the threat actors did not breach any Coinbase system and warned that the stolen information could be used to impersonate the exchange in phishing attacks. Coinbase did not share the total number of affected customers, but a filing with the Texas Attorney General’s office said 17,382 Texans had their data accessed. Coinbase said the unauthorized access happened entirely on systems AU10TIX owns and runs, and was discovered on Nov 25, 2026. The exposed data includes names and details from government-issued IDs such as ID numbers and dates of birth, plus links to ID images and photos customers submitted to verify their identity. Coinbase said it found no evidence that Social Security numbers, credit card information, bank account numbers, usernames, passwords or other data that would directly allow access to Coinbase accounts were included, and said it was not aware of any misuse."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "SecurityWeek · Dec 21",
-                      "href": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+                      "label": "BleepingComputer · Dec 21",
+                      "href": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+                    },
+                    {
+                      "label": "Coinbase · Notification letter",
+                      "href": "https://www.documentcloud.org/documents/29044929-coinbase-data-breach-notification-letter-december-2026/"
+                    },
+                    {
+                      "label": "AU10TIX · Security incident update",
+                      "href": "https://www.au10tix.com/blog/security-incident-update/"
                     }
                   ]
                 }
@@ -2071,63 +2547,47 @@
             {
               "type": "card",
               "classes": [
-                "context-card",
+                "verified-card",
                 "compact-card"
               ],
               "kicker": {
-                "text": "CISA KEV · Exploited vulnerabilities · Context"
+                "text": "Polish energy"
               },
-              "title": "CISA’s exploited-vulnerability catalog stands at 1,861 entries as Mitel and Acronis deadlines pass or approach",
-              "meta": "CISA · SecurityWeek · Dec 18–22",
+              "title": "Cyberattacks hit Orlen and Tauron, disrupting fuel station payments and customer service",
+              "meta": "BleepingComputer · Dec 18",
               "blocks": [
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "8 Mitel flaws were due Dec 21",
+                      "text": "Orlen: card payments disrupted at fuel stations",
                       "tone": "warn"
                     },
                     {
-                      "text": "2 Acronis flaws due Jan 1, 2027",
+                      "text": "Tauron: sales subsidiaries’ IT systems accessed",
                       "tone": "warn"
                     },
                     {
-                      "text": "1,861 KEV entries as of Dec 22",
+                      "text": "Poland says both incidents serious; no link shown",
                       "tone": "warn"
+                    },
+                    {
+                      "text": "No definitive attribution; Orlen pointed to Russia",
+                      "tone": "down"
                     }
                   ]
                 },
                 {
-                  "type": "tile_list",
-                  "items": [
-                    {
-                      "label": "Mitel",
-                      "text": "Mitel confirmed active exploitation of eight MiCollab and MiVB SVI vulnerabilities added to CISA’s Known Exploited Vulnerabilities catalog on Dec 18, with a Dec 21 deadline for federal civilian agencies to patch and perform forensic triage. The set includes CVE-2026-146868 (CVSS 9.9), a file upload flaw, and CVE-2026-146888 (CVSS 9.0), a command-injection flaw in the audio, web and video conferencing component."
-                    },
-                    {
-                      "label": "Acronis",
-                      "text": "Two flaws in Acronis Backup for cPanel & WHM (CVE-2026-152070 and CVE-2026-152079, CVSS 8.8) were exploited in limited, targeted attacks and added to KEV on Dec 18 with a Jan 1, 2027 deadline. Fixes arrived in 1.9.3.1039 (HF5); Acronis also released 1.9.3.1040 (HF6) on Friday for three more flaws it said had not been exploited."
-                    },
-                    {
-                      "label": "Also on the catalog",
-                      "text": "CISA added a critical PingAM flaw (CVE-2026-133146, CVSS 9.5) and a Drupal JSON:API flaw (CVE-2026-154269) on Dec 17, with deadlines of Dec 20. The KEV catalog listed 1,861 entries as of Dec 22, including Barracuda ESG and other flaws added on Dec 17."
-                    }
-                  ]
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Two major Polish energy firms, Orlen and Tauron, reported cyberattacks that disrupted operations and may have compromised data, BleepingComputer reported. Orlen said its infrastructure had been targeted by “a serious cyberattack”; refineries and energy facilities continued to operate, but card payments at its fuel stations were disrupted. About eight hours later the company said fuel distribution at its depots had resumed and that full restoration of electronic systems would be gradual; it reported limited impact in the Czech Republic and Lithuania. Polish Energy Minister Miłosz Motyka said Orlen had pointed to Russia as the likely perpetrator, but no definitive attribution was made, and Polish media reported that employees were told not to turn on their computers. Tauron said attackers gained unauthorized access to IT systems used by its sales subsidiaries TAURON Sprzedaż and TAURON Sprzedaż GZE, and took customer service operations offline to contain the threat. It said preliminary findings suggested attackers may have obtained personal information belonging to a significant number of customers, and advised customers to lock their PESEL national identification numbers and watch for phishing. A Polish government spokesperson said both incidents were serious and triggered state-backed crisis management; there was no evidence the two attacks were connected."
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "CISA · KEV catalog · Dec 22",
-                      "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-                    },
-                    {
-                      "label": "SecurityWeek · Mitel · Dec 20",
-                      "href": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-                    },
-                    {
-                      "label": "SecurityWeek · Acronis · Dec 19",
-                      "href": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+                      "label": "BleepingComputer · Dec 18",
+                      "href": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
                     }
                   ]
                 }
@@ -2142,39 +2602,39 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "What the day’s threads add up to on Dec 22: Washington turns its Nvidia inquiry into an export-control bill, Israel and the US test a new relationship in Florida while Gaza keeps taking casualties, the Iran war reaches Kuwait and Iraq, the UN settles for a two-month caretaker, and Ukraine keeps Crimea’s rail link in its sights. At the same time, AI labs push new models and cyber defenders face credential theft, zero-days and retail disruption. Verify each claim through the dated sources on the cards.",
+      "intro": "What the day’s threads add up to on Dec 22: Congress turns its Nvidia inquiry into an export-control bill, Israel and the US test a new relationship in Florida while Gaza keeps taking casualties, the Iran war reaches Kuwait and Iraq, the UN settles on a two-month caretaker, and Ukraine keeps Crimea’s rail link in its sights. Yemen and South Sudan edge closer to famine, Nigeria closes border crossings after expulsions from Niger, and AI labs push new models while cyber defenders face credential theft, zero-days and fresh breach disclosures. Each claim below links to a dated source.",
       "takeaways": [
         {
           "num": "1",
           "title": "Chip export controls move from investigation to legislation",
-          "text": "The House passed the export-control package 331–0 on Monday after the Senate approved it unanimously, following hearings and scrutiny of Nvidia with a bill that would give Congress a role in advanced chip exports, require tracking to stop smuggling and press allies to align equipment controls. President Trump has not said whether he will sign, and China and the EU have already threatened or criticised the measure. Markets took the vote in stride: the S&P 500 rose 0.7% on Monday, while Nvidia added 0.2%. Watch Trump’s signature, the Jan 10 expiry of the US-China trade truce and how ASML and other allied suppliers respond. [BBC · Dec 22](https://www.bbc.com/news/articles/ckq66r34m9z0o) · [AP · Markets · Dec 21](https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2)"
+          "text": "The House passed the export-control package 331–0 on Monday after the Senate approved it unanimously. The bill would give Congress a role in advanced chip exports, require tracking to stop smuggling and press allies to align equipment controls, including on older ASML machines and their servicing. President Trump has not said whether he will sign; China warned of countermeasures and the European Commission and Council criticised the Match Act’s extraterritorial reach. Markets took the vote in stride: the S&P 500 rose 0.7% on Monday while Nvidia added 0.2%. Watch Trump’s signature, the Jan 10 expiry of the US-China trade truce and how ASML and other allied suppliers respond. [BBC · Dec 22](https://www.bbc.com/news/articles/ckq66r34m9z0o) · [AP · Markets · Dec 21](https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2)"
         },
         {
           "num": "2",
           "title": "Two diplomatic tests converge on Florida and New York",
-          "text": "Israeli Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago on Tuesday for the first time since replacing Benjamin Netanyahu, with Iran, Gaza and the stalled ceasefire plan on the table. The meeting follows strikes that killed at least seven Palestinians on Monday, including a child at a closed UNRWA office building, and a warning from Defence Minister Avigdor Lieberman that Hamas must disarm within three months. At the UN, the Security Council recommended Catherine Pollard as caretaker secretary-general for Jan 1 to Feb 28 after 11 failed rounds; the General Assembly must still confirm her, and she would become the first woman to lead the UN. Watch whether Eisenkot and Trump produce a clear formula on Iran and Gaza, and whether the General Assembly ratifies Pollard before Guterres leaves on Dec 31. [BBC · Gaza](https://www.bbc.com/news/articles/cmlyy90dlxdvo) · [Al Jazeera · Trump-Eisenkot](https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect) · [Al Jazeera · Pollard](https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief)"
+          "text": "Israeli Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago on Tuesday for the first time since replacing Benjamin Netanyahu, calling the meeting “very short and focused” and naming Iran as the main topic. The meeting follows strikes that killed at least seven Palestinians on Monday, including a child at a closed UNRWA office building, and a warning from Defence Minister Avigdor Lieberman that Hamas must disarm within three months; Eisenkot says he has 18 months to eliminate Hamas’s military and governing capabilities. At the UN, the Security Council recommended Catherine Pollard as caretaker secretary-general for Jan 1 to Feb 28 after 11 failed rounds; the General Assembly must still confirm her, and she would become the first woman to lead the UN. Watch whether Eisenkot and Trump produce a clear formula on Iran and Gaza, and whether the General Assembly ratifies Pollard before Guterres leaves on Dec 31. [AP · Dec 22](https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3) · [BBC · Gaza](https://www.bbc.com/news/articles/cmlyy90dlxdvo) · [Al Jazeera · Pollard](https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief)"
         },
         {
           "num": "3",
           "title": "The Iran war widens while Iran’s economy shuts down",
-          "text": "Iran’s Revolutionary Guard claims it struck a US Patriot system at Kuwait’s Ali al-Salem Air Base, and Kuwait says its air defences responded to hostile missile and drone threats. Shipping attacks continue: UKMTO reported a tanker hit by two projectiles off Iraq and another hit near Saudi Arabia’s Jazan terminal, while Iran’s navy said a tanker struck a mine east of Hormuz. A drone strike in southern Iraq killed four people, including three Iranians, prompting vows of revenge from Iran’s security chief. Inside Iran, a third nationwide shutdown in a month closed government offices on Tuesday as gas shortages, inflation near 100% and a rial that has lost about 75% of its value against the dollar deepen the pressure. Watch the Gulf shipping lanes, whether Kuwait becomes a regular target and whether oil holds above $90. [Al Jazeera · Live blog](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike) · [BBC · Iran shutdown](https://www.bbc.com/news/articles/cmx2254qlqpvo)"
+          "text": "Iran’s Revolutionary Guard claims it struck a US Patriot system at Kuwait’s Ali al-Salem Air Base, and Kuwait’s Foreign Ministry condemned the “repeated, illicit Iranian aggressions” after the military said air defences confronted hostile missile and drone threats. Al Jazeera counted it as the fourth attack on Kuwait since mid-November. Attacks on shipping continued around Hormuz and off Oman, and a drone strike in southern Iraq killed four people, including three Iranians, prompting a vow of “painful revenge” from Iran’s security chief Mohsen Rezaei. Inside Iran, a third nationwide shutdown in a month closed government offices on Tuesday as gas shortages deepened. Watch the Gulf shipping lanes, whether Kuwait becomes a regular target and whether Brent holds near $90. [Al Jazeera · Kuwait](https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military) · [Al Jazeera · Live blog](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike) · [BBC · Iran shutdown](https://www.bbc.com/news/articles/cmx2254qlqpvo)"
         },
         {
           "num": "4",
           "title": "New AI releases land as defenders face fresh breaches and zero-days",
-          "text": "Anthropic shipped Claude Opus and Sonnet 5.6 with 3D build artifacts and new safeguards, OpenAI opened its unreleased GPT-Ada model to partners through Voyager and released GPT-6.2 Cyber for vetted defenders while loosening some guardrails. Several risks surfaced the same day: Australia’s spy agency blamed opportunistic offshore criminals for attacks that disrupted Woolworths and other organisations, Apple patched an iPhone zero-day that may have been used in highly targeted attacks, and the US unsealed an indictment against two alleged ShinyHunters members. Enterprise credential theft also spread through third-party integrations, with Microsoft tracking Storm-3429 against Ivanti service principals and ClickDimensions taking its platform offline after abuse of customer app secrets across 18 tenants. Watch how fast defenders adopt the new tools and whether breach totals keep climbing; brechas.es lists 486 documented incidents in Spain and the AEPD reported 8,861 notifications from January to November. [TechCrunch · Anthropic](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/) · [TechCrunch · GPT-6.2 Cyber](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) · [The Hacker News · Apple](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) · [Al Jazeera · Australia](https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks)"
+          "text": "Anthropic shipped Claude Opus and Sonnet 5.6 with 3D build artifacts and new safeguards, OpenAI opened its unreleased GPT-Ada model to partners through Voyager and released GPT-6.2 Cyber for vetted defenders while loosening some guardrails. Microsoft CEO Satya Nadella said AI labs should put more effort into defensive advances than finding exploits, and Google called a deleted Cloud blog post that admitted AI search cuts clicks an “editorial lapse.” Breach disclosures kept coming: Quest Diagnostics is notifying 2.45 million people, HMRC confirmed 8.5 million contact records were stolen in 2023, and Spain’s brechas.es listed 490 documented breaches, including Five Guys and the DGT outage, while the AEPD reported 8,861 notifications from January to November. Apple patched an iPhone zero-day, the US unsealed an indictment against two alleged ShinyHunters members, Coinbase tied a KYC breach to vendor AU10TIX, and OpenWrt fixed a 13-year-old root-access flaw. [TechCrunch · Anthropic](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/) · [TechCrunch · Nadella](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/) · [SecurityWeek · Quest](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/) · [brechas.es](https://brechas.es/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 22:** Trump meets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago at 5pm local time (22:00 GMT). The UN General Assembly is expected to confirm Catherine Pollard as caretaker secretary-general. The US Conference Board releases its December consumer confidence survey, and SpaceX is due to attempt a catch of the Starship spacecraft after more than 22 hours in orbit.",
-          "**Dec 23:** The US PCE price index for November, final third-quarter GDP, durable goods orders and new home sales are due. Dec 23 is expected to be the busiest US air-travel day of the season, with about 18 million passengers screened, as the winter storm moves east. The first of three short holiday ceasefires in Ukraine is due late on Wednesday, and AP and Yahoo Finance said US markets close early.",
-          "**Dec 24–25:** Christmas travel and the winter storm reach the US East Coast, with the National Weather Service expecting the system to last until Friday, Christmas Day. AP and Yahoo Finance said US markets remain shut on Thursday for the holiday.",
-          "**Dec 27:** Serbia holds a presidential election amid the transition from former President Aleksandar Vučić’s party and the international inquiry into the Prva Iskra munitions plant blast that killed 16 people.",
-          "**Dec 31 – Jan 1:** António Guterres’s term as UN secretary-general ends on Dec 31, and Catherine Pollard’s caretaker term would start on Jan 1 and run to Feb 28, 2027.",
-          "**January 2027:** The new US Congress is sworn in on Jan 3 with Democrats in control of both chambers. The US-China trade truce is due to expire on Jan 10, and Trump has not said whether he will sign the chip export bill. Watch the next AEPD monthly breach report and the next steps in the Beirut port-blast case, including whether Parliament takes up former President Michel Aoun’s file."
+          "**Dec 22:** Trump meets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago at 5pm local time (22:00 GMT); Eisenkot says the meeting will be “very short and focused” and Iran is the main topic. The UN General Assembly is expected to confirm Catherine Pollard as caretaker secretary-general. The US Conference Board releases its December consumer confidence survey, and SpaceX is due to attempt a catch of the Starship spacecraft after more than 22 hours in orbit.",
+          "**Dec 23:** The US PCE price index for November, final third-quarter GDP, durable goods orders and new home sales are due. Dec 23 is expected to be the busiest US air-travel day of the season, with about 18 million passengers screened, as the winter storm moves east. The first of three short holiday ceasefires in Ukraine is due late on Wednesday, and US markets close early.",
+          "**Dec 24–25:** Christmas travel and the winter storm reach the US East Coast, with the National Weather Service expecting the system to last until Friday, Christmas Day. US markets remain shut on Thursday for the holiday.",
+          "**Dec 31 – Jan 1:** António Guterres’s term as UN secretary-general ends on Dec 31, and Catherine Pollard’s caretaker term would start on Jan 1 and run to Feb 28, 2027, if the General Assembly confirms her. The CISA KEV deadlines for two Acronis Backup flaws fall on Jan 1, 2027.",
+          "**January 2027:** The new US Congress is sworn in on Jan 3 with Democrats in control of both chambers. The US-China trade truce is due to expire on Jan 10, and Trump has not said whether he will sign the chip export bill. Watch the next AEPD monthly breach report and the Spanish registry’s entries for Five Guys and the DGT.",
+          "**End of 2027:** Meta aims to complete its planned post-quantum cryptographic upgrades across its systems by the end of 2027, days after Microsoft moved its hybrid-cryptography deadline for critical products and services to the end of 2027 from 2029. OpenAI, Anthropic and Cloudflare are aiming for first-half or end-2027 migrations, while the NSA, CISA and the Office of the National Cyber Director have urged faster upgrades."
         ]
       }
     },
@@ -2182,7 +2642,7 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** Generated by the “World news digest — three times a day” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, AP, CBS News, NPR, Guardian, NYT, DW, France 24, Al Jazeera, CNBC, SecurityWeek, BleepingComputer, The Hacker News, InfoQ, GitHub and others linked on each card. This Dec 22 update captures the window from Dec 21 09:15 to Dec 22 09:15 CET; sources were read from about 08:15 UTC (09:15 CET). US cash markets closed higher on Monday, Dec 21; percentage moves, closing index levels, Treasury yields and Brent are from AP’s Dec 21 report. Futures and a Bitcoin and Ethereum snapshot were captured at 08:15 UTC on Dec 22 from Yahoo Finance and CoinGecko, and are not investment advice. Rumours, anonymous leaks, social-only claims, content farms, clickbait and unverified videos are excluded; no video is embedded on this page because none was verified for the stories covered. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml, statistics https://brechas.es/estadisticas/) and checked against company notices, AEPD, CISA, SecurityWeek, BleepingComputer, The Hacker News and Al Jazeera/Reuters. brechas.es listed 486 documented breaches across 432 companies or entities when checked on Dec 22 at 09:15 CET, with its latest entries dated Dec 21; it warns that it cannot guarantee every incident is listed, that dates are notice or publication dates and that risk levels are its own estimates. Registry entries such as DGT, Kutxabank, Diputación de Badajoz, Brico Dépôt and Ayuntamiento de El Ejido are presented as registry-documented notices, not independent audits; entries marked “Alcance por confirmar” or “Datos sin confirmar” are not treated as confirmed scope. AEPD figures for November 2026 come from brechas.es’s summary of the agency’s November report: 1,771 notifications in November, 12% more than October, 8,861 from January to November, 82% of 1,692 detailed November notifications with a malicious origin, and about 43.1 million people informed. brechas.es notes that one supplier failure can produce separate notices and that the people-informed figure counts notices rather than distinct people, so totals are not a direct measure of attack volume. CISA’s Known Exploited Vulnerabilities catalog listed 1,861 entries as of Dec 22. IRGC and Iranian navy claims, Kuwaiti military statements, UKMTO reports and Iraqi strike accounts are attributed to the parties that made them; the identity of the drone strike target in Iraq rests on an Al Jazeera security source. OpenAI’s GPT-Ada, GPT-6.2 Cyber and EIM1 details are company claims or preliminary findings, and Anthropic’s 5.6 benchmarks are attributed to Anthropic and TechCrunch. The chip export bill has passed Congress but Trump has not said whether he will sign; the UN Security Council resolution recommending Catherine Pollard has been adopted, but the General Assembly has not yet confirmed her; Apple says the iOS flaw “may have been exploited”; and the ShinyHunters charges are allegations unsealed by the US Justice Department."
+        "**Sources & method.** Generated by the “World news digest — three times a day” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, AP, Guardian, NYT, DW, France 24, Al Jazeera, CNBC, SecurityWeek, BleepingComputer, The Hacker News, InfoQ, GitHub and others linked on each card. This Dec 22 update covers the previous 24 hours with verified context from the last 7 days; sources were read from about 09:45 to 10:50 CET (08:45–09:50 UTC). US cash markets closed higher on Monday, Dec 21; percentage moves, closing index levels, Treasury yields and Brent are from AP’s Dec 21 report. Futures, crude, gold, the VIX and a Bitcoin and Ethereum snapshot were captured at about 10:45 CET (09:45 UTC) on Dec 22 from Yahoo Finance and CoinGecko, and are not investment advice. Rumours, anonymous leaks, social-only claims, content farms, clickbait and unverified videos are excluded; no video is embedded on this page because no story video was verified through its watch page or oEmbed metadata for this run. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml, statistics https://brechas.es/estadisticas/) and checked against company notices, AEPD, CISA, SecurityWeek, BleepingComputer, The Hacker News and Al Jazeera. brechas.es listed 490 documented breaches across 436 companies or entities when checked on Dec 22 at 10:45 CET, with latest entries dated Dec 21; it warns that it cannot guarantee every incident is listed, that dates are notice or publication dates and that risk levels are its own estimates. Registry entries such as Five Guys, DGT, Kutxabank, Diputación de Badajoz, Brico Dépôt and Ayuntamiento de El Ejido are presented as registry-documented notices, not independent audits; entries marked “Alcance por confirmar” or “Datos sin confirmar” are not treated as confirmed scope. AEPD figures for November 2026 come from brechas.es’s summary of the agency’s November report: 1,771 notifications in November, 12% more than October, 8,861 from January to November, 82% of 1,692 detailed November notifications with a malicious origin, and about 43.1 million people informed. brechas.es notes that one supplier failure can produce separate notices and that the people-informed figure counts notices rather than distinct people, so totals are not a direct measure of attack volume. CISA’s Known Exploited Vulnerabilities catalog listed 1,861 entries in its Dec 18, 2026 release. IRGC, Iranian navy and Houthi claims, Kuwaiti military statements, UKMTO reports, Iraqi strike accounts, Israeli military statements and Gaza health ministry figures are attributed to the parties that made them; Ukraine’s territorial claims and Russia’s statements are also attributed and could not be independently verified. OpenAI’s GPT-Ada, GPT-6.2 Cyber and EIM1 details are company claims or preliminary findings, Anthropic’s 5.6 benchmarks are attributed to Anthropic and TechCrunch, and Storybook’s benchmark figures are the vendor’s own. The chip export bill has passed Congress but Trump has not said whether he will sign; the UN Security Council resolution recommending Catherine Pollard has been adopted, but the General Assembly has not yet confirmed her; Apple says the iOS flaw “may have been exploited”; and the ShinyHunters charges are allegations unsealed by the US Justice Department."
       ]
     }
   ]
