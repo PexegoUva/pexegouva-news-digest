@@ -1,9 +1,9 @@
-# Games Workshop report (three times a day)
+# Games Workshop report (daily at 10:00)
 
 Build today's Games Workshop report by replacing **only**
 `content/games-workshop.json` (`report: "games-workshop"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`games-workshop.html`. Run three times a day at 09:30, 14:30 and 18:30 CET;
+`games-workshop.html`. Run once a day at 10:00 CET;
 cover the current run's news window (last 24 hours, with context from the last
 14 days). Latest-only: fully replace the JSON each run; do not create archives,
 dated copies, backups or extra files.
@@ -153,7 +153,7 @@ Content order and structure:
     separating official sources
     from community/press/tournament trackers/rumours, explaining the list guide
     method and current MFM, and ending with the generated-by line for the
-    `Games Workshop news digest — three times a day` automation.
+    `Games Workshop news digest — daily at 10:00` automation.
     Keep every link in the evidence body/metadata, not just here.
 
 ## Competitive data rules

@@ -32,4 +32,17 @@ jobs:
               --title "Automated update: $BRANCH" \
               --body "Automated update from the local PexegoUva news digest refresh."
           fi
-          gh pr merge "$BRANCH" --squash --delete-branch
+          for attempt in 1 2 3 4 5; do
+            if gh pr merge "$BRANCH" --squash --delete-branch; then
+              exit 0
+            fi
+            state="$(gh pr view "$BRANCH" --json state --jq .state 2>/dev/null || true)"
+            if [ "$state" = "MERGED" ]; then
+              exit 0
+            fi
+            delay=$((attempt * 3))
+            echo "Merge attempt $attempt failed; retrying in ${delay}s..." >&2
+            sleep "$delay"
+          done
+          echo "Failed to merge $BRANCH after 5 attempts" >&2
+          exit 1
