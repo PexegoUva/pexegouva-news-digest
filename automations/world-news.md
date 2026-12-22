@@ -29,13 +29,19 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a story has a real lead photo (the article's `og:image` or a photo
-verified on the source page), add an `image` block inside the card:
+Photos (mandatory when available): check each linked source page's raw HTML for
+`og:image`, `twitter:image` or a verified lead photo before writing cards and
+tiles (fetch the page HTML or use `curl`; markdown conversion strips meta tags).
+Add an `image` block as the first entry in the card's `blocks` when one exists:
 `{"type":"image","src":"https://...","alt":"...","caption":"<outlet> · <date>"}`.
-`src` must be an http(s) image URL, `alt` must describe the photo and `caption`
-credits the outlet and date. Never invent image URLs or captions, and skip the
-photo when the card already embeds a video. Summary tiles may include an
-`image` object with the same `src`, `alt` and optional `caption` fields.
+`src` must be an http(s) image URL taken from the source page or its metadata,
+`alt` must describe the actual photo, and `caption` must credit the outlet and
+story date. Never invent, guess or construct image URLs or captions, and never
+use outlet logos, placeholders or unrelated stock images. Skip the photo only
+when the card already embeds a video or the source page has no real lead image.
+Add an `image` object (`{"src":"...","alt":"...","caption":"..."}`) to summary
+tiles when their linked story has one. Aim to include a verified photo on every
+top story and summary tile where the source provides one.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 `software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
@@ -44,14 +50,16 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 
 1. `summary` (`id: "world-summary"`): title `World News TL;DR`, 4–6 tiles
    (`live`, `scheduled`, `announced`, `debate`) with a short label, headline,
-   concise summary and 2–3 direct dated source links per tile.
+   concise summary, 2–3 direct dated source links per tile and an `image` object
+   when the linked story has a verified lead photo.
 2. Section `world-top` (`Section 01`, `Top 5 World News`):
    - `topic-note` explaining verification.
    - `stat_grid` with 4 key numbers.
    - `top5` with exactly five `card` items (`classes: ["verified-card",
      "top-story"]`, `rank: "01"`…`"05"`). Each top card has kicker, title,
-     `meta` source date, an optional verified `media` block (YouTube story
-     video inside the matching card), a paragraph, 2–4 `fact_chips` and a
+     `meta` source date, an `image` block when the linked source has a verified
+     lead photo, an optional verified `media` block (YouTube story video inside
+     the matching card), a paragraph, 2–4 `fact_chips` and a
      `source_row` of direct dated links. Use `analysis-card`/`context-card` only
      where labelled and appropriate; keep five verified top stories.
 3. Section `investments` (`Section 02`, `Investments`): `topic-note` with

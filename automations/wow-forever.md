@@ -45,11 +45,19 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a source page has a real lead photo, add an `image` block inside
-the card before the paragraphs:
+Photos (mandatory when available): check each linked source page's raw HTML
+(Wowhead, Blizzard, forums and named outlets) for `og:image`, `twitter:image`
+or a verified lead photo before writing cards and tiles (fetch the page HTML or
+use `curl`; markdown conversion strips meta tags). Add an `image` block as the
+first entry in the card's `blocks` when one exists:
 `{"type":"image","src":"https://...","alt":"...","caption":"<source> · <date>"}`.
-Never invent image URLs or captions, and skip it when the card already embeds
-video. Summary tiles may include an `image` object with the same fields.
+`src` must be an http(s) image URL taken from the source page or its metadata,
+`alt` must describe the actual photo, and `caption` must credit the source and
+story date. Never invent, guess or construct image URLs or captions, and never
+use site logos, placeholders or unrelated stock images. Skip the photo when
+the card already embeds a video or the source page has no real lead image. Add
+an `image` object (`{"src":"...","alt":"...","caption":"..."}`) to summary
+tiles when their linked story has one.
 
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
@@ -58,15 +66,17 @@ Required content anchors (the template sidebar links to them):
 Structure:
 
 1. `summary` block (`id: "summary"`): title `TL;DR` with 3–5 `tiles` (`live`,
-   `scheduled`, `announced` or `debate`), each with a short label, headline, concise summary and inline
-   source links in `text` or `links`. Add a short `This week at a glance`
+   `scheduled`, `announced` or `debate`), each with a short label, headline,
+   concise summary, inline source links in `text` or `links` and an `image`
+   object when the linked story has a verified lead photo. Add a short `This week at a glance`
    `timeline` when useful.
 2. A `paragraph` with `variant: "data-note-lead"` linking to `metrics.html`
    (`Population, level bands and raid completion → WoW Metrics ...`).
 3. `section` `id: "team"` (`Section 01`, `From the WoW: Forever Team`):
    - `subhead` `id: "patch-notes"`, `icon: "notes"`,
      `title: "Patch Notes & Hotfixes"`, then a `card` (id `tuning`,
-     `official-card`) with kicker, title, badge/meta, `delta_strip` or
+     `official-card`) with kicker, title, badge/meta, an `image` block first
+     when the linked source has a verified lead photo, `delta_strip` or
      `impact_row`, `tile_list` grouping changes by topic/class, and a source
      line/row.
    - `subhead` `icon: "news"`, `title: "News & Announcements"`, then a
