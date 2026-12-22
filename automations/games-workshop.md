@@ -27,11 +27,7 @@ WoW, World News or Videogames content, tags, metrics links or copy.
 `meta`: `title` = `Games Workshop News — PexegoUva News Digest — <run date>`;
 `eyebrow` = `PexegoUva News Digest · Games Workshop Intelligence Briefing`;
 `h1` = `Games Workshop: Warhammer News`; `subtitle` = run date, covered window
-and context range; `meta` pills:
-`{"class":"pill official","text":"Official Warhammer Community checked"}`,
-`{"class":"pill community","text":"Community & press checked"}`,
-`{"class":"pill datamined","text":"Rumors labeled separately"}`,
-`{"class":"pill","text":"Updated <date> · <time> CET"}`.
+and context range; `updated` = `<YYYY-MM-DD> · <HH:MM> CET`.
 
 Required anchors: `gw-summary`, `gw-40k`, `gw-aos`, `gw-old-world`,
 `gw-blood-bowl`, `gw-videos`, `competitive-40k`, `orks-lists`, `bt-lists`,
@@ -56,10 +52,15 @@ Content order and structure:
    official logo into each `.game-head` heading by ID. Under each game, use
    `cards`/`card` blocks (`official-card` for confirmed official items,
    optionally `compact-card`). Each card has a `card-head`-style kicker/title
-   and source-date `meta`, a paragraph or `tile_list`/`bullets`, 2–4
-   `fact_chips` with key numbers already stated in the card, and a `source_row`
-   of direct dated links (never a plain `p.small.muted` "Sources:" line unless
-   genuinely needed as `source_line`). Separate confirmed official information
+   (no `· Official` suffix), source-date `meta`, a paragraph or
+   `tile_list`/`bullets`, 2–4 `fact_chips` with key numbers already stated in
+   the card, and a `source_row` of direct dated links (never a plain
+   `p.small.muted` "Sources:" line unless genuinely needed as `source_line`).
+   When the story has a real lead photo, add an `image` block before the
+   paragraphs (`{"type":"image","src":"https://...","alt":"...","caption":
+   "<source> · <date>"}`) from the article's `og:image` or a verified source
+   photo; never invent image URLs, and skip it when the card already embeds
+   video. Separate confirmed official information
    from community/press analysis and rumours. If nothing qualifies for a game
    in the window, show a short empty state instead of padding or repeating old
    news.
@@ -133,8 +134,8 @@ Content order and structure:
      `classes: ["negative"]` with a `bullets` list; `subhead` plain
      `Notable Threads / Posts`, then one `card` containing a `threads_inline`
      block (title, forum/subreddit, direct link, one-line takeaway, pill).
-10. `note` `id: "gw-sources"`: `trust` strip (verified/analysis/context),
-    `paragraphs` starting `**Sources & method.**` separating official sources
+10. `note` `id: "gw-sources"`: `paragraphs` starting `**Sources & method.**`
+    separating official sources
     from community/press/tournament trackers/rumours, explaining the list guide
     method and current MFM, and ending with the generated-by automation line.
     Keep every link in the evidence body/metadata, not just here.

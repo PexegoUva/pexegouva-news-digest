@@ -5,24 +5,7 @@
     "eyebrow": "PexegoUva News Digest · Games Workshop Intelligence Briefing",
     "h1": "Games Workshop: Warhammer News",
     "subtitle": "December 20, 2026 · Covering Dec 19–20, with context from Dec 6–20 across Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl.",
-    "meta": [
-      {
-        "class": "pill official",
-        "text": "Official Warhammer Community checked"
-      },
-      {
-        "class": "pill community",
-        "text": "Community & press checked"
-      },
-      {
-        "class": "pill datamined",
-        "text": "Rumors labeled separately"
-      },
-      {
-        "class": "pill",
-        "text": "Updated 2026-12-20 · 17:46 CET"
-      }
-    ]
+    "updated": "2026-12-20 · 17:46 CET"
   },
   "content": [
     {
@@ -154,7 +137,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Warhammer 40,000 · Animation · Official"
+            "text": "Warhammer 40,000 · Animation"
           },
           "title": "Astartes II Part 1 is live; official teaser says Part 2 arrives next week",
           "meta": "Warhammer Community · Dec 18–19",
@@ -207,7 +190,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Warhammer 40,000 · Pre-orders · Official"
+            "text": "Warhammer 40,000 · Pre-orders"
           },
           "title": "No new pre-orders on Dec 19 as The Red Terror and Exodite Dragon Masters reach stores",
           "meta": "Warhammer Community · Dec 19",
@@ -261,7 +244,7 @@
         "official-card"
       ],
       "kicker": {
-        "text": "Age of Sigmar · Countdown · Official"
+        "text": "Age of Sigmar · Countdown"
       },
       "title": "Christmas Countdown 20: The Winter Gods is a free Age of Sigmar short story",
       "meta": "Warhammer Community · Dec 20",
@@ -2707,20 +2690,6 @@
     {
       "type": "note",
       "id": "gw-sources",
-      "trust": [
-        {
-          "tone": "verified",
-          "text": "**Official:** Warhammer Community primary"
-        },
-        {
-          "tone": "analysis",
-          "text": "**Community:** trackers + Reddit labelled"
-        },
-        {
-          "tone": "context",
-          "text": "**Rumour:** unconfirmed, isolated"
-        }
-      ],
       "paragraphs": [
         "**Sources & method.** **Official sources:** Warhammer Community’s front page, Christmas Countdown hub, Age of Sigmar/Blood Bowl topic pages, Saturday Pre-orders and Countdown articles were treated as authoritative and checked on Dec 20 at 17:46 CET: Christmas Countdown 20 – The Winter Gods (Dec 20); Saturday Pre-orders – The Red Terror burrows into store and Christmas Countdown 19 – Wallpapers from Astartes II (Dec 19); Watch Astartes II on Warhammer TV right now, Astartes II – Part 2 Coming Soon, Astartes II – Meet the Squad: Day 5 and Christmas Countdown 18: Wolves of Norsca extract (Dec 18); Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes (Dec 17, context); the 40k Rules, Updates and Points site (v1.7, Dec 9), Age of Sigmar Quarterly Battlescroll (Dec 16), Warcry rules update (Dec 16), Blood Bowl errata/Designer’s Commentary (Dec 9), and Kill Team Approved Ops 2026 (updated Dec 9). No new official rules, FAQ, balance dataslate or MFM article appeared on Dec 19–20 at capture; no new Sunday Preview was published on Dec 20, and no new official Rumour Engine appeared after Dec 15. **Community, press, tournament trackers and rumours:** FLG Stats/FLG Weekend Watch and live JSON (Dec 18 preview: five 40k GTs and no Majors; Dec 20 updates for the 72-player AZ 40K League Fall ’26 Champs won 7-0 by Travis Finell’s Deathwatch, the 38-player Grim Series GT won 5-0 by Tim Neal’s Custodes, and partial FLG current-week data: 2 events, 185 games, Orks 44.1%, Black Templars 42.9%), Listhammer (AZ and Grim event pages, faction pages checked Dec 20; partial Dec 17–22 pool: Orks 45.0% over 60 games, Templars 56.3% over 32; last completed Dec 10–15: Orks 55.6% over 284, Templars 44.9% over 98), War Council (updated Dec 20: 177 events, 17,723 games, Oct 21–Dec 20; Space Marines 53.1%, Orks 51.0%, Adeptus Mechanicus 53.4%; Black Templars not listed separately), Woehammer (dashboard updated Dec 15; reviewed Dec 16), FLG AoS event report updated Dec 20 16:40 UTC for Les Joutes de la Confrérie (48 players, 120 games; Slaves to Darkness 5-0, Ogor Mawtribes 5-0, Soulblight 4-1, Lumineth 14-7 over five, Idoneth 7-3 over two) plus NCO 2026, Torneo Navideño Jupiter Castellon and AoS Warpfire RTT, Goonhammer/Tabletop Battles (latest 40k content Dec 18–19; no Dec 20 tournament report), Spikey Bits (rumours labelled unconfirmed), Coop Board Games (2027 preview expectation), Reddit r/Warhammer, r/Warhammer40k, r/WarhammerCompetitive, r/ageofsigmar, r/WarhammerOldWorld, r/bloodbowl and r/40k, and YouTube creators. Tournament percentages are unofficial community data, not Games Workshop statistics; different trackers use different event filters and windows, and single-event or early-round samples can swing sharply. The four Ork and Black Templars list guides use top-placing lists from the Dec 12 weekend and current MFM/Spritehammer points checked Dec 20; always confirm final points in the official Warhammer 40,000 app. Rumours, logo speculation and Rumour Engine guesses are isolated in labelled rumor cards and never presented as official. YouTube watch pages were opened on Dec 20 and titles, descriptions, channels and view counts were checked; captions were not retrieved, and view counts are approximate at capture time. Wahapedia data was refreshed from the unit chips in this file.",
         "This page was generated by the “Daily Games Workshop news digest” automation on December 20, 2026 at 17:46 CET."

@@ -23,11 +23,7 @@ validates blocks, links, required section IDs and template anchors.
 `eyebrow` = `PexegoUva News Digest · Global Intelligence Briefing`;
 `h1` = `World News`; `subtitle` = run date plus short coverage line (Top 5,
 markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led
-by brechas.es, visual-first, verified reporting); `meta` pills e.g.
-`{"class":"pill official","text":"Verified sources only"}`,
-`{"class":"pill community","text":"Fake news & clickbait screened out"}`,
-`{"class":"pill","text":"Updated <date> · <time> CET"}`,
-`{"class":"pill good","text":"Refreshes daily · 14:15 CET"}`.
+by brechas.es); `updated` = `<YYYY-MM-DD> · <HH:MM> CET`.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 `software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
@@ -40,14 +36,17 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 2. `update_banner`: `Updated <date> at <time> CET.` + refresh cadence and
    capture window.
 3. Section `world-top` (`Section 01`, `Top 5 World News`):
-   - `topic-note` explaining verification.
+   - `topic-note` with a short dated coverage line.
    - `stat_grid` with 4 key numbers.
    - `top5` with exactly five `card` items (`classes: ["verified-card",
-     "top-story"]`, `rank: "01"`…`"05"`). Each top card has kicker, title,
-     `meta` source date, an optional verified `media` block (YouTube story
-     video inside the matching card), a paragraph, 2–4 `fact_chips` and a
-     `source_row` of direct dated links. Use `analysis-card`/`context-card` only
-     where labelled and appropriate; keep five verified top stories.
+     "top-story"]`). Each top card has a kicker (place/topic only, no
+     `· Verified` suffix), title, `meta` source date, an optional verified
+     `media` block (YouTube story video inside the matching card), a
+     paragraph, 2–4 `fact_chips` and a `source_row` of direct dated links.
+     When the story has a real lead photo and no video, add an `image` block
+     after the card head/before the paragraphs. Use `analysis-card`/
+     `context-card` only where labelled and appropriate; keep five verified
+     top stories.
 4. Section `investments` (`Section 02`, `Investments`): `topic-note` with
    not-investment-advice wording and capture time; `stat_grid` of market levels
    (S&P 500, Nasdaq, Dow, Treasury yield/oil) with source notes; `cards`
@@ -83,10 +82,9 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 9. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
-10. `note` `id: "world-sources"`: `trust` strip (verified/analysis/context)
-    and `paragraphs` starting `**Sources & method.**`, explaining the
-    automation, source priority, market data/not-investment-advice, fake-news
-    exclusion, brechas.es/AEPD caveats and video verification.
+10. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
+    explaining the automation, source priority, market data/not-investment-advice,
+    fake-news exclusion, brechas.es/AEPD caveats and video verification.
 
 ## Verification and editorial rules
 
@@ -102,6 +100,14 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
   verified reporting. Never invent numbers, prices, quotes, dates, video IDs,
   breach counts, affected people, exposed data fields or links. Record
   publication dates and capture/read times for market data.
+- Photos: when a story has a real lead photo (the article's `og:image` or a
+  photo verified on the source page), add an `image` block inside the card,
+  before the paragraphs: `{"type":"image","src":"https://...","alt":"...",
+  "caption":"<outlet> · <date>"}`. `src` must be an http(s) image URL, `alt`
+  must describe the photo, and `caption` credits the outlet and date. Never
+  invent image URLs or captions, and skip the photo when the card already
+  embeds a video. Summary tiles may include an `image` object with the same
+  `src`, `alt` and optional `caption` fields.
 - Videos: never invent video IDs, URLs, titles, channels, durations, dates or
   thumbnail URLs. Only include a video after opening its watch page or
   oEmbed/API metadata to confirm channel, title, publication date, duration,

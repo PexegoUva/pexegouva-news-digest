@@ -22,13 +22,7 @@ Run `python3 scripts/build.py` after writing the JSON; it must exit 0.
 `meta`: `title` = `Videogames — PexegoUva News Digest — <run date>`;
 `eyebrow` = `PexegoUva News Digest · MMOs & Steam Desk`; `h1` = `Videogames`;
 `subtitle` = run date plus MMOs/Return of Reckoning/Steam Charts/releases/
-Nairril/watchlist summary; `meta` pills e.g.
-`{"class":"pill official","text":"Steam Charts snapshot"}`,
-`{"class":"pill community","text":"Primary sources + status labels"}`,
-`{"class":"pill community","text":"Includes Return of Reckoning news"}`,
-`{"class":"pill community","text":"Includes Nairril (Nai News) as an MMO
-source"}`, `{"class":"pill","text":"Data captured <YYYY-MM-DD> · <HH:MM> CET"}`,
-`{"class":"pill good","text":"MMOs first · Steam news · similar games"}`.
+Nairril/watchlist summary; `updated` = `<YYYY-MM-DD> · <HH:MM> CET`.
 
 Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 `launches`, `vg-deep`, `vg-sources`.
@@ -64,8 +58,11 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
   MassivelyOP, MMOHuts, MMORPG); exclude anonymous leaks, social-only claims,
   content farms and clickbait.
 - Keep the page visual-first: stat tiles, bar comparisons, game cards,
-  timelines, trust chips and source chips linking to sources instead of long
-  text.
+  timelines and source chips linking to sources instead of long text.
+- Photos: when a story has a real lead photo (from the linked source page or
+  `og:image`), add an optional `image` object (`{"src":"https://...","alt":
+  "...","caption":"<source> · <date>"}`) to its `summary` tile, or an `image`
+  block inside a `card`. Never invent image URLs or captions.
 - Real game icons in MMO Pulse (MANDATORY): every game card in
   `section id="mmo-pulse"` must use `logo: {"image": "assets/mmo/<file>"}` with
   the existing file: Final Fantasy XIV `final-fantasy-xiv.png`, The Elder
@@ -129,7 +126,7 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
 7. `deep_summary` `id: "vg-deep"`, `title_id: "vg-deep-title"`: `Big picture`
    with three threads connecting Steam, the 40k watchlist and the MMO pulse;
    3 substantial `takeaways`; `watch_next` with 4–6 dated signals.
-8. `note` `id: "vg-sources"`: `trust` strip + `paragraphs` starting `**Sources &
+8. `note` `id: "vg-sources"`: `paragraphs` starting `**Sources &
    method.**` (Steam capture/review caveats, watchlist scope, no Steam
    profile/library, transcript-as-lead method, PTS pending policy,
    source-verification exclusions, generated-by automation line) and

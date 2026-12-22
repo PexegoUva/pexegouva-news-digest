@@ -366,8 +366,6 @@
 
   all('.card, .tl-card, .game-card, .chart-card, .top-story').forEach((card) => {
     if (card.querySelector('.media-frame img, .media-frame iframe, .media-frame video')) card.classList.add('has-media');
-    const rank = card.querySelector('.rank-badge');
-    if (rank && !card.dataset.rank) card.dataset.rank = rank.textContent.trim();
     all('.media-frame img', card).forEach((img) => {
       if (!img.getAttribute('loading')) img.loading = 'lazy';
       img.decoding = 'async';
@@ -377,6 +375,15 @@
         img.hidden = true;
       }, { once: true });
     });
+  });
+
+  all('.card-photo img').forEach((img) => {
+    if (!img.getAttribute('loading')) img.loading = 'lazy';
+    img.decoding = 'async';
+    img.addEventListener('error', () => {
+      const figure = img.closest('.card-photo');
+      if (figure) figure.remove();
+    }, { once: true });
   });
 
   const makeCollapsible = (paragraph, threshold, className) => {

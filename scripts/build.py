@@ -59,15 +59,9 @@ def validate_meta(page: str, data: dict) -> dict:
     meta = data.get("meta")
     if not isinstance(meta, dict):
         raise BuildError(f"content/{PAGES[page]['data']}: missing meta object")
-    for field in ("title", "eyebrow", "h1", "subtitle"):
+    for field in ("title", "eyebrow", "h1", "subtitle", "updated"):
         if not isinstance(meta.get(field), str) or not meta[field].strip():
             raise BuildError(f"content/{PAGES[page]['data']}: meta.{field} must be a non-empty string")
-    items = meta.get("meta")
-    if not isinstance(items, list) or not items:
-        raise BuildError(f"content/{PAGES[page]['data']}: meta.meta must be a non-empty list")
-    for index, item in enumerate(items):
-        if not isinstance(item, dict) or not isinstance(item.get("text"), str):
-            raise BuildError(f"content/{PAGES[page]['data']}: meta.meta[{index}] needs text")
     return meta
 
 
@@ -158,19 +152,6 @@ def validate_games_workshop_media(body: str) -> None:
             )
 
 
-def render_meta(meta: dict) -> str:
-    parts = []
-    for item in meta.get("meta", []):
-        attrs = []
-        if item.get("class"):
-            attrs.append(f'class="{html.escape(item["class"], quote=True)}"')
-        if item.get("id"):
-            attrs.append(f'id="{html.escape(item["id"], quote=True)}"')
-        attr_text = (" " + " ".join(attrs)) if attrs else ""
-        parts.append(f"      <span{attr_text}>{html.escape(item.get('text', ''))}</span>")
-    return "\n".join(parts)
-
-
 def build_page(page: str, rules: dict) -> str:
     template = (TEMPLATES / rules["template"]).read_text()
     data_path = CONTENT / rules["data"]
@@ -197,7 +178,6 @@ def build_page(page: str, rules: dict) -> str:
         "HERO_EYEBROW": html.escape(meta["eyebrow"]),
         "HERO_TITLE": html.escape(meta["h1"]),
         "HERO_SUBTITLE": html.escape(meta["subtitle"]),
-        "HERO_META": render_meta(meta),
         "CONTENT": body,
     }
     if "FOOTER_DATE" in template:

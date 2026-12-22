@@ -26,7 +26,7 @@
   }
   .column-refresh {
     display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap;
-    margin: 0; padding: 5px 10px;
+    margin: 16px 0 0; padding: 5px 10px;
     border: 1px solid var(--desk-border, var(--border)); border-radius: 999px;
     background: var(--desk-soft, rgba(0, 43, 54, .55));
     color: var(--base2); font-size: .76rem; font-weight: 700;
@@ -62,7 +62,7 @@
     background: linear-gradient(90deg, var(--desk), transparent 78%); opacity: .9; z-index: 1;
   }
   .desk-head {
-    display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap;
+    display: flex; justify-content: space-between; align-items: stretch; gap: 16px; flex-wrap: wrap;
     padding: 20px 22px 18px; border-bottom: 1px solid var(--border);
     background: linear-gradient(120deg, var(--desk-soft), transparent 72%);
   }
@@ -76,7 +76,7 @@
   .desk-mark svg.solid { fill: currentColor; stroke: none; }
   .desk-id > div { min-width: 0; }
   .desk-id h2 { font-size: clamp(1.4rem, 2.5vw, 1.85rem); }
-  .desk-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .desk-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: auto; }
   .desk-toggle {
     display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
     min-height: 36px; padding: 8px 11px; border-radius: 10px; font: inherit; font-size: .79rem; font-weight: 700;
@@ -203,7 +203,8 @@
     .desk-mark { flex-basis: 38px; width: 38px; height: 38px; border-radius: 10px; }
     .desk-mark svg { width: 19px; height: 19px; }
     .desk-side { width: 100%; }
-    .desk-links { width: 100%; }
+    .column-refresh { margin-top: 0; }
+    .desk-links { width: 100%; margin-top: 0; }
     .story-card.lead { padding: 15px 14px; }
     .story-card.compact { padding: 14px; }
     .story-skeleton.lead { height: 140px; }
@@ -289,12 +290,7 @@
   <header class="hero">
     <div class="eyebrow">PexegoUva News Digest · Home</div>
     <h1>Today’s Top News</h1>
-    <p class="subtitle">Four desks, one screen. Up to five top stories from each section, read from the latest <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a> report data files.</p>
-    <div class="meta-row">
-      <span class="pill official">Top 5 per desk</span>
-      <span class="pill community">Read from report data</span>
-      <span class="pill">4 desks · visual briefing</span>
-    </div>
+    <p class="subtitle">Top stories from <a href="index.html">WoW: Forever</a>, <a href="videogames.html">Videogames</a>, <a href="games-workshop.html">Games Workshop</a> and <a href="world-news.html">World News</a>.</p>
   </header>
 
   <main id="main">
@@ -491,7 +487,6 @@ const TYPE_LABELS = {
   'community-card': 'Community',
   'competitive-card': 'Competitive',
   'rumor-card': 'Rumour',
-  'verified-card': 'Verified',
   'analysis-card': 'Analysis',
   'context-card': 'Context',
   positive: 'Positive',
@@ -521,17 +516,13 @@ function readableDay(iso) {
 }
 
 function refreshInfo(meta) {
-  const pills = meta && Array.isArray(meta.meta) ? meta.meta : [];
-  for (const item of pills) {
-    const text = plain(item && item.text);
-    const match = text.match(/^(?:last\s+)?(?:updated|generated|data captured|refreshed)\s+(\d{4}-\d{2}-\d{2})(?:\s*[·•-]\s*(.+))?$/i);
-    if (match) {
-      const day = readableDay(match[1]);
-      if (day) return { day, time: (match[2] || '').trim() };
-    }
+  const updated = plain(meta && meta.updated);
+  const match = updated.match(/^(\d{4}-\d{2}-\d{2})(?:\s*[·•-]\s*(.+))?$/);
+  if (match) {
+    const day = readableDay(match[1]);
+    if (day) return { day, time: (match[2] || '').trim() };
   }
-  const subtitle = plain(meta && meta.subtitle);
-  const fallback = subtitle.match(/([A-Z][a-z]+\s+\d{1,2},\s+\d{4})/);
+  const fallback = plain(meta && meta.subtitle).match(/([A-Z][a-z]+\s+\d{1,2},\s+\d{4})/);
   if (fallback) return { day: fallback[1], time: '' };
   return null;
 }
@@ -647,6 +638,9 @@ function cardSources(card, page, max = 3) {
 
 function cardImage(card) {
   for (const block of cardBlocks(card)) {
+    if (block.type === 'image' && block.src) {
+      return { src: block.src, alt: plain(block.alt) };
+    }
     if (block.type === 'media' && block.id) {
       return { src: 'https://i.ytimg.com/vi/' + block.id + '/maxresdefault.jpg', alt: '' };
     }
@@ -692,7 +686,7 @@ function tileStory(tile, page) {
     sources: links.slice(0, 3),
     url,
     page,
-    image: null
+    image: tile.image && tile.image.src ? { src: tile.image.src, alt: plain(tile.image.alt) } : null
   };
 }
 
@@ -752,7 +746,7 @@ function renderStoryCard(feed, story, index, isLead) {
     frame.className = isLead ? 'story-media' : 'story-thumb';
     const img = document.createElement('img');
     img.src = story.image.src;
-    img.alt = '';
+    img.alt = plain(story.image.alt || '');
     img.loading = 'lazy';
     img.decoding = 'async';
     img.addEventListener('error', () => frame.remove(), { once: true });

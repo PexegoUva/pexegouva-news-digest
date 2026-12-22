@@ -4,25 +4,8 @@
     "title": "World News — PexegoUva News Digest — December 20, 2026",
     "eyebrow": "PexegoUva News Digest · Global Intelligence Briefing",
     "h1": "World News",
-    "subtitle": "December 20, 2026 · Top 5 world stories (Beirut rally shooting, Kerch Bridge strike, Israel protests, Houthi–Saudi escalation and Serbia blast probe), markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led by brechas.es. Visual-first, verified reporting refreshed daily at 14:15 CET.",
-    "meta": [
-      {
-        "class": "pill official",
-        "text": "Verified sources only"
-      },
-      {
-        "class": "pill community",
-        "text": "Fake news & clickbait screened out"
-      },
-      {
-        "class": "pill",
-        "text": "Updated 2026-12-20 · 17:43 CET"
-      },
-      {
-        "class": "pill good",
-        "text": "Refreshes daily · 14:15 CET"
-      }
-    ]
+    "subtitle": "December 20, 2026 · Top 5 world stories (Beirut rally shooting, Kerch Bridge strike, Israel protests, Houthi–Saudi escalation and Serbia blast probe), markets, AI & LLMs, software, global news and Cybersecurity & Data Breaches led by brechas.es. Refreshed daily at 14:15 CET.",
+    "updated": "2026-12-20 · 17:43 CET"
   },
   "content": [
     {
@@ -157,7 +140,7 @@
     {
       "type": "update_banner",
       "strong": "Updated December 20, 2026 at 17:43 CET.",
-      "text": "Refreshes daily at 14:15 CET · captures the previous 24 hours (Dec 19 17:43 to Dec 20 17:43 CET) with verified context from the last 7 days · tap sources for the full story."
+      "text": "Refreshes daily at 14:15 CET · captures the previous 24 hours (Dec 19 17:43 to Dec 20 17:43 CET) with context from the last 7 days · tap sources for the full story."
     },
     {
       "type": "section",
@@ -212,9 +195,8 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "01",
               "kicker": {
-                "text": "Lebanon · Hezbollah rally & shooting · Verified"
+                "text": "Lebanon · Hezbollah rally & shooting"
               },
               "title": "Hezbollah mass rally ends with deadly shooting in Beirut as Lebanon’s power struggle escalates",
               "meta": "BBC · Al Jazeera · France 24 · Dec 20",
@@ -268,9 +250,8 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "02",
               "kicker": {
-                "text": "Ukraine · Black Sea & Russia · Verified"
+                "text": "Ukraine · Black Sea & Russia"
               },
               "title": "Ukraine strikes the Kerch Bridge again as Romania blames Russia for attacks on cargo ships",
               "meta": "BBC · AP · Guardian · Dec 19–20",
@@ -328,9 +309,8 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "03",
               "kicker": {
-                "text": "Israel · Protests & politics · Verified"
+                "text": "Israel · Protests & politics"
               },
               "title": "Netanyahu-backed protests turn violent in Tel Aviv, injuring 43 police and prompting 45 arrests",
               "meta": "BBC · Guardian · AP · Dec 20",
@@ -384,9 +364,8 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "04",
               "kicker": {
-                "text": "Yemen & Saudi Arabia · Red Sea escalation · Verified"
+                "text": "Yemen & Saudi Arabia · Red Sea escalation"
               },
               "title": "Houthis threaten Saudi Red Sea ports after a drone hits a Jeddah gas facility",
               "meta": "Reuters via Straits Times · Al Jazeera · AP · Dec 19–20",
@@ -434,9 +413,8 @@
                 "verified-card",
                 "top-story"
               ],
-              "rank": "05",
               "kicker": {
-                "text": "Serbia · Blast investigation · Verified + attributed report"
+                "text": "Serbia · Blast investigation"
               },
               "title": "Serbia seeks international help on the Prva Iskra blast as US intelligence reportedly points to Russia’s GRU",
               "meta": "BBC · CBS · Guardian · Dec 20",
@@ -543,7 +521,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Stocks · Friday close · Verified"
+                "text": "Stocks · Friday close"
               },
               "title": "Wall Street closes higher as AI shares rebound and the 10-year yield holds near 5%",
               "meta": "AP · Treasury · Dec 18",
@@ -600,7 +578,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Crypto · Sunday capture · Verified"
+                "text": "Crypto · Sunday capture"
               },
               "title": "Bitcoin slips to $46,452 on Sunday as crypto extends its December losses",
               "meta": "CoinGecko · Dec 20",
@@ -652,7 +630,7 @@
             "mt-16"
           ],
           "kicker": {
-            "text": "Oil & shipping · Verified"
+            "text": "Oil & shipping"
           },
           "title": "Brent settles at $90.50 as tanker attacks lift crude to its best week in over three months",
           "meta": "Reuters via Investing.com · Dec 18",
@@ -741,7 +719,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Research claim · Unverified / Mixed"
+                "text": "Research claim · Unconfirmed"
               },
               "title": "OpenAI claims another Millennium Prize result, but its own repository says verification is unfinished",
               "meta": "The Verge · GitHub · Dec 19–20",
@@ -790,7 +768,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Policy · Verified + reaction"
+                "text": "Policy"
               },
               "title": "Anthropic blocks LLM-pretraining research on its next Opus model; critics call it anti-competitive",
               "meta": "Anthropic · TechCrunch · Dec 18–19",
@@ -839,7 +817,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Research transparency · Verified"
+                "text": "Research transparency"
               },
               "title": "OpenAI study says agents make research decisions humans struggle to track",
               "meta": "OpenAI · Dec 18",
@@ -884,7 +862,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "People · Verified"
+                "text": "People"
               },
               "title": "Second Google engineer resigns publicly over AI concerns as DeepMind ‘AI Chernobyl’ warning spreads",
               "meta": "AP · Dec 19",
@@ -933,7 +911,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "AI governance · Reported"
+                "text": "AI governance"
               },
               "title": "FAA whistleblower says AI rollout leaves air traffic controllers ‘confused and frustrated’",
               "meta": "TechCrunch · Dec 19",
@@ -978,7 +956,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "AI litigation · Context"
+                "text": "AI litigation"
               },
               "title": "Four states sue OpenAI, Anthropic, Google, Meta and Chinese labs over high-risk AI",
               "meta": "CBS News · AP · Dec 18–19",
@@ -1052,7 +1030,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Kernel release · Verified"
+                "text": "Kernel release"
               },
               "title": "Linux stable kernels post five point releases; 7.4 final is not out yet",
               "meta": "kernel.org · Dec 19",
@@ -1097,7 +1075,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Security advisory · Verified"
+                "text": "Security advisory"
               },
               "title": "Project Zero triggers critical Linux kernel CVE-2026-98432 over one ordinary TCP connection",
               "meta": "The Hacker News · Dec 19",
@@ -1141,7 +1119,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Engineering practice · Reported"
+                "text": "Engineering practice"
               },
               "title": "OpenAI tells QCon AI how agent traffic forced it to rebuild its software factory",
               "meta": "InfoQ · Dec 19",
@@ -1186,7 +1164,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Platform changelog · Verified"
+                "text": "Platform changelog"
               },
               "title": "Cloudflare adds spending limits for Workers and Durable Objects in beta",
               "meta": "InfoQ · Dec 19",
@@ -1231,7 +1209,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Platform changelog · Context"
+                "text": "Platform changelog"
               },
               "title": "GitHub adds Gemini Helium to Copilot, retires older models and lets Apps trust Actions workflows",
               "meta": "GitHub Changelog · Dec 18",
@@ -1284,7 +1262,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Security engineering · Context"
+                "text": "Security engineering"
               },
               "title": "Microsoft moves post-quantum cryptography target to 2027 after NSA warning",
               "meta": "CNBC · Dec 18",
@@ -1329,7 +1307,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Platform changelog · Context"
+                "text": "Platform changelog"
               },
               "title": "GitHub AI Scan flags weak and classical cryptography for post-quantum migration",
               "meta": "GitHub Changelog · Dec 18",
@@ -1373,7 +1351,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Runtime security · Context"
+                "text": "Runtime security"
               },
               "title": "Node.js 26.15.1 patches critical JSON.parse flaw that can crash or execute code",
               "meta": "Node.js · Dec 17–18",
@@ -1474,7 +1452,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Diplomacy & arms · Verified"
+                "text": "Diplomacy & arms"
               },
               "title": "US advances $7.775bn arms package for Israel, UAE, El Salvador and Georgia; Democrats object",
               "meta": "BBC · Reuters · Dec 19",
@@ -1522,7 +1500,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "US politics · Verified"
+                "text": "US politics"
               },
               "title": "US Senate confirms 103 Trump nominees in an overnight package before the Democratic takeover",
               "meta": "AP · Dec 20",
@@ -1566,7 +1544,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "United Nations · Verified"
+                "text": "United Nations"
               },
               "title": "UN members propose Catherine Pollard as caretaker chief after Security Council deadlock; vote set for Monday",
               "meta": "AP · Al Jazeera · Dec 18–19",
@@ -1615,7 +1593,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Migration · Verified"
+                "text": "Migration"
               },
               "title": "Lampedusa shipwreck death toll rises to 19, including 9 children",
               "meta": "CBS News · AP · Dec 19",
@@ -1663,7 +1641,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "France · Verified"
+                "text": "France"
               },
               "title": "France deploys 70,000 police as 73,000 pre-Christmas cost-of-living protesters rally nationwide",
               "meta": "Guardian · France 24 · Dec 19–20",
@@ -1712,7 +1690,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Bangladesh · Verified"
+                "text": "Bangladesh"
               },
               "title": "Bangladesh deploys thousands of security personnel after clashes kill at least 7 Hasina supporters",
               "meta": "Al Jazeera · France 24 · Dec 19–20",
@@ -1761,7 +1739,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "United Nations · Verified"
+                "text": "United Nations"
               },
               "title": "UN Security Council extends DR Congo peacekeeping mission for a year",
               "meta": "Al Jazeera · Dec 19",
@@ -1805,7 +1783,7 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Japan · Verified"
+                "text": "Japan"
               },
               "title": "Magnitude 7.4 quake off Hokkaido triggers a week-long ‘megaquake’ advisory for 182 municipalities",
               "meta": "AP · Dec 19–20",
@@ -2393,20 +2371,6 @@
     {
       "type": "note",
       "id": "world-sources",
-      "trust": [
-        {
-          "tone": "verified",
-          "text": "**Verified:** primary sources + two outlets"
-        },
-        {
-          "tone": "analysis",
-          "text": "**Analysis:** labelled separately"
-        },
-        {
-          "tone": "context",
-          "text": "**Context:** dated when older"
-        }
-      ],
       "paragraphs": [
         "**Sources & method.** Generated by the “World news digest — daily at 14:15” automation; each run replaces this page and links every claim to a dated source. Priority goes to regulators, central banks, company announcements and established newsrooms: BBC, Reuters, AP, CBS News, NPR, Guardian, NYT, DW, France 24, Al Jazeera, CNBC, SecurityWeek, TechCrunch, The Hacker News, InfoQ, Node.js, Anthropic, OpenAI, GitHub, kernel.org and others linked on each card. Reuters pages returned scripted-access blocks, so Reuters copy was read through syndication (Straits Times, Investing.com) and named attribution; some AP pages required browser-style access. Context from the last seven days is dated. The Dec 20 page captures the window from Dec 19 17:43 to Dec 20 17:43 CET; sources were read from about 16:40 UTC (17:40 CET). Market levels are the Friday Dec 18 close from AP, the US Treasury and Reuters via Investing.com, captured Dec 20 at 17:43 CET while US and European exchanges were closed; Bitcoin and Ethereum prices are a CoinGecko snapshot at 16:34 UTC on Dec 20. They are not investment advice. Rumours, anonymous leaks, social-only claims, content farms and clickbait are excluded. Cybersecurity coverage is led by the Spanish public breach registry brechas.es (RSS https://brechas.es/rss.xml, statistics https://brechas.es/estadisticas/) and checked against company notices, AEPD, CISA, SecurityWeek, BleepingComputer and The Hacker News. brechas.es said its registry listed 474 entries across 421 companies/entities at capture; it warns it cannot guarantee every incident is listed, dates are notice/publication dates and risk levels are its own estimates. Entries marked “Alcance por confirmar” or “Datos sin confirmar,” including Red.es, El Ejido and TRESC scope, are presented as unconfirmed scope, not established facts. AEPD notification counts are reported with brechas.es’s caveat that one supplier failure can produce separate notices, so totals are not a direct measure of attack volume. OpenAI’s Millennium Prize claim is labelled Mixed/unverified because the GitHub repository itself says the manuscripts are at different verification stages and the Clay Mathematics Institute has not accepted them; Anthropic’s pretraining restrictions and critics’ reactions are attributed separately. Videos are embedded only after confirming the watch page/ID, title, channel, publication date and embeddability; the France 24 and DW videos sit inside the matching Top 5 cards. If no story passes verification in a topic, dated context is retained instead of padding."
       ]

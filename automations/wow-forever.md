@@ -36,10 +36,7 @@ Meta fields:
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever`
 - `subtitle`: `<run date> · Covering <window>: <short lead sentences>`
-- `meta`: pills such as
-  `{"class":"pill official","text":"Official sources checked"}`,
-  `{"class":"pill community","text":"Community & press checked"}`,
-  `{"class":"pill","text":"Generated <YYYY-MM-DD>"}`.
+- `updated`: `<YYYY-MM-DD> · <HH:MM> CET`.
 
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
@@ -62,7 +59,11 @@ Structure:
      line/row.
    - `subhead` `icon: "news"`, `title: "News & Announcements"`, then a
      `cards` two-column grid with `official-card`/`community-card` cards; give
-     the horizontal-progression/context card `id: "pvp-gear"`.
+     the horizontal-progression/context card `id: "pvp-gear"`. When a source
+     page has a real lead photo, add an `image` block before the paragraphs
+     (`{"type":"image","src":"https://...","alt":"...","caption":"<source> ·
+     <date>"}`); never invent image URLs or captions, and skip it when the
+     card already embeds video.
    - `subhead` `id: "videos"`, `icon: "video"`,
      `title: "Watch & Listen on YouTube"`, then a `video_grid` with 2–5
      screened videos, followed by a `paragraph` (`variant: "data-note"`)
@@ -99,11 +100,7 @@ Meta fields:
 - `subtitle`: standard subtitle (`Population, level distribution and raid
   completion — the server pulse side of the daily digest, refreshed daily
   alongside the news.`)
-- `meta`: pills including
-  `{"class":"pill community","text":"Independent fan censuses"}`,
-  `{"class":"pill datamined","text":"Characters ≠ unique players"}`,
-  `{"class":"pill","id":"last-updated","text":"Last updated <date/time>"}`,
-  `{"class":"pill good","text":"Updated daily · 14:00 CET"}`
+- `updated`: `<YYYY-MM-DD> · <HH:MM> CET`.
 - `footer_date`: `<Month D, YYYY>`
 
 Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
@@ -131,8 +128,8 @@ Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
    samples, as-of/read dates, and not official Blizzard population totals.
 
 If every stats source fails, retain the previous metrics numbers with their
-original as-of label and update only the refresh attempt time/pills in the
-data files. Never invent numbers or edit templates/root pages.
+original as-of label and update only the refresh attempt time (`meta.updated`)
+in the data files. Never invent numbers or edit templates/root pages.
 
 ## YouTube screening protocol (both reports)
 

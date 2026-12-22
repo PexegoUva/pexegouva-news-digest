@@ -5,32 +5,7 @@
     "eyebrow": "PexegoUva News Digest · MMOs & Steam Desk",
     "h1": "Videogames",
     "subtitle": "December 20, 2026 · MMOs including Return of Reckoning, Steam Charts, new releases, Nairril / Nai News as an MMO lead source and a Warhammer 40,000 / ARPG watchlist — visual-first.",
-    "meta": [
-      {
-        "class": "pill official",
-        "text": "Steam Charts snapshot"
-      },
-      {
-        "class": "pill community",
-        "text": "Primary sources + status labels"
-      },
-      {
-        "class": "pill community",
-        "text": "Includes Return of Reckoning news"
-      },
-      {
-        "class": "pill community",
-        "text": "Includes Nairril (Nai News) as an MMO source"
-      },
-      {
-        "class": "pill",
-        "text": "Data captured 2026-12-20 · 16:54 CET"
-      },
-      {
-        "class": "pill good",
-        "text": "MMOs first · Steam news · similar games"
-      }
-    ]
+    "updated": "2026-12-20 · 16:54 CET"
   },
   "content": [
     {
@@ -1635,20 +1610,6 @@
     {
       "type": "note",
       "id": "vg-sources",
-      "trust": [
-        {
-          "tone": "verified",
-          "text": "**Verified:** primary pages + named outlets"
-        },
-        {
-          "tone": "analysis",
-          "text": "**Creator source:** Nairril transcripts as leads"
-        },
-        {
-          "tone": "context",
-          "text": "**Caveats:** Steam-only and point-in-time"
-        }
-      ],
       "sources_list": [
         "**Additional source · Nairril / Nai News:** [YouTube channel](https://www.youtube.com/@nairril) · [Latest Nai News · Dec 8, 2026](https://www.youtube.com/watch?v=FXmPMhV1lOE) (latest upload at capture; Spanish-language lead checked, no newer episode posted by Dec 20)",
         "**Steam Charts:** [Most Played](https://store.steampowered.com/charts/mostplayed) · [US Top Sellers](https://store.steampowered.com/charts/topselling/US) · [Spain Top Sellers](https://store.steampowered.com/charts/topselling/ES) · [Weekly US · Dec 8–15](https://store.steampowered.com/charts/topsellers/US/2026-12-8) · [Top Releases · Nov 2026](https://store.steampowered.com/charts/topnewreleases/november_2026)",
