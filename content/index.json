@@ -1,10 +1,10 @@
 {
   "report": "wow-news",
   "meta": {
-    "title": "WoW: Forever News — PexegoUva News Digest — December 21, 2026",
+    "title": "WoW: Forever News — PexegoUva News Digest — December 22, 2026",
     "eyebrow": "PexegoUva News Digest · Azeroth Intelligence Briefing",
     "h1": "WoW: Forever",
-    "subtitle": "December 21, 2026 · Covering Dec 20–21: Blizzard schedules Fire and Arcane Mage buffs for the weekly reset, developers reaffirm no plans for a WoW Token as Wowhead reports their X statements, and raid clears climb again while endgame debates widen.",
+    "subtitle": "December 22, 2026 · Covering Dec 21–22: Fire and Arcane Mage buffs are due with the Dec 22 US and Dec 23 EU weekly resets, Wowhead reports live Sonya Darkhallow and Shaper’s Terrace changes that are not in Blizzard’s official notes yet, and forum threads press on mana, Frost and what there is to do at 60.",
     "meta": [
       {
         "class": "pill official",
@@ -16,7 +16,7 @@
       },
       {
         "class": "pill",
-        "text": "Generated 2026-12-21"
+        "text": "Generated 2026-12-22"
       }
     ]
   },
@@ -26,38 +26,38 @@
       "id": "summary",
       "kicker": "The 30-second brief",
       "title": "TL;DR",
-      "snapshot": "Dec 21, 2026 · 22:07 CET snapshot",
+      "snapshot": "Dec 22, 2026 · 09:10 CET snapshot",
       "tile_layout": "top",
       "tiles": [
         {
+          "status": "scheduled",
+          "label": "Official · Mage tuning scheduled",
+          "title": "Fire and Arcane Mage buffs are due with the Dec 22 US and Dec 23 EU weekly resets",
+          "text": "Kaivax posted on Dec 21 that Blizzard will raise base damage on seven Fire and Arcane Mage abilities with scheduled weekly maintenance in each region: Pyroblast (non-periodic) impact +11%, Fire Blast +9%, Fireball (non-periodic) impact +13%, Scorch +12%, Arcane Missiles +13%, Arcane Blast +14% and Arcane Wrath +19%. Blizzard says the changes are based on preliminary data and expects more class changes in January. Frost is not listed. The US thread is titled for Dec 22 and the EU thread for Dec 23. At 09:10 CET on Dec 22 the buffs had not gone live yet, and the latest official WoW: Forever hotfix notes were still those of Dec 18. [US blue post · Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU blue post · Dec 21](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Wowhead · Dec 21](https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317) · [Icy Veins · Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern · Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
+        },
+        {
           "status": "live",
-          "label": "Official · Mage tuning",
-          "title": "Blizzard schedules Fire and Arcane Mage buffs for the Dec 22 reset and promises more class changes in January",
-          "text": "Kaivax announced on Dec 21 that Blizzard will raise Fire and Arcane Mage damage with scheduled weekly maintenance, with the US thread titled Dec 22 and the EU thread Dec 23. Pyroblast (non-periodic) base impact damage rises 11%, Fire Blast 9%, Fireball (non-periodic) base impact damage 13%, Scorch 12%, Arcane Missiles 13%, Arcane Blast 14% and Arcane Wrath 19%. Blizzard expects more class changes in January. Frost is not listed. [Official US blue post · Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU blue post · Dec 21](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Icy Veins · Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern · Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
+          "label": "Reported live · Not in official notes",
+          "title": "Wowhead reports a 25% Shadow Sphere cut on Sonya Darkhallow and the end of the Shaper’s Terrace Mage farm",
+          "text": "Wowhead reported a live hotfix on Dec 21 that reduces Shadow Sphere damage by 25% in Sonya Darkhallow’s 25% phase, the fight with an add and untargetable clones that cast on the raid. On the night of Dec 21–22 Wowhead also reported that Lashers in Shaper’s Terrace now have Poison Bolt and that players report other mobs gained ranged abilities, ending a jump-over-the-crystals solo farm that reportedly earned around 150–180+ gold per hour. Neither change appears in Blizzard’s official WoW: Forever hotfix notes, whose latest entry is Dec 18. [Wowhead on Sonya · Dec 21](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead on Shaper’s Terrace · Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [Official hotfix notes · Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)"
         },
         {
           "status": "announced",
           "label": "Developer statement · Confirmed",
-          "title": "Blizzard developers reaffirm no plans for a WoW Token or boosts after the item-page alarm",
-          "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the rumor on X and again confirmed there are no plans to add a WoW Token or boosts to Forever. Wowhead said no new token was added: both item entries (122270 and 122284) date to the first public build, 1.60.1.69876, while the live build was 1.60.1.71542 and the PTR build 1.60.2.71567. The US token thread reached 305 posts, 4,859 views and 539 likes; the EU thread had 111 posts, 5,821 views and 163 likes; the petition drew 181 posts, 1,826 views and 529 likes; and “Busy dad <3 Wow Token” reached 401 posts, 1,980 views and 1,010 likes. No Blizzard news article or forum blue post on the token had appeared by capture. [Wowhead · Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [US thread · Dec 20–21](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU thread · Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Petition · Dec 21](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535)"
-        },
-        {
-          "status": "live",
-          "label": "Latest official",
-          "title": "Dec 18 hotfix stays live while the Dec 19 letter thread passes 696 posts",
-          "text": "No newer official WoW: Forever hotfix had appeared on the Blizzard forum or official news page by 22:07 CET on Dec 21; the Dec 18 notes remain the latest live changes. The Dec 19 team letter thread reached 696 posts, 51,178 views and 3,145 likes, up from 681 posts, 48,590 views and 3,057 likes at the previous capture. [Official letter · Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Official hotfix notes · Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)"
+          "title": "Blizzard developers reaffirm no plans for a WoW Token or boosts as the forum debate runs overnight",
+          "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the token rumor on X and again confirmed there are no plans for a WoW Token or boosts in Forever. Both item entries (122270 and 122284) date to the first public build, 1.60.1.69876, while the live build at the report was 1.60.1.71542 and the PTR build 1.60.2.71567. IGN’s Dec 21–22 article quotes Clay Stone saying data from other versions sits in the shared codebase and this entry has been in the files since the September beta. Threads stayed busy overnight: the US token thread reached 317 posts, 5,114 views and 545 likes; the EU thread had 111 posts, 5,923 views and 164 likes; the petition reached 223 posts, 2,610 views and 616 likes; and “Busy dad <3 Wow Token” reached 660 posts, 3,457 views and 1,271 likes. No Blizzard news article or forum blue post on the token had appeared by capture. [Wowhead · Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [IGN · Dec 21–22](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least) · [US thread · Dec 20–22](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU thread · Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Petition · Dec 21–22](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535)"
         },
         {
           "status": "debate",
-          "label": "Raid tuning",
-          "title": "65 Barrow clears and 1,436 Hyjal clears sharpen the easy-raids and endgame argument",
-          "text": "The Dec 21 tracker snapshot at 22:07 CET shows 65 guilds cleared Barrow Deeps 9/9 (up from 57 earlier in the day), 1,436 cleared Hyjal Summit 13/13 (up from 1,323), and 2,802 guilds killed Onyxia, with 3,831 guilds holding at least one raid kill. “Barrow Deeps is an absolute joke now” reached 119 posts, 4,072 views and 235 likes; “Over-nerfed raids way too easy, this is not acceptable” has 33 posts, 490 views and 35 likes. “Don’t raid? Then Forever has no endgame for you” (62 posts, 479 views, 40 likes) asks for arenas and more non-raid content, while “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 877 views and 116 likes. Blizzard left optional boss Umbrinoth unchanged. [Barrow Deeps thread · Dec 17–21](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Don’t raid thread · Dec 21](https://us.forums.blizzard.com/en/wow/t/2457927) · [WoW: Forever Metrics](metrics.html) · [Icy Veins on Umbrinoth · Dec 20](https://www.icy-veins.com/wow-forever/news/blizzard-wont-nerf-wow-forevers-secret-boss-heres-how-to-beat-umbrinoth/)"
+          "label": "Class balance",
+          "title": "The Mage thread passes 600 posts as Frost, Hunter and mana complaints take over the replies",
+          "text": "By 09:10 CET on Dec 22 the US Mage Tuning thread had 608 posts, 41,053 views and 1,110 likes, and the EU mirror had 188 posts, 5,083 views and 263 likes, up from 225 and 87 posts at the previous capture. New threads press the gaps: “Fix Frost you cowards” (37 posts, 429 views, 17 likes), “Mage buffs too OP?” (27 posts, 475 views, 25 likes), “Mage buff but no Hunter buff?” (26 posts, 347 views, 51 likes), “Ode to the current Frost Mage Tragedy” (24 posts, 240 views, 17 likes) and the EU “Blizzard, you forgot Frost Mage” (1 post, 33 views, 1 like). “Hunter Mana.. Fix it” reached 88 posts, 390 views and 56 likes, “Hunter Nerfs” 66 posts, 998 views and 119 likes, and “Shadow priests and warlocks need a nerf” 140 posts, 831 views and 87 likes. None of those specs appears in the Dec 21 blue post. [US Mage thread · Dec 21–22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread · Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Fix Frost thread · Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457996) · [Hunter Mana thread · Dec 21](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888)"
         },
         {
-          "status": "scheduled",
-          "label": "Hardcore",
-          "title": "Hardcore still targets Feb 4 as layering and respawn worries linger",
-          "text": "Blizzard’s announced Hardcore rules make PvP flagging deliberate with /pvp and add /makgora duels to the death, but the Dec 20 Icy Veins and WoW Forever News reports on player worries about fast respawns, mid-combat layer swaps and social aggro drew attention to rules they say do not address layering. New forum threads keep the concern visible: “Layering still busted” (7 posts, 79 views, 2 likes) and the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 44 views). Blizzard’s date remains Feb 4 at 3:00 p.m. PST. [Icy Veins · Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News · Dec 20](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210) · [Layering thread · Dec 21](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584)"
+          "status": "debate",
+          "label": "Raid tuning and endgame",
+          "title": "77 Barrow clears and 1,619 Hyjal clears sharpen the easy-raids and endgame argument",
+          "text": "The Dec 22 09:10 CET tracker snapshot shows 77 guilds cleared Barrow Deeps 9/9 (up from 65 at the previous capture), 1,619 cleared Hyjal Summit 13/13 (up from 1,436), and 2,837 guilds killed Onyxia (up from 2,802), with 3,831 guilds holding at least one raid kill. Umbrinoth kills rose to 79. “Everything Easy = Dead Game” (112 posts, 838 views, 117 likes) warns that frictionless content kills longevity, while “Barrow Deeps is an absolute joke now” (119 posts, 4,104 views, 237 likes) and “Over-nerfed raids way too easy, this is not acceptable” (33 posts, 506 views, 36 likes) keep the difficulty complaint alive. “Don’t raid? Then Forever has no endgame for you” grew to 139 posts, 1,672 views and 131 likes, and “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 922 views and 117 likes. [Barrow Deeps thread · Dec 17–21](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Everything Easy thread · Dec 22](https://us.forums.blizzard.com/en/wow/t/2458298) · [Don’t raid thread · Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457927) · [WoW: Forever Metrics](metrics.html)"
         }
       ],
       "timeline": {
@@ -91,12 +91,18 @@
           {
             "date": "Dec 21",
             "status": "done",
-            "event": "Mage buffs announced; token answer",
-            "state": "Fire/Arcane +9–19%; devs reaffirm no token"
+            "event": "Mage buffs announced; token answer; unlisted fixes reported",
+            "state": "Fire/Arcane +9–19%; Sonya and Shaper’s Terrace changes reported by Wowhead"
+          },
+          {
+            "date": "Dec 22",
+            "status": "next",
+            "event": "US weekly reset",
+            "state": "Mage buffs due; EU reset follows Dec 23"
           },
           {
             "date": "Feb 4",
-            "status": "next",
+            "status": "pending",
             "event": "Hardcore launches",
             "state": "Permanent-death ruleset"
           }
@@ -106,7 +112,7 @@
     {
       "type": "paragraph",
       "variant": "data-note-lead",
-      "text": "**Looking for numbers?** Population, level bands and raid completion → [WoW Metrics](metrics.html) has the Dec 21 DistillNote census (10,644,902 characters, 10.7% at level 60, median 25) and the Dec 21 WoW Forever Progress reads at 22:07 CET (3,831 guilds with at least one kill; 65 cleared Barrow Deeps 9/9; 1,436 cleared Hyjal Summit 13/13; 2,802 Onyxia kills; 202,563 level-60 characters in 3,675 tracked guilds)."
+      "text": "**Looking for numbers?** Population, level bands and raid completion → [WoW Metrics](metrics.html) has the Dec 21 DistillNote census (read Dec 22: 10,644,902 characters, 10.7% at level 60, median 25) and the Dec 22 WoW Forever Progress reads at 09:10 CET (3,831 guilds with at least one kill; 77 cleared Barrow Deeps 9/9; 1,619 cleared Hyjal Summit 13/13; 2,837 Onyxia kills; 203,332 level-60 characters in 3,677 tracked guilds)."
     },
     {
       "type": "section",
@@ -130,13 +136,13 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Blizzard · Live hotfix + Dec 21 class announcement",
-            "tone": "live"
+            "text": "Blizzard · Dec 18 official notes + Dec 21 Mage announcement + Wowhead-reported live fixes",
+            "tone": "scheduled"
           },
-          "title": "December 18 hotfix stays live while Blizzard schedules Fire and Arcane Mage buffs for the weekly reset",
-          "meta": "Blizzard forum · Dec 18–21",
+          "title": "Blizzard schedules Fire and Arcane Mage buffs for the Dec 22–23 resets while unlisted Sonya and Shaper’s Terrace hotfixes draw notice",
+          "meta": "Blizzard forum / Wowhead · Dec 18–22",
           "badge": {
-            "text": "Live hotfix · Mage buffs scheduled",
+            "text": "Mage buffs scheduled · Dec 18 notes still latest official",
             "style": "status-badge",
             "tone": "scheduled"
           },
@@ -145,14 +151,9 @@
               "type": "delta_strip",
               "items": [
                 {
-                  "label": "Pyroblast (non-periodic)",
-                  "text": "Base impact damage",
-                  "value": "+11%"
-                },
-                {
-                  "label": "Fireball / Fire Blast / Scorch",
-                  "text": "Base damage or impact",
-                  "value": "+13% / +9% / +12%"
+                  "label": "Pyroblast / Fireball / Fire Blast / Scorch",
+                  "text": "Base impact or base damage",
+                  "value": "+11% / +13% / +9% / +12%"
                 },
                 {
                   "label": "Arcane Missiles / Blast / Wrath",
@@ -160,9 +161,14 @@
                   "value": "+13% / +14% / +19%"
                 },
                 {
-                  "label": "Dec 18 hotfix",
-                  "text": "Camping, Iron Will, loot",
-                  "value": "Live"
+                  "label": "Sonya Darkhallow · Shadow Sphere",
+                  "text": "Wowhead-reported live hotfix",
+                  "value": "−25%"
+                },
+                {
+                  "label": "Shaper’s Terrace Lashers",
+                  "text": "Wowhead-reported live hotfix",
+                  "value": "Poison Bolt added"
                 }
               ]
             },
@@ -170,18 +176,19 @@
               "type": "impact_row",
               "items": [
                 {
-                  "text": "Fire & Arcane Mage buffs with weekly reset",
+                  "text": "Fire & Arcane Mage buffs due with each region’s weekly reset",
                   "tone": "up"
                 },
                 {
-                  "text": "More class changes expected in January"
-                },
-                {
-                  "text": "Dec 18 hotfix still latest live"
-                },
-                {
-                  "text": "Frost not listed",
+                  "text": "Frost, Hunters and mana fixes not listed",
                   "tone": "warn"
+                },
+                {
+                  "text": "Sonya and Shaper’s Terrace changes reported live by Wowhead",
+                  "tone": "warn"
+                },
+                {
+                  "text": "Dec 18 notes still latest official"
                 }
               ]
             },
@@ -190,29 +197,29 @@
               "items": [
                 {
                   "label": "Mage tuning · announced Dec 21",
-                  "text": "Kaivax’s blue post says Blizzard will raise Fire and Arcane Mage damage with scheduled weekly maintenance in each region: Pyroblast (non-periodic) base impact damage +11%, Fire Blast base damage +9%, Fireball (non-periodic) base impact damage +13%, Scorch base damage +12%, Arcane Missiles base damage +13%, Arcane Blast base damage +14% and Arcane Wrath base damage +19%. The post says the changes are based on preliminary data and that Blizzard expects more class changes in January. The US thread is titled for Dec 22 and the EU thread for Dec 23; Frost is not listed."
+                  "text": "Kaivax’s blue post says Blizzard will raise Fire and Arcane Mage damage with scheduled weekly maintenance in each region: Pyroblast (non-periodic) base impact damage +11%, Fire Blast base damage +9%, Fireball (non-periodic) base impact damage +13%, Scorch base damage +12%, Arcane Missiles base damage +13%, Arcane Blast base damage +14% and Arcane Wrath base damage +19%. The post says the changes are based on preliminary data and that Blizzard expects more class changes in January. The US thread is titled for Dec 22 and the EU thread for Dec 23, matching each region’s weekly maintenance; Frost is not listed. By 09:10 CET on Dec 22 the US thread had 608 posts, 41,053 views and 1,110 likes, and the EU thread 188 posts, 5,083 views and 263 likes."
+                },
+                {
+                  "label": "Sonya Darkhallow · reported Dec 21",
+                  "text": "Wowhead reported a live hotfix that cuts Shadow Sphere damage by 25% in Sonya Darkhallow’s 25% health phase. That phase brings an add that deals pure magic damage and summons untargetable clones; Wowhead says 6–10 clones can be casting on the raid by the end, and groups often burst the add with consumables. Shadow Resistance and consumables still help, according to the report. The change is not listed in Blizzard’s official hotfix notes, whose latest entry is Dec 18."
+                },
+                {
+                  "label": "Shaper’s Terrace · reported Dec 21–22",
+                  "text": "Wowhead reported that the solo Mage gold farm in Shaper’s Terrace has been hotfixed. Lashers now have Poison Bolt, and players report other mobs gained ranged abilities. The old route used a jump over a green crystal formation near the last boss so pulled mobs had to run around it while the Mage killed them with area damage; Wowhead put the haul at around 150–180+ gold per hour. It follows last week’s Krol’dok Stronghold change. This change is also absent from the official Dec 18 notes."
                 },
                 {
                   "label": "Status at capture",
-                  "text": "By 22:07 CET on Dec 21, no newer official WoW: Forever hotfix had appeared on the Blizzard forum or official news page. The Dec 18 notes remain the latest live changes, and the Dec 19 team letter is still the newest official statement of direction. The letter thread had 696 posts, 51,178 views and 3,145 likes."
+                  "text": "By 09:10 CET on Dec 22, no newer official WoW: Forever hotfix thread had appeared, and the Dec 18 notes remained the latest live changes. The Dec 19 team letter is still the newest official statement of direction; its thread had 698 posts, 52,908 views and 3,167 likes. The Blizzard news page carried a general “Hotfixes: December 21, 2026” article for other WoW versions, with no WoW: Forever section. No Blizzard news article or forum blue post on the WoW Token had appeared either."
                 },
                 {
-                  "label": "Camping & classes (Dec 18)",
-                  "text": "Camping buffs now shift to 0 value while a similar non-Camping buff is active, stay in place and resume when that effect ends or is cancelled. Warrior Iron Will now grants its fear and stun reduction as intended."
-                },
-                {
-                  "label": "Dungeons, raids & items (Dec 18)",
-                  "text": "In Blackmaw Hold, multiple party members can loot the quest item for “The Reliquary of Tyr.” Shadowshard Fragments in Maraudon drop for every group member, player spells no longer behave erratically in Gadgetzan, and a bug affecting Ranged Attack Power set bonuses was fixed. In Barrow Deeps, players should no longer get stuck in combat in the Seat of the Raven after Sonya Darkhallow, and Cache of the Wardens now spawns unlocked and lootable by every encounter participant. The goblins of Powderfuse Port restored their Winter Wonderform."
-                },
-                {
-                  "label": "Mounts (Dec 18)",
-                  "text": "Paladins and Warlocks who completed their level 40 class quest but lack apprentice riding can now get training free from Danitha Morr in Bandarion Keep, Lord Grayson Shadowbreaker in Stormwind Cathedral, Zevrost in Orgrimmar or Ursula Deline at the Slaughtered Lamb in Stormwind, depending on faction and class."
+                  "label": "Dec 18 live context",
+                  "text": "The Dec 18 hotfix keeps Camping buffs in place at 0 value while a similar non-Camping buff is active, restores Warrior Iron Will’s fear and stun reduction, lets multiple party members loot “The Reliquary of Tyr” in Blackmaw Hold, makes Shadowshard Fragments drop for every group member in Maraudon, clears a Barrow Deeps combat bug after Sonya Darkhallow, unlocks Cache of the Wardens for all encounter participants, and gives free apprentice riding training to Paladins and Warlocks who finished their level 40 quest without it."
                 }
               ]
             },
             {
               "type": "source_line",
-              "text": "Sources: [Blizzard forum — WoW: Forever Hotfixes, December 18, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Blizzard forum — Mage Tuning Incoming, December 22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU forum — Mage Tuning Incoming, 23 December](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Icy Veins — Mage buffs, Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern — Mage buffs, Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
+              "text": "Sources: [Blizzard forum — WoW: Forever Hotfixes, December 18, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Blizzard forum — Mage Tuning Incoming, December 22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU forum — Mage Tuning Incoming, 23 December](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Wowhead — Eighth Boss of Barrow Deeps Nerfed, Dec 21](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead — Another Mage Gold Farm Removed, Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [Icy Veins — Mage buffs, Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern — Mage buffs, Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/) · [Blizzard — Hotfixes: December 21, 2026](https://news.blizzard.com/en-us/article/24315749/hotfixes-december-21-2026)"
             }
           ]
         },
@@ -233,8 +240,8 @@
               "kicker": {
                 "text": "Blizzard · Mage tuning · Confirmed"
               },
-              "title": "Fire and Arcane Mage buffs arrive with the weekly reset, and Blizzard promises another class pass in January",
-              "meta": "Blizzard forum / Icy Veins / Warcraft Tavern · Dec 21",
+              "title": "Fire and Arcane Mage buffs arrive with the weekly resets, and Blizzard promises another class pass in January",
+              "meta": "Blizzard forum / Wowhead / Icy Veins / Warcraft Tavern · Dec 21–22",
               "badge": {
                 "text": "Official · Dec 21",
                 "style": "status-badge",
@@ -245,14 +252,14 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Fire & Arcane buffs from +9% to +19%",
+                      "text": "Fire & Arcane base damage up 9% to 19%",
                       "tone": "up"
                     },
                     {
                       "text": "US reset Dec 22 · EU reset Dec 23"
                     },
                     {
-                      "text": "More class changes in January"
+                      "text": "More class changes expected in January"
                     },
                     {
                       "text": "Frost not included",
@@ -267,7 +274,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The US blue post is titled “Mage Tuning Incoming - December 22” and the EU mirror “Mage Tuning Incoming - 23 December,” matching each region’s weekly maintenance. Icy Veins and Warcraft Tavern both covered the announcement on Dec 21; Warcraft Tavern described Arcane and Fire as two of the lowest-performing DPS specializations in the new raids. By 22:07 CET the US thread had 225 posts, 20,674 views and 416 likes, and the EU thread had 87 posts, 2,263 views and 92 likes. Replies press for Frost and Hunter changes, raise mana costs and long-fight sustain, and argue the percentage increases miss underlying problems; some call the buffs only a first step. [Icy Veins · Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern · Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
+                  "text": "The US blue post is titled “Mage Tuning Incoming - December 22” and the EU mirror “Mage Tuning Incoming - 23 December,” matching each region’s weekly maintenance. Wowhead, Icy Veins and Warcraft Tavern covered the announcement on Dec 21; Warcraft Tavern described Arcane and Fire as two of the lowest-performing DPS specializations in the new raids. The post changes base damage only and does not mention spell-power scaling or ranks. At 09:10 CET on Dec 22 the buffs were still scheduled rather than live, with the US reset later that day and the EU reset on Dec 23, and the official WoW: Forever hotfix notes still ended on Dec 18. By then the US thread had 608 posts, 41,053 views and 1,110 likes, and the EU thread 188 posts, 5,083 views and 263 likes. Replies press for Frost and Hunter changes, raise mana costs and long-fight sustain, and argue the percentage increases miss the underlying problems; others welcome the pass and ask for more in January. [Wowhead · Dec 21](https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317) · [Icy Veins · Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern · Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
                 },
                 {
                   "type": "source_row",
@@ -279,6 +286,10 @@
                     {
                       "label": "EU blue post · Dec 21",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109"
+                    },
+                    {
+                      "label": "Wowhead · Dec 21",
+                      "href": "https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317"
                     },
                     {
                       "label": "Icy Veins · Dec 21",
@@ -298,10 +309,11 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Blizzard developers on X / Wowhead · No plans confirmed"
+                "text": "Blizzard developers on X / Wowhead / IGN · No plans reaffirmed",
+                "tone": "community"
               },
               "title": "Blizzard developers say there are still no plans for a WoW Token or boosts in Forever",
-              "meta": "Wowhead / Developer posts on X · Dec 21",
+              "meta": "Wowhead / IGN / Developer posts on X · Dec 21–22",
               "badge": {
                 "text": "Developer statements · Dec 21",
                 "style": "status-badge",
@@ -328,16 +340,16 @@
                 },
                 {
                   "type": "quote",
-                  "text": "“Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game.” — Wowhead, Dec 21"
+                  "text": "“Thanks for the pings over the weekend, all. As we said back at BlizzCon, we have no plans for a WoW Token or level boosts.” — Clay Stone, Associate Production Director, Dec 21, as quoted by IGN"
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the rumor on X. The article says the WoW Token has appeared in the Forever database since the first public build, 1.60.1.69876, and that no new token was added in a later build; it lists item 122270 as the auction-house version and item 122284 as the non-auction-house version. Wowhead gave the live build at its report as 1.60.1.71542 and the PTR build as 1.60.2.71567. On the forums, “There they confirmed no WoW Token in Forever” (27 posts, 494 views, 33 likes) linked the article, while “Wow token is not coming stop spreading misinformation” reached 78 posts, 1,363 views and 68 likes. The US token thread reached 305 posts, 4,859 views and 539 likes, the EU thread 111 posts, 5,821 views and 163 likes, the petition 181 posts, 1,826 views and 529 likes, and “Busy dad <3 Wow Token” 401 posts, 1,980 views and 1,010 likes. By 22:07 CET, neither the Blizzard news page nor the official forums carried a blue post announcing a token."
+                  "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the rumor on X. The article says the WoW Token has appeared in the Forever database since the first public build, 1.60.1.69876, and that no new token was added in a later build; it lists item 122270 as the auction-house version and item 122284 as the non-auction-house version. Wowhead gave the live build at its report as 1.60.1.71542 and the PTR build as 1.60.2.71567. IGN’s article, updated Dec 22, quotes Stone explaining that data from other versions of the game sits in WoW Forever because of the shared codebase and that this entry has been in the files since the September beta; IGN notes that Stone stopped short of saying the token would never be added. On the forums, “There they confirmed no WoW Token in Forever” reached 75 posts, 1,851 views and 77 likes, and “Wow token is not coming stop spreading misinformation” reached 81 posts, 1,535 views and 74 likes. The US token thread reached 317 posts, 5,114 views and 545 likes, the EU thread 111 posts, 5,923 views and 164 likes, the petition 223 posts, 2,610 views and 616 likes, “The WOW token is a bad idea” 142 posts, 1,265 views and 148 likes, and “Busy dad <3 Wow Token” 660 posts, 3,457 views and 1,271 likes. The EU thread “Finally! Thank you Blizz” reached 174 posts, 1,015 views and 97 likes, with an author arguing a token would help players short on time. By 09:10 CET, neither the Blizzard news page nor the official forums carried a blue post announcing a token."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Wowhead — Blizzard Once Again Confirms No Plans, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [US token thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread — Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Wow Token Petition — Dec 21](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [Busy dad token thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664) · [Confirmed thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/there-they-confirmed-no-wow-token-in-forever/2457871) · [Misinformation thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/wow-token-is-not-coming-stop-spreading-misinformation/2457325)"
+                  "text": "Sources: [Wowhead — Blizzard Once Again Confirms No Plans, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [IGN — No, the WoW Token Isn’t Coming, Dec 21–22](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least) · [US token thread — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread — Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Wow Token Petition — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [Bad idea thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2457194) · [Busy dad thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664) · [Finally! Thank you Blizz — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653016) · [Confirmed thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/there-they-confirmed-no-wow-token-in-forever/2457871) · [Misinformation thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/wow-token-is-not-coming-stop-spreading-misinformation/2457325)"
                 }
               ]
             },
@@ -351,8 +363,8 @@
                 "text": "Context · Endgame beyond raids and horizontal progression",
                 "tone": "community"
               },
-              "title": "Non-raiders ask what Forever offers at 60 as arena and horizontal-progression threads grow",
-              "meta": "WoW: Forever forum · Dec 18–21",
+              "title": "Non-raiders keep asking what Forever offers at 60 as endgame and SoD comparisons grow",
+              "meta": "WoW: Forever forum · Dec 18–22",
               "badge": {
                 "text": "Debate · no change live",
                 "style": "status-badge",
@@ -372,19 +384,18 @@
                       "text": "Arenas proposed for non-raiders"
                     },
                     {
-                      "text": "Chore and bag burden",
-                      "tone": "warn"
+                      "text": "SoD and Classic Era comparisons rising"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Don’t raid? Then Forever has no endgame for you” (62 posts, 479 views, 40 likes) argues that players who do not raid are left with four battlegrounds on repeat and proposes arenas that award the same Honor with no separate gear or currency. “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 877 views and 116 likes, “I’m kinda fed up” has 23 posts, 530 views and 36 likes, and “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” reached 199 posts, 3,460 views and 264 likes. “End game with horizontal progression” (87 posts, 920 views, 43 likes) asks what players do outside raids and argues legacy points, crafting and reputation mostly nudge power upward. Episode 10’s horizontal gear pitch remains a proposal with no release date."
+                  "text": "“Don’t raid? Then Forever has no endgame for you” grew to 139 posts, 1,669 views and 131 likes, arguing that players who do not raid are left with four battlegrounds on repeat and proposing arenas that award the same Honor with no separate gear or currency. “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 922 views and 117 likes, “I’m kinda fed up” has 25 posts, 649 views and 40 likes, and “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” reached 199 posts, 3,517 views and 264 likes. “End game with horizontal progression” reached 94 posts, 998 views and 44 likes, asking what players do outside raids and arguing legacy points, crafting and reputation mostly nudge power upward. The EU thread “Forever has no endgame for solo players beyond 5-man dungeons” reached 38 posts, 665 views and 34 likes, pointing at the raid ID system and premade battlegrounds. Overnight comparisons with earlier versions grew too: “Was SoD Better than Forever?” has 137 posts, 2,914 views and 443 likes, “SOD, Unironically, Did it Better” 43 posts, 415 views and 38 likes, and “Classic Era Already Exist” 39 posts, 362 views and 39 likes. Episode 10’s horizontal gear pitch remains a proposal with no release date. [WoW: Forever Metrics](metrics.html)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Don’t raid thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457927) · [Where is Forever thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457534) · [I’m kinda fed up — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457531) · [Endgame thread — Dec 18–21](https://us.forums.blizzard.com/en/wow/t/endgame-is-so-shallow-where-is-the-horizonal-progression-bilzz-sold-us-on/2455282) · [Horizontal progression — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456640) · [Official podcast thread — Dec 17](https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059)"
+                  "text": "Sources: [Don’t raid thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457927) · [Where is Forever thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457534) · [I’m kinda fed up — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457531) · [Endgame thread — Dec 18–21](https://us.forums.blizzard.com/en/wow/t/endgame-is-so-shallow-where-is-the-horizonal-progression-bilzz-sold-us-on/2455282) · [Horizontal progression — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/2456640) · [EU solo endgame — Dec 14–22](https://eu.forums.blizzard.com/en/wow/t/650885) · [Was SoD Better — Dec 10–22](https://us.forums.blizzard.com/en/wow/t/2445538) · [SOD Did it Better — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458353) · [Classic Era Already Exist — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458348) · [Official podcast thread — Dec 17](https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059)"
                 }
               ]
             },
@@ -394,12 +405,12 @@
                 "official-card"
               ],
               "kicker": {
-                "text": "Blizzard forum + Icy Veins · Raid tuning · Context"
+                "text": "Blizzard forum / Wowhead / Icy Veins / WoW Forever Progress · Raid tuning · Context"
               },
-              "title": "Blizzard’s raid cuts keep adding clears while players split over easy bosses and Umbrinoth’s loot",
-              "meta": "Blizzard forum / Icy Veins / WoW Forever Progress · Dec 16–21",
+              "title": "An unlisted Sonya Darkhallow nerf and rising clears sharpen the easy-raids argument",
+              "meta": "Blizzard forum / Wowhead / WoW Forever Progress · Dec 16–22",
               "badge": {
-                "text": "Confirmed · Umbrinoth exempt",
+                "text": "Confirmed raid cuts · Sonya change reported by Wowhead",
                 "style": "status-badge",
                 "tone": "official"
               },
@@ -414,11 +425,11 @@
                       "text": "Umbrinoth untouched"
                     },
                     {
-                      "text": "Optional challenge",
-                      "tone": "up"
+                      "text": "Sonya Shadow Sphere −25% reported by Wowhead",
+                      "tone": "warn"
                     },
                     {
-                      "text": "65 Barrow 9/9 clears"
+                      "text": "77 Barrow 9/9 clears"
                     }
                   ]
                 },
@@ -429,7 +440,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Blizzard’s Dec 16 raid adjustments post said Hyjal Summit and Barrow Deeps launched harder and more consumable-hungry than intended, announced further health and damage reductions across almost every encounter in both raids, and exempted Umbrinoth. Icy Veins returned to that split on Dec 20 with a guide to Umbrinoth’s mechanics, noting the Pit Lord keeps his original tuning and has an enrage timer that raid logs cited there put near 8 minutes and 30 seconds. On Dec 21 a new forum thread argued that best-in-slot loot on an optional challenge boss makes no sense (1 post, 85 views, 1 like). The tracker now shows 65 guilds cleared Barrow Deeps 9/9, 1,436 Hyjal Summit 13/13 and 2,802 Onyxia kills; see [WoW: Forever Metrics](metrics.html)."
+                  "text": "Blizzard’s Dec 16 raid adjustments post said Hyjal Summit and Barrow Deeps launched harder and more consumable-hungry than intended, announced further health and damage reductions across almost every encounter in both raids, and exempted Umbrinoth. Icy Veins returned to that split on Dec 20 with a guide to Umbrinoth’s mechanics, noting the Pit Lord keeps his original tuning and has an enrage timer that raid logs cited there put near 8 minutes and 30 seconds. On Dec 21, Wowhead reported a separate live hotfix cutting Shadow Sphere damage by 25% on Sonya Darkhallow, the eighth boss of Barrow Deeps; Blizzard had not listed that change in its official notes by capture. On Dec 22 a new forum thread, “Everything Easy = Dead Game,” reached 112 posts, 838 views and 117 likes and argued that frictionless content kills long-term motivation, while “Barrow Deeps is an absolute joke now” reached 119 posts, 4,104 views and 237 likes and “Over-nerfed raids way too easy, this is not acceptable” has 33 posts, 506 views and 36 likes. The tracker from Dec 22 09:10 CET shows 77 guilds cleared Barrow Deeps 9/9, 1,619 Hyjal Summit 13/13, 2,837 Onyxia kills and 79 Umbrinoth kills, with 3,831 guilds holding at least one raid kill; see [WoW: Forever Metrics](metrics.html)."
                 },
                 {
                   "type": "source_row",
@@ -439,12 +450,20 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302"
                     },
                     {
+                      "label": "Wowhead Sonya hotfix · Dec 21",
+                      "href": "https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318"
+                    },
+                    {
                       "label": "Icy Veins Umbrinoth guide · Dec 20",
                       "href": "https://www.icy-veins.com/wow-forever/news/blizzard-wont-nerf-wow-forevers-secret-boss-heres-how-to-beat-umbrinoth/"
                     },
                     {
-                      "label": "Umbrinoth loot thread · Dec 21",
-                      "href": "https://us.forums.blizzard.com/en/wow/t/2457550"
+                      "label": "Everything Easy thread · Dec 22",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2458298"
+                    },
+                    {
+                      "label": "WoW: Forever Metrics",
+                      "href": "metrics.html"
                     }
                   ]
                 }
@@ -460,7 +479,7 @@
                 "tone": "community"
               },
               "title": "Hardcore launch worries stay on layering, respawns and social aggro before Feb 4",
-              "meta": "Icy Veins / WoW Forever News / Official forums · Dec 20–21",
+              "meta": "Icy Veins / WoW Forever News / Official forums · Dec 20–22",
               "badge": {
                 "text": "Pending · PvP rules only",
                 "style": "status-badge",
@@ -490,11 +509,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Icy Veins reported on Dec 20 that players preparing for Forever Hardcore fear unfair deaths from hyperspawns, layer changes during combat and mobs that attach to nearby players when someone flees a cave. The article notes Blizzard’s announced rules require typing /pvp before flagging and add a /makgora duel to the death, which addresses PvP exposure but not the layering complaints. WoW Forever News published a briefing on the same Icy Veins report. On Dec 21, “Layering still busted” (7 posts, 79 views, 2 likes) and the EU thread “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 44 views) kept the concern active, while the older “Are you excited for Hardcore mode?” thread has 69 posts, 527 views and 48 likes with route plans and advice to finish a normal level-60 first. Blizzard’s date remains Feb 4 at 3:00 p.m. PST."
+                  "text": "Icy Veins reported on Dec 20 that players preparing for Forever Hardcore fear unfair deaths from hyperspawns, layer changes during combat and mobs that attach to nearby players when someone flees a cave. The article notes Blizzard’s announced rules require typing /pvp before flagging and add a /makgora duel to the death, which addresses PvP exposure but not the layering complaints. WoW Forever News published a briefing on the same Icy Veins report. Forum threads kept the issues visible into Dec 22: “Layering still busted” has 7 posts, 80 views and 2 likes; the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” has 10 posts and 67 views; the EU “RP and RP-PVP are slowly being strangled by this dumb layer system” has 10 posts, 274 views and 16 likes; and a new EU thread, “Fix Layers on Elwyn on the RPPVP realm,” has 1 post, 15 views and 1 like. “Are you excited for Hardcore mode?” reached 77 posts, 696 views and 53 likes, with route plans and advice to finish a normal level-60 first. Blizzard’s official date remains Feb 4 at 3:00 p.m. PST."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Icy Veins — Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing — Dec 20](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210) · [Layering thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU layering thread — Dec 21](https://eu.forums.blizzard.com/en/wow/t/they-steal-errrr-jerrrbssss-layering-issue/653118) · [Hardcore thread — Dec 19–20](https://us.forums.blizzard.com/en/wow/t/are-you-excited-for-hardcore-mode/2455903)"
+                  "text": "Sources: [Icy Veins — Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing — Dec 20](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210) · [Layering thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU layering thread — Dec 21](https://eu.forums.blizzard.com/en/wow/t/they-steal-errrr-jerrrbssss-layering-issue/653118) · [EU RP layering thread — Dec 13–21](https://eu.forums.blizzard.com/en/wow/t/650699) · [EU Elwyn layers thread — Dec 22](https://eu.forums.blizzard.com/en/wow/t/653186) · [Hardcore thread — Dec 19–22](https://us.forums.blizzard.com/en/wow/t/are-you-excited-for-hardcore-mode/2455903)"
                 }
               ]
             },
@@ -504,13 +523,13 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Community · Economy and population",
+                "text": "Community & press · Economy and gold farms",
                 "tone": "community"
               },
-              "title": "Dungeon XP, gold costs and quit claims keep economy threads at the top of the forum",
-              "meta": "WoW: Forever forum · Dec 13–21",
+              "title": "Mage farm nerfs and Zul’Farrak gold threads keep economy complaints loud after the token answer",
+              "meta": "Wowhead / WoW: Forever forum · Dec 21–22",
               "badge": {
-                "text": "Debate · no change live",
+                "text": "Debate · unlisted hotfix",
                 "style": "status-badge",
                 "tone": "debate"
               },
@@ -519,14 +538,14 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Epic riding cost questioned",
+                      "text": "Shaper’s Terrace Mage farm nerfed, Wowhead reports",
                       "tone": "warn"
                     },
                     {
-                      "text": "Dungeon XP petition at 6,942 posts"
+                      "text": "Zul’Farrak raw-gold farming questioned"
                     },
                     {
-                      "text": "Botting and RMT reports active"
+                      "text": "Epic riding cost thread at 153 posts"
                     },
                     {
                       "text": "Quit-rate title is a player claim",
@@ -537,11 +556,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“The majority WANTS increased dungeon XP” is the largest active thread in this set at 6,942 posts, 93,936 views and 9,388 likes, with “Middle Ground for Dungeon XP” (45 posts, 337 views, 66 likes) proposing a Legacy Point tier and “Why am I being forced to grind dungeons for gold?” (9 posts, 454 views, 11 likes) complaining about quest gold. “Lower epic riding cost” reached 82 posts, 1,202 views and 78 likes, “Want to give my friend 1200g for his epic mount/gear for christmas” has 43 posts, 1,405 views and 48 likes, and “The bots have hit forever hard” has 48 posts, 775 views and 18 likes. “Actions Taken Against Botting and RMT,” a long-running moderation thread, reached 643 posts, 53,412 views and 1,753 likes. “36% Have Quit Already” reached 671 posts, 15,309 views and 1,578 likes; its title is a player claim, not a Blizzard measurement. DistillNote’s Dec 21 census separately counts 10,644,902 characters on [WoW: Forever Metrics](metrics.html)."
+                  "text": "Wowhead reported that Shaper’s Terrace Lashers now have Poison Bolt and that players report other mobs gained ranged abilities, ending a solo Mage farm that used the green crystal formation near the last boss and reportedly brought in around 150–180+ gold per hour. The report follows last week’s Krol’dok Stronghold fix by adding ranged attacks to some creatures, and the Shaper’s Terrace change is not in Blizzard’s Dec 18 official notes. Forum threads stayed on the theme: “Why is every mage farm nerfed but ZF remains?” has 29 posts, 731 views and 18 likes; the EU “Zul’Farrak is causing irreparable damage to the economy” has 89 posts, 640 views and 44 likes, with the author counting characters farming Zul’Farrak on EU PvP Alliance late on Dec 21; “Major trading bot problem on the auction house with proposed solution” has 3 posts and 57 views; and “Gold for PVP” has 6 posts and 118 views. “Lower epic riding cost” reached 153 posts, 1,933 views and 140 likes, arguing that players who reached 60 late face slower gold income. “The majority WANTS increased dungeon XP” remains the largest thread in this set at 6,949 posts, 94,332 views and 9,423 likes. “The bots have hit forever hard” has 48 posts, 780 views and 18 likes, and “Actions Taken Against Botting and RMT” reached 644 posts, 53,554 views and 1,755 likes. “36% Have Quit Already” reached 694 posts, 15,694 views and 1,588 likes; its title is a player claim, not a Blizzard measurement. [WoW: Forever Metrics](metrics.html) counts 10.64 million characters in the separate DistillNote census."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Majority wants dungeon XP — Dec 21](https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555) · [Middle Ground for Dungeon XP — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457374) · [Dungeon gold thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457583) · [Lower epic riding cost — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457430) · [1200g gift thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457403) · [Bots thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457326) · [Actions against botting — Dec 21](https://us.forums.blizzard.com/en/wow/t/actions-taken-against-botting-and-rmt/2368705) · [36% thread — Dec 13–21](https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316)"
+                  "text": "Sources: [Wowhead — Shaper’s Terrace hotfix, Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [ZF thread — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458251) · [EU ZF economy thread — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653141) · [Auction bot thread — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458404) · [Gold for PVP — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458342) · [Lower epic riding cost — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457430) · [Majority wants dungeon XP — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555) · [Bots thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457326) · [Actions against botting — Dec 22](https://us.forums.blizzard.com/en/wow/t/actions-taken-against-botting-and-rmt/2368705) · [36% thread — Dec 13–21](https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316)"
                 }
               ]
             }
@@ -557,35 +576,35 @@
           "type": "video_grid",
           "items": [
             {
-              "id": "5dG5qEKwTYg",
-              "title": "Stop Panicking About the WoW Forever Token",
-              "meta": "Kinzo · Dec 21, 2026 · ~2.4K views at capture · Analysis/Opinion",
-              "why": "A short analysis video arguing the datamine is not evidence of a launch. Its description says the creator checked December 2023 Season of Discovery client files, found the same WoW Token entries, and notes the token never went live in SoD; it links public client archives, the WoWhead interview recap and the WoW Forever Token database history. The shared-client explanation matches the point Wowhead later reported from Blizzard developers. The video itself is creator analysis; it is not a Blizzard statement."
+              "id": "zleDfZ2p86s",
+              "title": "WoW Forever Mage Buffs (Is Mage Fixed?)",
+              "meta": "Liljaina · Dec 21, 2026 · ~20.2K views at capture · Analysis/Opinion",
+              "why": "A 16-minute breakdown of the seven base-damage buffs with chapters covering the catch in “base” damage, Fire and Arcane combinations, Frost getting nothing, mana and PvP. Its description cites the Dec 22 blue post, foreverchanges.pro spellbook data, the creator’s Dec 18 in-game tooltips and Warcraft Logs Barrow Deeps DPS checked Dec 18, and states that the percentages are the creator’s own math. Treat the geared numbers as creator calculations, not Blizzard figures."
             },
             {
-              "id": "ydx7Z6TfJxo",
-              "title": "The WoW Token Is Coming?! Blizzard's Double Standards | Today in WoW Forever - No-Nonsense News",
-              "meta": "RampageWoW · Dec 21, 2026 · ~2.6K views at capture · Analysis/Opinion",
-              "why": "A daily news episode that examines the WoW Token discovery, its history back to the beta, Blizzard’s earlier statements, gold-buying and RMT concerns, gathering profession prices, server problems and the upcoming Hardcore ruleset. Chapter markers split the history from the opinion sections. It was published before Wowhead reported the developers’ Dec 21 statements, so treat its open question about the token as analysis from that earlier point in the day."
+              "id": "yb1DocwIU30",
+              "title": "BLIZZARD CONFIRMA LOS CAMBIOS AL MAGO Y EL RECHAZO AL TOKEN PARA WOW FOREVER",
+              "meta": "AlterTime WoW Forever · Dec 21, 2026 · ~6.5K views at capture · Analysis/Opinion",
+              "why": "A Spanish-language video from the AlterTime Blizzard fansite summarizing the Mage tuning announcement and Blizzard’s rejection of the WoW Token. The description frames it as a review of what Blizzard has said on both topics; it is creator commentary on official statements, not a new announcement."
+            },
+            {
+              "id": "k8fcwkJxiAk",
+              "title": "La POLÉMICA del WoW TOKEN en WoW FOREVER",
+              "meta": "Jabo · Dec 21, 2026 · ~14.4K views at capture · Analysis/Opinion",
+              "why": "A Spanish-language analysis of the token controversy that lists its sources in the description: both Wowhead Forever item pages, the earlier Clay Stone and Nora Mills interview, beta datamining and the official forum threads. The creator says he separates facts from speculation and calls the token’s addition unannounced at the time of publishing. It is opinion and analysis, not reporting of a new Blizzard statement."
             },
             {
               "id": "bvXGcPsvZEM",
               "title": "Blizzard Finally Responds to the WoW Token Datamine",
-              "meta": "Xaryu · Dec 21, 2026 · ~11.9K views at capture · Analysis/Opinion",
-              "why": "A reaction video published after Wowhead reported Blizzard developers’ Dec 21 statements on the WoW Token. The title frames it as the developers’ response to the datamine; the description contains channel links and no additional source notes. Treat it as creator commentary on a confirmed developer statement, not a new announcement."
-            },
-            {
-              "id": "DLhwYUzwDpM",
-              "title": "Mage Buffs / WoW Token / Streamers Ruining WoW Forever - Update",
-              "meta": "Supatease · Dec 21, 2026 · ~810 views at capture · Analysis/Opinion",
-              "why": "An update video whose title lists three topics from the current cycle: the new Mage buffs, the WoW Token response and streamer conduct in WoW Forever. The description contains only hashtags and no chapters or source list, so the video is listed as creator analysis of those topics; check the official Mage thread and Wowhead report for the primary details."
+              "meta": "Xaryu · Dec 21, 2026 · ~159K views at capture · Community reaction",
+              "why": "A reaction video published after Wowhead reported the Dec 21 developer statements on the WoW Token. The description contains only channel and sponsor links, with no chapters or source list. It is listed as community reaction to the Wowhead report, not as an independent source for what Blizzard said."
             }
           ]
         },
         {
           "type": "paragraph",
           "variant": "data-note",
-          "text": "**How videos are screened:** each watch page’s title, description and chapter list were checked; only videos discussing named official posts, public client data or documented community threads without fabricated leaks, reuploads or pure rage-bait are listed. All four are classified Analysis/Opinion. View counts are approximate at capture at 22:07 CET on Dec 21, 2026."
+          "text": "**How videos are screened:** each watch page’s title, description and chapter list were checked. Only videos discussing named official posts, public client data or documented community threads without fabricated leaks, reuploads or pure rage-bait are listed. All four are published Dec 21, 2026 on YouTube and are classified Analysis/Opinion except Xaryu’s, which is labeled Community reaction. View counts are approximate at capture at 09:10 CET on Dec 22, 2026; no video is presented as an official Blizzard channel upload."
         },
         {
           "type": "subhead",
@@ -605,7 +624,7 @@
                 "text": "Blizzard · Mage tuning"
               },
               "title": "Mage buffs show targeted class tuning continues even as the team promises a slower cadence",
-              "meta": "Blizzard forum · Dec 21",
+              "meta": "Blizzard forum · Dec 21–22",
               "blocks": [
                 {
                   "type": "quote",
@@ -614,11 +633,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The Dec 21 post is the first new official WoW: Forever class-tuning announcement since the Dec 18 hotfix and the Dec 19 letter. It raises seven Fire and Arcane abilities by 9% to 19% for the weekly reset, leaves Frost out, and says more class changes are expected in January. Icy Veins and Warcraft Tavern both framed the buffs as a response to Mage performance in the new raids; Warcraft Tavern called Arcane and Fire two of the lowest-performing DPS specializations. For players, the signal is that Blizzard is still willing to tune individual specs before the holidays while it resists the broader, more frequent change pace it promised to slow. Hunters, Warlocks, Priests and PvP players who asked for changes in the same window got a January promise rather than a date."
+                  "text": "The Dec 21 post is the first new official WoW: Forever class-tuning announcement since the Dec 18 hotfix and the Dec 19 letter. It raises seven Fire and Arcane abilities by 9% to 19% of base damage for each region’s weekly maintenance, leaves Frost out, and says more class changes are expected in January. Wowhead, Icy Veins and Warcraft Tavern covered the announcement on Dec 21; Warcraft Tavern called Arcane and Fire two of the lowest-performing DPS specializations in the new raids. At 09:10 CET on Dec 22 the buffs were still waiting on the US reset later that day and the EU reset on Dec 23. The US thread had reached 608 posts, 41,053 views and 1,110 likes, and replies show what the post left open: Frost buffs, Hunter mana, sustain across long fights and PvP balance. The signal is that Blizzard will still tune individual specs before the holidays while promising a slower overall change pace; Hunters, Warlocks, Priests and PvP players who asked for changes in the same window got a January promise rather than a date."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Blizzard — Mage Tuning Incoming, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU forum — Mage Tuning Incoming, 23 December](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Icy Veins — Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern — Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
+                  "text": "Sources: [Blizzard — Mage Tuning Incoming, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU forum — Mage Tuning Incoming, 23 December](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Wowhead — Mage buffs, Dec 21](https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317) · [Icy Veins — Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern — Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)"
                 }
               ]
             },
@@ -628,10 +647,10 @@
                 "official-card"
               ],
               "kicker": {
-                "text": "Blizzard · Patch cadence"
+                "text": "Blizzard · Patch cadence and communication"
               },
-              "title": "The Dec 19 letter remains the newest statement of direction while its thread keeps growing",
-              "meta": "Blizzard · Dec 19–21",
+              "title": "The Dec 19 letter remains the newest statement of direction while players track unlisted changes through Wowhead",
+              "meta": "Blizzard / Wowhead · Dec 19–22",
               "blocks": [
                 {
                   "type": "quote",
@@ -640,11 +659,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The Dec 19 letter followed a month of large adjustments that included raid health cuts, class passes and the herb economy buff. It says the team intends a slower pace and will discuss future content and systems in the new year. By 22:07 CET on Dec 21 the thread had 696 posts, 51,178 views and 3,145 likes. The Dec 21 Mage tuning blue post was the only newer official WoW: Forever development post checked; the Dec 18 hotfix remained the latest live change set and no new Blizzard news article had appeared. For players, the signal is that another broad balance or economy change is not promised on a daily schedule, while PvP, loot and endgame complaints still have no scheduled fix in the letter. The Dec 21 Mage buffs sit inside that promise as a narrow, scheduled exception."
+                  "text": "The Dec 19 letter followed a month of large adjustments that included raid health cuts, class passes and the herb economy buff. It says the team intends a slower pace and will discuss future content and systems in the new year. By 09:10 CET on Dec 22 the thread had 698 posts, 52,908 views and 3,167 likes, up from 696 posts, 51,178 views and 3,145 likes at the previous capture. The Dec 21 Mage tuning blue post was the only newer official WoW: Forever development post checked; the Dec 18 hotfix remained the latest live change set, and the Blizzard news page’s Dec 21 hotfix article did not include Forever. The gap matters for players: Wowhead reported live Sonya Darkhallow and Shaper’s Terrace changes on Dec 21–22 that did not appear in Blizzard’s official notes by capture, so the community is relying on third-party reports for some live tuning. The practical signal is that another broad balance or economy change is not promised on a daily schedule, while PvP, loot and endgame complaints still have no scheduled fix in the letter."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Blizzard — A Letter From the WoW Forever Team, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Blizzard — Mage Tuning Incoming, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)"
+                  "text": "Sources: [Blizzard — A Letter From the WoW Forever Team, Dec 19](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Blizzard — Mage Tuning Incoming, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Blizzard — Hotfixes: December 21, 2026](https://news.blizzard.com/en-us/article/24315749/hotfixes-december-21-2026) · [Wowhead — Sonya hotfix, Dec 21](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead — Shaper’s Terrace hotfix, Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321)"
                 }
               ]
             },
@@ -654,23 +673,23 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Blizzard developers on X · Reported by Wowhead"
+                "text": "Blizzard developers on X · Reported by Wowhead and IGN"
               },
               "title": "The token answer moves the question from whether files exist to whether ‘no plans’ will hold",
-              "meta": "Wowhead · Dec 21",
+              "meta": "Wowhead / IGN · Dec 21–22",
               "blocks": [
                 {
                   "type": "quote",
-                  "text": "“Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game.” — Wowhead, Dec 21"
+                  "text": "“We gain tremendous benefits from being on a shared codebase with other versions of WoW, but that does mean that data from other versions of the game also exists in WoW Forever.” — Clay Stone, Dec 21, as quoted by IGN"
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Wowhead reports that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone both addressed the rumor on X and that no new token was added. The article traces both item entries to the game’s first public build and notes that WoW runs on multiple versions and clients whose files can overlap, so an item in the data does not mean it is intended for Forever. That answers the immediate question about a surprise addition, but it does not bind future decisions; forum replies already point to past Blizzard reversals on tokens and boosts. The practical signal for players is that the item page is not an announcement, and any change to gold or subscription rules would still need its own official post."
+                  "text": "Wowhead reports that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone both addressed the rumor on X and that no new token was added. The article traces both item entries to the game’s first public build and notes that WoW runs on multiple versions and clients whose files can overlap, so an item in the data does not mean it is intended for Forever. Stone added that this particular entry has been in the files since the September beta. That answers the immediate question about a surprise addition, and IGN notes that he stopped short of ruling it out permanently; forum replies already point to past Blizzard reversals on tokens and boosts. The practical signal for players is that the item page is not an announcement, and any change to gold or subscription rules would still need its own official post."
                 },
                 {
                   "type": "source_line",
-                  "text": "Source: [Wowhead — Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316)"
+                  "text": "Sources: [Wowhead — Blizzard Once Again Confirms No Plans, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [IGN — No, the WoW Token Isn’t Coming, Dec 21–22](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least)"
                 }
               ]
             }
@@ -710,7 +729,7 @@
                 "text": "Theme 01 · Mage tuning and class balance",
                 "tone": "community"
               },
-              "title": "Mage buffs land while Frost, Hunters and mana complaints wait for January",
+              "title": "Mage buffs open a fight over mana, Frost and Hunters",
               "badge": {
                 "text": "Active",
                 "style": "pill",
@@ -720,11 +739,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Kaivax’s Dec 21 post raises seven Fire and Arcane abilities by 9% to 19% for the weekly reset and promises more class changes in January. The US thread reached 225 posts, 20,674 views and 416 likes by 22:07 CET, and the EU mirror 87 posts, 2,263 views and 92 likes. Replies press for Frost buffs, complain about mana costs and long-fight sustain, and ask why Hunters remain unaddressed: “Hunter Mana.. Fix it” has 19 posts, 82 views and 19 likes, “What’s the f point of playing Hunter anymore?” has 9 posts, 141 views and 5 likes, “Hunter Nerfs” has 65 posts, 933 views and 115 likes, and “Hunter mana in WoW Forever: the data, the history, and a two-part fix” has 259 posts, 3,664 views and 363 likes. Other class threads pull in opposite directions: “Shadow priests and warlocks need a nerf” reached 116 posts, 489 views and 71 likes, “Revert the Stamina Buffs” has 34 posts, 329 views and 13 likes, “Mages in an OP state right now” has 16 posts, 374 views and 15 likes, and “Holy Paladin – Healing Throughput, Mana Costs, and Raid Balance” has 8 posts, 89 views. No Frost, Hunter, Warlock or Priest changes appear in the Dec 21 blue post."
+                  "text": "Kaivax’s Dec 21 post raises seven Fire and Arcane abilities by 9% to 19% of base damage for the weekly reset and promises more class changes in January. The US thread reached 608 posts, 41,053 views and 1,110 likes by 09:10 CET on Dec 22, and the EU mirror reached 188 posts, 5,083 views and 263 likes. Replies press for Frost buffs, complain about mana costs and long-fight sustain, and ask why Hunters remain unaddressed: “Hunter Mana.. Fix it” has 88 posts, 390 views and 56 likes, “Hunter Nerfs” has 66 posts, 998 views and 119 likes, and a new “Hunter patch notes (wish list)” thread has 17 posts, 173 views and 10 likes. Frost threads arrived overnight: “Fix Frost you cowards” (37 posts, 429 views, 17 likes), “Ode to the current Frost Mage Tragedy” (24 posts, 240 views, 17 likes) and the EU “Blizzard, you forgot Frost Mage” (1 post, 33 views, 1 like). Other class threads pull in opposite directions: “Shadow priests and warlocks need a nerf” reached 140 posts, 831 views and 87 likes, “Revert the Stamina Buffs” has 45 posts, 494 views and 24 likes, “Mage buffs too OP?” has 27 posts, 475 views and 25 likes, and “Holy Paladin – Healing Throughput, Mana Costs, and Raid Balance” has 46 posts, 581 views and 44 likes. No Frost, Hunter, Warlock or Priest changes appear in the Dec 21 blue post. [WoW: Forever Metrics](metrics.html)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Mage Tuning US — Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Mage Tuning EU — Dec 21](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Hunter Mana — Dec 21](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [Hunter Nerfs — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457380) · [Hunter mana data — Dec 14–21](https://us.forums.blizzard.com/en/wow/t/hunter-mana-in-wow-forever-the-data-the-history-and-a-two-part-fix/2450080) · [Shadow priests and warlocks — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457915) · [Revert the Stamina Buffs — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457809) · [Holy Paladin feedback — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457852)"
+                  "text": "Sources: [Mage Tuning US — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Mage Tuning EU — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Hunter Mana — Dec 21](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [Hunter Nerfs — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457380) · [Hunter wish list — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458362) · [Fix Frost — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457996) · [Ode to Frost — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457987) · [EU forgot Frost — Dec 22](https://eu.forums.blizzard.com/en/wow/t/653184) · [Shadow priests and warlocks — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457915) · [Revert Stamina — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457809) · [Mage buffs too OP — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2458059) · [Holy Paladin feedback — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457852)"
                 }
               ]
             },
@@ -748,11 +767,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Posts linking the Wowhead Forever WoW Token pages began on the evening of Dec 20 and spread across both official forums. After Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone reaffirmed no plans for a token or boosts on X, the US thread stood at 305 posts, 4,859 views and 539 likes and the EU thread at 111 posts, 5,821 views and 163 likes. Opposition threads remained busy: “Wow Token Petition” reached 181 posts, 1,826 views and 529 likes, “The WOW token is a bad idea” has 140 posts, 1,212 views and 146 likes, and “I will quit if Wow Token happens” has 10 posts, 125 views and 9 likes. On the other side, “Busy dad <3 Wow Token” reached 401 posts, 1,980 views and 1,010 likes, with the author asking for a blue reply and arguing that official token money would be better than buying from illicit sellers. “Wow token is not coming stop spreading misinformation” has 78 posts, 1,363 views and 68 likes, and “There they confirmed no WoW Token in Forever” has 27 posts, 494 views and 33 likes. By 22:07 CET, Blizzard had still not posted a news article or a blue post about the token."
+                  "text": "Posts linking the Wowhead Forever WoW Token pages began on the evening of Dec 20 and spread across both official forums. After Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone reaffirmed no plans for a token or boosts on X, the US thread stood at 317 posts, 5,114 views and 545 likes and the EU thread at 111 posts, 5,923 views and 164 likes. Opposition threads remained busy: “Wow Token Petition” reached 223 posts, 2,610 views and 616 likes, “The WOW token is a bad idea” has 142 posts, 1,265 views and 148 likes, and the EU “How many of you will quit WoW forever?” has 89 posts, 684 views and 65 likes. On the other side, “Busy dad <3 Wow Token” reached 660 posts, 3,457 views and 1,271 likes, with the author asking for a blue reply and arguing that official token money would be better than buying from illicit sellers; the EU thread “Finally! Thank you Blizz” reached 174 posts, 1,015 views and 97 likes with an author welcoming a token for players short on time. “Wow token is not coming stop spreading misinformation” has 81 posts, 1,535 views and 74 likes, and “There they confirmed no WoW Token in Forever” has 75 posts, 1,851 views and 77 likes. IGN updated its Dec 21 article on Dec 22 and noted that Clay Stone stopped short of saying the token would never be added. By 09:10 CET, Blizzard had still not posted a news article or a blue post about the token."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Wowhead confirmation — Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [US token thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread — Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Wow Token Petition — Dec 21](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [The WOW token is a bad idea — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2457194) · [I will quit thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457685) · [Busy dad thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664) · [Misinformation thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/wow-token-is-not-coming-stop-spreading-misinformation/2457325)"
+                  "text": "Sources: [Wowhead confirmation — Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [IGN — Dec 21–22](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least) · [US token thread — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread — Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Wow Token Petition — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [The WOW token is a bad idea — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2457194) · [EU quit thread — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653094) · [Busy dad thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664) · [EU Finally! Thank you Blizz — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653016) · [Misinformation thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/wow-token-is-not-coming-stop-spreading-misinformation/2457325) · [Confirmed thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/there-they-confirmed-no-wow-token-in-forever/2457871)"
                 }
               ]
             },
@@ -766,7 +785,7 @@
                 "text": "Theme 03 · Raid difficulty and endgame",
                 "tone": "community"
               },
-              "title": "With 65 Barrow clears, players argue over easy bosses and what comes after raids",
+              "title": "With 77 Barrow clears, players argue over easy bosses and what comes after raids",
               "badge": {
                 "text": "Split",
                 "style": "pill",
@@ -776,11 +795,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Barrow Deeps is an absolute joke now” has 119 posts, 4,072 views and 235 likes; “Over-nerfed raids way too easy, this is not acceptable” has 33 posts, 490 views and 35 likes, and “Raids felt way better before the latest nerf” has 3 posts, 150 views and 3 likes. “Raid Nerfs: A Step in the Right Direction” (3 posts, 76 views, 1 like) welcomes the shift, and “Umbrinoth being an ‘optional challenge boss’ but having bis loot makes zero sense” (1 post, 85 views, 1 like) points at the exempt boss. The tracker explains part of the reaction: 65 guilds cleared Barrow Deeps 9/9 by 22:07 CET on Dec 21, up from 57 earlier in the day, 1,436 cleared Hyjal Summit 13/13, up from 1,323, and 2,802 killed Onyxia, with 3,831 guilds holding at least one raid kill. Endgame threads broaden the complaint: “Don’t raid? Then Forever has no endgame for you” has 62 posts, 479 views and 40 likes, “Where is the ‘Forever’ in WoW: Forever?” has 48 posts, 877 views and 116 likes, “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” has 199 posts, 3,460 views and 264 likes, and “End game with horizontal progression” has 87 posts, 920 views and 43 likes. [WoW: Forever Metrics](metrics.html)"
+                  "text": "“Barrow Deeps is an absolute joke now” has 119 posts, 4,104 views and 237 likes; “Over-nerfed raids way too easy, this is not acceptable” has 33 posts, 506 views and 36 likes, and “Raids felt way better before the latest nerf” has 3 posts, 153 views and 3 likes. “Raid Nerfs: A Step in the Right Direction” (3 posts, 77 views, 1 like) welcomes the shift, while “Umbrinoth being an ‘optional challenge boss’ but having bis loot makes zero sense” (1 post, 86 views, 1 like) points at the exempt boss. Overnight the complaint broadened: “Everything Easy = Dead Game” reached 112 posts, 838 views and 117 likes, “WoW Forever: A Failure or Work in Progress?” reached 40 posts, 599 views and 49 likes, and “You dont want to play forever” reached 71 posts, 768 views and 71 likes. The tracker explains part of the reaction: 77 guilds cleared Barrow Deeps 9/9 by 09:10 CET on Dec 22, up from 65 at the previous capture, 1,619 cleared Hyjal Summit 13/13, up from 1,436, and 2,837 killed Onyxia, up from 2,802, with 3,831 guilds holding at least one raid kill. Wowhead also reported a live 25% cut to Sonya Darkhallow’s Shadow Sphere on Dec 21 that Blizzard has not listed in its official notes. Endgame threads broaden the complaint: “Don’t raid? Then Forever has no endgame for you” has 139 posts, 1,672 views and 131 likes, “Where is the ‘Forever’ in WoW: Forever?” has 48 posts, 922 views and 117 likes, “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” has 199 posts, 3,517 views and 264 likes, and “End game with horizontal progression” has 94 posts, 998 views and 44 likes. [WoW: Forever Metrics](metrics.html)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Barrow Deeps is an absolute joke now — Dec 17–21](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Over-nerfed raids — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457553) · [Raids felt way better before — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457538) · [Step in the right direction — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457530) · [Umbrinoth loot thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457550) · [Don’t raid thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457927) · [Where is Forever thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457534) · [Endgame thread — Dec 18–21](https://us.forums.blizzard.com/en/wow/t/endgame-is-so-shallow-where-is-the-horizonal-progression-bilzz-sold-us-on/2455282) · [Horizontal progression — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456640)"
+                  "text": "Sources: [Barrow Deeps is an absolute joke now — Dec 17–21](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Over-nerfed raids — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457553) · [Raids felt way better before — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457538) · [Step in the right direction — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457530) · [Umbrinoth loot thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457550) · [Everything Easy — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458298) · [Failure or Work in Progress — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2458063) · [You dont want to play forever — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2458029) · [Wowhead Sonya hotfix — Dec 21](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Don’t raid thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457927) · [Where is Forever thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457534) · [Endgame thread — Dec 18–21](https://us.forums.blizzard.com/en/wow/t/endgame-is-so-shallow-where-is-the-horizonal-progression-bilzz-sold-us-on/2455282) · [Horizontal progression — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/2456640)"
                 }
               ]
             },
@@ -804,11 +823,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“ATTN all PVPers” reached 71 posts, 1,690 views and 216 likes, listing class balance, broken queues, the rank system, PvP gear and a claim that no one is working on PvP. “Streamer Sodapoppin Griefing AB on stream is WoW Forever in a nutshell” has 177 posts, 4,525 views and 290 likes; its author accuses the streamer of not trying in Arathi Basin and asks Blizzard to fix win trading. “Alliance Now Co-Ordinating Losses in AB Matches” (104 posts, 1,915 views, 108 likes), “BG update!” (67 posts, 1,588 views, 67 likes) and “World buffs ruin the game” (95 posts, 1,492 views, 161 likes) add complaints about premades, queues and buffs. EU threads press the same points: “EU PvP – Blizzard, the current state of PvP in WoW Forever is unacceptable” has 29 posts, 568 views and 66 likes, “Alliance abusing addons to queue for BGS together” has 22 posts, 151 views and 11 likes, and “Exploiting Battlegrounds Needs a Fix!” has 76 posts, 1,559 views and 174 likes. Smaller threads ask for dishonorable kills and bounties (64 posts, 495 views, 43 likes), attention to AFK PvP (31 posts, 348 views, 23 likes) and MMR in battlegrounds (7 posts, 30 views, 2 likes). Neither the Dec 18 hotfix, the Dec 19 letter nor the Dec 21 Mage post includes PvP changes."
+                  "text": "“ATTN all PVPers” reached 71 posts, 1,707 views and 216 likes, listing class balance, broken queues, the rank system, PvP gear and a claim that no one is working on PvP. “Streamer Sodapoppin Griefing AB on stream is WoW Forever in a nutshell” has 177 posts, 4,653 views and 291 likes; its author accuses the streamer of not trying in Arathi Basin and asks Blizzard to fix win trading. “Alliance Now Co-Ordinating Losses in AB Matches” (104 posts, 1,931 views, 108 likes), “BG update!” (74 posts, 1,831 views, 74 likes) and “World buffs ruin the game” (122 posts, 2,069 views, 214 likes) add complaints about premades, queues and buffs. EU threads press the same points: “EU PvP – Blizzard, the current state of PvP in WoW Forever is unacceptable” has 41 posts, 803 views and 91 likes, “Alliance abusing addons to queue for BGS together” has 31 posts, 296 views and 14 likes, and “Exploiting Battlegrounds Needs a Fix!” has 77 posts, 1,623 views and 175 likes. A new EU thread, “Fix Battlegrounds or byebye,” reached 45 posts, 283 views and 13 likes; its author describes 40-minute-plus queues for AB and Alterac, eight WSG matches stomped by premades and five of eight with no kills. A new US thread, “Blizzard, PvP Battleground queues need a serious look urgently,” has 12 posts, 278 views and 14 likes. Smaller threads ask for dishonorable kills and bounties (111 posts, 711 views, 74 likes), attention to AFK PvP (31 posts, 358 views, 23 likes) and MMR in battlegrounds (22 posts, 213 views, 5 likes). Neither the Dec 18 hotfix, the Dec 19 letter nor the Dec 21 Mage post includes PvP changes."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [ATTN all PVPers — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456717) · [Alliance AB thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456536) · [BG update — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456646) · [World buffs thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457368) · [EU PvP thread — Dec 20–21](https://eu.forums.blizzard.com/en/wow/t/652658) · [EU addon queue thread — Dec 21](https://eu.forums.blizzard.com/en/wow/t/alliance-abusing-addons-to-queue-for-bgs-together/653051) · [EU exploiting battlegrounds — Dec 10–21](https://eu.forums.blizzard.com/en/wow/t/exploiting-battlegrounds-needs-a-fix/649901) · [Dishonorable kills — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456893) · [AFK PvP — Dec 20](https://us.forums.blizzard.com/en/wow/t/2456962) · [MMR thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/introduce-mmr-to-battlegrounds/2457990)"
+                  "text": "Sources: [ATTN all PVPers — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456717) · [Alliance AB thread — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456536) · [BG update — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/2456646) · [World buffs thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457368) · [EU PvP thread — Dec 20–22](https://eu.forums.blizzard.com/en/wow/t/652658) · [EU addon queue thread — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/alliance-abusing-addons-to-queue-for-bgs-together/653051) · [EU exploiting battlegrounds — Dec 10–22](https://eu.forums.blizzard.com/en/wow/t/exploiting-battlegrounds-needs-a-fix/649901) · [EU Fix Battlegrounds — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653130) · [US BG queues thread — Dec 20–22](https://us.forums.blizzard.com/en/wow/t/2457226) · [Dishonorable kills — Dec 20–21](https://us.forums.blizzard.com/en/wow/t/2456893) · [AFK PvP — Dec 20](https://us.forums.blizzard.com/en/wow/t/2456962) · [MMR thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/introduce-mmr-to-battlegrounds/2457990)"
                 }
               ]
             },
@@ -822,7 +841,7 @@
                 "text": "Theme 05 · Gold, bots and population claims",
                 "tone": "community"
               },
-              "title": "Epic riding costs, dungeon XP and bot reports keep economy threads hot",
+              "title": "Mage farm nerfs, Zul’Farrak gold and riding costs keep economy threads hot",
               "badge": {
                 "text": "Contested",
                 "style": "pill",
@@ -832,11 +851,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“The majority WANTS increased dungeon XP” is the largest active thread in this set at 6,942 posts, 93,936 views and 9,388 likes; “Middle Ground for Dungeon XP” (45 posts, 337 views, 66 likes) proposes making increased dungeon XP a Legacy Point tier, and “Why am I being forced to grind dungeons for gold?” (9 posts, 454 views, 11 likes) complains that quest gold feels too low. “Lower epic riding cost” reached 82 posts, 1,202 views and 78 likes, arguing that players who reached 60 late face slower gold income after farming methods were reduced. “Want to give my friend 1200g for his epic mount/gear for christmas” (43 posts, 1,405 views, 48 likes) asks whether a large gift between friends could trigger gold-buyer flags. “The bots have hit forever hard” (48 posts, 775 views, 18 likes) describes a row of similarly named Dwarf Hunters, and “Actions Taken Against Botting and RMT” reached 643 posts, 53,412 views and 1,753 likes. “36% Have Quit Already” reached 671 posts, 15,309 views and 1,578 likes; its title is a player claim, and earlier third-party tracker figures cited on the forum are not confirmed by Blizzard. [WoW: Forever Metrics](metrics.html) counts 10.64 million characters in the separate DistillNote census."
+                  "text": "Wowhead reported that the Shaper’s Terrace Mage farm is the latest to draw a live fix: Lashers now have Poison Bolt and players report other mobs gained ranged abilities, ending a route that relied on jumping over a green crystal formation near the last boss for around 150–180+ gold per hour. “Why is every mage farm nerfed but ZF remains?” has 29 posts, 731 views and 18 likes, while the EU thread “Zul’Farrak is causing irreparable damage to the economy” reached 89 posts, 640 views and 44 likes with the author listing characters farming raw gold on EU PvP Alliance late on Dec 21. “The majority WANTS increased dungeon XP” is the largest active thread in this set at 6,949 posts, 94,332 views and 9,423 likes; “Middle Ground for Dungeon XP” (45 posts, 342 views, 67 likes) proposes a Legacy Point tier and “Why am I being forced to grind dungeons for gold?” (9 posts, 460 views, 11 likes) complains about quest gold. “Lower epic riding cost” reached 153 posts, 1,933 views and 140 likes, arguing that players who reached 60 late face slower gold income after farming methods were reduced. “Want to give my friend 1200g for his epic mount/gear for christmas” has 43 posts, 1,425 views and 48 likes. “The bots have hit forever hard” has 48 posts, 780 views and 18 likes, and “Actions Taken Against Botting and RMT” reached 644 posts, 53,554 views and 1,755 likes. “36% Have Quit Already” reached 694 posts, 15,694 views and 1,588 likes; its title is a player claim, not a Blizzard measurement, and earlier third-party tracker figures cited on the forum are not confirmed by Blizzard. [WoW: Forever Metrics](metrics.html) counts 10.64 million characters in the separate DistillNote census."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Majority wants dungeon XP — Dec 21](https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555) · [Middle Ground for Dungeon XP — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457374) · [Dungeon gold thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457583) · [Lower epic riding cost — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457430) · [1200g gift thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457403) · [Bots thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457326) · [Actions against botting — Dec 21](https://us.forums.blizzard.com/en/wow/t/actions-taken-against-botting-and-rmt/2368705) · [36% thread — Dec 13–21](https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316)"
+                  "text": "Sources: [Wowhead — Shaper’s Terrace hotfix, Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [ZF thread — Dec 22](https://us.forums.blizzard.com/en/wow/t/2458251) · [EU ZF economy thread — Dec 21–22](https://eu.forums.blizzard.com/en/wow/t/653141) · [Majority wants dungeon XP — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555) · [Middle Ground for Dungeon XP — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457374) · [Dungeon gold thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457583) · [Lower epic riding cost — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/2457430) · [1200g gift thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457403) · [Bots thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/2457326) · [Actions against botting — Dec 22](https://us.forums.blizzard.com/en/wow/t/actions-taken-against-botting-and-rmt/2368705) · [36% thread — Dec 13–21](https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316)"
                 }
               ]
             },
@@ -860,11 +879,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The Dec 19 letter thread grew to 696 posts, 51,178 views and 3,145 likes by 22:07 CET on Dec 21, up from 681 posts, 48,590 views and 3,057 likes at the previous capture. Replies still debate whether a quieter schedule means relief or neglect, and the Dec 21 Mage tuning post gave players one concrete change to react to. On Hardcore, “Are you excited for Hardcore mode?” has 69 posts, 527 views and 48 likes, with route planning and advice to finish a normal level-60 first. Icy Veins reported on Dec 20 that other players fear unfair deaths from fast respawns, layer swaps during combat and social aggro; Blizzard’s announced /pvp flagging and /makgora duel rules do not address layering. New threads “Layering still busted” (7 posts, 79 views, 2 likes) and the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 44 views) keep the issue visible, alongside the EU thread “RP and RP-PVP are slowly being strangled by this dumb layer system” (8 posts, 243 views, 15 likes). Blizzard’s official Hardcore date remains Feb 4 at 3:00 p.m. PST."
+                  "text": "The Dec 19 letter thread grew to 698 posts, 52,908 views and 3,167 likes by 09:10 CET on Dec 22, up from 696 posts, 51,178 views and 3,145 likes at the previous capture. Replies still debate whether a quieter schedule means relief or neglect, and the Dec 21 Mage tuning post gave players one concrete change to react to while Wowhead reported live Sonya and Shaper’s Terrace changes that the official notes had not listed. On Hardcore, “Are you excited for Hardcore mode?” has 77 posts, 696 views and 53 likes, with route planning and advice to finish a normal level-60 first. Icy Veins reported on Dec 20 that other players fear unfair deaths from fast respawns, layer swaps during combat and social aggro; Blizzard’s announced /pvp flagging and /makgora duel rules do not address layering. New and ongoing threads keep the issue visible: “Layering still busted” (7 posts, 80 views, 2 likes), the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 67 views), the EU “RP and RP-PVP are slowly being strangled by this dumb layer system” (10 posts, 274 views, 16 likes) and the Dec 22 EU “Fix Layers on Elwyn on the RPPVP realm” (1 post, 15 views, 1 like). Blizzard’s official Hardcore date remains Feb 4 at 3:00 p.m. PST."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Official letter thread — Dec 19–21](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Mage Tuning thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Hardcore thread — Dec 19–20](https://us.forums.blizzard.com/en/wow/t/are-you-excited-for-hardcore-mode/2455903) · [Icy Veins Hardcore report — Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing — Dec 20](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Layering thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU layering thread — Dec 21](https://eu.forums.blizzard.com/en/wow/t/they-steal-errrr-jerrrbssss-layering-issue/653118) · [EU RP layering thread — Dec 13–21](https://eu.forums.blizzard.com/en/wow/t/650699)"
+                  "text": "Sources: [Official letter thread — Dec 19–21](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660) · [Mage Tuning thread — Dec 21–22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Hardcore thread — Dec 19–22](https://us.forums.blizzard.com/en/wow/t/are-you-excited-for-hardcore-mode/2455903) · [Icy Veins Hardcore report — Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing — Dec 20](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Layering thread — Dec 21](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU layering thread — Dec 21](https://eu.forums.blizzard.com/en/wow/t/they-steal-errrr-jerrrbssss-layering-issue/653118) · [EU RP layering thread — Dec 13–21](https://eu.forums.blizzard.com/en/wow/t/650699) · [EU Elwyn layers thread — Dec 22](https://eu.forums.blizzard.com/en/wow/t/653186)"
                 }
               ]
             }
@@ -874,37 +893,37 @@
           "type": "deep_summary",
           "id": "deep-summary",
           "title_id": "deep-summary-title",
-          "title": "Deep Summary — A Token Answer, Scheduled Mage Buffs and a Wider Endgame Argument",
-          "intro": "The last 24 hours brought two clear official developments: a Kaivax blue post on Dec 21 scheduled Fire and Arcane Mage buffs for the weekly reset, and developers said on X, as reported by Wowhead, that there are no plans for a WoW Token or boosts. The Dec 18 hotfix remains the latest live change set. Forum energy stayed on raid clears, endgame beyond raids, PvP fairness, gold costs and Hardcore layering. [Mage tuning blue post, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Wowhead token report, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [Dec 18 hotfix notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [WoW: Forever Metrics](metrics.html)",
+          "title": "Deep Summary — Mage Buffs Before the Reset, Unlisted Hotfixes and a Longer Endgame Argument",
+          "intro": "The last 24 hours brought one scheduled official change and one official answer: Kaivax posted on Dec 21 that Fire and Arcane Mage buffs will arrive with each region’s weekly maintenance, and developers said on X, as reported by Wowhead and IGN, that there are no plans for a WoW Token or boosts. Wowhead also reported two live changes that Blizzard’s official notes had not listed by capture, a 25% Shadow Sphere cut for Sonya Darkhallow and the end of the Shaper’s Terrace Mage farm. The Dec 18 hotfix remains the latest official live change set. Forum energy stayed on the Mage thread, the token debate, raid clears, endgame beyond raids, PvP fairness, gold farms and Hardcore layering. [Mage tuning blue post, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Wowhead token report, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [Wowhead Sonya hotfix, Dec 21](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead Shaper’s Terrace hotfix, Dec 21–22](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [Dec 18 hotfix notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [WoW: Forever Metrics](metrics.html)",
           "takeaways": [
             {
               "num": "01",
               "title": "The token answer came from developers on X, and it leaves trust in ‘no plans’ as the open question.",
-              "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the token rumor on X and again said there are no plans for a WoW Token or boosts. Wowhead also said no new token was added: both item entries date to the first public build, 1.60.1.69876, while the live build was 1.60.1.71542 and the PTR build was 1.60.2.71567. The forum reaction was split even after the report: “Wow Token Petition” reached 181 posts, 1,826 views and 529 likes, “Busy dad <3 Wow Token” reached 401 posts, 1,980 views and 1,010 likes, and “Wow token is not coming stop spreading misinformation” reached 78 posts, 1,363 views and 68 likes. Players are weighing whether to trust that a shared-client item page cannot become a shop feature later. The answer settles the immediate alarm; it does not settle the longer record of Blizzard changing course on tokens in other versions. [Wowhead, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [US token thread](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535)",
+              "text": "Wowhead reported on Dec 21 that Principal Game Designer Johnny Cash and Associate Production Director Clay Stone addressed the token rumor on X and again said there are no plans for a WoW Token or boosts. Wowhead also said no new token was added: both item entries date to the first public build, 1.60.1.69876, while the live build was 1.60.1.71542 and the PTR build was 1.60.2.71567. IGN’s Dec 21–22 article quotes Stone explaining that data from other versions sits in the shared codebase and that this entry has been in the files since the September beta; IGN notes that he stopped short of saying never. The forum reaction was split even after the report: “Wow Token Petition” reached 223 posts, 2,610 views and 616 likes, “Busy dad <3 Wow Token” reached 660 posts, 3,457 views and 1,271 likes, the EU “Finally! Thank you Blizz” reached 174 posts, 1,015 views and 97 likes, and “Wow token is not coming stop spreading misinformation” reached 81 posts, 1,535 views and 74 likes. Players are weighing whether to trust that a shared-client item page cannot become a shop feature later. The answer settles the immediate alarm; it does not settle the longer record of Blizzard changing course on tokens in other versions. [Wowhead, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [IGN, Dec 21–22](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least) · [US token thread](https://us.forums.blizzard.com/en/wow/t/wow-token-added-to-game-files/2457123) · [EU token thread](https://eu.forums.blizzard.com/en/wow/t/wow-token-datamined-in-wow-forever/652775) · [Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535)",
               "tag": "Monetization trust"
             },
             {
               "num": "02",
-              "title": "Mage buffs show Blizzard is still tuning specs inside its slower-change promise; Frost, Hunters and mana complaints remain unresolved.",
-              "text": "The Dec 21 blue post raises seven Fire and Arcane abilities by 9% to 19% for the weekly reset and promises more class changes in January. The US thread drew 225 posts, 20,674 views and 416 likes and the EU thread 87 posts, 2,263 views and 92 likes. Frost is absent, and replies quickly turned to mana costs, long-fight sustain and Hunters: “Hunter Mana.. Fix it” has 19 posts, 82 views and 19 likes, “What’s the f point of playing Hunter anymore?” has 9 posts, 141 views and 5 likes, and “Hunter Nerfs” has 65 posts, 933 views and 115 likes. Meanwhile “Shadow priests and warlocks need a nerf” reached 116 posts, 489 views and 71 likes. Raid spots and class identity are on the line before the holidays: a narrow buff answers Mage damage numbers while leaving Frost, Hunter and mana complaints to January. [Mage tuning thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Icy Veins, Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern, Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)",
+              "title": "Mage buffs show Blizzard is still tuning specs inside its slower-change promise; mana, Frost and Hunter complaints remain unresolved.",
+              "text": "The Dec 21 blue post raises seven Fire and Arcane abilities by 9% to 19% of base damage for each region’s weekly maintenance and promises more class changes in January. The US thread drew 608 posts, 41,053 views and 1,110 likes by 09:10 CET on Dec 22, and the EU thread 188 posts, 5,083 views and 263 likes. At capture the buffs were still scheduled, not live, with the US reset later on Dec 22 and the EU reset on Dec 23. Frost is absent, and replies turned quickly to mana costs, long-fight sustain and Hunters: “Hunter Mana.. Fix it” has 88 posts, 390 views and 56 likes, “Hunter Nerfs” has 66 posts, 998 views and 119 likes, and new Frost threads include “Fix Frost you cowards” (37 posts, 429 views, 17 likes) and “Ode to the current Frost Mage Tragedy” (24 posts, 240 views, 17 likes). Meanwhile “Shadow priests and warlocks need a nerf” reached 140 posts, 831 views and 87 likes. Raid spots and class identity are on the line before the holidays: a narrow base-damage buff answers Mage numbers while leaving Frost, Hunter and mana complaints to January. [Mage tuning thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Wowhead, Dec 21](https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317) · [Icy Veins, Dec 21](https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/) · [Warcraft Tavern, Dec 21](https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever/)",
               "tag": "Class tuning"
             },
             {
               "num": "03",
-              "title": "The raid argument has widened from boss difficulty to what endgame exists outside raids.",
-              "text": "By 22:07 CET on Dec 21, WoW Forever Progress showed 65 guilds cleared in Barrow Deeps 9/9, 1,436 in Hyjal Summit 13/13 and 2,802 Onyxia kills, with 3,831 guilds holding at least one raid kill. “Barrow Deeps is an absolute joke now” (119 posts, 4,072 views, 235 likes) and “Over-nerfed raids way too easy, this is not acceptable” (33 posts, 490 views, 35 likes) call the cuts excessive, while “Raid Nerfs: A Step in the Right Direction” (3 posts) welcomes easier access. Non-raiders have their own complaint: “Don’t raid? Then Forever has no endgame for you” (62 posts, 479 views, 40 likes) proposes arenas, “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 877 views and 116 likes, and “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” reached 199 posts, 3,460 views and 264 likes. Retention after the first raid tier is the open question: fast clears satisfy players who wanted raiding back, while players asking for a reason to log in outside raid night still wait. [WoW: Forever Metrics](metrics.html) · [Barrow Deeps thread](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Don’t raid thread](https://us.forums.blizzard.com/en/wow/t/2457927) · [Where is Forever thread](https://us.forums.blizzard.com/en/wow/t/2457534)",
+              "title": "The raid argument has widened from boss difficulty to what endgame exists outside raids, and two unlisted hotfixes feed the ‘too easy’ side.",
+              "text": "By 09:10 CET on Dec 22, WoW Forever Progress showed 77 guilds cleared in Barrow Deeps 9/9, 1,619 in Hyjal Summit 13/13 and 2,837 Onyxia kills, with 3,831 guilds holding at least one raid kill; Umbrinoth kills reached 79. Wowhead reported on Dec 21 that a live hotfix cut Shadow Sphere damage by 25% on Sonya Darkhallow, and on Dec 21–22 that the Shaper’s Terrace Mage gold farm was hotfixed; neither change appeared in Blizzard’s official notes by capture, which still ended Dec 18. Forum threads split on the result: “Barrow Deeps is an absolute joke now” (119 posts, 4,104 views, 237 likes) and “Over-nerfed raids way too easy, this is not acceptable” (33 posts, 506 views, 36 likes) call the cuts excessive, while “Raid Nerfs: A Step in the Right Direction” (3 posts) welcomes easier access and “Everything Easy = Dead Game” (112 posts, 838 views, 117 likes) argues frictionless content hurts longevity. Non-raiders have their own complaint: “Don’t raid? Then Forever has no endgame for you” (139 posts, 1,672 views, 131 likes) proposes arenas, “Where is the ‘Forever’ in WoW: Forever?” reached 48 posts, 922 views and 117 likes, and “Endgame is so shallow, where is the horizonal progression Bilzz sold us on?” reached 199 posts, 3,517 views and 264 likes. Retention after the first raid tier is the open question: fast clears satisfy players who wanted raiding back, while players asking for a reason to log in outside raid night still wait. [WoW: Forever Metrics](metrics.html) · [Wowhead Sonya hotfix](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead Shaper’s Terrace hotfix](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [Barrow Deeps thread](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Everything Easy thread](https://us.forums.blizzard.com/en/wow/t/2458298) · [Don’t raid thread](https://us.forums.blizzard.com/en/wow/t/2457927)",
               "tag": "Raid and endgame"
             },
             {
               "num": "04",
-              "title": "PvP complaints center on whether matches are fair, and none of this week’s official changes touch them.",
-              "text": "“ATTN all PVPers” (71 posts, 1,690 views, 216 likes) lists queues, class balance, ranks and gear as failures; “Streamer Sodapoppin Griefing AB on stream is WoW Forever in a nutshell” reached 177 posts, 4,525 views and 290 likes over an accusation of not trying in Arathi Basin and a call to fix win trading. “Alliance Now Co-Ordinating Losses in AB Matches” (104 posts, 1,915 views, 108 likes) and “BG update!” (67 posts, 1,588 views, 67 likes) describe premades and queue problems, while EU threads add addon-assisted premade queues (22 posts, 151 views, 11 likes) and battleground exploitation (76 posts, 1,559 views, 174 likes). Neither the Dec 18 hotfix, the Dec 19 letter nor the Dec 21 Mage post includes PvP changes. Rank and honor progression feel legitimate only if matchmaking and enforcement complaints get an answer; none is scheduled. [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread](https://us.forums.blizzard.com/en/wow/t/2456717) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/652658) · [Exploiting Battlegrounds](https://eu.forums.blizzard.com/en/wow/t/exploiting-battlegrounds-needs-a-fix/649901)",
+              "title": "PvP complaints center on whether matches are fair, and none of the official changes in this window touch them.",
+              "text": "“ATTN all PVPers” (71 posts, 1,707 views, 216 likes) lists queues, class balance, ranks and gear as failures; “Streamer Sodapoppin Griefing AB on stream is WoW Forever in a nutshell” reached 177 posts, 4,653 views and 291 likes over an accusation of not trying in Arathi Basin and a call to fix win trading. “Alliance Now Co-Ordinating Losses in AB Matches” (104 posts, 1,931 views, 108 likes) and “BG update!” (74 posts, 1,831 views, 74 likes) describe premades and queue problems, while “World buffs ruin the game” reached 122 posts, 2,069 views and 214 likes. EU threads add addon-assisted premade queues (31 posts, 296 views, 14 likes) and battleground exploitation (77 posts, 1,623 views, 175 likes); a new EU thread, “Fix Battlegrounds or byebye,” reached 45 posts, 283 views and 13 likes with one player describing 40-minute-plus queues and premade stomps. Neither the Dec 18 hotfix, the Dec 19 letter nor the Dec 21 Mage post includes PvP changes. Rank and honor progression feel legitimate only if matchmaking and enforcement complaints get an answer; none is scheduled. [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread](https://us.forums.blizzard.com/en/wow/t/2456717) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/652658) · [EU Fix Battlegrounds](https://eu.forums.blizzard.com/en/wow/t/653130) · [Exploiting Battlegrounds](https://eu.forums.blizzard.com/en/wow/t/exploiting-battlegrounds-needs-a-fix/649901)",
               "tag": "PvP integrity"
             },
             {
               "num": "05",
               "title": "Hardcore arrives in February with permanent death, so layering and respawn worries carry more weight than usual.",
-              "text": "Icy Veins reported on Dec 20 that players preparing for Forever Hardcore worry about hyperspawns, layer swaps during combat and mobs attaching to nearby players when someone flees a cave. Blizzard’s announced rules require typing /pvp before flagging and add a /makgora duel to the death, which addresses PvP exposure but not layering. “Layering still busted” (7 posts, 79 views, 2 likes), the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 44 views) and the EU “RP and RP-PVP are slowly being strangled by this dumb layer system” (8 posts, 243 views, 15 likes) keep the concern visible, while “Are you excited for Hardcore mode?” (69 posts, 527 views, 48 likes) shows players planning routes and advising a normal level-60 first. Blizzard’s date remains Feb 4 at 3:00 p.m. PST. With one life per character, how the launch handles respawns and layer changes will decide whether deaths feel earned or arbitrary. [Icy Veins, Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210)",
+              "text": "Icy Veins reported on Dec 20 that players preparing for Forever Hardcore worry about hyperspawns, layer swaps during combat and mobs attaching to nearby players when someone flees a cave. Blizzard’s announced rules require typing /pvp before flagging and add a /makgora duel to the death, which addresses PvP exposure but not layering. “Layering still busted” (7 posts, 80 views, 2 likes), the EU “They Steal Errrr Jerrrbssss! (Layering Issue)” (10 posts, 67 views), the EU “RP and RP-PVP are slowly being strangled by this dumb layer system” (10 posts, 274 views, 16 likes) and the new EU “Fix Layers on Elwyn on the RPPVP realm” (1 post, 15 views, 1 like) keep the concern visible, while “Are you excited for Hardcore mode?” (77 posts, 696 views, 53 likes) shows players planning routes and advising a normal level-60 first. Blizzard’s date remains Feb 4 at 3:00 p.m. PST. With one life per character, how the launch handles respawns and layer changes will decide whether deaths feel earned or arbitrary. [Icy Veins, Dec 20](https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/) · [WoW Forever News briefing](https://wow-forever.news/articles/wow-forever-hardcore-launch-player-concerns-about-respawns-and-layering-d8c59410e2c7) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU RP layering thread](https://eu.forums.blizzard.com/en/wow/t/650699) · [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210)",
               "tag": "Hardcore readiness"
             }
           ],
@@ -912,11 +931,11 @@
             "type": "watch_next",
             "title": "What to watch next",
             "items": [
-              "Whether any new Blizzard news article or hotfix lands after the Dec 21 Mage tuning post, and whether the January class pass gets a date. [Mage tuning thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Dec 18 hotfix notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)",
-              "Whether the January class pass addresses Frost, Hunter mana or PvP changes, or leaves those threads waiting. [Hunter Mana thread](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932)",
-              "How the weekly reset changes the tracker on [WoW Metrics](metrics.html): whether Barrow Deeps 9/9 clears move past 65, Hyjal Summit 13/13 past 1,436, and Umbrinoth kills past 66.",
-              "Any Blizzard news post or forum blue post that follows up the developers’ Dec 21 token statements, and whether the petition and pro-token threads keep growing. [Wowhead report](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [WoW Token Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535)",
-              "Hardcore PTR 1.60.2 updates on respawns, layer behavior and social aggro before the Feb 4 launch. [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584)"
+              "Whether the Mage buffs go live with the Dec 22 US reset and the Dec 23 EU reset, and whether Blizzard publishes new official WoW: Forever hotfix notes that list the Sonya Darkhallow and Shaper’s Terrace changes Wowhead reported. [Mage tuning thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [Dec 18 hotfix notes](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Wowhead Sonya](https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318) · [Wowhead Shaper’s Terrace](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321)",
+              "Whether the January class pass addresses Frost, Hunter mana or PvP changes, or leaves those threads waiting. [Fix Frost thread](https://us.forums.blizzard.com/en/wow/t/2457996) · [Hunter Mana thread](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932)",
+              "How the weekly reset changes the tracker on [WoW Metrics](metrics.html): whether Barrow Deeps 9/9 clears move past 77, Hyjal Summit 13/13 past 1,619, Onyxia kills past 2,837, and Umbrinoth kills past 79.",
+              "Any Blizzard news post or forum blue post that follows up the developers’ Dec 21 token statements, and whether the petition, “Busy dad <3 Wow Token” or the EU “Finally! Thank you Blizz” keep growing. [Wowhead report](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [Wow Token Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [IGN report](https://sea.ign.com/world-of-warcraft-forever/253654/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least)",
+              "Hardcore PTR 1.60.2 updates on respawns, layer behavior and social aggro before the Feb 4 launch, plus whether EU layering threads keep growing. [Official Hardcore date](https://worldofwarcraft.blizzard.com/en-gb/news/24319210) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584) · [EU RP layering thread](https://eu.forums.blizzard.com/en/wow/t/650699)"
             ]
           }
         },
@@ -940,11 +959,11 @@
                   {
                     "type": "bullets",
                     "items": [
-                      "Mages get a scheduled damage pass: the Dec 21 blue post raises seven Fire and Arcane abilities by 9% to 19% and promises more class changes in January; the US thread reached 225 posts, 20,674 views and 416 likes. [Mage tuning thread, Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)",
-                      "Developers answered the token alarm: Wowhead reported on Dec 21 that Johnny Cash and Clay Stone reaffirmed no plans for a WoW Token or boosts, and “There they confirmed no WoW Token in Forever” linked the report. [Wowhead, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [Confirmed thread, Dec 21](https://us.forums.blizzard.com/en/wow/t/there-they-confirmed-no-wow-token-in-forever/2457871)",
-                      "The Dec 19 letter thread keeps drawing engagement, reaching 696 posts, 51,178 views and 3,145 likes by 22:07 CET on Dec 21, with replies still engaging the team’s promise that recent change volume will not be the norm. [Letter thread, Dec 19–21](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
+                      "Mages get a scheduled damage pass: the Dec 21 blue post raises seven Fire and Arcane abilities by 9% to 19% of base damage and promises more class changes in January; the US thread reached 608 posts, 41,053 views and 1,110 likes. [Mage tuning thread, Dec 21–22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)",
+                      "Developers answered the token alarm: Wowhead reported on Dec 21 that Johnny Cash and Clay Stone reaffirmed no plans for a WoW Token or boosts, and “There they confirmed no WoW Token in Forever” reached 75 posts, 1,851 views and 77 likes. [Wowhead, Dec 21](https://www.wowhead.com/forever/news/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever-384316) · [Confirmed thread, Dec 21–22](https://us.forums.blizzard.com/en/wow/t/there-they-confirmed-no-wow-token-in-forever/2457871)",
+                      "The Dec 19 letter thread keeps drawing engagement, reaching 698 posts, 52,908 views and 3,167 likes by 09:10 CET on Dec 22, with replies still engaging the team’s promise that recent change volume will not be the norm. [Letter thread, Dec 19–21](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
                       "The Dec 18 hotfix fixes remain live: Camping buffs resume after overlapping effects, Iron Will works again, and dungeon, raid and riding issues are fixed. [Official hotfix notes, Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29)",
-                      "Raid access keeps widening: 3,831 guilds have at least one kill, 65 have cleared Barrow Deeps 9/9, 1,436 have cleared Hyjal Summit 13/13 and 2,802 have killed Onyxia. “Raid Nerfs: A Step in the Right Direction” welcomes the shift. [WoW: Forever Metrics](metrics.html) · [Step in the right direction, Dec 21](https://us.forums.blizzard.com/en/wow/t/2457530)"
+                      "Raid access keeps widening: 3,831 guilds have at least one kill, 77 have cleared Barrow Deeps 9/9, 1,619 have cleared Hyjal Summit 13/13 and 2,837 have killed Onyxia. “Raid Nerfs: A Step in the Right Direction” welcomes the shift. [WoW: Forever Metrics](metrics.html) · [Step in the right direction, Dec 21](https://us.forums.blizzard.com/en/wow/t/2457530)"
                     ]
                   }
                 ]
@@ -966,11 +985,11 @@
                   {
                     "type": "bullets",
                     "items": [
-                      "Token alarm persists after the answer: “Wow Token Petition” (181 posts, 1,826 views, 529 likes), “The WOW token is a bad idea” (140 posts, 1,212 views, 146 likes) and “I will quit if Wow Token happens” (10 posts, 125 views, 9 likes) still oppose a token, while “Busy dad <3 Wow Token” (401 posts, 1,980 views, 1,010 likes) shows some players want one. [Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [Bad idea thread](https://us.forums.blizzard.com/en/wow/t/2457194) · [Busy dad thread](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664)",
-                      "Class gaps: Frost is absent from the Dec 21 Mage buffs, Hunter threads press on mana and damage (“Hunter Mana.. Fix it” 19 posts, 82 views, 19 likes; “Hunter Nerfs” 65 posts, 933 views, 115 likes), and “Shadow priests and warlocks need a nerf” reached 116 posts, 489 views and 71 likes. [Hunter Mana](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [Hunter Nerfs](https://us.forums.blizzard.com/en/wow/t/2457380) · [Shadow priest thread](https://us.forums.blizzard.com/en/wow/t/2457915)",
-                      "Raid difficulty and endgame: “Barrow Deeps is an absolute joke now” (119 posts, 4,072 views, 235 likes) and “Over-nerfed raids way too easy, this is not acceptable” (33 posts, 490 views, 35 likes) say the cuts went too far; “Don’t raid? Then Forever has no endgame for you” (62 posts, 479 views, 40 likes) and “Where is the ‘Forever’ in WoW: Forever?” (48 posts, 877 views, 116 likes) ask for more to do at 60. [Barrow Deeps thread](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Over-nerfed thread](https://us.forums.blizzard.com/en/wow/t/2457553) · [Don’t raid thread](https://us.forums.blizzard.com/en/wow/t/2457927)",
-                      "PvP fairness: “ATTN all PVPers” (71 posts, 1,690 views, 216 likes), the Sodapoppin thread (177 posts, 4,525 views, 290 likes), “BG update!” (67 posts, 1,588 views, 67 likes) and EU threads on premades and exploitation describe queues, matchmaking and enforcement problems with no PvP changes announced. [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread](https://us.forums.blizzard.com/en/wow/t/2456717) · [BG update](https://us.forums.blizzard.com/en/wow/t/2456646)",
-                      "Gold, bots and Hardcore: “Lower epic riding cost” (82 posts, 1,202 views, 78 likes), “The bots have hit forever hard” (48 posts, 775 views, 18 likes) and “36% Have Quit Already” (671 posts, 15,309 views, 1,578 likes, a player claim) show economic frustration; “Layering still busted” (7 posts, 79 views, 2 likes) and the EU layering thread (10 posts, 44 views) keep Hardcore worries active before Feb 4. [Lower epic riding cost](https://us.forums.blizzard.com/en/wow/t/2457430) · [Bots thread](https://us.forums.blizzard.com/en/wow/t/2457326) · [36% thread](https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584)"
+                      "Token alarm persists after the answer: “Wow Token Petition” (223 posts, 2,610 views, 616 likes), “The WOW token is a bad idea” (142 posts, 1,265 views, 148 likes) and the EU “How many of you will quit WoW forever?” (89 posts, 684 views, 65 likes) still oppose a token, while “Busy dad <3 Wow Token” (660 posts, 3,457 views, 1,271 likes) and the EU “Finally! Thank you Blizz” (174 posts, 1,015 views, 97 likes) show some players want one. [Petition](https://us.forums.blizzard.com/en/wow/t/wow-token-petition/2457535) · [Bad idea thread](https://us.forums.blizzard.com/en/wow/t/2457194) · [Busy dad thread](https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664) · [EU quit thread](https://eu.forums.blizzard.com/en/wow/t/653094) · [EU Finally! Thank you Blizz](https://eu.forums.blizzard.com/en/wow/t/653016)",
+                      "Class gaps: Frost is absent from the Dec 21 Mage buffs, Hunter threads press on mana and damage (“Hunter Mana.. Fix it” 88 posts, 390 views, 56 likes; “Hunter Nerfs” 66 posts, 998 views, 119 likes), new Frost threads include “Fix Frost you cowards” (37 posts, 429 views, 17 likes) and the EU “Blizzard, you forgot Frost Mage” (1 post, 33 views, 1 like), and “Shadow priests and warlocks need a nerf” reached 140 posts, 831 views and 87 likes. [Hunter Mana](https://us.forums.blizzard.com/en/wow/t/hunter-mana-fix-it/2457888) · [Hunter Nerfs](https://us.forums.blizzard.com/en/wow/t/2457380) · [Fix Frost](https://us.forums.blizzard.com/en/wow/t/2457996) · [Shadow priest thread](https://us.forums.blizzard.com/en/wow/t/2457915)",
+                      "Raid difficulty and endgame: “Barrow Deeps is an absolute joke now” (119 posts, 4,104 views, 237 likes), “Over-nerfed raids way too easy, this is not acceptable” (33 posts, 506 views, 36 likes) and “Everything Easy = Dead Game” (112 posts, 838 views, 117 likes) say the cuts went too far; “Don’t raid? Then Forever has no endgame for you” (139 posts, 1,672 views, 131 likes) and “Where is the ‘Forever’ in WoW: Forever?” (48 posts, 922 views, 117 likes) ask for more to do at 60. [Barrow Deeps thread](https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671) · [Over-nerfed thread](https://us.forums.blizzard.com/en/wow/t/2457553) · [Everything Easy thread](https://us.forums.blizzard.com/en/wow/t/2458298) · [Don’t raid thread](https://us.forums.blizzard.com/en/wow/t/2457927)",
+                      "PvP fairness: “ATTN all PVPers” (71 posts, 1,707 views, 216 likes), the Sodapoppin thread (177 posts, 4,653 views, 291 likes), “BG update!” (74 posts, 1,831 views, 74 likes), the EU “Fix Battlegrounds or byebye” (45 posts, 283 views, 13 likes) and the EU “EU PvP – Blizzard, the current state of PvP in WoW Forever is unacceptable” (41 posts, 803 views, 91 likes) describe queues, matchmaking and enforcement problems with no PvP changes announced. [ATTN all PVPers](https://us.forums.blizzard.com/en/wow/t/2456932) · [Streamer thread](https://us.forums.blizzard.com/en/wow/t/2456717) · [BG update](https://us.forums.blizzard.com/en/wow/t/2456646) · [EU Fix Battlegrounds](https://eu.forums.blizzard.com/en/wow/t/653130) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/652658)",
+                      "Gold, bots and Hardcore: Shaper’s Terrace and Sonya Darkhallow were changed by hotfixes that Blizzard’s official notes do not list; “Why is every mage farm nerfed but ZF remains?” (29 posts, 731 views, 18 likes), the EU Zul’Farrak economy thread (89 posts, 640 views, 44 likes) and “Lower epic riding cost” (153 posts, 1,933 views, 140 likes) show economic frustration; “Layering still busted” (7 posts, 80 views, 2 likes) and the EU layering threads keep Hardcore worries active before Feb 4. [Wowhead Shaper’s Terrace](https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321) · [ZF thread](https://us.forums.blizzard.com/en/wow/t/2458251) · [EU ZF thread](https://eu.forums.blizzard.com/en/wow/t/653141) · [Lower epic riding cost](https://us.forums.blizzard.com/en/wow/t/2457430) · [Layering thread](https://us.forums.blizzard.com/en/wow/t/layering-still-busted/2457584)"
                     ]
                   }
                 ]
@@ -999,7 +1018,7 @@
                 "tone": "official"
               },
               "title": "“A Letter From the WoW Forever Team”",
-              "meta": "WoW: Forever forum · Dec 19–21 · 696 posts · 51,178 views · 3,145 likes — the team says recent change volume will not be the norm and promises new-year talks; replies keep pressing class, PvP and pacing points as the Dec 21 Mage tuning post arrives."
+              "meta": "WoW: Forever forum · Dec 19–21 · 698 posts · 52,908 views · 3,167 likes — the team says recent change volume will not be the norm and promises new-year talks; replies keep pressing class, PvP and pacing points as the Dec 21 Mage tuning post arrives."
             },
             {
               "type": "thread_card",
@@ -1009,7 +1028,7 @@
                 "tone": "official"
               },
               "title": "“Mage Tuning Incoming - December 22”",
-              "meta": "WoW: Forever forum · Dec 21 · 225 posts · 20,674 views · 416 likes — Kaivax announces Fire and Arcane buffs of 9% to 19%; replies ask about Frost, mana sustain and Hunters; the EU mirror titled for Dec 23 has 87 posts, 2,263 views and 92 likes."
+              "meta": "WoW: Forever forum · Dec 21–22 · 608 posts · 41,053 views · 1,110 likes — Kaivax announces Fire and Arcane base-damage buffs of 9% to 19% for the weekly reset; replies ask about Frost, mana sustain and Hunters; the EU mirror titled for Dec 23 has 188 posts, 5,083 views and 263 likes."
             },
             {
               "type": "thread_card",
@@ -1019,7 +1038,7 @@
                 "tone": "community"
               },
               "title": "“WoW Token added to game files”",
-              "meta": "WoW: Forever forum · Dec 20–21 · 305 posts · 4,859 views · 539 likes — links the Wowhead Forever WoW Token item page; replies range from quit threats and petitions to token support; later posts link Wowhead’s Dec 21 report that developers reaffirmed no plans."
+              "meta": "WoW: Forever forum · Dec 20–22 · 317 posts · 5,114 views · 545 likes — links the Wowhead Forever WoW Token item page; replies range from quit threats and petitions to token support; later posts link Wowhead’s Dec 21 report that developers reaffirmed no plans."
             },
             {
               "type": "thread_card",
@@ -1029,27 +1048,27 @@
                 "tone": "community"
               },
               "title": "“Wow Token Petition”",
-              "meta": "WoW: Forever forum · Dec 21 · 181 posts · 1,826 views · 529 likes — asks Blizzard not to add a WoW Token; the developer statements reported later on Dec 21 did not stop replies."
+              "meta": "WoW: Forever forum · Dec 21–22 · 223 posts · 2,610 views · 616 likes — asks Blizzard not to add a WoW Token; the developer statements reported later on Dec 21 did not stop replies."
             },
             {
               "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/36-have-quit-already/2449316",
+              "href": "https://us.forums.blizzard.com/en/wow/t/busy-dad-3-wow-token/2457664",
               "pill": {
                 "text": "Official forum",
                 "tone": "community"
               },
-              "title": "“36% Have Quit Already”",
-              "meta": "WoW: Forever forum · Dec 13–21 · 671 posts · 15,309 views · 1,578 likes — long-running thread arguing population is falling; its title is a player claim and not Blizzard data."
+              "title": "“Busy dad <3 Wow Token”",
+              "meta": "WoW: Forever forum · Dec 21–22 · 660 posts · 3,457 views · 1,271 likes — a pro-token thread arguing official token sales would beat buying from illicit sellers; grew sharply overnight after the developers’ Dec 21 statements."
             },
             {
               "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/barrow-deeps-is-an-absolute-joke-now/2453671",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2458298",
               "pill": {
                 "text": "Official forum",
                 "tone": "community"
               },
-              "title": "“Barrow Deeps is an absolute joke now”",
-              "meta": "WoW: Forever forum · Dec 17–21 · 119 posts · 4,072 views · 235 likes — compares weeks one to three and says the raid now feels like a 10-man dungeon; replies split over whether easier access is healthy."
+              "title": "“Everything Easy = Dead Game”",
+              "meta": "WoW: Forever forum · Dec 22 · 112 posts · 838 views · 117 likes — argues frictionless, face-roll content removes long-term goals and has left Forever stuck in gold farming and alts; replies split on accessibility and longevity."
             },
             {
               "type": "thread_card",
@@ -1059,17 +1078,17 @@
                 "tone": "community"
               },
               "title": "“Don’t raid? Then Forever has no endgame for you”",
-              "meta": "WoW: Forever forum · Dec 21 · 62 posts · 479 views · 40 likes — argues non-raiders have only four battlegrounds on repeat and proposes arenas with the same Honor and no separate gear or currency."
+              "meta": "WoW: Forever forum · Dec 21–22 · 139 posts · 1,672 views · 131 likes — argues non-raiders have only four battlegrounds on repeat and proposes arenas with the same Honor and no separate gear or currency; grew from 62 posts at the previous capture."
             },
             {
               "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2456932",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653141",
               "pill": {
                 "text": "Official forum",
                 "tone": "community"
               },
-              "title": "“ATTN all PVPers”",
-              "meta": "WoW: Forever forum · Dec 20–21 · 71 posts · 1,690 views · 216 likes — lists class balance, queues, ranks, gear and developer attention as failures; replies trade agreement with pushes to keep giving feedback."
+              "title": "“Zul’Farrak is causing irreparable damage to the economy”",
+              "meta": "WoW: Forever forum · Dec 21–22 · 89 posts · 640 views · 44 likes — the author counts characters farming Zul’Farrak on EU PvP Alliance late on Dec 21 by class and race and argues raw-gold farming is distorting the economy."
             }
           ]
         }
@@ -1079,10 +1098,10 @@
       "type": "note",
       "id": "sources",
       "paragraphs": [
-        "**Official & confirmed:** Blizzard’s pinned WoW: Forever hotfix thread supplied the December 18 changes and Developers’ notes, while a Kaivax blue post on December 21 announced Fire and Arcane Mage buffs for the weekly reset and further class changes in January. The December 19 “A Letter From the WoW Forever Team” thread supplied the letter and quotation. By 22:07 CET on December 21, the December 18 hotfix was still the latest official WoW: Forever news post checked on the Blizzard news page, and no newer hotfix had appeared. The token statements came from Principal Game Designer Johnny Cash and Associate Production Director Clay Stone on X, as reported by Wowhead; no Blizzard news article or forum blue post on the token had appeared. Blizzard’s December 16 “Additional Raid Adjustments” post supplied the Umbrinoth quotation and raid context, and the official Hardcore announcement supplied the Feb 4 date at 3:00 p.m. PST. **Forum sentiment:** the official WoW: Forever US and EU forums supplied player threads with post, view and like counts read around 22:07 CET on December 21, 2026; counts are approximate and move after capture.",
-        "**Community & press:** Icy Veins and Warcraft Tavern published December 21 coverage of the Mage buffs. Wowhead published the December 21 report on the developers’ token statements and the item/build history, and its September 14, 2026 interview recap supplied the earlier “no plans” comment from Clay Stone. Icy Veins and WoW Forever News supplied December 20 reports on Umbrinoth and Hardcore launch concerns. Wowhead Forever item pages for the two token entries (items 122270 and 122284) are database pages, not announcements. Reddit discussion about Hardcore was cited through Icy Veins’ December 20 report. WoW Forever Progress and DistillNote supplied population, class and raid data, reported separately on [WoW: Forever Metrics](metrics.html).",
-        "**Rumours, datamined and speculation:** the WoW Token item entries are datamined database and shared-client material; no Blizzard news post or forum blue post announces a token, and developers said on X, as reported by Wowhead, that there are no plans. Wowhead said no new token was added and both entries date to the first public Forever build, 1.60.1.69876, while the live build at its report was 1.60.1.71542 and the PTR build 1.60.2.71567. Forum threads calling the token evidence of a launch or predicting one remain speculation; the “36% Have Quit Already” title is a player claim, and earlier third-party tracker figures cited on the forum are not Blizzard data. Episode 10’s horizontal gear pitch remains an announced design discussion, not live content.",
-        "**Videos:** YouTube watch pages were screened by title, description and chapter list. Kinzo, RampageWoW, Xaryu and Supatease are classified Analysis/Opinion, and view counts are approximate at capture. This page was generated by the “WoW Forever digest — three times a day” automation on December 21, 2026 (captured 22:07 CET)."
+        "**Official & confirmed:** Blizzard’s pinned WoW: Forever hotfix thread supplied the December 18 changes and Developers’ notes, while a Kaivax blue post on December 21 announced Fire and Arcane Mage base-damage increases for each region’s weekly maintenance and further class changes in January. The December 19 “A Letter From the WoW Forever Team” thread supplied the letter and quotation. By 09:10 CET on December 22, the December 18 hotfix was still the latest official WoW: Forever post checked; the Blizzard news page’s “Hotfixes: December 21, 2026” article covered other WoW versions and had no Forever section. The token statements came from Principal Game Designer Johnny Cash and Associate Production Director Clay Stone on X, as reported by Wowhead and IGN; no Blizzard news article or forum blue post on the token had appeared by capture. Blizzard’s December 16 “Additional Raid Adjustments” post supplied the Umbrinoth quotation and raid context, and the official Hardcore announcement supplied the Feb 4 date at 3:00 p.m. PST. **Forum sentiment:** the official WoW: Forever US and EU forums supplied player threads with post, view and like counts read around 09:10 CET on December 22, 2026; counts are approximate and move after capture.",
+        "**Community & press:** Wowhead published the December 21 report on the developers’ token statements and the item/build history, a December 21 report on Sonya Darkhallow’s live Shadow Sphere nerf, a December 21–22 report on the Shaper’s Terrace gold-farm hotfix, and December 21 coverage of the Mage buffs. IGN’s article, updated December 22, supplied Clay Stone’s quotes about the shared codebase and the beta files and noted that he stopped short of ruling the token out permanently. Icy Veins and Warcraft Tavern published December 21 coverage of the Mage buffs; Icy Veins and WoW Forever News supplied December 20 reports on Umbrinoth and Hardcore launch concerns, and WoW Forever News published a December 22 Mage buffs summary. Wowhead Forever item pages for the two token entries (items 122270 and 122284) are database pages, not announcements. WoW Forever Progress and DistillNote supplied population, class and raid data, reported separately on [WoW: Forever Metrics](metrics.html).",
+        "**Rumours, datamined and speculation:** the WoW Token item entries are datamined database and shared-client material; no Blizzard news post or forum blue post announces a token, and developers said on X, as reported by Wowhead and IGN, that there are no plans. Wowhead said no new token was added and both entries date to the first public Forever build, 1.60.1.69876, while the live build at its report was 1.60.1.71542 and the PTR build 1.60.2.71567; IGN quotes Clay Stone saying the entry has been in the files since the September beta. The Sonya Darkhallow and Shaper’s Terrace hotfixes are reported by Wowhead but had not been listed in Blizzard’s official hotfix notes by capture. Forum threads calling the token evidence of a launch or predicting one remain speculation; the “36% Have Quit Already” title is a player claim, and earlier third-party tracker figures cited on the forum are not Blizzard data. Episode 10’s horizontal gear pitch remains an announced design discussion, not live content.",
+        "**Videos:** YouTube watch pages were screened by title, description and chapter list. Liljaina, AlterTime WoW Forever and Jabo are classified Analysis/Opinion, and Xaryu is classified Community reaction; view counts are approximate at capture. This page was generated by the “WoW Forever digest — three times a day” automation on December 22, 2026 (captured 09:10 CET)."
       ]
     }
   ]
