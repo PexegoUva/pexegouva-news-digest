@@ -382,6 +382,15 @@
     });
   });
 
+  all('.card-photo img').forEach((img) => {
+    if (!img.getAttribute('loading')) img.loading = 'lazy';
+    img.decoding = 'async';
+    img.addEventListener('error', () => {
+      const figure = img.closest('.card-photo');
+      if (figure) figure.remove();
+    }, { once: true });
+  });
+
   const makeCollapsible = (paragraph, threshold, className) => {
     if (!paragraph || paragraph.dataset.collapsible === 'done') return;
     const text = paragraph.textContent.trim();

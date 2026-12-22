@@ -45,6 +45,12 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
+Photos: when a source page has a real lead photo, add an `image` block inside
+the card before the paragraphs:
+`{"type":"image","src":"https://...","alt":"...","caption":"<source> · <date>"}`.
+Never invent image URLs or captions, and skip it when the card already embeds
+video. Summary tiles may include an `image` object with the same fields.
+
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
 `themes`, `sentiment`, `threads`, `deep-summary`, `sources`.

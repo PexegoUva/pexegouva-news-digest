@@ -88,8 +88,10 @@ instead of inventing new shapes.
   - Optional: `kicker`, `subtitle`, `snapshot`, `tile_layout` (`direct` or
     `top`), `timeline`.
   - Tile fields: `status` (`live|scheduled|announced|debate`), `label`,
-    `title`, `text`, optional `links` (`[{label, href}]`). `tile_layout: "top"`
-    adds the WoW `.tl-top` wrapper; `links` renders a source-row.
+    `title`, `text`, optional `links` (`[{label, href}]`) and optional
+    `image` (`{src, alt, caption?}`). `links` renders a source-row; `image`
+    renders a lead photo above the headline. `src` must be an http(s) URL or
+    local `assets/`/`icons/`/`data/` path; `alt` is required.
 - `update_banner`: `strong` and `text`.
 - `section`: `id`, optional `variant` (`competitive|digest|stats`),
   `aria_labelledby` and non-empty `blocks`.
@@ -103,8 +105,7 @@ instead of inventing new shapes.
   `points-copy`, `points-subtitle`, `stats-sub`, `source-note`.
 - `deep_summary`: `id`, `title_id`, `title`, `intro`, `takeaways` and optional
   `watch_next`. Each takeaway has `num`, `title`, `text`, optional `tag`.
-- `note`: `id`, `paragraphs`, optional `trust` (`[{tone, text}]` with tone
-  `verified|analysis|context`), optional `sources_list`.
+- `note`: `id`, `paragraphs`, optional `sources_list`.
 - `stats_head`: `number`, `title`, `subtitle`, `sources` (`[{label, href,
   title?}]`), optional `title_id` (default `stats-title`) and optional `pill`
   (`{text, tone}`).
@@ -129,9 +130,10 @@ instead of inventing new shapes.
   - Badge tones: `live`, `scheduled`, `announced`, `debate`, `neutral`,
     `official`, `community`, `datamined`, `good`, `bad`; pill tones:
     `official`, `community`, `datamined`, `good`.
-  - Body blocks: `paragraph`, `quote`, `media`, `impact_row`, `delta_strip`,
-    `fact_chips`, `tile_list`, `bullets`, `source_row`, `source_line`,
-    `stat_grid`, `meta_board`, `watch_next`, `table`, `threads_inline`.
+  - Body blocks: `paragraph`, `quote`, `media`, `image`, `impact_row`,
+    `delta_strip`, `fact_chips`, `tile_list`, `bullets`, `source_row`,
+    `source_line`, `stat_grid`, `meta_board`, `watch_next`, `table`,
+    `threads_inline`.
 - `thread_card`: `href`, `pill` (`{text, tone}`), `title`, `meta`.
 - `game_card`: `name`, `logo` (`{image: "assets/mmo/file.png"}` or
   `{monogram: "DW4"}`), `status` (`{text, tone}`), `bullets`, optional
@@ -147,6 +149,12 @@ instead of inventing new shapes.
   facade; never use direct-link video cards.
 - `media`: `id`, `title`, `meta`, optional `thumbnail`; renders the same
   YouTube facade. Use inside a card for embedded story video.
+- `image`: `src` (http(s) image URL or local `assets/`/`icons/`/`data/` path),
+  required `alt`, optional `caption` (rich text, for outlet credit and date).
+  Renders `<figure class="card-photo">` with a lazy-loaded 16:9 photo and
+  caption; shown on the card and on home as its story image. Use when a story
+  has a real lead photo; never invent image URLs or captions, and skip it when
+  the card already embeds video.
 - `fact_chips`: `items` (rich text).
 - `impact_row`: `items` (`{text, tone?}` with tone `up|down|fix|warn`).
 - `delta_strip`: `items` (`{label, text, value}`).

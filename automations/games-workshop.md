@@ -36,6 +36,13 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
+Photos: when a story has a real lead photo (the article's `og:image` or a photo
+verified on the source page), add an `image` block inside the card:
+`{"type":"image","src":"https://...","alt":"...","caption":"<source> · <date>"}`.
+Never invent image URLs or captions, and skip the photo when the card already
+embeds a video. Summary tiles may include an `image` object with the same
+`src`, `alt` and optional `caption` fields.
+
 Required anchors: `gw-summary`, `gw-40k`, `gw-aos`, `gw-old-world`,
 `gw-blood-bowl`, `gw-videos`, `competitive-40k`, `orks-lists`, `bt-lists`,
 `competitive-aos`, `gw-community`, `gw-deep-summary-title`, `gw-sources`.
@@ -133,8 +140,8 @@ Content order and structure:
      `classes: ["negative"]` with a `bullets` list; `subhead` plain
      `Notable Threads / Posts`, then one `card` containing a `threads_inline`
      block (title, forum/subreddit, direct link, one-line takeaway, pill).
-10. `note` `id: "gw-sources"`: `trust` strip (verified/analysis/context),
-    `paragraphs` starting `**Sources & method.**` separating official sources
+10. `note` `id: "gw-sources"`: `paragraphs` starting `**Sources & method.**`
+    separating official sources
     from community/press/tournament trackers/rumours, explaining the list guide
     method and current MFM, and ending with the generated-by line for the
     `Games Workshop news digest — three times a day` automation.

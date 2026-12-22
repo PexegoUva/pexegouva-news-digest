@@ -719,6 +719,19 @@ details[open] > summary .section-preview { display: none; }
 .media-play:hover .media-play-icon, .media-play:focus-visible .media-play-icon { border-color: var(--cyan); background: rgba(0, 43, 54, .94); }
 .media-meta { color: var(--muted); font-size: .73rem; line-height: 1.4; }
 .media-meta a { color: var(--cyan); }
+.card-photo {
+  margin: 10px 0 2px; border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; background: #001b22;
+}
+.card-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-photo figcaption {
+  padding: 5px 9px; color: var(--muted); font-size: .68rem; line-height: 1.35;
+  background: rgba(0, 43, 54, .4);
+}
+.tl-card .card-photo { margin: 0 0 10px; }
+.tl-card .card-photo img { aspect-ratio: 16 / 7; }
+.compact-card .card-photo img { aspect-ratio: 16 / 7; }
+.top-story .card-photo { margin: 2px 0 0; }
 .media-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .media-action {
   display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 30px; padding: 0;
@@ -900,17 +913,6 @@ a.thread-card:hover .thread-arrow { color: var(--cyan); transform: translate(2px
   .feedback-col:has(> .card[hidden]) { display: none; }
   .feedback-grid:has(.card[hidden]) { grid-template-columns: 1fr; }
 }
-.trust-strip { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 12px; }
-.trust-chip {
-  display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px;
-  border: 1px solid var(--border-strong); border-radius: 999px;
-  background: rgba(0, 43, 54, .5); color: var(--base1);
-  font-size: .71rem; font-weight: 700; line-height: 1.35;
-}
-.trust-chip strong { color: var(--base2); }
-.trust-chip.verified { border-color: rgba(158, 177, 50, .45); background: rgba(158, 177, 50, .09); color: #b8cc35; }
-.trust-chip.analysis { border-color: rgba(154, 159, 240, .45); background: rgba(154, 159, 240, .1); color: #b3b7ee; }
-.trust-chip.context { border-color: rgba(232, 133, 85, .45); background: rgba(232, 133, 85, .09); color: var(--orange); }
 
 /* Table helpers */
 .table-scroll { overflow-x: auto; margin: 0 -4px; padding: 0 4px; }
