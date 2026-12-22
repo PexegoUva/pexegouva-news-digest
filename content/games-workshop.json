@@ -4,23 +4,10 @@
     "title": "Games Workshop News — PexegoUva News Digest — December 22, 2026",
     "eyebrow": "PexegoUva News Digest · Games Workshop Intelligence Briefing",
     "h1": "Games Workshop: Warhammer News",
-    "subtitle": "December 22, 2026 · Covering Dec 21–22, with context from Dec 8–22 across Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl.",
+    "subtitle": "December 22, 2026",
     "meta": [
       {
-        "class": "pill official",
-        "text": "Official Warhammer Community checked"
-      },
-      {
-        "class": "pill community",
-        "text": "Community & press checked"
-      },
-      {
-        "class": "pill datamined",
-        "text": "Rumors labeled separately"
-      },
-      {
-        "class": "pill",
-        "text": "Updated 2026-12-22 · 09:30 CET"
+        "text": "Updated 2026-12-22 · 11:00 CET"
       }
     ]
   },
@@ -28,15 +15,13 @@
     {
       "type": "summary",
       "id": "gw-summary",
-      "kicker": "The 30-second brief",
       "title": "Games Workshop TL;DR",
-      "snapshot": "Dec 22, 2026 · 09:30 CET snapshot",
       "tiles": [
         {
           "status": "live",
-          "label": "Christmas Countdown 21",
+          "label": "Countdown 21",
           "title": "Countdown 21 is The Dirge of Morkai, a Space Wolves festive vignette",
-          "text": "GW published *The Dirge of Morkai* on Dec 21, a short vignette in which a pack of Space Wolves carry a fallen brother through the mountains of Fenris to his funeral pyre, set to a Fenrisian dirge with music by Emmy-nominated composer Jonathan Hartman. At 09:30 CET on Dec 22 the Countdown hub still listed 21 entries, with daily treats running to Dec 24 and an “extra special reveal on Christmas Day.” *Astartes II* Part 2 arrives Thursday, Dec 24.",
+          "text": "GW published *The Dirge of Morkai* on Dec 21, a short vignette in which a pack of Space Wolves carry a fallen brother through the mountains of Fenris to his funeral pyre, set to a Fenrisian dirge with music by Emmy-nominated composer Jonathan Hartman. At 11:00 CET on Dec 22 the Countdown hub still listed 21 entries, with daily treats running to Dec 24 and an “extra special reveal on Christmas Day.” *Astartes II* Part 2 arrives Thursday, Dec 24.",
           "links": [
             {
               "label": "Official · Countdown 21",
@@ -54,7 +39,7 @@
         },
         {
           "status": "scheduled",
-          "label": "Boxing Day minis",
+          "label": "Boxing Day",
           "title": "Kettek Throatbite and First of the Faithful hit stores Dec 26; online Jan 2",
           "text": "GW’s Dec 21 Boxing Day reveal brings back two event miniatures: **Kettek Throatbite**, a Skaven Clawlord for Age of Sigmar, and **First of the Faithful**, a Genestealer Cults Primus for Warhammer 40,000. Both are in local Warhammer stores from Saturday, Dec 26 while stocks last, then online from Jan 2, 2027. The same day’s separate miniatures reveal was a plastic Horus Heresy Javelin Land Speeder, with pre-orders and updated rules still undated.",
           "links": [
@@ -70,7 +55,7 @@
         },
         {
           "status": "announced",
-          "label": "40k & Black Library",
+          "label": "Releases",
           "title": "Christmas Day Made to Order brings classic Chaos minis back; Fire Caste and Eisenhorn are dated",
           "text": "The Sunday Preview dates classic Abaddon the Despoiler, Huron Blackheart, a pantheon of Greater Daemons and a classic Legion of the Damned squad as Made to Order from Dec 25, 2026 to Jan 4, 2027 (not available in South Korea). Black Library opens a Fire Caste special edition pre-order on Dec 30 and Print-on-Demand illustrated Eisenhorn editions on Christmas Day. These are release dates, not new 40k rules.",
           "links": [
@@ -132,11 +117,6 @@
       "tile_layout": "direct"
     },
     {
-      "type": "update_banner",
-      "strong": "Updated December 22, 2026 at 09:30 CET.",
-      "text": "Refreshes three times a day at 09:30, 14:30 and 22:30 CET · covers the last 24 hours with context from the last 14 days · tap sources for the full story."
-    },
-    {
       "type": "section_head",
       "number": "Games Workshop",
       "title": "Official News & Releases"
@@ -158,7 +138,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Warhammer 40,000 · Animation & releases · Official"
+            "text": "Astartes II"
           },
           "title": "Astartes II Part 2 confirmed for Thursday; Sunday Preview also dates Christmas Day Made to Order",
           "meta": "Warhammer Community · Dec 20 · checked Dec 22",
@@ -166,7 +146,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "The official **Sunday Preview** published Dec 20 says *Astartes II* Part 2 drops on Warhammer TV on Thursday, Dec 24. That settles the date that GW’s Dec 18 teaser left as “next week.” Part 1 is already live on Warhammer TV. The preview promised a Warhammer Community miniatures reveal on Monday Dec 21 and the Christmas Countdown crescendo; Monday brought the Horus Heresy Javelin Land Speeder and the Boxing Day miniatures."
+              "text": "The official **Sunday Preview** published Dec 20 says *Astartes II* Part 2 drops on Warhammer TV on Thursday, Dec 24. GW’s Dec 18 teaser had only said “next week.” Part 1 is already live on Warhammer TV. The preview promised a Warhammer Community miniatures reveal on Monday Dec 21 and the Countdown finale; Monday brought the Horus Heresy Javelin Land Speeder and the Boxing Day miniatures."
             },
             {
               "type": "paragraph",
@@ -176,7 +156,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "These are release dates and product news. The preview contains no new Warhammer 40,000 rules, points changes or FAQ."
+              "text": "The preview has release dates and product news only, with no new Warhammer 40,000 rules, points changes or FAQ."
             },
             {
               "type": "fact_chips",
@@ -212,7 +192,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Warhammer 40,000 · Countdown 21 & Boxing Day · Official"
+            "text": "Countdown 21"
           },
           "title": "Countdown 21: The Dirge of Morkai is a Space Wolves vignette; Boxing Day brings First of the Faithful",
           "meta": "Warhammer Community · Dec 21 · checked Dec 22",
@@ -220,7 +200,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "GW’s **Christmas Countdown 21** is *The Dirge of Morkai*, a festive short vignette published Dec 21. A pack of Space Wolves, stripped of their armour, carry a fallen brother through the frozen mountains of Fenris to his funeral pyre, placing an Ork Warboss’s fang, an Aeldari spirit stone, a Dark Angels icon and the symbol of the Great Wolf on the pyre. An armoured Wolf Priest oversees the rite. The music was written by Emmy-nominated composer Jonathan Hartman and is available through Amazon Music, Spotify and Apple Music. The post carries no rules. At 09:30 CET on Dec 22 no Countdown 22 post had appeared; the hub still listed 21 entries."
+              "text": "GW’s **Christmas Countdown 21** is *The Dirge of Morkai*, a festive short vignette published Dec 21. A pack of Space Wolves, stripped of their armour, carry a fallen brother through the frozen mountains of Fenris to his funeral pyre, placing an Ork Warboss’s fang, an Aeldari spirit stone, a Dark Angels icon and the symbol of the Great Wolf on the pyre. An armoured Wolf Priest oversees the rite. The music was written by Emmy-nominated composer Jonathan Hartman and is available through Amazon Music, Spotify and Apple Music. The post carries no rules. At 11:00 CET on Dec 22 no Countdown 22 post had appeared; the hub still listed 21 entries."
             },
             {
               "type": "paragraph",
@@ -265,7 +245,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Warhammer 40,000 · Window check · Official"
+            "text": "40k rules"
           },
           "title": "No new 40k rules or pre-orders on Dec 20–22; v1.7 and the December MFM remain current",
           "meta": "Warhammer Community · 40k Rules · Dec 20–22",
@@ -273,7 +253,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "No new Warhammer 40,000 balance dataslate, FAQ, points file or pre-order post appeared on Dec 20–22 through 09:30 CET. The official **40k Rules, Updates and Points** site still shows **v1.7 dated Dec 9, 2026**, and the 40k downloads page still reads **updated 09/12/2026**."
+              "text": "No new Warhammer 40,000 balance dataslate, FAQ, points file or pre-order post appeared on Dec 20–22 through 11:00 CET. The official **40k Rules, Updates and Points** site still shows **v1.7 dated Dec 9, 2026**, and the 40k downloads page still reads **updated 09/12/2026**."
             },
             {
               "type": "paragraph",
@@ -316,7 +296,7 @@
     {
       "type": "paragraph",
       "variant": "data-note",
-      "text": "**40k rules status:** the official rules site shows v1.7 dated Dec 9, 2026 and the 40k downloads page still reads updated 09/12/2026 at capture on Dec 22 at 09:30 CET. No newer dataslate, FAQ or Munitorum Field Manual appeared on Dec 20–22. The December 2026 balance update and the current MFM remain the files to use; verify final points and rules in the official Warhammer 40,000 app."
+      "text": "**40k rules status:** the official rules site shows v1.7 dated Dec 9, 2026 and the 40k downloads page still reads updated 09/12/2026 at capture on Dec 22 at 11:00 CET. No newer dataslate, FAQ or Munitorum Field Manual appeared on Dec 20–22. The December 2026 balance update and the current MFM remain the files to use; verify final points and rules in the official Warhammer 40,000 app."
     },
     {
       "type": "section_head",
@@ -335,7 +315,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Age of Sigmar · Countdown · Official"
+            "text": "Countdown 20"
           },
           "title": "Christmas Countdown 20: The Winter Gods is a free AoS short story; no new AoS rules",
           "meta": "Warhammer Community · Dec 20 · checked Dec 22",
@@ -348,7 +328,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "GW’s Dec 21 Countdown entry, *The Dirge of Morkai*, is a Warhammer 40,000 Space Wolves vignette rather than an Age of Sigmar item. At 09:30 CET on Dec 22 the Countdown hub still listed 21 entries, with daily treats running to **Dec 24** and an **“extra special reveal on Christmas Day.”** The latest AoS rules release remains the **Dec 16 Quarterly Battlescroll** and its Scourge of Aqshy Matched Play drops, covered in the Competitive AoS section below."
+              "text": "GW’s Dec 21 Countdown entry, *The Dirge of Morkai*, is a Warhammer 40,000 Space Wolves vignette, not an Age of Sigmar item. At 11:00 CET on Dec 22 the Countdown hub still listed 21 entries. Daily treats run to **Dec 24**, with an **“extra special reveal on Christmas Day.”** The latest AoS rules release remains the **Dec 16 Quarterly Battlescroll** and its Scourge of Aqshy Matched Play drops, covered in the Competitive AoS section below."
             },
             {
               "type": "fact_chips",
@@ -392,7 +372,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "Age of Sigmar · Boxing Day miniatures · Official"
+            "text": "Boxing Day"
           },
           "title": "Kettek Throatbite returns as a Boxing Day Skaven Clawlord on Dec 26",
           "meta": "Warhammer Community · Dec 21 · checked Dec 22",
@@ -405,7 +385,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "No new Age of Sigmar article, FAQ or points file appeared after the Dec 16 Battlescroll at capture on Dec 22 at 09:30 CET. The other Boxing Day model, First of the Faithful, is a Genestealer Cults Primus for Warhammer 40,000, and the separate Javelin Land Speeder kit is for Warhammer: The Horus Heresy."
+              "text": "No new Age of Sigmar article, FAQ or points file appeared after the Dec 16 Battlescroll at capture on Dec 22 at 11:00 CET. The other Boxing Day model, First of the Faithful, is a Genestealer Cults Primus for Warhammer 40,000, and the separate Javelin Land Speeder kit is for Warhammer: The Horus Heresy."
             },
             {
               "type": "fact_chips",
@@ -458,7 +438,7 @@
             "official-card"
           ],
           "kicker": {
-            "text": "The Old World · Window check · Official"
+            "text": "Old World"
           },
           "title": "No new Old World article on Dec 20–22; Wolves of Norsca extract and Ravening Hordes remain latest",
           "meta": "Warhammer Community · Dec 17–22",
@@ -466,7 +446,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "Warhammer Community’s front page and the Sunday Preview showed no new Old World article or rules file on Dec 20–22 through 09:30 CET. The Dec 21 miniatures reveals covered Boxing Day miniatures for Age of Sigmar and Warhammer 40,000 and a Horus Heresy Javelin Land Speeder; none was an Old World item."
+              "text": "Warhammer Community’s front page and the Sunday Preview showed no new Old World article or rules file on Dec 20–22 through 11:00 CET. The Dec 21 miniatures reveals covered Boxing Day miniatures for Age of Sigmar and Warhammer 40,000 and a Horus Heresy Javelin Land Speeder; none was an Old World item."
             },
             {
               "type": "paragraph",
@@ -506,7 +486,8 @@
             "official-card"
           ],
           "kicker": {
-            "text": "The Old World · Community · Community"
+            "text": "Community",
+            "tone": "community"
           },
           "title": "Old World hobby posts lead while official rules stay quiet",
           "meta": "Reddit r/WarhammerOldWorld · Dec 15–21 snapshots",
@@ -514,7 +495,7 @@
             {
               "type": "paragraph",
               "variant": "plain",
-              "text": "With no new official Old World article, community threads stayed hobby-led. In Redlisten’s Dec 21 12:36 UTC snapshot, r/WarhammerOldWorld’s **The Old World display at Tokyo Warhammer Cafe** reached 836 points and 33 comments, **Empire Greatswords** 302 and **My Ostland Empire army is doing some drills for a siege** 297 points and 11 comments. A commissioned **new world map** thread drew 265 points, and newer posts include **Made To Order Daemons- my versions!** (83 points) and a **Christmas Gift** thread. No newer Redlisten refresh had landed by 09:30 CET on Dec 22."
+              "text": "With no new official Old World article, community threads stayed hobby-led. In Redlisten’s Dec 21 12:36 UTC snapshot, r/WarhammerOldWorld’s **The Old World display at Tokyo Warhammer Cafe** reached 836 points and 33 comments, **Empire Greatswords** 302 and **My Ostland Empire army is doing some drills for a siege** 297 points and 11 comments. A commissioned **new world map** thread drew 265 points, and newer posts include **Made To Order Daemons- my versions!** (83 points) and a **Christmas Gift** thread. No newer Redlisten refresh had landed by 11:00 CET on Dec 22."
             },
             {
               "type": "paragraph",
@@ -575,7 +556,7 @@
         "official-card"
       ],
       "kicker": {
-        "text": "Blood Bowl · Window check · Official"
+        "text": "Blood Bowl"
       },
       "title": "No new Blood Bowl article on Dec 20–22; Dec 9 errata and Designer’s Commentary remain latest",
       "meta": "Warhammer Community & Reddit · Dec 9–21",
@@ -583,7 +564,7 @@
         {
           "type": "paragraph",
           "variant": "plain",
-          "text": "Warhammer Community’s front page, the Sunday Preview and the Blood Bowl downloads page showed no new Blood Bowl article, FAQ or roster file on Dec 20–22 through 09:30 CET. The latest official update remains the **Dec 9 December Update** with errata and Designer’s Commentary (file dated Nov 26). It cut the **Deathroller by 50,000** and adjusted Orc Big Un Blockers, Bretonnian Grail Knights and the Bullseye/Steady Footing rules."
+          "text": "Warhammer Community’s front page, the Sunday Preview and the Blood Bowl downloads page showed no new Blood Bowl article, FAQ or roster file on Dec 20–22 through 11:00 CET. The latest official update remains the **Dec 9 December Update** with errata and Designer’s Commentary (file dated Nov 26). It cut the **Deathroller by 50,000** and adjusted Orc Big Un Blockers, Bretonnian Grail Knights and the Bullseye/Steady Footing rules."
         },
         {
           "type": "paragraph",
@@ -649,7 +630,8 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor"
+            "text": "Unconfirmed rumor",
+            "tone": "rumor"
           },
           "title": "T’au codex in January 2027 and new battlesuit chatter remains unannounced by GW",
           "meta": "Spikey Bits · Dec 16–20 · checked Dec 22",
@@ -688,7 +670,8 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor"
+            "text": "Unconfirmed rumor",
+            "tone": "rumor"
           },
           "title": "Age of Sigmar 5th-edition “Last World” reset and 2027 preview talk stay unconfirmed",
           "meta": "Spikey Bits · Coop Board Games · Dec 15–20 · checked Dec 22",
@@ -731,7 +714,8 @@
             "rumor-card"
           ],
           "kicker": {
-            "text": "Unconfirmed rumor"
+            "text": "Unconfirmed rumor",
+            "tone": "rumor"
           },
           "title": "Space Wolves ‘Wolftime’ lyrics and the Christmas Day reveal fuel Leman Russ, Space Hulk and Warhound speculation",
           "meta": "Spikey Bits · Dec 21 · checked Dec 22",
@@ -819,7 +803,7 @@
     {
       "type": "paragraph",
       "variant": "data-note",
-      "text": "How videos are screened: title and content are checked, primary sources preferred, fake leaks/rage-bait excluded, and official/reporting/analysis clearly labeled. View counts are approximate at capture time. Counts shown were read from the watch pages at 09:30 CET on Dec 22, 2026."
+      "text": "How videos are screened: title and content are checked, primary sources preferred, fake leaks/rage-bait excluded, and official/reporting/analysis clearly labeled. View counts are approximate at capture time. Counts shown were read from the watch pages at 11:00 CET on Dec 22, 2026."
     },
     {
       "type": "section",
@@ -840,12 +824,12 @@
             "text": "Competitive play"
           },
           "title": "Meta pulse — the short version",
-          "meta": "Dec 9 update · GTs Dec 19–20 · checked Dec 22 09:30 CET",
+          "meta": "Dec 9 update · GTs Dec 19–20 · checked Dec 22 11:00 CET",
           "blocks": [
             {
               "type": "bullets",
               "items": [
-                "**Weekend headline:** five 40k GTs ran on Dec 19–20 with five undefeated champions. Travis Finell’s Deathwatch went 7-0 at the 72-player AZ 40K League Fall ’26 Champs; Derek Apsche and Brian Moody both went 5-0 with Orks at The Fight Before Christmas and OWN’s Breaking Point GT; Péter Szatmári-Bartha’s Necrons went 6-0 at Gálaverseny, and Tim Neal’s Adeptus Custodes went 5-0 at the 2026 Grim Series GT. FLG’s wrap counted 240 players and 506 games across the five events. FLG’s live tracker returned no listed events at 09:30 CET on Dec 22. [FLG weekend wrap · Dec 20](https://store.frontlinegaming.org/blogs/news/live-weekend-40k-gt-spotlights-december-20-2026) · [FLG live tracker · Dec 22](https://storage.googleapis.com/flg-stats-public/40k/live.json)",
+                "**Weekend headline:** five 40k GTs ran on Dec 19–20 with five undefeated champions. Travis Finell’s Deathwatch went 7-0 at the 72-player AZ 40K League Fall ’26 Champs; Derek Apsche and Brian Moody both went 5-0 with Orks at The Fight Before Christmas and OWN’s Breaking Point GT; Péter Szatmári-Bartha’s Necrons went 6-0 at Gálaverseny, and Tim Neal’s Adeptus Custodes went 5-0 at the 2026 Grim Series GT. FLG’s wrap counted 240 players and 506 games across the five events. FLG’s live tracker returned no listed events at 11:00 CET on Dec 22. [FLG weekend wrap · Dec 20](https://store.frontlinegaming.org/blogs/news/live-weekend-40k-gt-spotlights-december-20-2026) · [FLG live tracker · Dec 22](https://storage.googleapis.com/flg-stats-public/40k/live.json)",
                 "**December update impact:** the Dec 9 dataslate and MFM remain the latest rules release; no new balance file appeared Dec 20–22. FLG’s Dec 21 review of the two weekends since the update (17 GTs and Majors, 969 players, 2,417 games) has Orks at 54.5% over 300+ games with 9 of the 68 top-four finishes, and Runt Swarm in 15 Ork lists on BCP winning 68.6%. Custodes won four of the 17 events but sit at 49.1% over 434 games. Drukhari climbed from 44.5% to 59.0% over 94 games, Genestealer Cults from 47.3% to 60.2% over 98 and Emperor’s Children from 46.0% to 55.9% over 128; Space Wolves fell from 51.3% to 41.5% over 141, Adepta Sororitas from 53.5% to 45.6% over 102 and Space Marines from 54.8% to 49.2% over 464. War Council’s 60-day table refreshed Dec 22 (23 Oct–22 Dec; 183 events, 18,127 games) has Adeptus Mechanicus top at 53.4% over 1,105 games, Space Marines 53.0% over 9,444 and Orks 51.2% over 2,555; Black Templars are not listed separately. [FLG Dec 21 review](https://store.frontlinegaming.org/blogs/news/40k-meta-two-weeks-december-dataslate-2026) · [FLG weekend wrap](https://store.frontlinegaming.org/blogs/news/live-weekend-40k-gt-spotlights-december-20-2026) · [War Council 40k · Dec 22](https://warcouncil.co/40k/factions)",
                 "**Where Orks and Black Templars sit now:** Listhammer’s Dec 17–22 weekend pool (checked Dec 22) has **Orks 53.2%** over 79 games (23 players, 2 X-0s, 3 X-1s, 2 event wins) and **Black Templars 59.5%** over 37 games (11 players, 0 X-0s, 1 X-1). FLG’s Dec 21 review puts Orks at 54.5% over 300+ games and credits Black Templars with one of the 17 event wins since the dataslate, alongside Orks’ two. [Listhammer Orks](https://listhammer.info/factions/orks) · [Listhammer Black Templars](https://listhammer.info/factions/black-templars) · [FLG Dec 21 review](https://store.frontlinegaming.org/blogs/news/40k-meta-two-weeks-december-dataslate-2026) · [FLG live tracker](https://storage.googleapis.com/flg-stats-public/40k/live.json)"
               ]
@@ -2198,7 +2182,7 @@
                 "text": "Competitive play"
               },
               "title": "Jb Gallet’s Slaves to Darkness take Les Joutes de la Confrérie 5-0; Ogor Mawtribes also 5-0",
-              "meta": "FLG Stats · final update Dec 21 13:20 UTC · Goonhammer Dec 21 · checked Dec 22 09:30 CET",
+              "meta": "FLG Stats · final update Dec 21 13:20 UTC · Goonhammer Dec 21 · checked Dec 22 11:00 CET",
               "blocks": [
                 {
                   "type": "paragraph",
@@ -2208,7 +2192,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "**Faction records stayed small-sample:** Slaves to Darkness 100% (one player, 5-0), Kharadron Overlords 80% (one player, 4-1), Idoneth Deepkin 70% (2 players, 7-3), Lumineth Realm-Lords 66.7% (5 players, 14-7), Sylvaneth 61.1% (4 players, 11-7), Gloomspite Gitz 53.3% (3 players, 8-7), Ogor Mawtribes 52.6% (8 players, 20-18), Soulblight Gravelords 50% (4 players, 10-10). Seraphon finished 46.7% over 15 games; Ironjawz and Stormcast Eternals sat at 30%, with Sons of Behemat and Cities of Sigmar at 20%. One 48-player event cannot settle the post-Battlescroll meta."
+                  "text": "**Faction records stayed small-sample:** Slaves to Darkness 100% (one player, 5-0), Kharadron Overlords 80% (one player, 4-1), Idoneth Deepkin 70% (2 players, 7-3), Lumineth Realm-Lords 66.7% (5 players, 14-7), Sylvaneth 61.1% (4 players, 11-7), Gloomspite Gitz 53.3% (3 players, 8-7), Ogor Mawtribes 52.6% (8 players, 20-18), Soulblight Gravelords 50% (4 players, 10-10). Seraphon finished 46.7% over 15 games; Ironjawz and Stormcast Eternals sat at 30%, with Sons of Behemat and Cities of Sigmar at 20%. One 48-player event is too small to settle the post-Battlescroll meta."
                 },
                 {
                   "type": "paragraph",
@@ -2260,7 +2244,7 @@
                 "text": "Competitive play"
               },
               "title": "Meta snapshot: Sylvaneth still lead at 55.9% on Woehammer’s Dec 15 baseline; Sons of Behemat bottom at 33.5%",
-              "meta": "Woehammer dashboard updated Dec 15 · checked Dec 22 09:30 CET",
+              "meta": "Woehammer dashboard updated Dec 15 · checked Dec 22 11:00 CET",
               "blocks": [
                 {
                   "type": "stat_grid",
@@ -2373,7 +2357,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "**Woehammer (data batch updated Dec 15 00:09 UTC; reviewed Dec 16; no newer batch at capture on Dec 22 at 09:30 CET):** 84 GT/GT+ events, 2,592 tournament runs, 2,240 players and 13,726 games since the September Battlescroll; RTTs, teams, doubles, narrative and online events excluded. 20 of 26 factions sat within the 45–55% band, while four were below 45%: Gloomspite Gitz 43.9%, Fyreslayers 43.8%, Hedonites of Slaanesh 43.2% and Sons of Behemat 33.5%. Khazalite Holds 53.1%, Kharadron Overlords 52.8%, Blades of Khorne 52.6%, Lumineth Realm-Lords 52.5% and Soulblight Gravelords 52.0% followed the top five."
+                  "text": "**Woehammer (data batch updated Dec 15 00:09 UTC; reviewed Dec 16; no newer batch at capture on Dec 22 at 11:00 CET):** 84 GT/GT+ events, 2,592 tournament runs, 2,240 players and 13,726 games since the September Battlescroll; RTTs, teams, doubles, narrative and online events excluded. 20 of 26 factions sat within the 45–55% band, while four were below 45%: Gloomspite Gitz 43.9%, Fyreslayers 43.8%, Hedonites of Slaanesh 43.2% and Sons of Behemat 33.5%. Khazalite Holds 53.1%, Kharadron Overlords 52.8%, Blades of Khorne 52.6%, Lumineth Realm-Lords 52.5% and Soulblight Gravelords 52.0% followed the top five."
                 },
                 {
                   "type": "paragraph",
@@ -2419,7 +2403,7 @@
             "text": "Competitive play"
           },
           "title": "Battlescroll impact: 251 points changes, roughly 76% cuts, after Sons hit 33.5%",
-          "meta": "Official Dec 16 · Woehammer/Goonhammer Dec 16–17 · checked Dec 22 09:30 CET",
+          "meta": "Official Dec 16 · Woehammer/Goonhammer Dec 16–17 · checked Dec 22 11:00 CET",
           "blocks": [
             {
               "type": "tile_list",
@@ -2495,7 +2479,7 @@
               },
               "title": "Competitive reaction: relief at the broad pass, doubts about points-only fixes and tiny samples",
               "badge": {
-                "text": "Relieved / skeptical",
+                "text": "Mixed",
                 "style": "pill",
                 "tone": "community"
               },
@@ -2543,7 +2527,7 @@
                     "Les Joutes de la Confrérie is now final: Slaves to Darkness and Ogor Mawtribes both went 5-0, Soulblight went 4-1 and Lumineth went 14-7 over five players. Goonhammer’s Dec 21 weekend update flags the top Sylvaneth finish at 3-2 and calls Ogors and Slaves to Darkness ascendant; one 48-player event is still a thin base. FLG’s AoS list showed no newer event dated Dec 21–22 at capture.",
                     "Whether Sylvaneth’s 55.9% baseline and Sons of Behemat’s 33.5% bottom from Woehammer’s Dec 15 snapshot shift once more post-Battlescroll events post; Woehammer still had no newer data batch at capture on Dec 22.",
                     "The next Woehammer, FLG and Listhammer refreshes after the holidays; check sample sizes before reading any faction above or below the 45–55% band.",
-                    "GW’s Countdown drops through Dec 24 and the extra reveal on Dec 25: the hub still listed 21 entries at 09:30 CET on Dec 22. Watch for an official AoS rules clarification or FAQ, and keep the unconfirmed “Last World”/fifth-edition chatter labelled speculation."
+                    "GW’s Countdown drops through Dec 24 and the extra reveal on Dec 25: the hub still listed 21 entries at 11:00 CET on Dec 22. Watch for an official AoS rules clarification or FAQ, and keep the unconfirmed “Last World”/fifth-edition chatter labelled speculation."
                   ]
                 }
               ]
@@ -2576,7 +2560,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 01 · Official culture"
+                "text": "Official culture"
               },
               "title": "Countdown 21 is a Space Wolves vignette as Boxing Day minis and a 40k release week take shape",
               "meta": "Warhammer Community · Dec 20–21 · checked Dec 22",
@@ -2584,7 +2568,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "GW closed Monday with **Christmas Countdown 21: The Dirge of Morkai**, a Space Wolves funeral vignette with music by Jonathan Hartman, plus the **2026 Boxing Day miniatures**: Kettek Throatbite (Skaven Clawlord, AoS) and First of the Faithful (Genestealer Cults Primus, 40k) in stores Dec 26 and online Jan 2. A separate reveal showed the plastic Horus Heresy Javelin Land Speeder. *Astartes II* Part 2 stays dated for Thursday, Dec 24, and the Countdown hub still listed 21 entries at 09:30 CET on Dec 22, with daily treats to Dec 24 and an extra reveal on Dec 25. Community talk mixed praise for the vignette with Leman Russ speculation."
+                  "text": "GW closed Monday with **Christmas Countdown 21: The Dirge of Morkai**, a Space Wolves funeral vignette with music by Jonathan Hartman, plus the **2026 Boxing Day miniatures**: Kettek Throatbite (Skaven Clawlord, AoS) and First of the Faithful (Genestealer Cults Primus, 40k) in stores Dec 26 and online Jan 2. A separate reveal showed the plastic Horus Heresy Javelin Land Speeder. *Astartes II* Part 2 stays dated for Thursday, Dec 24, and the Countdown hub still listed 21 entries at 11:00 CET on Dec 22, with daily treats to Dec 24 and an extra reveal on Dec 25. Community talk mixed praise for the vignette with Leman Russ speculation."
                 },
                 {
                   "type": "source_row",
@@ -2615,7 +2599,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 02 · Community mood"
+                "text": "Community mood"
               },
               "title": "Painting and hobby posts still lead Reddit as The Dirge of Morkai sparks Space Wolves talk",
               "meta": "Reddit · Dec 21 snapshots · checked Dec 22",
@@ -2623,7 +2607,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "r/Warhammer40k’s week was led by painting and builds: **Fremen Inspired Marine** at 6,352 points and 67 comments, **My mom attempted to reassemble my GK Army after a dog destroyed them** at 5,434 points and 187 comments, **This is how I made my Christmas Necron** at 4,951 points and 70 comments, and a finished Black Templar painting at 4,715 points and 139 comments; a **• POLYGON •** post leads the week at 9,128 points in Redlisten’s Dec 21 13:31 UTC snapshot. In r/Warhammer (snapshot 12:36 UTC), a **Da Red Gobbo’s Christmas Blind Buy** thread drew 179 points and 30 comments. Redlisten’s r/SpaceWolves snapshot, updated Dec 21 21:31 UTC, had **Pugification** at 2,280 points and **Made this for a friend for secret santa** at 1,317; Spikey Bits reports that r/SpaceWolves readers also called *The Dirge of Morkai* “weirdly emotional” and asked for more Space Wolves animation. No Dec 22 Redlisten refresh had landed by 09:30 CET."
+                  "text": "r/Warhammer40k’s week was led by painting and builds: **Fremen Inspired Marine** at 6,352 points and 67 comments, **My mom attempted to reassemble my GK Army after a dog destroyed them** at 5,434 points and 187 comments, **This is how I made my Christmas Necron** at 4,951 points and 70 comments, and a finished Black Templar painting at 4,715 points and 139 comments; a **• POLYGON •** post leads the week at 9,128 points in Redlisten’s Dec 21 13:31 UTC snapshot. In r/Warhammer (snapshot 12:36 UTC), a **Da Red Gobbo’s Christmas Blind Buy** thread drew 179 points and 30 comments. Redlisten’s r/SpaceWolves snapshot, updated Dec 21 21:31 UTC, had **Pugification** at 2,280 points and **Made this for a friend for secret santa** at 1,317; Spikey Bits reports that r/SpaceWolves readers also called *The Dirge of Morkai* “weirdly emotional” and asked for more Space Wolves animation. No Dec 22 Redlisten refresh had landed by 11:00 CET."
                 },
                 {
                   "type": "source_row",
@@ -2662,7 +2646,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 03 · Value and access"
+                "text": "Value & access"
               },
               "title": "Warhammer+ value questions meet a Boxing Day store run and festive offers",
               "meta": "Reddit · Warhammer Community · Dec 20–21 · checked Dec 22",
@@ -2701,7 +2685,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 04 · 40k competitive"
+                "text": "40k competitive"
               },
               "title": "Two weeks into the dataslate, Orks lead the field and Custodes own the trophy case",
               "meta": "FLG Stats · Listhammer · Dec 19–21 · checked Dec 22",
@@ -2740,7 +2724,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 05 · AoS competitive"
+                "text": "AoS competitive"
               },
               "title": "Age of Sigmar Battlescroll gets its first completed event at Les Joutes",
               "meta": "FLG Stats · Goonhammer · Dec 20–21 · checked Dec 22",
@@ -2779,7 +2763,7 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Theme 06 · Hobby sidelines"
+                "text": "Hobby sidelines"
               },
               "title": "Old World painting and Blood Bowl league talk carry a quiet official week",
               "meta": "Reddit · Dec 15–21 snapshots · checked Dec 22",
@@ -2787,7 +2771,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "With no new official Old World or Blood Bowl article on Dec 20–22, community posts carried those games. r/WarhammerOldWorld’s **The Old World display at Tokyo Warhammer Cafe** reached 836 points and 33 comments, **Empire Greatswords** 302 and a commissioned **new world map** 265; newer threads cover Empire siege drills (297 points), **Made To Order Daemons- my versions!** (83) and Satin or Matte painting (11). r/bloodbowl stayed mostly painting, led by the first two minis of a 3rd-edition metal Orc team at 188 points and 7 comments, **The Bengal Badboyz** at 108 points and 10 comments and a **Chaos Dwarf team** at 101; newer posts ask about a Blood Bowl 2 DLC and a first in-person game. No newer Redlisten refresh for either subreddit had landed by 09:30 CET on Dec 22."
+                  "text": "With no new official Old World or Blood Bowl article on Dec 20–22, community posts carried those games. r/WarhammerOldWorld’s **The Old World display at Tokyo Warhammer Cafe** reached 836 points and 33 comments, **Empire Greatswords** 302 and a commissioned **new world map** 265; newer threads cover Empire siege drills (297 points), **Made To Order Daemons- my versions!** (83) and Satin or Matte painting (11). r/bloodbowl stayed mostly painting, led by the first two minis of a 3rd-edition metal Orc team at 188 points and 7 comments, **The Bengal Badboyz** at 108 points and 10 comments and a **Chaos Dwarf team** at 101; newer posts ask about a Blood Bowl 2 DLC and a first in-person game. No newer Redlisten refresh for either subreddit had landed by 11:00 CET on Dec 22."
                 },
                 {
                   "type": "source_row",
@@ -2819,12 +2803,12 @@
           "id": "gw-deep-summary",
           "title_id": "gw-deep-summary-title",
           "title": "Games Workshop Deep Summary: A Space Wolves Vignette and Boxing Day Minis Close Out the Countdown",
-          "intro": "Games Workshop spent Monday filling in the Christmas Countdown: Countdown 21 is *The Dirge of Morkai*, a Space Wolves funeral vignette, and the 2026 Boxing Day miniatures are Kettek Throatbite for Age of Sigmar and First of the Faithful for Warhammer 40,000. The day’s other reveal, a plastic Horus Heresy Javelin Land Speeder, sits outside the four games in this report. No new official rules for Warhammer 40,000, Age of Sigmar, The Old World or Blood Bowl appeared on Dec 20–22 through 09:30 CET on Dec 22, and the Countdown hub still listed 21 entries. FLG’s Dec 21 review of two weekends under the December dataslate puts Orks at the top of the field and Custodes on four event wins. [Official Countdown 21](https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/) · [Boxing Day miniatures](https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
+          "intro": "Games Workshop spent Monday filling in the Christmas Countdown: Countdown 21 is *The Dirge of Morkai*, a Space Wolves funeral vignette, and the 2026 Boxing Day miniatures are Kettek Throatbite for Age of Sigmar and First of the Faithful for Warhammer 40,000. The day’s other reveal, a plastic Horus Heresy Javelin Land Speeder, sits outside the four games in this report. No new official rules for Warhammer 40,000, Age of Sigmar, The Old World or Blood Bowl appeared on Dec 20–22 through 11:00 CET on Dec 22, and the Countdown hub still listed 21 entries. FLG’s Dec 21 review of two weekends under the December dataslate puts Orks at the top of the field and Custodes on four event wins. [Official Countdown 21](https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/) · [Boxing Day miniatures](https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
           "takeaways": [
             {
               "num": "01",
               "title": "Countdown 21 is The Dirge of Morkai, a Space Wolves funeral vignette with no rules.",
-              "text": "GW published *The Dirge of Morkai* on Dec 21: a pack of Space Wolves carry a fallen brother through the mountains of Fenris to his pyre, placing an Ork Warboss’s fang, an Aeldari spirit stone, a Dark Angels icon and the symbol of the Great Wolf on the pyre. Composer Jonathan Hartman wrote the music, and the post includes a Fenrisian lyric sheet with an English translation. Spikey Bits reports that r/SpaceWolves readers called it “weirdly emotional.” The hub still listed 21 entries at 09:30 CET on Dec 22, with daily treats to Dec 24 and an extra reveal on Christmas Day; *Astartes II* Part 2 is still dated for Thursday, Dec 24. [Official Countdown 21](https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
+              "text": "GW published *The Dirge of Morkai* on Dec 21: a pack of Space Wolves carry a fallen brother through the mountains of Fenris to his pyre, placing an Ork Warboss’s fang, an Aeldari spirit stone, a Dark Angels icon and the symbol of the Great Wolf on the pyre. Composer Jonathan Hartman wrote the music, and the post includes a Fenrisian lyric sheet with an English translation. Spikey Bits reports that r/SpaceWolves readers called it “weirdly emotional.” The hub still listed 21 entries at 11:00 CET on Dec 22, with daily treats to Dec 24 and an extra reveal on Christmas Day; *Astartes II* Part 2 is still dated for Thursday, Dec 24. [Official Countdown 21](https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
               "tag": "Countdown 21"
             },
             {
@@ -2836,7 +2820,7 @@
             {
               "num": "03",
               "title": "Official channels stayed in holiday mode: no new rules for the four games on Dec 20–22.",
-              "text": "No new Warhammer 40,000, Age of Sigmar, Old World or Blood Bowl rules article, FAQ or points file appeared on Dec 20–22 through 09:30 CET on Dec 22. The latest rules remain 40k v1.7 and the December MFM (Dec 9), the AoS Quarterly Battlescroll (Dec 16), Old World Ravening Hordes Armies of Infamy (Dec 17) and Blood Bowl errata (Dec 9). Countdown 20, *The Winter Gods*, is an AoS short story with no rules, and Countdown 21 is 40k fiction. [40k rules update log](https://40k-rules.warhammer-community.com/en/update-log) · [AoS downloads](https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
+              "text": "No new Warhammer 40,000, Age of Sigmar, Old World or Blood Bowl rules article, FAQ or points file appeared on Dec 20–22 through 11:00 CET on Dec 22. The latest rules remain 40k v1.7 and the December MFM (Dec 9), the AoS Quarterly Battlescroll (Dec 16), Old World Ravening Hordes Armies of Infamy (Dec 17) and Blood Bowl errata (Dec 9). Countdown 20, *The Winter Gods*, is an AoS short story with no rules, and Countdown 21 is 40k fiction. [40k rules update log](https://40k-rules.warhammer-community.com/en/update-log) · [AoS downloads](https://www.warhammer-community.com/en-gb/downloads/warhammer-age-of-sigmar/) · [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
               "tag": "Official cadence"
             },
             {
@@ -2856,7 +2840,7 @@
             "type": "watch_next",
             "title": "What to watch next",
             "items": [
-              "**Dec 22–25:** Countdown entries run daily to Dec 24, with an extra special reveal on Christmas Day. At 09:30 CET on Dec 22 the hub still listed 21 entries. GW has not said what the reveal is; Spikey Bits speculation about Leman Russ, Space Hulk or a Warhound Titan stays unconfirmed until GW announces it. *Astartes II* Part 2 arrives Thursday, Dec 24.",
+              "**Dec 22–25:** Countdown entries run daily to Dec 24, with an extra special reveal on Christmas Day. At 11:00 CET on Dec 22 the hub still listed 21 entries. GW has not said what the reveal is; Spikey Bits speculation about Leman Russ, Space Hulk or a Warhound Titan stays unconfirmed until GW announces it. *Astartes II* Part 2 arrives Thursday, Dec 24.",
               "**Dec 25–Jan 4:** Christmas Day Made to Order for classic Chaos minis, Eisenhorn Print on Demand on Dec 25, the Fire Caste pre-order on Dec 30, and the Boxing Day miniatures in stores Dec 26 and online from Jan 2, 2027.",
               "**40k after the holidays:** Whether Orks hold their 54.5% over 300+ games and Runt Swarm’s 68.6% form once January events bring larger fields, and whether Black Templars add an X-0 finish to their 59.5% weekend sample.",
               "**AoS post-Battlescroll:** More completed events after Les Joutes to test whether Sylvaneth’s 55.9% baseline and Sons of Behemat’s 33.5% floor move; Woehammer’s data batch was still dated Dec 15 at capture on Dec 22.",
@@ -2899,7 +2883,7 @@
               "type": "bullets",
               "items": [
                 "**Warhammer+ value:** r/Warhammer40k’s thread asking why GW runs a separate subscription instead of a YouTube membership model drew critics citing platform cuts and defenders citing the Vault, minis, vouchers and app. With Astartes II Part 1 behind the paywall and Part 2 due Dec 24, the value question remains live. [Reddit thread](https://www.reddit.com/r/Warhammer40k/comments/1ypioo9/can_someone_please_explain_why_warhammer_a/)",
-                "**Rules silence and Countdown timing:** no new official 40k, AoS, Old World or Blood Bowl rules appeared on Dec 20–22, the Sunday Preview carried release dates rather than rules, and Countdown 21 was a 40k vignette rather than a rules drop. At 09:30 CET on Dec 22 the Countdown hub still listed 21 entries. Players waiting on holiday FAQs or clarifications have no new official answer yet. [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
+                "**Rules silence and Countdown timing:** no new official 40k, AoS, Old World or Blood Bowl rules appeared on Dec 20–22, the Sunday Preview carried release dates rather than rules, and Countdown 21 was a 40k vignette rather than a rules drop. At 11:00 CET on Dec 22 the Countdown hub still listed 21 entries. Players waiting on holiday FAQs or clarifications have no new official answer yet. [Countdown hub](https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub/)",
                 "**Competitive data whiplash:** FLG’s five-GT wrap has Orks at 57.3% over 55 games and its Dec 21 two-week review has them at 54.5% over 300+, while Listhammer’s wider weekend pool has Orks 53.2% over 79 and Black Templars 59.5% over 37 with no X-0 finishes. War Council’s Dec 22 refresh kept the same top rates. Small holiday samples make army evaluation frustrating until more events settle. [FLG weekend wrap](https://store.frontlinegaming.org/blogs/news/live-weekend-40k-gt-spotlights-december-20-2026) · [FLG Dec 21 review](https://store.frontlinegaming.org/blogs/news/40k-meta-two-weeks-december-dataslate-2026) · [Listhammer Orks](https://listhammer.info/factions/orks) · [War Council](https://warcouncil.co/40k/factions)",
                 "**Tools and rumour fatigue:** r/WarhammerCompetitive kept a **Force.org down?** thread (37 points, 8 comments) with speculated causes unverified, and another thread asked for alternatives to Tabletop Simulator after complaints (30 comments). Meanwhile unconfirmed chatter about a January T’au codex, an AoS “Last World” reset, a Leman Russ return and a Space Hulk or Warhound Christmas reveal keeps circulating without GW confirmation. [Force.org thread](https://www.reddit.com/r/WarhammerCompetitive/comments/1yonvqf/forceorg_down/) · [TTS alternatives](https://www.reddit.com/r/WarhammerCompetitive/comments/1yokb0d/now_that_tts_has_shat_the_bed_are_there_any/) · [Spikey Bits · Leman Russ](https://spikeybits.com/did-gw-just-tease-the-return-of-leman-russ-in-warhammer-40k/)"
               ]
@@ -2992,8 +2976,8 @@
       "type": "note",
       "id": "gw-sources",
       "paragraphs": [
-        "**Sources & method.** **Official sources:** Warhammer Community’s front page, Christmas Countdown hub, Sunday Preview, 40k Rules site and downloads pages for Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl were checked on Dec 22 at 09:30 CET. At capture the front page and Countdown hub still showed Dec 21 as the latest post and 21 hub entries; no Dec 22 article had appeared. Official items used: Christmas Countdown 21 – The Dirge of Morkai (Dec 21; Space Wolves vignette, music by Jonathan Hartman, no rules); Revealed: 2026 Boxing Day miniatures (Dec 21; Kettek Throatbite and First of the Faithful, stores Dec 26, online Jan 2, 2027); New plastic Javelin Land Speeders swoop into the Horus Heresy (Dec 21; Horus Heresy kit, pre-orders and updated rules undated); Sunday Preview – The Seeker Elite strike from the shadows (Dec 20; Astartes II Part 2 on Thursday Dec 24, 40k Christmas Day Made to Order Dec 25–Jan 4, Black Library Fire Caste pre-order Dec 30 and Eisenhorn Print on Demand); Christmas Countdown 20 – The Winter Gods (Dec 20); the Countdown hub (21 entries at capture, daily drops to Dec 24 and extra reveal on Dec 25); Warhammer Community videos Astartes II – Part 2 Coming Soon (Dec 18) and Watch Astartes II on Warhammer TV right now (Dec 18); Christmas Countdown 18 Wolves of Norsca extract (Dec 18) and Countdown 17 Ravening Hordes Armies of Infamy (Dec 17); 40k Rules v1.7 and the Dec 9 balance update (rules site and downloads page still dated Dec 9, 2026); Age of Sigmar Quarterly Battlescroll (Dec 16); Blood Bowl December Update errata and Designer’s Commentary (Dec 9); and The Rumour Engine (Dec 15). No new rules, FAQ, points file or pre-order post appeared for the four games on Dec 20–22 through 09:30 CET on Dec 22. **Community, press, tournament trackers and rumours:** FLG’s Dec 21 two-week review (17 GTs and Majors since Dec 9, 969 players, 2,417 games; Orks 54.5% over 300+ games, 9 of 68 top-four finishes, 15 Runt Swarm lists at 68.6%; Custodes four wins at 49.1% over 434 games; Drukhari 59.0%/94, GSC 60.2%/98, Emperor’s Children 55.9%/128, CSM 50.6%/252, Chaos Knights 51.0%/149, Astra Militarum 47.0%/133, Space Wolves 41.5%/141, Adepta Sororitas 45.6%/102, Dark Angels 48.4%/217, Space Marines 49.2%/464, Death Guard 47.4%/170; Assault Brethren 98 lists at 45.8%; 15 of the 17 champions undefeated plus one 4-0-1), FLG’s Live Weekend wrap (Dec 20; five GTs, five undefeated champions, Drukhari 82.6%/23 games, Necrons 62.5%/36, Blood Angels 62.1%/29, Chaos Daemons 61.1%/18, GSC 59.5%/21, Orks 57.3%/55, World Eaters 56.1%/41, Space Marines 47.8%/134, Custodes 45.7%/105, Leagues of Votann 35.7%/28), FLG live tracker (returned an empty list at capture on Dec 22; its last listed event on Dec 21 21:20 UTC was Champions of TRoA 2026, 24 players, 3 rounds, completed), FLG AoS Les Joutes event report (final updated Dec 21 13:20 UTC; 48 players, 120 games) and FLG AoS events list (latest dated Dec 20; no Dec 21–22 events at capture on Dec 22), Goonhammer’s Weekend Update (Dec 21; Brian Moody’s final-round win over an Adeptus Mechanicus opponent, Joseph Sault’s Drukhari 4-0-1 at The Fight Before Christmas, Gallet’s Be’lakor Chosen/Chaos Warriors brick, Porte’s Rodd the Maw/Stonehorn/Gluttons/Gorger Mawpacks, top Sylvaneth 3-2), Listhammer Orks and Black Templars pages (Dec 17–22 weekend pool checked Dec 22: Orks 53.2%, 79 games, 23 players, 2 X-0s, 3 X-1s, 2 event wins; Black Templars 59.5%, 37 games, 11 players, 0 X-0s, 1 X-1; detachment splits as quoted), Listhammer list exports for Brian Moody, Derek Apsche, Charilaos Chitas and Clint Ozbirn plus their event pages, and Listhammer AoS stats (Les Joutes, 48 players, checked Dec 22); War Council 40k factions (updated Dec 22; 23 Oct–22 Dec, 183 events, 18,127 games; Adeptus Mechanicus 53.4%/1,105, Space Marines 53.0%/9,444, Adepta Sororitas 52.5%/1,102, Adeptus Custodes 51.3%/3,349, Orks 51.2%/2,555, World Eaters 51.1%/2,199); Woehammer Battlescroll review (Dec 16) and Woehammer Stats data batch (updated Dec 15 00:09 UTC, 2,592 runs, 2,240 players, 13,726 games, 84 GT/GT+ events, unchanged at capture on Dec 22); Goonhammer/Tabletop Battles hot take (Dec 16) and Scourge of Aqshy analysis (Dec 17); Spritehammer December 2026 points changes; Wahapedia Orks and Black Templars datasheets/detachments (refreshed from this file on Dec 22) for rules wording; Spikey Bits Dec 21 pieces on the Dirge of Morkai/Leman Russ speculation and the Christmas Day reveal (Space Hulk, Warhound, 2027 roadmap) plus its Boxing Day write-up, and Coop Board Games, for labelled unconfirmed rumours and analysis (no newer Spikey Bits post than Dec 21 at capture); and Reddit content reviewed through Redlisten public previews because direct Reddit requests returned block pages: r/Warhammer40k (snapshot updated Dec 21 13:31 UTC), r/Warhammer (Dec 21 12:36 UTC), r/WarhammerOldWorld (Dec 21 12:36 UTC), r/bloodbowl (Dec 21 12:36 UTC), r/ageofsigmar (Dec 21 12:36 UTC), r/WarhammerFantasy (Dec 20 21:01 UTC), r/SpaceWolves (Dec 21 21:31 UTC; Dirge thread linked by Spikey Bits), r/BlackTemplars (Dec 21 04:21 UTC) and r/WarhammerCompetitive (Dec 21 10:34 UTC); no Dec 22 Redlisten refresh had landed by 09:30 CET. Scores and comment counts are those snapshot values and can move after capture. Tournament percentages are unofficial community data, not Games Workshop statistics; trackers use different event filters and windows, and single-event or small samples can swing sharply. The four Ork and Black Templars list guides use top-placing lists from Dec 19 and Dec 12 checked Dec 21–22 against the December MFM; always confirm final points in the official Warhammer 40,000 app. YouTube watch pages were opened on Dec 22 at about 09:30 CET for RTcyIIk0swU (Warhammer 40,000 official, Dirge of Morkai | Christmas Vignette | Warhammer 40,000, 627,674 views), iZXLWefw4N8 (Auspex Tactics, 72,726 views), 4_3o8fin2y0 (TacticalTortoise 40k, 18,186 views; maxresdefault unavailable so hqdefault used), __lO01pVz_A (Secondary Objective, 3,865 views) and nq7McjZBhB8 (More Warhammer, 2,797 views); titles, descriptions, channels, dates and embeddability were checked, captions were not retrieved, and view counts are approximate at capture. Rumours and teaser guesses stay in labelled rumor cards and are never presented as official. Wahapedia data was refreshed from the unit chips in this file.",
-        "This page was generated by the “Games Workshop news digest — three times a day” automation on December 22, 2026 at 09:30 CET."
+        "**Sources & method.** **Official sources:** Warhammer Community’s front page, Christmas Countdown hub, Sunday Preview, 40k Rules site and downloads pages for Warhammer 40,000, Age of Sigmar, The Old World and Blood Bowl were checked on Dec 22 at 11:00 CET. At capture the front page and Countdown hub still showed Dec 21 as the latest post and 21 hub entries; no Dec 22 article had appeared. Official items used: Christmas Countdown 21 – The Dirge of Morkai (Dec 21; Space Wolves vignette, music by Jonathan Hartman, no rules); Revealed: 2026 Boxing Day miniatures (Dec 21; Kettek Throatbite and First of the Faithful, stores Dec 26, online Jan 2, 2027); New plastic Javelin Land Speeders swoop into the Horus Heresy (Dec 21; Horus Heresy kit, pre-orders and updated rules undated); Sunday Preview – The Seeker Elite strike from the shadows (Dec 20; Astartes II Part 2 on Thursday Dec 24, 40k Christmas Day Made to Order Dec 25–Jan 4, Black Library Fire Caste pre-order Dec 30 and Eisenhorn Print on Demand); Christmas Countdown 20 – The Winter Gods (Dec 20); the Countdown hub (21 entries at capture, daily drops to Dec 24 and extra reveal on Dec 25); Warhammer Community videos Astartes II – Part 2 Coming Soon (Dec 18) and Watch Astartes II on Warhammer TV right now (Dec 18); Christmas Countdown 18 Wolves of Norsca extract (Dec 18) and Countdown 17 Ravening Hordes Armies of Infamy (Dec 17); 40k Rules v1.7 and the Dec 9 balance update (rules site and downloads page still dated Dec 9, 2026); Age of Sigmar Quarterly Battlescroll (Dec 16); Blood Bowl December Update errata and Designer’s Commentary (Dec 9); and The Rumour Engine (Dec 15). No new rules, FAQ, points file or pre-order post appeared for the four games on Dec 20–22 through 11:00 CET on Dec 22. **Community, press, tournament trackers and rumours:** FLG’s Dec 21 two-week review (17 GTs and Majors since Dec 9, 969 players, 2,417 games; Orks 54.5% over 300+ games, 9 of 68 top-four finishes, 15 Runt Swarm lists at 68.6%; Custodes four wins at 49.1% over 434 games; Drukhari 59.0%/94, GSC 60.2%/98, Emperor’s Children 55.9%/128, CSM 50.6%/252, Chaos Knights 51.0%/149, Astra Militarum 47.0%/133, Space Wolves 41.5%/141, Adepta Sororitas 45.6%/102, Dark Angels 48.4%/217, Space Marines 49.2%/464, Death Guard 47.4%/170; Assault Brethren 98 lists at 45.8%; 15 of the 17 champions undefeated plus one 4-0-1), FLG’s Live Weekend wrap (Dec 20; five GTs, five undefeated champions, Drukhari 82.6%/23 games, Necrons 62.5%/36, Blood Angels 62.1%/29, Chaos Daemons 61.1%/18, GSC 59.5%/21, Orks 57.3%/55, World Eaters 56.1%/41, Space Marines 47.8%/134, Custodes 45.7%/105, Leagues of Votann 35.7%/28), FLG live tracker (returned an empty list at capture on Dec 22; its last listed event on Dec 21 21:20 UTC was Champions of TRoA 2026, 24 players, 3 rounds, completed), FLG AoS Les Joutes event report (final updated Dec 21 13:20 UTC; 48 players, 120 games) and FLG AoS events list (latest dated Dec 20; no Dec 21–22 events at capture on Dec 22), Goonhammer’s Weekend Update (Dec 21; Brian Moody’s final-round win over an Adeptus Mechanicus opponent, Joseph Sault’s Drukhari 4-0-1 at The Fight Before Christmas, Gallet’s Be’lakor Chosen/Chaos Warriors brick, Porte’s Rodd the Maw/Stonehorn/Gluttons/Gorger Mawpacks, top Sylvaneth 3-2), Listhammer Orks and Black Templars pages (Dec 17–22 weekend pool checked Dec 22: Orks 53.2%, 79 games, 23 players, 2 X-0s, 3 X-1s, 2 event wins; Black Templars 59.5%, 37 games, 11 players, 0 X-0s, 1 X-1; detachment splits as quoted), Listhammer list exports for Brian Moody, Derek Apsche, Charilaos Chitas and Clint Ozbirn plus their event pages, and Listhammer AoS stats (Les Joutes, 48 players, checked Dec 22); War Council 40k factions (updated Dec 22; 23 Oct–22 Dec, 183 events, 18,127 games; Adeptus Mechanicus 53.4%/1,105, Space Marines 53.0%/9,444, Adepta Sororitas 52.5%/1,102, Adeptus Custodes 51.3%/3,349, Orks 51.2%/2,555, World Eaters 51.1%/2,199); Woehammer Battlescroll review (Dec 16) and Woehammer Stats data batch (updated Dec 15 00:09 UTC, 2,592 runs, 2,240 players, 13,726 games, 84 GT/GT+ events, unchanged at capture on Dec 22); Goonhammer/Tabletop Battles hot take (Dec 16) and Scourge of Aqshy analysis (Dec 17); Spritehammer December 2026 points changes; Wahapedia Orks and Black Templars datasheets/detachments (refreshed from this file on Dec 22) for rules wording; Spikey Bits Dec 21 pieces on the Dirge of Morkai/Leman Russ speculation and the Christmas Day reveal (Space Hulk, Warhound, 2027 roadmap) plus its Boxing Day write-up, and Coop Board Games, for labelled unconfirmed rumours and analysis (no newer Spikey Bits post than Dec 21 at capture); and Reddit content reviewed through Redlisten public previews because direct Reddit requests returned block pages: r/Warhammer40k (snapshot updated Dec 21 13:31 UTC), r/Warhammer (Dec 21 12:36 UTC), r/WarhammerOldWorld (Dec 21 12:36 UTC), r/bloodbowl (Dec 21 12:36 UTC), r/ageofsigmar (Dec 21 12:36 UTC), r/WarhammerFantasy (Dec 20 21:01 UTC), r/SpaceWolves (Dec 21 21:31 UTC; Dirge thread linked by Spikey Bits), r/BlackTemplars (Dec 21 04:21 UTC) and r/WarhammerCompetitive (Dec 21 10:34 UTC); no Dec 22 Redlisten refresh had landed by 11:00 CET. Scores and comment counts are those snapshot values and can move after capture. Tournament percentages are unofficial community data, not Games Workshop statistics; trackers use different event filters and windows, and single-event or small samples can swing sharply. The four Ork and Black Templars list guides use top-placing lists from Dec 19 and Dec 12 checked Dec 21–22 against the December MFM; always confirm final points in the official Warhammer 40,000 app. YouTube watch pages were opened on Dec 22 at about 11:00 CET for RTcyIIk0swU (Warhammer 40,000 official, Dirge of Morkai | Christmas Vignette | Warhammer 40,000, 627,674 views), iZXLWefw4N8 (Auspex Tactics, 72,726 views), 4_3o8fin2y0 (TacticalTortoise 40k, 18,186 views; maxresdefault unavailable so hqdefault used), __lO01pVz_A (Secondary Objective, 3,865 views) and nq7McjZBhB8 (More Warhammer, 2,797 views); titles, descriptions, channels, dates and embeddability were checked, captions were not retrieved, and view counts are approximate at capture. Rumours and teaser guesses stay in labelled rumor cards and are never presented as official. Wahapedia data was refreshed from the unit chips in this file.",
+        "This page was generated by the “Games Workshop news digest — three times a day” automation on December 22, 2026 at 11:00 CET."
       ]
     }
   ]
