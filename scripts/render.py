@@ -8,7 +8,9 @@ the HTML fragments that live inside each page template.
 from __future__ import annotations
 
 import html
+import json
 import re
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +25,36 @@ PAGE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_./-]*\.html(?:#[A-Za-z0-9_-]+)?$")
 ANCHOR_RE = re.compile(r"^#[A-Za-z][A-Za-z0-9_-]*$")
 COLOR_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
 PCT_RE = re.compile(r"^\d+(?:\.\d+)?%$")
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+MMO_KINDS = {
+    "patch": "Patch",
+    "event": "Event",
+    "launch": "Launch",
+    "deadline": "Deadline",
+    "industry": "Industry",
+}
+MMO_FILTERS = [
+    ("all", "All"),
+    ("week", "This week"),
+    ("month", "Next 30 days"),
+    ("patch", "Patches"),
+    ("event", "Events"),
+    ("launch", "Launches"),
+    ("deadline", "Deadlines"),
+    ("industry", "Industry"),
+]
+MMO_STATUS_LABELS = {"next": "Next up", "pending": "Pending", "done": "Done"}
+MONTH_ABBR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MONTH_FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+WEEKDAY_ABBR = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+GAME_EVENT_ALIASES = {
+    "World of Warcraft: Forever": "WoW: Forever",
+}
+EXTRA_EVENT_LOGOS = {
+    "Lost Ark": "assets/mmo/lost-ark.png",
+    "Pirate Royalty": "assets/mmo/pirate-royalty.png",
+}
 
 ICONS = {
     "notes": '<path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M19 9h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1"/><path d="M8 9h7M8 13h7M8 17h4"/>',
@@ -268,9 +300,19 @@ def render_status_label(badge, where: str) -> str:
 def render_paragraph(block, where: str) -> str:
     variant = block.get("variant", "plain")
     expect(variant in PARAGRAPH_VARIANTS, f"{where}.variant: unsupported paragraph variant {variant!r}")
+    rich = render_rich(block.get("text"), where + ".text")
+    if variant == "mmo-note":
+        return (
+            '<details class="mmo-also-fold fold">'
+            '<summary><span class="mmo-pulse-label">Also noted</span>'
+            '<span class="mmo-also-title">Also this week</span>'
+            '<span class="mmo-also-hint">Smaller notes from the desk</span>'
+            '<span class="fold-chevron" aria-hidden="true"></span></summary>'
+            f'<div class="mmo-also-body"><p class="mmo-note">{rich}</p></div></details>'
+        )
     css = PARAGRAPH_VARIANTS[variant]
     class_attr = f' class="{css}"' if css else ""
-    return f"<p{class_attr}>{render_rich(block.get('text'), where + '.text')}</p>"
+    return f"<p{class_attr}>{rich}</p>"
 
 
 def render_fact_chips(block, where: str) -> str:
@@ -688,7 +730,7 @@ def count_stories(blocks) -> int:
             total += 1
         if kind == "video_grid" and isinstance(block.get("items"), list):
             total += len(block["items"])
-        for key in ("blocks", "items", "columns"):
+        for key in ("blocks", "items", "columns", "games"):
             value = block.get(key)
             if isinstance(value, list):
                 total += count_stories(value)
@@ -865,6 +907,398 @@ def render_game_card(block, where: str) -> str:
         parts.append(render_links(block["sources"], where + ".sources"))
     parts.append("</div></details>")
     return "".join(parts)
+
+
+def _mmo_iso_date(value, where: str) -> date:
+    expect(isinstance(value, str) and ISO_DATE_RE.match(value), f"{where}: expected YYYY-MM-DD date")
+    try:
+        return date.fromisoformat(value)
+    except ValueError as exc:
+        raise RenderingError(f"{where}: invalid date {value!r}") from exc
+
+
+def _mmo_initials(name: str) -> str:
+    words = re.sub(r"[^A-Za-z0-9 ]", " ", name).split()
+    if not words:
+        return "?"
+    if len(words) == 1:
+        word = words[0]
+        return (word[:1] + (word[1:2] if len(word) > 1 else "")).upper()
+    return "".join(word[0] for word in words[:2]).upper()
+
+
+def _mmo_format_day(day: date) -> str:
+    return f"{WEEKDAY_ABBR[day.weekday()]} {day.day} {MONTH_ABBR[day.month - 1]}"
+
+
+def _mmo_format_short(day: date) -> str:
+    return f"{MONTH_ABBR[day.month - 1]} {day.day}"
+
+
+def _mmo_format_range(start: date, end: date) -> str:
+    if start == end:
+        return _mmo_format_short(start)
+    if start.month == end.month and start.year == end.year:
+        return f"{start.day}–{end.day} {MONTH_ABBR[start.month - 1]}"
+    if start.year == end.year:
+        return f"{start.day} {MONTH_ABBR[start.month - 1]}–{end.day} {MONTH_ABBR[end.month - 1]}"
+    return f"{start.day} {MONTH_ABBR[start.month - 1]} {start.year}–{end.day} {MONTH_ABBR[end.month - 1]} {end.year}"
+
+
+def _mmo_validate_step(step, where: str) -> dict:
+    expect(isinstance(step, dict), f"{where}: expected object")
+    date_label = text(step.get("date"), f"{where}.date")
+    start = _mmo_iso_date(step.get("start"), where + ".start")
+    end_raw = step.get("end")
+    end = _mmo_iso_date(end_raw, where + ".end") if end_raw is not None else start
+    expect(end >= start, f"{where}.end: must not precede start")
+    status = step.get("status", "pending")
+    expect(status in {"done", "next", "pending"}, f"{where}.status: unsupported {status!r}")
+    kind = step.get("kind")
+    expect(kind in MMO_KINDS, f"{where}.kind: unsupported {kind!r}")
+    return {
+        "date": date_label,
+        "start": start.isoformat(),
+        "end": end.isoformat(),
+        "status": status,
+        "kind": kind,
+        "game": text(step.get("game"), f"{where}.game"),
+        "event": text(step.get("event"), f"{where}.event"),
+        "state": text(step.get("state"), f"{where}.state"),
+        "_start": start,
+        "_end": end,
+    }
+
+
+def _mmo_game_marks(games: list) -> dict:
+    marks = {}
+    for game in games:
+        if not isinstance(game, dict):
+            continue
+        name = game.get("name")
+        logo = game.get("logo")
+        if isinstance(name, str) and isinstance(logo, dict) and isinstance(logo.get("image"), str):
+            marks[name] = logo["image"]
+    for card_name, event_name in GAME_EVENT_ALIASES.items():
+        if card_name in marks:
+            marks.setdefault(event_name, marks[card_name])
+    for name, image in EXTRA_EVENT_LOGOS.items():
+        if IMAGE_RE.match(image) and (ROOT / image).exists():
+            marks.setdefault(name, image)
+    return marks
+
+
+def _mmo_game_mark(game: str, marks: dict) -> str:
+    image = marks.get(game)
+    if image:
+        return f'<img src="{esc(image)}" alt="" width="15" height="15" loading="lazy">'
+    return esc(_mmo_initials(game))
+
+
+def _mmo_event_row(event: dict, marks: dict) -> str:
+    kind = event["kind"]
+    status = event["status"]
+    range_html = f'<span class="mmo-range-tag">{esc(event["date"])}</span>' if event["end"] != event["start"] else ""
+    return (
+        f'<li class="mmo-event" data-start="{esc(event["start"])}" data-end="{esc(event["end"])}" '
+        f'data-status="{esc(status)}" data-kind="{esc(kind)}" data-game="{esc(event["game"])}" '
+        f'data-title="{esc(event["event"])}" data-state="{esc(event["state"])}">'
+        '<div class="mmo-event-top">'
+        f'<span class="mmo-game-chip"><span class="mmo-game-mark" aria-hidden="true">{_mmo_game_mark(event["game"], marks)}</span>{esc(event["game"])}</span>'
+        f'<span class="mmo-kind-tag mmo-kind-{esc(kind)}"><span class="mmo-kind-dot"></span>{MMO_KINDS[kind]}</span>'
+        f'<span class="mmo-status-tag mmo-status-{esc(status)}">{MMO_STATUS_LABELS[status]}</span>'
+        f'{range_html}</div>'
+        f'<h4 class="mmo-event-title">{esc(event["event"])}</h4>'
+        f'<p class="mmo-event-state">{esc(event["state"])}</p>'
+        '</li>'
+    )
+
+
+def _mmo_agenda_html(events: list, marks: dict) -> str:
+    months = {}
+    for event in events:
+        start = event["_start"]
+        month_key = f"{start.year}-{start.month:02d}"
+        months.setdefault(month_key, {})
+        months[month_key].setdefault(event["start"], []).append(event)
+    parts = []
+    first_day = True
+    for month_key, days in months.items():
+        year, month = (int(part) for part in month_key.split("-"))
+        month_count = sum(len(items) for items in days.values())
+        month_name = f"{MONTH_FULL[month - 1]} {year}"
+        parts.append(f'<div class="mmo-month" data-month="{month_key}">')
+        parts.append(f'<h4 class="mmo-month-head">{month_name}<span>{month_count} {"entry" if month_count == 1 else "entries"}</span></h4>')
+        for day_key, day_events in days.items():
+            day = day_events[0]["_start"]
+            next_class = " is-next" if first_day else ""
+            first_day = False
+            rows = "".join(_mmo_event_row(event, marks) for event in day_events)
+            parts.append(
+                f'<div class="mmo-day{next_class}" data-day="{day_key}">'
+                f'<div class="mmo-day-rail"><time datetime="{day_key}"><span class="mmo-day-num">{day.day}</span>'
+                f'<span class="mmo-day-wd">{WEEKDAY_ABBR[day.weekday()]}</span></time></div>'
+                f'<ol class="mmo-day-events">{rows}</ol></div>'
+            )
+        parts.append("</div>")
+    return "".join(parts)
+
+
+def _mmo_pulse_cards_html(events: list) -> str:
+    if not events:
+        return (
+            '<div class="mmo-pulse-card mmo-pulse-empty-card">'
+            '<span class="mmo-pulse-label">MMO pulse</span>'
+            '<p>No upcoming dated entries in this report.</p></div>'
+        )
+    anchor = events[0]["_start"]
+    next_events = [event for event in events if event["_start"] <= anchor <= event["_end"]]
+    next_items = "".join(
+        f'<li><span class="mmo-dot mmo-dot-{esc(event["kind"])}"></span>'
+        f'<div><strong>{esc(event["game"])} · {esc(event["event"])}</strong>'
+        f'<span>{esc(event["state"])}</span></div></li>'
+        for event in next_events[:3]
+    )
+    if len(next_events) > 3:
+        next_items += f'<li class="mmo-next-more">+{len(next_events) - 3} more on this day</li>'
+    next_card = (
+        '<article class="mmo-pulse-card mmo-pulse-featured">'
+        '<div class="mmo-pulse-head"><span class="mmo-pulse-label">Next up</span>'
+        f'<span class="mmo-date-pill">{_mmo_format_day(anchor)} · {len(next_events)} {"event" if len(next_events) == 1 else "events"}</span></div>'
+        f'<ul class="mmo-next-list">{next_items}</ul>'
+        '</article>'
+    )
+
+    week_end = anchor + timedelta(days=6)
+    week_events = [event for event in events if event["_start"] <= week_end and event["_end"] >= anchor]
+    week_games = len({event["game"] for event in week_events})
+    strip = []
+    for offset in range(7):
+        day = anchor + timedelta(days=offset)
+        count = sum(1 for event in events if event["_start"] <= day <= event["_end"])
+        classes = ["mmo-week-day"]
+        if offset == 0:
+            classes.append("is-next")
+        if count:
+            classes.append("has")
+        strip.append(
+            f'<div class="{" ".join(classes)}" aria-label="{_mmo_format_day(day)}: {count} {"event" if count == 1 else "events"}">'
+            f'<span>{WEEKDAY_ABBR[day.weekday()]}</span><span>{count if count else "·"}</span></div>'
+        )
+    next_after = next((event for event in events if event["_start"] > anchor), None)
+    if next_after:
+        next_after_text = (
+            f'Next after this day: {esc(next_after["game"])} · {esc(next_after["event"])} '
+            f'on {WEEKDAY_ABBR[next_after["_start"].weekday()]} {next_after["_start"].day}.'
+        )
+    else:
+        next_after_text = "No later date in this window."
+    week_card = (
+        '<article class="mmo-pulse-card">'
+        '<div class="mmo-pulse-head"><span class="mmo-pulse-label">This week</span>'
+        f'<span class="mmo-date-pill">{_mmo_format_range(anchor, week_end)}</span></div>'
+        f'<div class="mmo-pulse-big"><strong>{len(week_events)}</strong><span>{"event" if len(week_events) == 1 else "events"} across {week_games} {"game" if week_games == 1 else "games"}</span></div>'
+        f'<div class="mmo-week-strip">{"".join(strip)}</div>'
+        f'<p class="mmo-pulse-note">{next_after_text}</p>'
+        '</article>'
+    )
+
+    month_counts = {}
+    for event in events:
+        key = (event["_start"].year, event["_start"].month)
+        month_counts[key] = month_counts.get(key, 0) + 1
+    max_count = max(month_counts.values())
+    bars = "".join(
+        f'<span class="mmo-window-bar" style="height:{max(10, round(count / max_count * 100))}%"></span>'
+        for count in month_counts.values()
+    )
+    legend = "".join(f'<span><strong>{count}</strong> {MONTH_ABBR[month - 1]}</span>' for (_, month), count in month_counts.items())
+    busiest = max(month_counts.items(), key=lambda item: item[1])
+    busiest_month = f"{MONTH_FULL[busiest[0][1] - 1]} {busiest[0][0]}"
+    window_card = (
+        '<article class="mmo-pulse-card">'
+        '<div class="mmo-pulse-head"><span class="mmo-pulse-label">Window at a glance</span>'
+        f'<span class="mmo-date-pill">{len(events)} upcoming</span></div>'
+        f'<div class="mmo-window-chart" style="grid-template-columns:repeat({len(month_counts)}, minmax(0, 1fr))" aria-hidden="true">{bars}</div>'
+        f'<div class="mmo-window-legend">{legend}</div>'
+        f'<p class="mmo-pulse-note">{busiest_month} is the busiest month: {busiest[1]} {"entry" if busiest[1] == 1 else "entries"}.</p>'
+        '</article>'
+    )
+    return f'<div class="mmo-pulse-grid" id="mmo-pulse-cards" aria-label="MMO pulse at a glance">{next_card}{week_card}{window_card}</div>'
+
+
+def _mmo_next_for_game(game_name: str, events: list):
+    if game_name == "Industry watch":
+        return next((event for event in events if event["kind"] == "industry"), None)
+    target = GAME_EVENT_ALIASES.get(game_name, game_name)
+    return next((event for event in events if event["game"] == target), None)
+
+
+def render_mmo_game_row(block, where: str, upcoming: list | None = None, open_by_default: bool = False) -> str:
+    expect(isinstance(block, dict), f"{where}: expected object")
+    classes = render_tokens(block.get("classes", []), f"{where}.classes", GAME_CLASSES)
+    name = text(block.get("name"), f"{where}.name")
+    logo = block.get("logo")
+    expect(isinstance(logo, dict), f"{where}.logo: expected object")
+    if logo.get("image"):
+        image = text(logo["image"], f"{where}.logo.image")
+        expect(IMAGE_RE.match(image) is not None, f"{where}.logo.image: invalid path")
+        expect((ROOT / image).exists(), f"{where}.logo.image: missing file {image}")
+        logo_html = f'<img src="{esc(image)}" alt="" width="34" height="34" loading="lazy">'
+    else:
+        logo_html = esc(text(logo.get("monogram"), f"{where}.logo.monogram"))
+    status = block.get("status")
+    expect(isinstance(status, dict), f"{where}.status: expected object")
+    status_tone = status.get("tone")
+    expect(status_tone is None or status_tone in BADGE_TONES, f"{where}.status.tone: unsupported tone {status_tone!r}")
+    status_text = text(status.get("text"), f"{where}.status.text")
+    tone = status_tone or "neutral"
+    bullets = block.get("bullets")
+    expect(isinstance(bullets, list) and bullets, f"{where}.bullets: expected non-empty list")
+    bullets_html = "".join(f"<li>{render_rich(item, f'{where}.bullets[{i}]')}</li>" for i, item in enumerate(bullets))
+    facts_html = ""
+    if block.get("facts"):
+        facts = block.get("facts")
+        expect(isinstance(facts, list) and facts, f"{where}.facts: expected a non-empty list")
+        chips = []
+        for index, fact in enumerate(facts):
+            fw = f"{where}.facts[{index}]"
+            lower = text(fact, fw).strip().lower()
+            fact_class = "mmo-fact"
+            if lower.startswith("**pending") or lower.startswith("pending"):
+                fact_class += " is-pending"
+            elif lower.startswith("**confirmed") or lower.startswith("confirmed"):
+                fact_class += " is-confirmed"
+            chips.append(f'<li class="{fact_class}">{render_rich(fact, fw)}</li>')
+        facts_html = f'<ul class="mmo-fact-row">{"".join(chips)}</ul>'
+    next_event = _mmo_next_for_game(name, upcoming or [])
+    if next_event:
+        next_label = "Next"
+        next_time = f'{_mmo_format_short(next_event["_start"])} · {next_event["event"]}'
+        next_html = (
+            f'<span class="mmo-game-next" data-game-next><span>{next_label}</span>'
+            f'<time datetime="{esc(next_event["start"])}">{esc(next_time)}</time></span>'
+        )
+    else:
+        next_html = '<span class="mmo-game-next is-empty" data-game-next><span>Watch</span><time>No dated event</time></span>'
+    source_note_html = ""
+    if block.get("source_note"):
+        source_note_html = f'<p class="mmo-source-note">{render_rich(block["source_note"], where + ".source_note")}</p>'
+    sources_html = render_links(block["sources"], where + ".sources", "mmo-source-row") if block.get("sources") else ""
+    return (
+        f'<details class="mmo-game-row fold{classes}" data-game-card="{esc(name)}"{" open" if open_by_default else ""}>'
+        '<summary class="mmo-game-summary">'
+        f'<span class="mmo-game-logo" aria-hidden="true">{logo_html}</span>'
+        f'<span class="mmo-game-main"><span class="mmo-game-name-line"><strong class="mmo-game-name">{esc(name)}</strong></span>'
+        f'<span class="mmo-game-status mmo-tone-{esc(tone)}"><span class="mmo-game-status-dot"></span>{esc(status_text)}</span></span>'
+        f'{next_html}'
+        '<span class="mmo-game-chev" aria-hidden="true">⌄</span>'
+        '</summary>'
+        f'<div class="mmo-game-body">{facts_html}<ul class="mmo-game-list">{bullets_html}</ul>{source_note_html}{sources_html}</div>'
+        '</details>'
+    )
+
+
+def render_mmo_desk(block, where: str) -> str:
+    timeline = block.get("timeline")
+    expect(isinstance(timeline, dict), f"{where}.timeline: expected object")
+    label = text(timeline.get("label"), f"{where}.timeline.label")
+    steps = timeline.get("steps")
+    expect(isinstance(steps, list) and steps, f"{where}.timeline.steps: expected a non-empty list")
+    games = block.get("games")
+    expect(isinstance(games, list) and games, f"{where}.games: expected a non-empty list")
+
+    events = []
+    for index, step in enumerate(steps):
+        event = _mmo_validate_step(step, f"{where}.timeline.steps[{index}]")
+        if event["status"] == "done":
+            continue
+        events.append(event)
+    events.sort(key=lambda event: event["_start"])
+
+    marks = _mmo_game_marks(games)
+    rows = "".join(
+        render_mmo_game_row(game, f"{where}.games[{index}]", events, open_by_default=(index == 0))
+        for index, game in enumerate(games)
+    )
+    agenda_html = _mmo_agenda_html(events, marks)
+    total = len(events)
+    unique_games = len({event["game"] for event in events})
+    if events:
+        anchor = events[0]["_start"]
+        anchor_text = anchor.isoformat()
+        week_end = anchor + timedelta(days=6)
+        month_end = anchor + timedelta(days=29)
+        def count_filter(key: str) -> int:
+            if key == "all":
+                return total
+            if key == "week":
+                return sum(1 for event in events if event["_start"] <= week_end and event["_end"] >= anchor)
+            if key == "month":
+                return sum(1 for event in events if event["_start"] <= month_end and event["_end"] >= anchor)
+            return sum(1 for event in events if event["kind"] == key)
+    else:
+        anchor_text = ""
+        count_filter = lambda key: 0
+    chips = []
+    for key, title in MMO_FILTERS:
+        pressed = "true" if key == "all" else "false"
+        chips.append(
+            f'<button type="button" class="mmo-chip-btn" aria-pressed="{pressed}" data-mmo-filter="{key}">'
+            f'{title} <span class="count">{count_filter(key)}</span></button>'
+        )
+    summary_text = (
+        f'{total} upcoming {"entry" if total == 1 else "entries"} across {unique_games} '
+        f'{"game" if unique_games == 1 else "games"} · dates shown in CET unless the source gives another zone'
+    )
+    result_text = f'<span><strong>{total}</strong> upcoming {"entry" if total == 1 else "entries"}</span><span>Counting from the day you open the page</span>'
+    event_payload = [
+        {key: event[key] for key in ("date", "start", "end", "status", "kind", "game", "event", "state")}
+        for event in events
+    ]
+    data_json = json.dumps(event_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return (
+        '<div class="mmo-desk" data-mmo-desk>'
+        f'{_mmo_pulse_cards_html(events)}'
+        '<div class="mmo-desk-board" id="mmo-board" data-mmo-board>'
+        '<div class="mmo-board-head"><div class="mmo-board-title"><h3>The calendar</h3>'
+        f'<p id="mmo-board-summary">{esc(summary_text)}</p></div>'
+        '<div class="mmo-view-tabs" role="tablist" aria-label="Calendar view">'
+        '<button type="button" role="tab" id="mmo-tab-agenda" aria-controls="mmo-view-agenda" aria-selected="true" data-mmo-view="agenda">Agenda</button>'
+        '<button type="button" role="tab" id="mmo-tab-calendar" aria-controls="mmo-view-calendar" aria-selected="false" data-mmo-view="calendar">Calendar</button>'
+        '<button type="button" role="tab" id="mmo-tab-games" aria-controls="mmo-view-games" aria-selected="false" data-mmo-view="games">By game</button>'
+        '</div></div>'
+        '<div class="mmo-controls" data-mmo-controls>'
+        f'<div class="mmo-filter-chips" role="group" aria-label="Filter calendar">{"".join(chips)}</div>'
+        '<label class="mmo-search-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+        '<input id="mmo-event-search" type="search" placeholder="Filter events or games…" aria-label="Filter events or games" autocomplete="off" spellcheck="false">'
+        '<kbd>/</kbd></label></div>'
+        f'<div class="mmo-result-line" id="mmo-result-line" aria-live="polite">{result_text}</div>'
+        '<div class="mmo-view is-active" id="mmo-view-agenda" role="tabpanel" aria-labelledby="mmo-tab-agenda">'
+        f'<div class="mmo-agenda" id="mmo-agenda" aria-label="{esc(label)}">{agenda_html}</div>'
+        '<div class="mmo-empty" id="mmo-agenda-empty" hidden><strong>No events match this view.</strong><span>Try another filter or clear the search.</span><button type="button" class="mmo-empty-clear" id="mmo-empty-clear">Clear filters</button></div>'
+        '</div>'
+        '<div class="mmo-view" id="mmo-view-calendar" role="tabpanel" aria-labelledby="mmo-tab-calendar" hidden>'
+        '<div class="mmo-cal-toolbar"><div class="mmo-cal-months" id="mmo-cal-months" role="group" aria-label="Month"></div>'
+        '<div class="mmo-cal-legend" aria-label="Category legend">'
+        '<span><i class="mmo-legend-dot mmo-dot-patch"></i>Patch</span>'
+        '<span><i class="mmo-legend-dot mmo-dot-event"></i>Event</span>'
+        '<span><i class="mmo-legend-dot mmo-dot-launch"></i>Launch</span>'
+        '<span><i class="mmo-legend-dot mmo-dot-deadline"></i>Deadline</span>'
+        '<span><i class="mmo-legend-dot mmo-dot-industry"></i>Industry</span>'
+        '</div></div>'
+        '<div class="mmo-cal-layout"><div class="mmo-cal-scroll"><div class="mmo-cal-grid-wrap"><div class="mmo-cal-grid" id="mmo-cal-grid"></div></div></div>'
+        '<aside class="mmo-cal-side" aria-live="polite"><div class="mmo-cal-side-head"><span class="mmo-pulse-label">Selected day</span>'
+        '<h4 id="mmo-cal-side-title">—</h4></div><ul class="mmo-cal-side-list" id="mmo-cal-side-list"></ul></aside></div>'
+        '</div>'
+        '<div class="mmo-view" id="mmo-view-games" role="tabpanel" aria-labelledby="mmo-tab-games" hidden>'
+        f'<div class="mmo-games-intro"><p>One row per tracked game. Click a row for facts, the short read and sources.</p><span>{len(games)} rows · status as captured in this report</span></div>'
+        f'<div class="mmo-game-rows">{rows}</div>'
+        '</div>'
+        '</div>'
+        f'<script type="application/json" id="mmo-events-data" data-anchor="{esc(anchor_text)}">{data_json}</script>'
+        '</div>'
+    )
 
 
 def render_unit_chip(unit, where: str) -> str:
@@ -1228,6 +1662,7 @@ def render_block(block, where: str) -> str:
         "thread_card": render_thread_card,
         "game_card": render_game_card,
         "mmo_board": render_mmo_board,
+        "mmo_desk": render_mmo_desk,
         "top5": render_top5,
         "playbook_stack": render_playbook_stack,
         "playbook_card": render_playbook_card,

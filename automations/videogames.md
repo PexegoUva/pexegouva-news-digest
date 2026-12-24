@@ -122,15 +122,26 @@ Required anchors: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
    patch name, date and link.
 4. Section `mmo-pulse` (`Section 03`, `MMO Pulse · Patches, Events and
    Calendar`): `topic-note` linking WoW: Forever daily coverage to
-   `index.html`; `stat_grid` snapshot; `mmo_board` with 5–7+ `game_card` items
-   across FFXIV, ESO, Guild Wars 2, Old School RuneScape / RuneScape, Throne and
-   Liberty, Return of Reckoning, World of Warcraft: Forever and other major MMOs
-   with verified news, plus an industry watch card. Every game card must include
-   its real `.game-logo` image via `logo.image` per the icon rule (monogram only
-   for non-game cards or a game with no existing asset). Include official
-   Return of Reckoning news with PTS and roadmap items labelled Pending. Add a
-   `timeline` of the next twelve weeks (`done`/`next`/`pending` steps) and a
-   `paragraph` (`variant: "mmo-note"`) linking `index.html`.
+   `index.html`; one `mmo_desk` block and the trailing `mmo-note` paragraph.
+   - `mmo_desk.timeline`: `label` `MMO calendar · next twelve weeks`; `steps`
+     covering dates from the run date onward (`status` `next` for the current
+     or next day, `pending` for later dates; `done` is accepted but not
+     rendered). Every step needs `date` display text, `start` ISO
+     `YYYY-MM-DD`, optional `end` ISO for multi-day ranges, `status`, `kind`
+     (`patch|event|launch|deadline|industry`), `game`, `event` (short title
+     without repeating the game name) and `state`. Do not include dates before
+     the run date; the page counts only from the day it is opened.
+   - `mmo_desk.games`: 5–7+ `game_card` items across FFXIV, ESO, Guild Wars 2,
+     Old School RuneScape / RuneScape, Throne and Liberty, Return of
+     Reckoning, World of Warcraft: Forever and other major MMOs with verified
+     news, plus an industry watch card. Every game card must include its real
+     `.game-logo` image via `logo.image` per the icon rule (monogram only for
+     non-game cards or a game with no existing asset). Include official Return
+     of Reckoning news with PTS and roadmap items labelled Pending. This
+     replaces the old `stat_grid`, `mmo_board` and `timeline` blocks inside
+     `mmo-pulse`; the pulse cards are computed from the timeline.
+   - Trailing `paragraph` with `variant: "mmo-note"` renders folded as "Also
+     this week" and keeps linking `index.html`.
 5. Section `launches` (`Section 04`, `Steam Launch Radar`): `topic-note`
    explaining recent PC launches relevant to MMO/ARPG players from Steam store
    pages and Top New Releases; `mmo_board` with 4–5 `game_card` items with

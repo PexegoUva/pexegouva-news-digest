@@ -1072,32 +1072,338 @@
           "text": "The MMO pulse covers live patches, seasonal events, expansion dates and industry moves. For WoW: Forever daily coverage, open the [WoW section](index.html); this desk keeps the wider MMO market in view."
         },
         {
-          "type": "stat_grid",
-          "items": [
-            {
-              "value": "Dec 24",
-              "label": "Final Fantasy XIV · Lodestone RMT and botting enforcement notice",
-              "tone": "accent"
-            },
-            {
-              "value": "Dec 18",
-              "label": "Return of Reckoning · December Update live; Keg End to Jan 4",
-              "tone": "up"
-            },
-            {
-              "value": "Dec 23",
-              "label": "AION 2 · Dying Dramata's Nest patch live; #18 on Steam"
-            },
-            {
-              "value": "Dec 25",
-              "label": "Where Winds Meet · Jiangnan expansion"
-            }
-          ],
-          "aria_label": "MMO snapshot"
-        },
-        {
-          "type": "mmo_board",
-          "items": [
+          "type": "mmo_desk",
+          "timeline": {
+            "label": "MMO calendar · next twelve weeks",
+            "steps": [
+              {
+                "date": "Dec 24",
+                "start": "2026-12-24",
+                "status": "next",
+                "kind": "event",
+                "game": "Palia",
+                "event": "12 Nights of Winterlights",
+                "state": "Daily login gifts start 10 a.m. PT / 19:00 CET"
+              },
+              {
+                "date": "Dec 24",
+                "start": "2026-12-24",
+                "status": "pending",
+                "kind": "event",
+                "game": "The Lord of the Rings Online",
+                "event": "Angmar & Mordor raids",
+                "state": "Tier 5 at 12:00 ET / 18:00 CET"
+              },
+              {
+                "date": "Dec 24",
+                "start": "2026-12-24",
+                "status": "pending",
+                "kind": "event",
+                "game": "Diablo Immortal",
+                "event": "Shadow War 25v25",
+                "state": "One 25v25 battle per tier"
+              },
+              {
+                "date": "Dec 25",
+                "start": "2026-12-25",
+                "status": "pending",
+                "kind": "launch",
+                "game": "Where Winds Meet",
+                "event": "Jiangnan expansion",
+                "state": "Jiangnan expansion · Game of Fates"
+              },
+              {
+                "date": "Dec 25",
+                "start": "2026-12-25",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "Ragnarok Online 3",
+                "event": "Signup deadline",
+                "state": "Evolution Test Jan 8 · survey closes 18:00 GMT+8"
+              },
+              {
+                "date": "Dec 26",
+                "start": "2026-12-26",
+                "status": "pending",
+                "kind": "event",
+                "game": "Path of Exile 2",
+                "event": "Castle event",
+                "state": "Weapons of Mass Corruption · 11 a.m. PST / 20:00 CET"
+              },
+              {
+                "date": "Dec 27",
+                "start": "2026-12-27",
+                "status": "pending",
+                "kind": "event",
+                "game": "Throne and Liberty",
+                "event": "Inter-server Castle Siege",
+                "state": "First inter-server Castle Siege"
+              },
+              {
+                "date": "Dec 29",
+                "start": "2026-12-29",
+                "status": "pending",
+                "kind": "patch",
+                "game": "Black Desert Mobile",
+                "event": "Ulukita",
+                "state": "New region · 120,000 CP required"
+              },
+              {
+                "date": "Dec 30",
+                "start": "2026-12-30",
+                "status": "pending",
+                "kind": "event",
+                "game": "Once Human",
+                "event": "Unknown Rift arrives",
+                "state": "After Dec 30 PT update · runs to Feb 16, 2027"
+              },
+              {
+                "date": "Dec 30",
+                "start": "2026-12-30",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "Lost Ark",
+                "event": "Royal Crystal purchases stop",
+                "state": "After the Dec 30 maintenance"
+              },
+              {
+                "date": "Dec 31",
+                "start": "2026-12-31",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "No Rest for the Wicked",
+                "event": "Class Synergies contest deadline",
+                "state": "Class Synergies · 11 p.m. CET"
+              },
+              {
+                "date": "Dec 31",
+                "start": "2026-12-31",
+                "status": "pending",
+                "kind": "industry",
+                "game": "Arkheron",
+                "event": "Server shutdown",
+                "state": "Bonfire Studios closing · refunds intended"
+              },
+              {
+                "date": "Dec 31",
+                "start": "2026-12-31",
+                "status": "pending",
+                "kind": "event",
+                "game": "Final Fantasy XIV",
+                "event": "Starlight ends",
+                "state": "Event closes"
+              },
+              {
+                "date": "Dec 31",
+                "start": "2026-12-31",
+                "status": "pending",
+                "kind": "event",
+                "game": "Diablo III",
+                "event": "Darkening of Tristram starts",
+                "state": "Cultists 4 p.m. PST · portal Jan 3 · ends Jan 31"
+              },
+              {
+                "date": "Jan 3",
+                "start": "2027-01-03",
+                "status": "pending",
+                "kind": "event",
+                "game": "Throne and Liberty",
+                "event": "Tax Delivery",
+                "state": "First Tax Delivery"
+              },
+              {
+                "date": "Jan 4",
+                "start": "2027-01-04",
+                "status": "pending",
+                "kind": "event",
+                "game": "Return of Reckoning",
+                "event": "Keg End ends",
+                "state": "Event closes"
+              },
+              {
+                "date": "Jan 6",
+                "start": "2027-01-06",
+                "status": "pending",
+                "kind": "event",
+                "game": "The Elder Scrolls Online",
+                "event": "New Life ends",
+                "state": "Event closes"
+              },
+              {
+                "date": "Jan 7",
+                "start": "2027-01-07",
+                "status": "pending",
+                "kind": "event",
+                "game": "Warframe",
+                "event": "Prime Resurgence",
+                "state": "New Year's event starts 2 p.m. ET"
+              },
+              {
+                "date": "Jan 8",
+                "start": "2027-01-08",
+                "status": "pending",
+                "kind": "event",
+                "game": "Ragnarok Online 3",
+                "event": "Evolution Test",
+                "state": "PC, iOS and Android · up to 10,000 per server"
+              },
+              {
+                "date": "Jan 11",
+                "start": "2027-01-11",
+                "status": "pending",
+                "kind": "event",
+                "game": "No Rest for the Wicked",
+                "event": "Class System beta ends",
+                "state": "Class System beta closes"
+              },
+              {
+                "date": "Jan 11",
+                "start": "2027-01-11",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "Lost Ark",
+                "event": "Opt-out reversal deadline",
+                "state": "11:59 p.m. PT"
+              },
+              {
+                "date": "Jan 12",
+                "start": "2027-01-12",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "Pirate Royalty",
+                "event": "Demo ends",
+                "state": "Free demo closes ahead of launch"
+              },
+              {
+                "date": "Jan 13",
+                "start": "2027-01-13",
+                "status": "pending",
+                "kind": "deadline",
+                "game": "Lost Ark",
+                "event": "Store and exchange close",
+                "state": "12:00 a.m. PT"
+              },
+              {
+                "date": "Jan 14",
+                "start": "2027-01-14",
+                "status": "pending",
+                "kind": "launch",
+                "game": "Pirate Royalty",
+                "event": "Full launch",
+                "state": "Full launch 21:00 UTC · store approval pending"
+              },
+              {
+                "date": "Jan 17–18",
+                "start": "2027-01-17",
+                "end": "2027-01-18",
+                "status": "pending",
+                "kind": "patch",
+                "game": "Lost Ark",
+                "event": "Transition maintenance",
+                "state": "Jan 17 PT / Jan 18 UTC · Part 2 applied"
+              },
+              {
+                "date": "Jan 19",
+                "start": "2027-01-19",
+                "status": "pending",
+                "kind": "patch",
+                "game": "The Elder Scrolls Online",
+                "event": "Update 52",
+                "state": "Minimap · housing · Scribing"
+              },
+              {
+                "date": "Jan 19",
+                "start": "2027-01-19",
+                "status": "pending",
+                "kind": "industry",
+                "game": "Aion",
+                "event": "NA servers sunset",
+                "state": "Original Aion · 3 p.m. PST / 6 p.m. EST"
+              },
+              {
+                "date": "Jan 20",
+                "start": "2027-01-20",
+                "status": "pending",
+                "kind": "industry",
+                "game": "Lost Ark",
+                "event": "Target reopen",
+                "state": "Under Smilegate · target date"
+              },
+              {
+                "date": "Jan 25",
+                "start": "2027-01-25",
+                "status": "pending",
+                "kind": "event",
+                "game": "The Elder Scrolls Online",
+                "event": "Winterhold Preview",
+                "state": "3 p.m. ET livestream"
+              },
+              {
+                "date": "Jan 26",
+                "start": "2027-01-26",
+                "status": "pending",
+                "kind": "launch",
+                "game": "Lineage II",
+                "event": "Origin launch",
+                "state": "Free to play · 47 classes"
+              },
+              {
+                "date": "Jan 28",
+                "start": "2027-01-28",
+                "status": "pending",
+                "kind": "patch",
+                "game": "Dungeon & Fighter",
+                "event": "Imperial War",
+                "state": "Level cap 120 · 2027 roadmap"
+              },
+              {
+                "date": "Jan 31",
+                "start": "2027-01-31",
+                "status": "pending",
+                "kind": "event",
+                "game": "Diablo III",
+                "event": "Darkening of Tristram ends",
+                "state": "Both parts end 4 p.m. PST"
+              },
+              {
+                "date": "Feb 4",
+                "start": "2027-02-04",
+                "status": "pending",
+                "kind": "launch",
+                "game": "WoW: Forever",
+                "event": "Hardcore",
+                "state": "Permanent death ruleset"
+              },
+              {
+                "date": "Feb 4",
+                "start": "2027-02-04",
+                "status": "pending",
+                "kind": "event",
+                "game": "Warframe",
+                "event": "Prime Resurgence ends",
+                "state": "2 p.m. ET"
+              },
+              {
+                "date": "Feb 19",
+                "start": "2027-02-19",
+                "status": "pending",
+                "kind": "launch",
+                "game": "Final Fantasy XIV",
+                "event": "Evercold early access",
+                "state": "Early access begins"
+              },
+              {
+                "date": "Feb 21",
+                "start": "2027-02-21",
+                "status": "pending",
+                "kind": "industry",
+                "game": "Destiny: Rising",
+                "event": "Shutdown",
+                "state": "Servers close 11 p.m. PST"
+              }
+            ]
+          },
+          "games": [
             {
               "type": "game_card",
               "classes": [
@@ -1837,306 +2143,6 @@
                   "href": "https://massivelyop.com/2026/12/23/helldivers-2-holds-a-little-in-game-holiday-celebration-promises-stratagem-and-hellpod-updates/"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "timeline",
-          "label": "MMO calendar · next twelve weeks",
-          "steps": [
-            {
-              "date": "Dec 16",
-              "status": "done",
-              "event": "LOTRO Angmar & Mordor level 130",
-              "state": "Raids move to Tier 5 Dec 24"
-            },
-            {
-              "date": "Dec 18",
-              "status": "done",
-              "event": "Return of Reckoning December Update",
-              "state": "64-bit client · ladders live"
-            },
-            {
-              "date": "Dec 20",
-              "status": "done",
-              "event": "No Rest Hotfix 2",
-              "state": "Class System beta tuning"
-            },
-            {
-              "date": "Dec 20",
-              "status": "done",
-              "event": "Throne and Liberty Castle Siege",
-              "state": "First post-consolidation siege"
-            },
-            {
-              "date": "Dec 21",
-              "status": "done",
-              "event": "OSRS Membership Weekend ends",
-              "state": "Ended 13:00 UTC (14:00 CET)"
-            },
-            {
-              "date": "Dec 21",
-              "status": "done",
-              "event": "RuneScape 3 2026 in Review",
-              "state": "End-of-year post"
-            },
-            {
-              "date": "Dec 21",
-              "status": "done",
-              "event": "FFXIV account maintenance",
-              "state": "Dec 21, 9–11 p.m. PST"
-            },
-            {
-              "date": "Dec 22",
-              "status": "done",
-              "event": "Wuthering Waves 4.0",
-              "state": "Live since 04:00 CET · Homebound, Into Twilight"
-            },
-            {
-              "date": "Dec 22–23",
-              "status": "pending",
-              "event": "WoW: Forever Mage tuning",
-              "state": "Windows passed · unconfirmed at 09:45 CET Dec 24"
-            },
-            {
-              "date": "Dec 23",
-              "status": "done",
-              "event": "AION 2 maintenance + update",
-              "state": "Maintenance ended 10:00 CET · Dying Dramata's Nest live"
-            },
-            {
-              "date": "Dec 23",
-              "status": "done",
-              "event": "Path of Exile 2 patch 1.0.1",
-              "state": "New gems, uniques and endgame changes"
-            },
-            {
-              "date": "Dec 23",
-              "status": "done",
-              "event": "Star Citizen alpha 5.0 formal release",
-              "state": "Microsite, Nyx I, two vehicles"
-            },
-            {
-              "date": "Dec 24",
-              "status": "done",
-              "event": "ArcheAge Chronicles CEO letter",
-              "state": "XL Games says it will keep operating and developing the game"
-            },
-            {
-              "date": "Dec 24",
-              "status": "next",
-              "event": "Palia 12 Nights of Winterlights",
-              "state": "Daily login gifts start 10 a.m. PT / 19:00 CET"
-            },
-            {
-              "date": "Dec 24",
-              "status": "pending",
-              "event": "LOTRO Angmar & Mordor raids",
-              "state": "Tier 5 at 12:00 ET / 18:00 CET"
-            },
-            {
-              "date": "Dec 24",
-              "status": "pending",
-              "event": "Diablo Immortal Shadow War 25v25",
-              "state": "One 25v25 battle per tier"
-            },
-            {
-              "date": "Dec 25",
-              "status": "pending",
-              "event": "Where Winds Meet",
-              "state": "Jiangnan expansion · Game of Fates"
-            },
-            {
-              "date": "Dec 25",
-              "status": "pending",
-              "event": "Ragnarok Online 3 signup deadline",
-              "state": "Evolution Test Jan 8 · survey closes 18:00 GMT+8"
-            },
-            {
-              "date": "Dec 26",
-              "status": "pending",
-              "event": "Path of Exile 2 Castle event",
-              "state": "Weapons of Mass Corruption · 11 a.m. PST / 20:00 CET"
-            },
-            {
-              "date": "Dec 27",
-              "status": "pending",
-              "event": "Throne and Liberty inter-server siege",
-              "state": "First inter-server Castle Siege"
-            },
-            {
-              "date": "Dec 29",
-              "status": "pending",
-              "event": "Black Desert Mobile Ulukita",
-              "state": "New region · 120,000 CP required"
-            },
-            {
-              "date": "Dec 30",
-              "status": "pending",
-              "event": "Once Human Unknown Rift arrives",
-              "state": "After Dec 30 PT update · runs to Feb 16, 2027"
-            },
-            {
-              "date": "Dec 30",
-              "status": "pending",
-              "event": "Lost Ark Royal Crystal purchases stop",
-              "state": "After the Dec 30 maintenance"
-            },
-            {
-              "date": "Dec 31",
-              "status": "pending",
-              "event": "No Rest for the Wicked contest deadline",
-              "state": "Class Synergies · 11 p.m. CET"
-            },
-            {
-              "date": "Dec 31",
-              "status": "pending",
-              "event": "Arkheron server shutdown",
-              "state": "Bonfire Studios closing · refunds intended"
-            },
-            {
-              "date": "Dec 31",
-              "status": "pending",
-              "event": "FFXIV Starlight ends",
-              "state": "Event closes"
-            },
-            {
-              "date": "Dec 31",
-              "status": "pending",
-              "event": "Diablo III Darkening of Tristram starts",
-              "state": "Cultists 4 p.m. PST · portal Jan 3 · ends Jan 31"
-            },
-            {
-              "date": "Jan 3",
-              "status": "pending",
-              "event": "Throne and Liberty Tax Delivery",
-              "state": "First Tax Delivery"
-            },
-            {
-              "date": "Jan 4",
-              "status": "pending",
-              "event": "RoR Keg End ends",
-              "state": "Event closes"
-            },
-            {
-              "date": "Jan 6",
-              "status": "pending",
-              "event": "ESO New Life ends",
-              "state": "Event closes"
-            },
-            {
-              "date": "Jan 7",
-              "status": "pending",
-              "event": "Warframe Prime Resurgence",
-              "state": "New Year's event starts 2 p.m. ET"
-            },
-            {
-              "date": "Jan 8",
-              "status": "pending",
-              "event": "Ragnarok Online 3 Evolution Test",
-              "state": "PC, iOS and Android · up to 10,000 per server"
-            },
-            {
-              "date": "Jan 11",
-              "status": "pending",
-              "event": "No Rest beta ends",
-              "state": "Class System beta closes"
-            },
-            {
-              "date": "Jan 11",
-              "status": "pending",
-              "event": "Lost Ark opt-out reversal deadline",
-              "state": "11:59 p.m. PT"
-            },
-            {
-              "date": "Jan 12",
-              "status": "pending",
-              "event": "Pirate Royalty demo ends",
-              "state": "Free demo closes ahead of launch"
-            },
-            {
-              "date": "Jan 13",
-              "status": "pending",
-              "event": "Lost Ark store and exchange close",
-              "state": "12:00 a.m. PT"
-            },
-            {
-              "date": "Jan 14",
-              "status": "pending",
-              "event": "Pirate Royalty launch",
-              "state": "Full launch 21:00 UTC · store approval pending"
-            },
-            {
-              "date": "Jan 17–18",
-              "status": "pending",
-              "event": "Lost Ark transition maintenance",
-              "state": "Jan 17 PT / Jan 18 UTC · Part 2 applied"
-            },
-            {
-              "date": "Jan 19",
-              "status": "pending",
-              "event": "ESO Update 52",
-              "state": "Minimap · housing · Scribing"
-            },
-            {
-              "date": "Jan 19",
-              "status": "pending",
-              "event": "Aion NA servers sunset",
-              "state": "Original Aion · 3 p.m. PST / 6 p.m. EST"
-            },
-            {
-              "date": "Jan 20",
-              "status": "pending",
-              "event": "Lost Ark target reopen",
-              "state": "Under Smilegate · target date"
-            },
-            {
-              "date": "Jan 25",
-              "status": "pending",
-              "event": "ESO Winterhold Preview",
-              "state": "3 p.m. ET livestream"
-            },
-            {
-              "date": "Jan 26",
-              "status": "pending",
-              "event": "Lineage II Origin launch",
-              "state": "Free to play · 47 classes"
-            },
-            {
-              "date": "Jan 28",
-              "status": "pending",
-              "event": "Dungeon & Fighter Imperial War",
-              "state": "Level cap 120 · 2027 roadmap"
-            },
-            {
-              "date": "Jan 31",
-              "status": "pending",
-              "event": "Diablo III Darkening of Tristram ends",
-              "state": "Both parts end 4 p.m. PST"
-            },
-            {
-              "date": "Feb 4",
-              "status": "pending",
-              "event": "WoW: Forever Hardcore",
-              "state": "Permanent death ruleset"
-            },
-            {
-              "date": "Feb 4",
-              "status": "pending",
-              "event": "Warframe Prime Resurgence ends",
-              "state": "2 p.m. ET"
-            },
-            {
-              "date": "Feb 19",
-              "status": "pending",
-              "event": "FFXIV Evercold",
-              "state": "Early access begins"
-            },
-            {
-              "date": "Feb 21",
-              "status": "pending",
-              "event": "Destiny: Rising shutdown",
-              "state": "Servers close 11 p.m. PST"
             }
           ]
         },
