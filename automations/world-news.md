@@ -44,7 +44,8 @@ tiles when their linked story has one. Aim to include a verified photo on every
 top story and summary tile where the source provides one.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
-`software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
+`software`, `global`, `space-fusion`, `cybersecurity`, `world-deep`,
+`world-sources`.
 
 ## Structure
 
@@ -81,7 +82,18 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 6. Section `global` (`Section 05`, `Global-Shaping News`): topic note;
    `stat_grid` snapshot and `cards` of compact verified cards for diplomacy,
    conflict, trade, climate/displacement and other global-shaping stories.
-7. Section `cybersecurity` (`Section 06`, `Cybersecurity & Data Breaches`):
+7. Section `space-fusion` (`Section 06`, `Space & Fusion Energy`): topic note
+   separating verified reporting from company claims and model predictions;
+   `stat_grid` snapshot of 4 dated figures; `cards` (`layout: two`,
+   `verified-card`/`compact-card`, with `context-card` for dated context) for
+   spaceflight, space science, fusion research and fusion industry/policy,
+   each with kicker, title, source date, an `image` block when the linked
+   source has a verified lead photo, concise paragraphs with
+   agency/company/utility attribution, `fact_chips` and a `source_row` of
+   direct dated links. Mark analysis, company claims, projected thresholds and
+   older context from the last 7 days clearly; do not pad with empty or
+   unverified space/fusion items.
+8. Section `cybersecurity` (`Section 07`, `Cybersecurity & Data Breaches`):
    topic note explaining brechas.es and unconfirmed registry entries; a
    `stat_grid` snapshot (brechas.es/AEPD/CISA metrics with as-of dates);
    `card`s/`cards` for breach and cybersecurity stories. Lead with
@@ -94,12 +106,13 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
    publication dates and its risk levels are its own estimates; it states it
    cannot guarantee it lists every incident. AEPD notification counts reflect
    reporting/compliance too; one supplier failure can create multiple notices.
-8. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
+9. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
-9. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
+10. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
     naming the `World news digest — three times a day` automation, source
     priority, market data/not-investment-advice, fake-news exclusion,
+    space/fusion attribution and model-prediction labels,
     brechas.es/AEPD caveats and video verification.
 
 ## Verification and editorial rules
@@ -113,9 +126,11 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 - Exclude rumours, anonymous leaks, social-only claims, content farms, AI slop,
   clickbait, fake-news patterns and speculation presented as fact. Separate
   analysis/opinion (`analysis-card`) and older context (`context-card`) from
-  verified reporting. Never invent numbers, prices, quotes, dates, video IDs,
-  breach counts, affected people, exposed data fields or links. Record
-  publication dates and capture/read times for market data.
+  verified reporting. For space and fusion stories, separate agency or company
+  claims from independent confirmation and label model predictions or
+  projected thresholds as predictions. Never invent numbers, prices, quotes,
+  dates, video IDs, breach counts, affected people, exposed data fields or
+  links. Record publication dates and capture/read times for market data.
 - Videos: never invent video IDs, URLs, titles, channels, durations, dates or
   thumbnail URLs. Only include a video after opening its watch page or
   oEmbed/API metadata to confirm channel, title, publication date, duration,
@@ -148,6 +163,17 @@ Software development: GitHub Blog/Changelog, InfoQ, official release notes (VS
 Code, Node.js, Rust, Python, TypeScript, Java, AWS/Azure/GCP), security
 advisories (CISA, vendor security blogs); GitHub Octoverse/Stack Overflow only
 as dated context.
+
+Space & fusion: NASA (news, blogs, science.nasa.gov), ESA, SpaceX, Rocket Lab,
+Reuters/AP/BBC/CNN/Space.com/Spaceflight Now, ANS Nuclear Newswire Fusion
+(https://www.ans.org/news/topic-fusion/), EPFL, ITER, IAEA, CEA, Fusion
+Industry Association, World Nuclear News Fusion
+(https://www.world-nuclear-news.org/fusion), Physical Review Letters/Nature and
+company or utility press releases (Xcimer, Commonwealth Fusion Systems,
+Helion, Type One Energy, Realta Fusion, Energy Singularity, Eta Space).
+Attribute company and utility claims to them, label milestones and model
+predictions as such, and never present projected ITER/SPARC thresholds or
+target dates as measured results.
 
 Cybersecurity & breaches: brechas.es (https://brechas.es/, RSS
 https://brechas.es/rss.xml, https://brechas.es/estadisticas/, and exact

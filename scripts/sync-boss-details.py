@@ -155,6 +155,37 @@ def fetch(url, attempts=3):
     raise RuntimeError(f"Failed to fetch {url}: {last_error}")
 
 
+def fetch_bytes(url, attempts=3):
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; PexegoUvaNewsDigest/1.0)",
+    })
+    last_error = None
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                return response.read()
+        except Exception as error:  # noqa: BLE001 - retry any network failure
+            last_error = error
+            if attempt + 1 < attempts:
+                time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"Failed to download {url}: {last_error}")
+
+
+def download_render(url, local_name):
+    if not re.fullmatch(r"[A-Za-z0-9._-]+\.(?:png|jpe?g|webp)", local_name, re.I):
+        return None
+    LOCAL_RENDERS.mkdir(parents=True, exist_ok=True)
+    destination = LOCAL_RENDERS / local_name
+    try:
+        data = fetch_bytes(url)
+    except RuntimeError:
+        return None
+    if not data:
+        return None
+    destination.write_bytes(data)
+    return f"assets/bosses/{local_name}"
+
+
 def discover_boss_paths(raids_html):
     root = parse_html(raids_html)
     paths = []
@@ -364,11 +395,12 @@ def parse_boss(markup, url, raid_slug, boss_slug):
     render_node = find_one(main, lambda item: "t2-bhero__figur" in item.classes())
     if render_node:
         src = render_node.attrs.get("src") or ""
-        local_name = src.rsplit("/", 1)[-1]
+        local_name = src.split("?", 1)[0].rsplit("/", 1)[-1]
         if local_name and (LOCAL_RENDERS / local_name).exists():
             render = f"assets/bosses/{local_name}"
         elif src:
-            render = absolute_url(src)
+            remote_url = absolute_url(src)
+            render = download_render(remote_url, local_name) or remote_url
 
     return {
         "id": boss_slug,

@@ -275,8 +275,24 @@
   };
 
   document.querySelectorAll('.boss-card[data-boss]').forEach((card) => {
+    const boss = data.bosses[card.dataset.boss];
+    if (boss && boss.render) {
+      const art = card.querySelector('.boss-art');
+      if (art && !art.querySelector('img')) {
+        const img = make('img');
+        img.src = boss.render;
+        img.alt = boss.name + ' figurine render';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.addEventListener('error', () => {
+          img.replaceWith(artFallback(boss.name, 'Render unavailable'));
+        }, { once: true });
+        const fallback = art.querySelector('.boss-art-fallback');
+        if (fallback) fallback.replaceWith(img);
+        else art.prepend(img);
+      }
+    }
     const open = () => {
-      const boss = data.bosses[card.dataset.boss];
       if (boss) openModal(boss, card);
     };
     card.addEventListener('click', open);
