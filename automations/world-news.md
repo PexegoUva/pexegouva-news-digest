@@ -3,7 +3,7 @@
 Build today's World News report by replacing **only**
 `content/world-news.json` (`report: "world-news"`) in
 `/Users/pexegouva/OwnRepositories/wow-forever-digest`. It renders
-`world-news.html`. Refreshed three times a day at 09:15, 14:15 and 22:15 CET;
+`world-news.html`. Refreshed three times a day at 09:15, 14:15 and 18:15 CET;
 cover the previous 24 hours with verified context from the last 7 days where
 useful. Latest-only: fully replace the JSON each run; do not create archives,
 dated copies, backups or extra files.
@@ -29,29 +29,38 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a story has a real lead photo (the article's `og:image` or a photo
-verified on the source page), add an `image` block inside the card:
+Photos (mandatory when available): check each linked source page's raw HTML for
+`og:image`, `twitter:image` or a verified lead photo before writing cards and
+tiles (fetch the page HTML or use `curl`; markdown conversion strips meta tags).
+Add an `image` block as the first entry in the card's `blocks` when one exists:
 `{"type":"image","src":"https://...","alt":"...","caption":"<outlet> · <date>"}`.
-`src` must be an http(s) image URL, `alt` must describe the photo and `caption`
-credits the outlet and date. Never invent image URLs or captions, and skip the
-photo when the card already embeds a video. Summary tiles may include an
-`image` object with the same `src`, `alt` and optional `caption` fields.
+`src` must be an http(s) image URL taken from the source page or its metadata,
+`alt` must describe the actual photo, and `caption` must credit the outlet and
+story date. Never invent, guess or construct image URLs or captions, and never
+use outlet logos, placeholders or unrelated stock images. Skip the photo only
+when the card already embeds a video or the source page has no real lead image.
+Add an `image` object (`{"src":"...","alt":"...","caption":"..."}`) to summary
+tiles when their linked story has one. Aim to include a verified photo on every
+top story and summary tile where the source provides one.
 
 Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
-`software`, `global`, `cybersecurity`, `world-deep`, `world-sources`.
+`software`, `global`, `space-fusion`, `cybersecurity`, `world-deep`,
+`world-sources`.
 
 ## Structure
 
 1. `summary` (`id: "world-summary"`): title `World News TL;DR`, 4–6 tiles
    (`live`, `scheduled`, `announced`, `debate`) with a short label, headline,
-   concise summary and 2–3 direct dated source links per tile.
+   concise summary, 2–3 direct dated source links per tile and an `image` object
+   when the linked story has a verified lead photo.
 2. Section `world-top` (`Section 01`, `Top 5 World News`):
    - `topic-note` explaining verification.
    - `stat_grid` with 4 key numbers.
    - `top5` with exactly five `card` items (`classes: ["verified-card",
      "top-story"]`, `rank: "01"`…`"05"`). Each top card has kicker, title,
-     `meta` source date, an optional verified `media` block (YouTube story
-     video inside the matching card), a paragraph, 2–4 `fact_chips` and a
+     `meta` source date, an `image` block when the linked source has a verified
+     lead photo, an optional verified `media` block (YouTube story video inside
+     the matching card), a paragraph, 2–4 `fact_chips` and a
      `source_row` of direct dated links. Use `analysis-card`/`context-card` only
      where labelled and appropriate; keep five verified top stories.
 3. Section `investments` (`Section 02`, `Investments`): `topic-note` with
@@ -73,7 +82,18 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 6. Section `global` (`Section 05`, `Global-Shaping News`): topic note;
    `stat_grid` snapshot and `cards` of compact verified cards for diplomacy,
    conflict, trade, climate/displacement and other global-shaping stories.
-7. Section `cybersecurity` (`Section 06`, `Cybersecurity & Data Breaches`):
+7. Section `space-fusion` (`Section 06`, `Space & Fusion Energy`): topic note
+   separating verified reporting from company claims and model predictions;
+   `stat_grid` snapshot of 4 dated figures; `cards` (`layout: two`,
+   `verified-card`/`compact-card`, with `context-card` for dated context) for
+   spaceflight, space science, fusion research and fusion industry/policy,
+   each with kicker, title, source date, an `image` block when the linked
+   source has a verified lead photo, concise paragraphs with
+   agency/company/utility attribution, `fact_chips` and a `source_row` of
+   direct dated links. Mark analysis, company claims, projected thresholds and
+   older context from the last 7 days clearly; do not pad with empty or
+   unverified space/fusion items.
+8. Section `cybersecurity` (`Section 07`, `Cybersecurity & Data Breaches`):
    topic note explaining brechas.es and unconfirmed registry entries; a
    `stat_grid` snapshot (brechas.es/AEPD/CISA metrics with as-of dates);
    `card`s/`cards` for breach and cybersecurity stories. Lead with
@@ -86,12 +106,13 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
    publication dates and its risk levels are its own estimates; it states it
    cannot guarantee it lists every incident. AEPD notification counts reflect
    reporting/compliance too; one supplier failure can create multiple notices.
-8. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
+9. `deep_summary` `id: "world-deep"`, `title_id: "world-deep-title"`:
    `Big picture` connecting the day's threads, 4 substantial `takeaways`, then
    `watch_next` with 5–6 dated signals.
-9. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
+10. `note` `id: "world-sources"`: `paragraphs` starting `**Sources & method.**`,
     naming the `World news digest — three times a day` automation, source
     priority, market data/not-investment-advice, fake-news exclusion,
+    space/fusion attribution and model-prediction labels,
     brechas.es/AEPD caveats and video verification.
 
 ## Verification and editorial rules
@@ -105,9 +126,11 @@ Required anchors: `world-summary`, `world-top`, `investments`, `ai`,
 - Exclude rumours, anonymous leaks, social-only claims, content farms, AI slop,
   clickbait, fake-news patterns and speculation presented as fact. Separate
   analysis/opinion (`analysis-card`) and older context (`context-card`) from
-  verified reporting. Never invent numbers, prices, quotes, dates, video IDs,
-  breach counts, affected people, exposed data fields or links. Record
-  publication dates and capture/read times for market data.
+  verified reporting. For space and fusion stories, separate agency or company
+  claims from independent confirmation and label model predictions or
+  projected thresholds as predictions. Never invent numbers, prices, quotes,
+  dates, video IDs, breach counts, affected people, exposed data fields or
+  links. Record publication dates and capture/read times for market data.
 - Videos: never invent video IDs, URLs, titles, channels, durations, dates or
   thumbnail URLs. Only include a video after opening its watch page or
   oEmbed/API metadata to confirm channel, title, publication date, duration,
@@ -140,6 +163,17 @@ Software development: GitHub Blog/Changelog, InfoQ, official release notes (VS
 Code, Node.js, Rust, Python, TypeScript, Java, AWS/Azure/GCP), security
 advisories (CISA, vendor security blogs); GitHub Octoverse/Stack Overflow only
 as dated context.
+
+Space & fusion: NASA (news, blogs, science.nasa.gov), ESA, SpaceX, Rocket Lab,
+Reuters/AP/BBC/CNN/Space.com/Spaceflight Now, ANS Nuclear Newswire Fusion
+(https://www.ans.org/news/topic-fusion/), EPFL, ITER, IAEA, CEA, Fusion
+Industry Association, World Nuclear News Fusion
+(https://www.world-nuclear-news.org/fusion), Physical Review Letters/Nature and
+company or utility press releases (Xcimer, Commonwealth Fusion Systems,
+Helion, Type One Energy, Realta Fusion, Energy Singularity, Eta Space).
+Attribute company and utility claims to them, label milestones and model
+predictions as such, and never present projected ITER/SPARC thresholds or
+target dates as measured results.
 
 Cybersecurity & breaches: brechas.es (https://brechas.es/, RSS
 https://brechas.es/rss.xml, https://brechas.es/estadisticas/, and exact

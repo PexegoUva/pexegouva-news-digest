@@ -12,11 +12,11 @@ case "$KIND" in
     DEFAULT_MSG="Daily WoW Forever news digest"
     ;;
   metrics)
-    FILES=(metrics.html content/metrics.json data/bosses.js)
+    FILES=(metrics.html content/metrics.json data/bosses.js assets/bosses)
     DEFAULT_MSG="Daily WoW Forever metrics refresh"
     ;;
   wow)
-    FILES=(index.html metrics.html content/index.json content/metrics.json data/bosses.js)
+    FILES=(index.html metrics.html content/index.json content/metrics.json data/bosses.js assets/bosses)
     DEFAULT_MSG="Daily WoW Forever digest"
     ;;
   gw)
@@ -32,11 +32,11 @@ case "$KIND" in
     DEFAULT_MSG="Videogames digest"
     ;;
   site)
-    FILES=(home.html sw.js manifest.json icons/pexegouva-app-192.png icons/pexegouva-app-512.png scripts/build.py scripts/render.py scripts/publish.sh templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/videogames.js assets/pexegouva-logo.svg assets/pexegouva-favicon.svg assets/pexegouva-p.svg assets/pexegouva-app-icon.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg index.html metrics.html games-workshop.html world-news.html videogames.html README.md docs/CONTENT-SCHEMA.md)
+    FILES=(home.html sw.js manifest.json icons/pexegouva-app-192.png icons/pexegouva-app-512.png scripts/build.py scripts/render.py scripts/publish.sh scripts/sync-boss-details.py templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/videogames.js assets/pexegouva-logo.svg assets/pexegouva-favicon.svg assets/pexegouva-p.svg assets/pexegouva-app-icon.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg assets/bosses index.html metrics.html games-workshop.html world-news.html videogames.html README.md docs/CONTENT-SCHEMA.md automations/wow-forever.md automations/games-workshop.md automations/world-news.md automations/videogames.md)
     DEFAULT_MSG="Update site presentation"
     ;;
   all)
-    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.json content/metrics.json content/games-workshop.json content/world-news.json content/videogames.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/videogames.js assets/pexegouva-logo.svg assets/pexegouva-favicon.svg assets/pexegouva-p.svg assets/pexegouva-app-icon.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg home.html sw.js manifest.json icons/pexegouva-app-192.png icons/pexegouva-app-512.png)
+    FILES=(index.html metrics.html games-workshop.html world-news.html videogames.html data/bosses.js data/wahapedia.js content/index.json content/metrics.json content/games-workshop.json content/world-news.json content/videogames.json templates/index.html templates/metrics.html templates/games-workshop.html templates/world-news.html templates/videogames.html assets/site.css assets/site.js assets/videogames.js assets/pexegouva-logo.svg assets/pexegouva-favicon.svg assets/pexegouva-p.svg assets/pexegouva-app-icon.svg assets/wow-media.js assets/metrics.js assets/games-workshop.js assets/gw/warhammer-40000.svg assets/gw/warhammer-age-of-sigmar.svg assets/gw/warhammer-the-old-world.svg assets/gw/blood-bowl.svg assets/bosses home.html sw.js manifest.json icons/pexegouva-app-192.png icons/pexegouva-app-512.png scripts/build.py scripts/render.py scripts/publish.sh scripts/sync-boss-details.py README.md docs/CONTENT-SCHEMA.md automations/wow-forever.md automations/games-workshop.md automations/world-news.md automations/videogames.md)
     DEFAULT_MSG="Daily digest refresh"
     ;;
   *)
@@ -51,7 +51,7 @@ MSG="${2:-${DEFAULT_MSG} $(date '+%Y-%m-%d %H:%M %Z')}"
 BRANCH="update/${KIND}-$(date +%Y%m%d-%H%M%S)"
 
 for file in "${FILES[@]}"; do
-  if [ ! -f "$file" ]; then
+  if [ ! -e "$file" ]; then
     echo "missing $file" >&2
     exit 1
   fi

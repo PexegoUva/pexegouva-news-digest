@@ -6,7 +6,7 @@ data files in `/Users/pexegouva/OwnRepositories/wow-forever-digest`:
 1. `content/index.json` (`report: "wow-news"`) → renders `index.html`
 2. `content/metrics.json` (`report: "wow-metrics"`) → renders `metrics.html`
 
-Run three times a day at 09:00, 14:00 and 22:00 CET.
+Run three times a day at 09:00, 14:00 and 18:00 CET.
 
 Cover only the current run's news window (last 24 hours, with verified context
 where useful). This is a latest-only report: each run fully replaces both JSON
@@ -20,7 +20,8 @@ filter, boss modal, hero and footer live in `templates/`, `assets/` and
 `scripts/render.py`. Never edit `templates/`, `scripts/`, `assets/`, root HTML
 pages, `home.html`, `data/*.js`, `sw.js`, `manifest.json` or another report's
 JSON. The only non-JSON write allowed is running
-`python3 scripts/sync-boss-details.py` when refreshing boss detail data.
+`python3 scripts/sync-boss-details.py` when refreshing boss detail data; it also
+downloads missing figurine renders into `assets/bosses/`.
 
 Run `python3 scripts/build.py` after writing the JSON. It must exit 0. The
 build validates every block, rich-text link, percentage, required section ID
@@ -45,11 +46,19 @@ Labels: a card `kicker` and a TL;DR tile `label` are a 1–3 word topic or sourc
 verification word; a card `badge`, where used, is a 1–3 word status
 (`Confirmed`, `Pending`, `Rumor`). The page shows nothing longer.
 
-Photos: when a source page has a real lead photo, add an `image` block inside
-the card before the paragraphs:
+Photos (mandatory when available): check each linked source page's raw HTML
+(Wowhead, Blizzard, forums and named outlets) for `og:image`, `twitter:image`
+or a verified lead photo before writing cards and tiles (fetch the page HTML or
+use `curl`; markdown conversion strips meta tags). Add an `image` block as the
+first entry in the card's `blocks` when one exists:
 `{"type":"image","src":"https://...","alt":"...","caption":"<source> · <date>"}`.
-Never invent image URLs or captions, and skip it when the card already embeds
-video. Summary tiles may include an `image` object with the same fields.
+`src` must be an http(s) image URL taken from the source page or its metadata,
+`alt` must describe the actual photo, and `caption` must credit the source and
+story date. Never invent, guess or construct image URLs or captions, and never
+use site logos, placeholders or unrelated stock images. Skip the photo when
+the card already embeds a video or the source page has no real lead image. Add
+an `image` object (`{"src":"...","alt":"...","caption":"..."}`) to summary
+tiles when their linked story has one.
 
 Required content anchors (the template sidebar links to them):
 `summary`, `team`, `patch-notes`, `tuning`, `pvp-gear`, `videos`, `players`,
@@ -58,15 +67,17 @@ Required content anchors (the template sidebar links to them):
 Structure:
 
 1. `summary` block (`id: "summary"`): title `TL;DR` with 3–5 `tiles` (`live`,
-   `scheduled`, `announced` or `debate`), each with a short label, headline, concise summary and inline
-   source links in `text` or `links`. Add a short `This week at a glance`
+   `scheduled`, `announced` or `debate`), each with a short label, headline,
+   concise summary, inline source links in `text` or `links` and an `image`
+   object when the linked story has a verified lead photo. Add a short `This week at a glance`
    `timeline` when useful.
 2. A `paragraph` with `variant: "data-note-lead"` linking to `metrics.html`
    (`Population, level bands and raid completion → WoW Metrics ...`).
 3. `section` `id: "team"` (`Section 01`, `From the WoW: Forever Team`):
    - `subhead` `id: "patch-notes"`, `icon: "notes"`,
      `title: "Patch Notes & Hotfixes"`, then a `card` (id `tuning`,
-     `official-card`) with kicker, title, badge/meta, `delta_strip` or
+     `official-card`) with kicker, title, badge/meta, an `image` block first
+     when the linked source has a verified lead photo, `delta_strip` or
      `impact_row`, `tile_list` grouping changes by topic/class, and a source
      line/row.
    - `subhead` `icon: "news"`, `title: "News & Announcements"`, then a
@@ -107,9 +118,9 @@ Meta fields:
 - `title`: `WoW: Forever Metrics — PexegoUva News Digest — <refresh date>`
 - `eyebrow`: `PexegoUva News Digest · Azeroth Intelligence Briefing`
 - `h1`: `WoW: Forever Metrics`
-- `subtitle`: standard subtitle (`Population, level distribution and raid
-  completion — the server pulse side of the digest, refreshed three times a day
-  alongside the news.`)
+- `subtitle`: standard subtitle (`Population, level distribution, raid
+  completion, census growth and roster mix — the server pulse side of the
+  digest, refreshed three times a day alongside the news.`)
 - `meta`: one item, `{"id":"last-updated","text":"Last updated <date/time>"}`
 - `footer_date`: `<Month D, YYYY>`
 
@@ -118,21 +129,36 @@ Structure: one `section` `id: "stats"`, `variant: "stats"` (`Server pulse` /
 
 1. `stats_head` with number `Server pulse`, title `Azeroth by the Numbers`
    (`title_id: "stats-title"`), subtitle, source chips (DistillNote
-   population, WoW Forever Progress raids and class distribution) and a pill
-   with read dates.
+   population, realms and levels; WoW Forever Progress raids; class, role and
+   spec distribution) and a pill with read dates.
 2. `kpi_grid` with 4 KPIs: total tracked characters, share at level 60,
    median level, tracked guilds with at least one raid kill.
-3. `chart_grid` with three `chart_card` items (all `wide: true`):
+3. `chart_grid` with six `chart_card` items (all `wide: true`):
    - `Characters by level band` (`bar_chart`): 10–19, 20–29, 30–39, 40–49,
      50–59, 60 with percentages and counts; highlight level 60. Use the latest
      DistillNote census.
    - `Who has finished the first raids?` (`raid_chart`): raid clear bars
      (Barrow Deeps, Hyjal Summit, Onyxia's Lair) plus tabs/panels and boss
      cards (guilds killed, world first and date) matching `data/bosses.js`
-     boss IDs. Include the tracker data note. Run
-     `python3 scripts/sync-boss-details.py` if boss details are refreshed.
+     boss IDs, with local figurine renders for all listed bosses. Include the
+     tracker data note. Run `python3 scripts/sync-boss-details.py` if boss
+     details or renders are refreshed; the script downloads missing figurines
+     into `assets/bosses/` and stores local paths.
    - `Class mix at level 60` (`class_stack`): all nine classes with
      percentages and Solarized palette colors; include the legend data.
+   - `Census growth since launch` (`bar_chart`): selected DistillNote daily
+     ruleset totals (PvE + PvP + RP + RP-PvP) from the first reading to the
+     latest, widths scaled to the latest total, plus a data note with the
+     absolute gain, percentage gain and days with no reading.
+   - `Realms, factions and regions` (`bar_chart` blocks): ruleset shares and
+     character counts, overall Alliance/Horde split, and EU/US/KR/TW counts
+     and shares (note that CN is not counted), with captions above each
+     `bar_chart` block.
+   - `Roles and top specs at level 60` (`bar_chart` blocks): tank, healer and
+     damage shares among characters with a known role (damage as the
+     remainder), then the top 10 specs with percentages and character counts;
+     scale spec bars to the top spec and note that specs are estimated from
+     Armory talent trees. Use the same WFP roster capture as the class chart.
    End with a `paragraph` (`variant: "data-note"`) explaining how to read the
    censuses: characters ≠ unique players, independent fan sites with different
    samples, as-of/read dates, and not official Blizzard population totals.
@@ -189,6 +215,12 @@ Statistics (fetch fresh each run):
 - https://wowforeverprogress.com/en/raids
 - https://wowforeverprogress.com/en/class-distribution
 
+For the extra charts, read DistillNote's ruleset and region tables (PvE, PvP,
+RP, RP-PvP; EU/US/KR/TW; daily totals for growth) and WoW Forever Progress's
+role and top-spec rows on the class-distribution page. Keep their capture times
+with the existing read dates; if a sub-table is unavailable, omit that metric
+rather than inventing numbers.
+
 Treat official Blizzard sources as authoritative. Never invent video IDs, view
 counts, stats, quotes or sources. For stats, record each site's as-of/read
 date and keep datasets separate.
@@ -218,8 +250,8 @@ in page copy. Re-run `python3 scripts/build.py` after editing.
    If checkout fails because of local changes, stop and report; do not discard
    files.
 2. Write only `content/index.json` and `content/metrics.json` (plus optionally
-   run `python3 scripts/sync-boss-details.py` when refreshing bosses), then run
-   `python3 scripts/build.py`.
+   run `python3 scripts/sync-boss-details.py` when refreshing bosses, which may
+   add renders under `assets/bosses/`), then run `python3 scripts/build.py`.
 3. After the build passes:
 
    ```bash
@@ -227,8 +259,9 @@ in page copy. Re-run `python3 scripts/build.py` after editing.
    ```
 
    This stages the two JSON data files, generated `index.html` and
-   `metrics.html`, and `data/bosses.js` when changed, pushes an `update/*`
-   branch, and GitHub Actions checks the build and opens/merges the PR. Do not
-   push directly to `main`, use `gh` locally or merge manually.
+   `metrics.html`, and `data/bosses.js` plus `assets/bosses/` when changed,
+   pushes an `update/*` branch, and GitHub Actions checks the build and
+   opens/merges the PR. Do not push directly to `main`, use `gh` locally or
+   merge manually.
 4. Reply briefly with paths changed and whether the branch was pushed
    successfully (workflow URL if available).

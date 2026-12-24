@@ -175,7 +175,7 @@
       </a>
     </div>
     </nav>
-  <div class="sidebar-foot">Top stories from every section: WoW, Videogames &amp; Steam, Games Workshop and World News, refreshed three times a day.</div>
+  <div class="sidebar-foot">Top stories from every section: WoW, Videogames &amp; Steam, Games Workshop and World News, refreshed through the day.</div>
   </aside>
   <div class="page-col">
     <div class="mobile-bar">
@@ -290,7 +290,7 @@
           <p class="column-refresh" data-refresh hidden></p>
           <div class="desk-links">
             <a class="column-link" href="world-news.html">Open World News →</a>
-            <a class="desk-alt" href="world-news.html#investments">Investments · AI · Software →</a>
+            <a class="desk-alt" href="world-news.html#investments">Investments · AI · Software · Space &amp; fusion →</a>
             <button class="desk-toggle" type="button" aria-expanded="true" aria-controls="world-news-body">
               <span class="desk-toggle-text">Collapse</span>
               <svg class="desk-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
@@ -612,7 +612,11 @@ function renderStoryCard(feed, story, index, isLead) {
     img.alt = plain(story.image.alt || '');
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.addEventListener('error', () => frame.remove(), { once: true });
+    img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', () => {
+      frame.remove();
+      article.classList.remove('has-image');
+    }, { once: true });
     frame.append(img);
     content.append(frame);
     article.classList.add('has-image');

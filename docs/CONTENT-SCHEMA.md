@@ -233,7 +233,7 @@ and scripts):
   `competitive-40k` must stay in the four-card order (two Orks, two Black
   Templars) because the template injects battlefield guides by position.
 - `world-news`: `world-summary`, `world-top`, `investments`, `ai`, `software`,
-  `global`, `cybersecurity`, `world-deep`, `world-sources`.
+  `global`, `space-fusion`, `cybersecurity`, `world-deep`, `world-sources`.
 - `videogames`: `vg-summary`, `steam-charts`, `patch-radar`, `mmo-pulse`,
   `launches`, `vg-deep`, `vg-sources`. MMO Pulse game cards must keep real
   `assets/mmo/*` icons where the asset exists.
@@ -245,11 +245,13 @@ and scripts):
   `python3 scripts/build.py`. Videos must be `video_grid`/`media` blocks (the
   build rejects direct-link `.video-card` markup and missing thumbnails).
 - `world-news`: keep the dedicated `#cybersecurity` section led by
-  `brechas.es`; keep verified video inside matching cards, never a separate
+  `brechas.es` and the dedicated `#space-fusion` section with dated space and
+  fusion cards; keep verified video inside matching cards, never a separate
   videos section.
 - `wow-news`: keep the Metrics callout and `video_grid` for Watch & Listen.
-- `wow-metrics`: keep the three charts (level bands, raid clears with boss
-  tabs, level-60 class mix) and the as-of/read-date notes.
+- `wow-metrics`: keep the six charts (level bands, raid clears with boss tabs,
+  level-60 class mix, census growth, realms/factions/regions, roles/top specs)
+  and the as-of/read-date notes.
 
 ## Build and publish
 
