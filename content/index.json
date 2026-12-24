@@ -7,7 +7,7 @@
     "subtitle": "December 24, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-24 · 09:05 CET"
+        "text": "Updated 2026-12-24 · 14:15 CET"
       }
     ]
   },
@@ -20,38 +20,43 @@
       "tiles": [
         {
           "status": "live",
+          "label": "Crystal route",
+          "title": "Shaper's Terrace crystal transmutes turn cheap Un'goro stones into a reported gold route",
+          "image": {
+            "src": "https://www.warcrafttavern.com/wp-content/uploads/2026/10/blizzard-wow-forever-dungeons-shapers-terrace-ungoro-crater.jpg",
+            "alt": "Glowing crystals beside the vine-covered stone entrance to Shaper's Terrace in a green Un'goro Crater grove",
+            "caption": "Warcraft Tavern · Dec 23"
+          },
+          "text": "Warcraft Tavern reported on Dec 23 at 18:17 UTC that Shaper's Terrace gives Un'goro Crater's colored power crystals a new use: players clear bog elementals and tar oozes to reach the Achromatic Crystal and transmute cheaper crystals into colors that sell for more on the Auction House. The report says Shadow Priests can run it solo and that other specs probably can too; it cites a creator video from Cyradys and a WeakAura from Jimmer that helps automate the process. The outlet says the return can currently double the investment, but it warns that the margin depends on each server's economy. [Warcraft Tavern · Dec 23](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW Forever News · Dec 24](https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea)"
+        },
+        {
+          "status": "live",
           "label": "Rogue Legacy",
-          "title": "Two Rogues say the Reagent Economy Legacy perk blocks Poisons skill-ups",
+          "title": "Two Rogues say Reagent Economy blocks Poisons skill-ups, with a Legacy reset as the reported workaround",
           "image": {
             "src": "https://halfbakedwarcraft.com/wp-content/uploads/2026/11/hbw-forever-legacy-tree-window.png",
             "alt": "The Legacy Tree window with five points available and the Resourcefulness tree open at 11 points, a tooltip showing the Reagent Economy perk",
             "caption": "Half-Baked Warcraft · Dec 23"
           },
-          "text": "Half-Baked Warcraft reported on Dec 23 at 22:36 CET that a Blizzard bug-forum thread describes one Rogue whose character stopped gaining Poisons skill-ups the moment Reagent Economy was bought, with a second player reporting the same fault. The first player says the workaround is to pay for a Legacy reset, raise Poisons and then buy the perk back; the second says the reset cost 10 gold and that a support ticket about the fault was closed as resolved while the account went under a Temporary Economy Hold. Blizzard had not replied in the bug thread at capture, when it had 3 posts, 54 views and 1 like. [Half-Baked Warcraft · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread · Dec 23](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [Legacy Talent thread · Dec 23–24](https://us.forums.blizzard.com/en/wow/t/2459405)"
+          "text": "Half-Baked Warcraft reported on Dec 23 at 22:36 CET that a Blizzard bug-forum thread describes one Rogue whose character stopped gaining Poisons skill-ups the moment Reagent Economy was bought, with a second player reporting the same fault. The first player says the workaround is to pay for a Legacy reset, raise Poisons and then buy the perk back; the second says the reset cost 10 gold and that a support ticket about the fault was closed as resolved while the account went under a Temporary Economy Hold. Blizzard had not replied in the bug thread at capture, when it had 3 posts, 56 views and 1 like; a separate Legacy Talent thread had 17 posts, 268 views and 12 likes. [Half-Baked Warcraft · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread · Dec 23](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [Legacy Talent thread · Dec 23–24](https://us.forums.blizzard.com/en/wow/t/2459405)"
         },
         {
           "status": "debate",
-          "label": "PvP queues",
-          "title": "Battleground queue and premade threads dominate the morning forum",
-          "text": "“What's with this sudden 'let them win' mindset in battlegrounds?” opened on Dec 24 and reached 70 posts, 458 views and 21 likes by capture. “Fix BGs or I (and many others) will quit” stood at 46 posts, 558 views and 51 likes, and “What is Going On With BG Queues” at 16 posts, 154 views and 7 likes. On EU forums, a player who logged 89 battlegrounds writes that the scoreboard cannot show who queued together, so the data cannot prove premades, only rank and performance gaps; the thread had 2 posts, 66 views and 7 likes. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522)"
+          "label": "Official front",
+          "title": "Blizzard's Forever notes stay quiet through midday while EU support answers an addon-ban thread",
+          "text": "Blizzard's newest Forever blue post checked remains the Dec 21 Mage tuning thread, and the newest Forever hotfix article on Blizzard's news site remains Dec 18. The blue tracker feed read on Dec 24 showed no newer Forever post; recent entries covered retail Midnight, Burning Crusade Classic and PTR threads. The only new Blizzard-staff reply found in the window was a Customer Support post at 07:57 UTC on Dec 24 in the EU “Banned for making addon?” thread, which said the forum is not the appropriate place for ban discussions or appeals. ForeverChanges still lists the Dec 23 01:15 UTC pet-scaling cache entry as its newest, and MaxDPS still lists the Dec 22 hotfix. [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [EU addon-ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [Blue tracker feed](https://blue-tracker.warcrafttavern.com/rss/all) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23)"
         },
         {
           "status": "debate",
-          "label": "Gold economy",
-          "title": "Another dungeon gold nerf turns the forum to one question: how should players make gold?",
-          "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 48 posts, 954 views and 50 likes by capture, while “Cant make gold at 60. This game is stupid” had 20 posts, 565 views and 23 likes. On EU forums, “Too much gold ingame” argued raw gold is too high and asked for more sinks, reaching 61 posts, 498 views and 104 likes, while “Can you STOP nerfing every gold farm worth wasting time for?” stood at 29 posts, 571 views and 19 likes. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395)"
-        },
-        {
-          "status": "live",
-          "label": "Hunter unrest",
-          "title": "Hunter threads press for buffs, mana and cheaper ammo through the night",
-          "text": "“Hunters need a Christmas Miracle” opened early on Dec 24 and reached 48 posts, 334 views and 70 likes by capture, listing ammo and consumable costs, pet survival and a thin loot table. “Hunter ammo issues” had 33 posts, 304 views and 41 likes, “Hunters and Focus” 30 posts, 228 views and 37 likes, and “Swiftfeather Arrows” 29 posts, 496 views and 49 likes. “So Hunter buffs when?” stood at 128 posts, 1,541 views and 324 likes; on EU forums, “Hunters should be an energy class” had 116 posts, 764 views and 80 likes while “Can't PVP as a hunter?” had 71 posts, 500 views and 44 likes. No official Hunter tuning post had appeared by capture. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [EU energy class thread](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/653422)"
+          "label": "Forum wave",
+          "title": "Hunter, PvP, gold and raid-reward threads fill the midday forum on both regions",
+          "text": "“Hunters need a Christmas Miracle” reached 73 posts, 563 views and 102 likes by capture, while “So Hunter buffs when?” stood at 128 posts, 1,605 views and 334 likes and the counter-thread “Don't Buff Hunters” at 238 posts, 2,570 views and 583 likes. PvP threads turned toward the endgame: “So what's the PvP Endgame supposed to be?” had 18 posts, 144 views and 14 likes, “WoW: Forever Needs a Dedicated PvP Developer at the Helm” 11 posts, 94 views and 5 likes, and “Blizzard wants to control you” 31 posts, 315 views and 52 likes. On the economy side, “Blizzard, How do you WANT players to make gold, then?” reached 56 posts, 1,234 views and 64 likes, and “Weekly dungeon quest is awful” 16 posts, 223 views and 7 likes. [Christmas Miracle](https://us.forums.blizzard.com/en/wow/t/2459803) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [PvP Endgame](https://us.forums.blizzard.com/en/wow/t/2460031) · [PvP developer](https://us.forums.blizzard.com/en/wow/t/2460026) · [Blizzard wants to control you](https://us.forums.blizzard.com/en/wow/t/2460016) · [Gold question](https://us.forums.blizzard.com/en/wow/t/2459766) · [Weekly dungeon quest](https://us.forums.blizzard.com/en/wow/t/2460006)"
         },
         {
           "status": "debate",
-          "label": "Raid tracker",
-          "title": "Hyjal clears jump to 2,007 and Barrow Deeps to 106 as the tracker refreshes",
-          "text": "WoW Forever Progress, read at 09:05 CET on Dec 24, counts 3,835 guilds with at least one raid kill. Hyjal Summit clears rose to 2,007 from 1,856 in the previous digest, Barrow Deeps climbed to 106 from 87, Onyxia's Lair reached 2,918 and Umbrinoth 108. Its roster page counts 208,531 level-60 characters in 3,690 guilds. DistillNote's main census stays dated Dec 23 with 10,917,421 characters, 11.0% at level 60 and a median level of 25; a second reading dated Dec 23 was read on Dec 24. [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [Class distribution](https://wowforeverprogress.com/en/class-distribution) · [WoW: Forever Metrics](metrics.html)"
+          "label": "Player pulse",
+          "title": "Tracker clears rise again while “Losing will to log in” and casual-vs-challenge threads test retention",
+          "text": "WoW Forever Progress, read at 14:08 CET on Dec 24, counts 3,836 guilds with at least one raid kill. Hyjal Summit clears rose to 2,038 from 1,856 in the previous digest, Barrow Deeps climbed to 109 from 87, Onyxia's Lair reached 2,924 and Umbrinoth 111. Its roster page counts 208,836 level-60 characters in 3,691 guilds. DistillNote's main census stays dated Dec 23 with 10,917,421 characters, 11.0% at level 60 and a median level of 25; a second reading dated Dec 23 was read on Dec 24. On the forum, “42% Have Quit” reached 186 posts, 3,636 views and 222 likes, “Release WOTLK Now” 194 posts, 1,100 views and 287 likes, “Losing will to log in” 9 posts, 121 views and 11 likes and “Why can’t the game be satisfying for casuals as well as people who want a bit of challenge?” 30 posts, 191 views and 14 likes. [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [Class distribution](https://wowforeverprogress.com/en/class-distribution) · [WoW: Forever Metrics](metrics.html) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [Losing will to log in](https://us.forums.blizzard.com/en/wow/t/2460041) · [Casual vs challenge](https://us.forums.blizzard.com/en/wow/t/2460038)"
         }
       ],
       "timeline": {
@@ -79,14 +84,14 @@
           {
             "date": "Dec 23",
             "status": "done",
-            "event": "EU reset; Reagent Economy report",
-            "state": "Mage buffs reach EU; Half-Baked Warcraft reports Poisons bug at 22:36 CET"
+            "event": "EU reset; Reagent Economy report; crystal gold route",
+            "state": "Mage buffs reach EU; Warcraft Tavern publishes Shaper's Terrace method"
           },
           {
             "date": "Dec 24",
             "status": "done",
-            "event": "Tracker jump; overnight threads",
-            "state": "Hyjal 2,007 clears; Battleground and Hunter threads lead the forum"
+            "event": "Tracker jump; midday forum wave",
+            "state": "Hyjal 2,038 clears; Hunter, PvP and retention threads lead"
           },
           {
             "date": "Feb 4",
@@ -100,7 +105,7 @@
     {
       "type": "paragraph",
       "variant": "data-note-lead",
-      "text": "**Looking for numbers?** Population, level bands and raid completion are on [WoW Metrics](metrics.html). DistillNote's main census, dated Dec 23 and read Dec 23, counts 10,917,421 characters, 11.0% at level 60 and a median level of 25. WoW Forever Progress, read at 09:05 CET on Dec 24, shows 3,835 guilds with at least one kill, 106 cleared Barrow Deeps 9/9, 2,007 cleared Hyjal Summit 13/13, 2,918 Onyxia kills and 208,531 level-60 characters in 3,690 tracked guilds."
+      "text": "**Looking for numbers?** Population, level bands and raid completion are on [WoW Metrics](metrics.html). DistillNote's main census, dated Dec 23 and read Dec 23, counts 10,917,421 characters, 11.0% at level 60 and a median level of 25. WoW Forever Progress, read at 14:08 CET on Dec 24, shows 3,836 guilds with at least one kill, 109 cleared Barrow Deeps 9/9, 2,038 cleared Hyjal Summit 13/13, 2,924 Onyxia kills and 208,836 level-60 characters in 3,691 tracked guilds."
     },
     {
       "type": "section",
@@ -127,8 +132,8 @@
             "text": "Blizzard",
             "tone": "announced"
           },
-          "title": "Blizzard's Forever notes stay quiet into Dec 24 while the Dec 22–23 cache changes remain unlisted",
-          "meta": "ForeverChanges / Blizzard forum / MaxDPS · Dec 21–24",
+          "title": "No new Forever notes by midday Dec 24 as the Dec 22–23 cache changes remain unlisted",
+          "meta": "Blizzard forum / ForeverChanges / MaxDPS · Dec 21–24",
           "badge": {
             "text": "Quiet",
             "tone": "neutral",
@@ -192,11 +197,11 @@
               "items": [
                 {
                   "label": "Official status · Dec 24",
-                  "text": "Blizzard's newest Forever blue post checked remains the Dec 21 Mage tuning thread, and the newest Forever hotfix article on Blizzard's news site remains Dec 18. A blue tracker feed read on Dec 24 showed no newer Forever post; recent entries covered retail Midnight, Burning Crusade Classic and PTR threads. No Blizzard notes had appeared for the Dec 22 oils, chili, Arcanum and drink changes or the Dec 23 pet-scaling entry by capture. [Blizzard hotfix notes · Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Blue tracker feed · read Dec 24](https://blue-tracker.warcrafttavern.com/rss/all)"
+                  "text": "Blizzard's newest Forever blue post checked remains the Dec 21 Mage tuning thread, and the newest Forever hotfix article on Blizzard's news site remains Dec 18. The blue tracker feed read on Dec 24 showed no newer Forever post; recent entries covered retail Midnight, Burning Crusade Classic and PTR threads. No Blizzard notes had appeared by 14:08 CET for the Dec 22 oils, chili, Arcanum and drink changes or the Dec 23 pet-scaling entry. A Customer Support reply in an EU ban thread addressed forum procedure, not patch notes. [Blizzard hotfix notes · Dec 18](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) · [Blue tracker feed · read Dec 24](https://blue-tracker.warcrafttavern.com/rss/all)"
                 },
                 {
                   "label": "Mage buffs · live on US and EU realms",
-                  "text": "Kaivax's Dec 21 blue post raised base damage on seven Fire and Arcane abilities: Pyroblast (non-periodic) impact +11%, Fire Blast +9%, Fireball (non-periodic) impact +13%, Scorch +12%, Arcane Missiles +13%, Arcane Blast +14% and Arcane Wrath +19%. ForeverChanges' Dec 22 hotfix entry lists the changes live on US realms first, with EU realms following at the Dec 23 reset. The post says the numbers rest on preliminary data and promises more class changes in January; Frost is not listed. By 09:05 CET on Dec 24 the US thread had 713 posts, 62,774 views and 1,441 likes, and the EU mirror 223 posts, 9,236 views and 362 likes. [US blue post · Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU blue post · Dec 21](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109)"
+                  "text": "Kaivax's Dec 21 blue post raised base damage on seven Fire and Arcane abilities: Pyroblast (non-periodic) impact +11%, Fire Blast +9%, Fireball (non-periodic) impact +13%, Scorch +12%, Arcane Missiles +13%, Arcane Blast +14% and Arcane Wrath +19%. ForeverChanges' Dec 22 hotfix entry lists the changes live on US realms first, with EU realms following at the Dec 23 reset. The post says the numbers rest on preliminary data and promises more class changes in January; Frost is not listed. By capture the US thread had 713 posts, 63,198 views and 1,445 likes, and the EU mirror 223 posts, 9,348 views and 364 likes. [US blue post · Dec 21](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU blue post · Dec 21](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109)"
                 },
                 {
                   "label": "Dec 22–23 cache · oils, enchant, drinks and pets",
@@ -204,7 +209,7 @@
                 },
                 {
                   "label": "MaxDPS unlisted page · latest build Dec 22",
-                  "text": "MaxDPS still lists the Dec 22 hotfix as its latest build and the Dec 21 build 1.60.1.71542 as the newest client build checked, with no newer unlisted entry added by capture. Its page records the oil and proc cuts, Arcanum spell haste, Reckless Swings' longer global cooldown, the 25% mana catch-up on drinks and rations, and the split of Magic Candle and Sprouted Frond into item-only spells. ForeverChanges' Dec 22 client entry, build 1.60.1.71619, writes many of the Dec 18–22 server hotfixes into the client and adds a Prefer TCP network option with no gameplay effect. [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [ForeverChanges build notes](https://foreverchanges.pro/patch-notes#hotfix-2026-12-22)"
+                  "text": "MaxDPS still lists the Dec 22 hotfix as its newest build entry and 1.60.1.71542 as the newest client build in its list, with no newer unlisted entry added by capture; the page tracks 21 builds and records the oil and proc cuts, Arcanum spell haste, Reckless Swings' longer global cooldown, the 25% mana catch-up on drinks and rations, and the split of Magic Candle and Sprouted Frond into item-only spells. ForeverChanges' Dec 22 client entry, build 1.60.1.71619, writes many of the Dec 18–22 server hotfixes into the client, including Volley and Blizzard reaching only enemies in line of sight, and adds a Prefer TCP network option with no gameplay effect. [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [ForeverChanges build notes](https://foreverchanges.pro/patch-notes#hotfix-2026-12-22)"
                 }
               ]
             },
@@ -262,6 +267,68 @@
                 "community-card"
               ],
               "kicker": {
+                "text": "Gold route",
+                "tone": "community"
+              },
+              "title": "Shaper's Terrace crystal transmutes turn cheap Un'goro stones into a reported gold route",
+              "meta": "Warcraft Tavern / WoW Forever News · Dec 23–24",
+              "badge": {
+                "text": "Reported",
+                "tone": "community",
+                "style": "status-badge"
+              },
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.warcrafttavern.com/wp-content/uploads/2026/10/blizzard-wow-forever-dungeons-shapers-terrace-ungoro-crater.jpg",
+                  "alt": "Glowing crystals beside the vine-covered stone entrance to Shaper's Terrace in a green Un'goro Crater grove",
+                  "caption": "Warcraft Tavern · Dec 23"
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Solo Shadow Priest route"
+                    },
+                    {
+                      "text": "Double investment reported",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Depends on server economy",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "WeakAura assists process"
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "variant": "plain",
+                  "text": "Warcraft Tavern reported on Dec 23 at 18:17 UTC that Shaper's Terrace gives Un'goro Crater's colored power crystals a new use: players clear bog elementals and tar oozes to reach the Achromatic Crystal and transmute cheaper crystals into colors that sell for more on the Auction House. The report says Shadow Priests can run it solo and that other specs probably can too; it cites a creator video from Cyradys and a WeakAura from Jimmer that helps automate the process. The outlet says the return can currently double the investment, but it warns that the margin depends on each server's economy. [Warcraft Tavern · Dec 23](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW Forever News · Dec 24](https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea)"
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Warcraft Tavern crystal transmute · Dec 23",
+                      "href": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/"
+                    },
+                    {
+                      "label": "WoW Forever News briefing · Dec 24",
+                      "href": "https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "community-card"
+              ],
+              "kicker": {
                 "text": "Rogue Legacy",
                 "tone": "community"
               },
@@ -300,7 +367,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Half-Baked Warcraft reported on Dec 23 at 22:36 CET that a Blizzard bug-forum thread describes one Rogue whose character stopped gaining Poisons skill-ups the moment Reagent Economy, a Legacy perk in the Resourcefulness tree, was bought. A second player reports the same fault. The first player says the only workaround is to pay for a Legacy reset, raise Poisons and then buy the perk back; the second says the reset cost 10 gold and that a support ticket about the fault was closed as resolved while the account was placed under a Temporary Economy Hold. Reagent Economy removes vendor reagents from class abilities, so a Rogue uses Vanish without Flash Powder, and Legacy points are spent per character. Blizzard had not replied in the bug thread at capture, when it had 3 posts, 54 views and 1 like. A separate forum thread, “Reagent Economy Legacy Talent,” had 16 posts, 197 views and 9 likes and asks for similar reagent-saving perks for Hunters and other classes. [Half-Baked Warcraft · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/)"
+                  "text": "Half-Baked Warcraft reported on Dec 23 at 22:36 CET that a Blizzard bug-forum thread describes one Rogue whose character stopped gaining Poisons skill-ups the moment Reagent Economy, a Legacy perk in the Resourcefulness tree, was bought. A second player reports the same fault. The first player says the only workaround is to pay for a Legacy reset, raise Poisons and then buy the perk back; the second says the reset cost 10 gold and that a support ticket about the fault was closed as resolved while the account was placed under a Temporary Economy Hold. Reagent Economy removes vendor reagents from class abilities, so a Rogue uses Vanish without Flash Powder, and Legacy points are spent per character. Blizzard had not replied in the bug thread at capture, when it had 3 posts, 56 views and 1 like. A separate forum thread, “Reagent Economy Legacy Talent,” had 17 posts, 268 views and 12 likes and asks for similar reagent-saving perks for Hunters and other classes. [Half-Baked Warcraft · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/)"
                 },
                 {
                   "type": "source_row",
@@ -330,7 +397,7 @@
                 "text": "PvP queues",
                 "tone": "community"
               },
-              "title": "Battleground queue complaints spill into a new morning of threads on both regions",
+              "title": "Battleground queues and premades keep both forums busy as the EU thread reaches day 8",
               "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
               "badge": {
                 "text": "Debate",
@@ -342,13 +409,13 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Let them win: 70 posts"
+                      "text": "Let them win: 82 posts"
                     },
                     {
-                      "text": "Fix BGs thread: 46 posts"
+                      "text": "Fix BGs: 46 posts"
                     },
                     {
-                      "text": "BG queues thread: 16"
+                      "text": "BG queues: 18 posts"
                     },
                     {
                       "text": "EU 89 BGs logged"
@@ -358,7 +425,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“What's with this sudden 'let them win' mindset in battlegrounds?” opened at 06:04 UTC on Dec 24 and reached 70 posts, 458 views and 21 likes by capture. The opener says nine Alliance players in a Warsong Gulch match made no attempt to defend the flag or stop the carrier, and that another player objected when they kept trying. “Fix BGs or I (and many others) will quit” reached 46 posts, 558 views and 51 likes, and “What is Going On With BG Queues” 16 posts, 154 views and 7 likes; both describe solo queues meeting premades in Arathi Basin, Darkspear Islands and Warsong Gulch. “WoW Forever BGs: Solo Alliance is being fed exclusively to Horde premades” had 15 posts, 206 views and 9 likes after the opener lost 16 of 17 games. On EU forums, “Alliance solo PvP on EU PvP – 89 logged battlegrounds. Blizzard, say something” had 2 posts, 66 views and 7 likes; the opener says the scoreboard data covers Dec 11–17, Dec 18 and Dec 23 and cannot prove premades because it does not show who queued together. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [Solo Alliance thread](https://us.forums.blizzard.com/en/wow/t/2459903) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522)"
+                  "text": "“What's with this sudden 'let them win' mindset in battlegrounds?” opened at 06:04 UTC on Dec 24 and reached 82 posts, 868 views and 28 likes by capture. The opener says nine Alliance players in a Warsong Gulch match made no attempt to defend the flag or stop the carrier, and that another player objected when they kept trying. “Fix BGs or I (and many others) will quit” reached 46 posts, 567 views and 51 likes, and “What is Going On With BG Queues” 18 posts, 268 views and 13 likes; both describe solo queues meeting premades in Arathi Basin, Darkspear Islands and Warsong Gulch. “WoW Forever BGs: Solo Alliance is being fed exclusively to Horde premades” had 15 posts, 249 views and 11 likes after the opener lost 16 of 17 games, “Free Action Potions ruin WSG” 12 posts, 291 views and 12 likes, and “PvP BGS are officially a pay 2 win scenario” 3 posts, 76 views and 1 like. “Boycott WSG” remained active at 86 posts, 1,812 views and 114 likes. On EU forums, “PVP ranking system is a joke” reached 42 posts, 357 views and 19 likes, “Alliance solo PvP on EU PvP – 89 logged battlegrounds. Blizzard, say something” 2 posts, 68 views and 7 likes and “EU BGs are not working - DAY 8” 3 posts, 84 views and 2 likes. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [Solo Alliance thread](https://us.forums.blizzard.com/en/wow/t/2459903) · [Free Action Potions thread](https://us.forums.blizzard.com/en/wow/t/2459695) · [Pay-to-win BG thread](https://us.forums.blizzard.com/en/wow/t/2460044) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522) · [EU day 8 thread](https://eu.forums.blizzard.com/en/wow/t/653487)"
                 },
                 {
                   "type": "source_row",
@@ -380,8 +447,20 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/2459903"
                     },
                     {
+                      "label": "Free Action Potions thread · Dec 23–24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2459695"
+                    },
+                    {
+                      "label": "EU PvP ranking thread · Dec 23–24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653556"
+                    },
+                    {
                       "label": "EU 89-BG thread · Dec 23",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653522"
+                    },
+                    {
+                      "label": "EU day 8 thread · Dec 23",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653487"
                     }
                   ]
                 }
@@ -396,11 +475,11 @@
                 "text": "Hunter unrest",
                 "tone": "community"
               },
-              "title": "Hunter threads ask for a Christmas miracle as mana, ammo and pet issues pile up",
+              "title": "Hunter threads ask for mana, ammo and pet fixes while a counter-thread says not to buff them",
               "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
               "badge": {
                 "text": "Contested",
-                "tone": "community",
+                "tone": "debate",
                 "style": "status-badge"
               },
               "blocks": [
@@ -408,23 +487,23 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Christmas thread: 48"
+                      "text": "Christmas thread: 73"
                     },
                     {
-                      "text": "Ammo thread: 33 posts"
+                      "text": "So Hunter buffs: 128"
                     },
                     {
-                      "text": "Focus thread: 30 posts"
+                      "text": "Don't Buff Hunters: 238"
                     },
                     {
-                      "text": "EU energy class: 116"
+                      "text": "EU energy class: 194"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Hunters need a Christmas Miracle” opened at 00:46 UTC on Dec 24 and reached 48 posts, 334 views and 70 likes by capture. The opener lists 120 gold for arrows, 60 gold for consumables, one bag slot lost to a quiver, three pet stable slots, low item counts across the three raids and pet deaths in raids. “Hunter ammo issues” reached 33 posts, 304 views and 41 likes, asking for cheaper endgame ammo or a bind-on-pickup engineering version, while “Hunters and Focus” had 30 posts, 228 views and 37 likes and argues that focus would fix mana problems. “Swiftfeather Arrows” stood at 29 posts, 496 views and 49 likes. “So Hunter buffs when?” reached 128 posts, 1,541 views and 324 likes. On EU forums, “Hunters should be an energy class” had 116 posts, 764 views and 80 likes and “Can't PVP as a hunter?” 71 posts, 500 views and 44 likes, with the opener describing mana problems for Marksmanship in PvP. No official Hunter tuning post had appeared by capture. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [Swiftfeather Arrows](https://us.forums.blizzard.com/en/wow/t/2459150) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [EU energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/653422)"
+                  "text": "“Hunters need a Christmas Miracle” opened at 00:46 UTC on Dec 24 and reached 73 posts, 563 views and 102 likes by capture. The opener lists 120 gold for arrows, 60 gold for consumables, one bag slot lost to a quiver, three pet stable slots, low item counts across the three raids and pet deaths in raids. “Hunter ammo issues” reached 35 posts, 419 views and 55 likes, asking for cheaper endgame ammo or a bind-on-pickup engineering version, while “Hunters and Focus” had 31 posts, 311 views and 38 likes and argues that focus would fix mana problems. “Swiftfeather Arrows” stood at 43 posts, 666 views and 75 likes, “Hunters Causing Wipes” at 54 posts, 611 views and 62 likes, and “So Hunter buffs when?” at 128 posts, 1,605 views and 334 likes. The other side is active too: “Don't Buff Hunters” reached 238 posts, 2,570 views and 583 likes. On EU forums, “Hunters should be an energy class” had 194 posts, 835 views and 100 likes, “Can't PVP as a hunter?” 77 posts, 551 views and 48 likes, and “Give hunters focus” 20 posts, 57 views and 6 likes. No official Hunter tuning post had appeared by capture. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [Swiftfeather Arrows](https://us.forums.blizzard.com/en/wow/t/2459150) · [Hunters Causing Wipes](https://us.forums.blizzard.com/en/wow/t/2459610) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [EU energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/653422) · [EU Give hunters focus](https://eu.forums.blizzard.com/en/wow/t/653648)"
                 },
                 {
                   "type": "source_row",
@@ -446,12 +525,28 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/2459150"
                     },
                     {
+                      "label": "Hunters Causing Wipes · Dec 23–24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2459610"
+                    },
+                    {
                       "label": "So Hunter buffs when? · Dec 22–24",
                       "href": "https://us.forums.blizzard.com/en/wow/t/2458225"
                     },
                     {
+                      "label": "Don't Buff Hunters · Dec 22–24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2458326"
+                    },
+                    {
                       "label": "EU Hunters should be an energy class · Dec 22–24",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653216"
+                    },
+                    {
+                      "label": "EU Can't PVP as a hunter? · Dec 23–24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653422"
+                    },
+                    {
+                      "label": "EU Give hunters focus · Dec 24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653648"
                     }
                   ]
                 }
@@ -466,8 +561,8 @@
                 "text": "Gold squeeze",
                 "tone": "community"
               },
-              "title": "Dungeon gold nerfs revive the row over how players are meant to earn gold",
-              "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
+              "title": "Dungeon gold nerfs and a 10-gold weekly keep the gold argument split",
+              "meta": "WoW: Forever forum (US and EU) / Half-Baked Warcraft · Dec 23–24",
               "badge": {
                 "text": "Debate",
                 "tone": "debate",
@@ -478,23 +573,23 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Gold thread: 48 posts"
+                      "text": "Gold question: 56 posts"
                     },
                     {
-                      "text": "Cant make gold: 20"
+                      "text": "Weekly quest: 16 posts"
                     },
                     {
                       "text": "EU too much gold: 61"
                     },
                     {
-                      "text": "EU farm nerf: 29"
+                      "text": "EU farm nerf: 31"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 48 posts, 954 views and 50 likes by capture. The opener says every meaningful gold route has been blocked and asks the developers to explain how they expect players to earn gold. “Cant make gold at 60. This game is stupid” had 20 posts, 565 views and 23 likes, and “Dear Devs, Please Tell Us How You Want Us to Make Gold!” 6 posts, 167 views and 4 likes. “Rogues and Druids can still solo DMT” had 6 posts, 138 views and 4 likes, arguing those two classes keep a Dire Maul Tribute route others lost, and “Raid loot killed crafting, and thereby, the whole economy” 5 posts, 142 views and 1 like. On EU forums the complaint also runs the other way: “Too much gold ingame” reached 61 posts, 498 views and 104 likes and asks for higher costs and more sinks, while “Can you STOP nerfing every gold farm worth wasting time for?” had 29 posts, 571 views and 19 likes. Half-Baked Warcraft's Dec 23 report on the 10-gold three-dungeon weekly and Icy Veins' Dec 22 raid-cost piece remain the context for the argument. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [Dear Devs thread](https://us.forums.blizzard.com/en/wow/t/2459777) · [DMT thread](https://us.forums.blizzard.com/en/wow/t/2459563) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395)"
+                  "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 56 posts, 1,234 views and 64 likes by capture. The opener says every meaningful gold route has been blocked and asks the developers to explain how they expect players to earn gold. “Cant make gold at 60. This game is stupid” had 21 posts, 664 views and 25 likes, and “Dear Devs, Please Tell Us How You Want Us to Make Gold!” 6 posts, 179 views and 4 likes. “Rogues and Druids can still solo DMT” had 6 posts, 139 views and 4 likes, arguing those two classes keep a Dire Maul Tribute route others lost. “Weekly dungeon quest is awful” reached 16 posts, 223 views and 7 likes after the opener said the reward has never exceeded the 20-gold option, and “Blizzards philosophy on gold farms makes sense” 11 posts, 191 views and 3 likes. On EU forums the complaint also runs the other way: “Too much gold ingame” reached 61 posts, 507 views and 104 likes and asks for higher costs and more sinks, while “Can you STOP nerfing every gold farm worth wasting time for?” had 31 posts, 631 views and 22 likes and “Why not have a official gold farm mode” 5 posts, 73 views and 3 likes. Half-Baked Warcraft's Dec 23 report on the 10-gold three-dungeon weekly and Icy Veins' Dec 22 raid-cost piece remain the context for the argument. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [Dear Devs thread](https://us.forums.blizzard.com/en/wow/t/2459777) · [DMT thread](https://us.forums.blizzard.com/en/wow/t/2459563) · [Weekly dungeon quest thread](https://us.forums.blizzard.com/en/wow/t/2460006) · [Gold farm philosophy thread](https://us.forums.blizzard.com/en/wow/t/2460002) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395) · [EU gold farm mode](https://eu.forums.blizzard.com/en/wow/t/653649)"
                 },
                 {
                   "type": "source_row",
@@ -516,12 +611,24 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/2459563"
                     },
                     {
-                      "label": "EU Too much gold ingame · Dec 23–24",
+                      "label": "Weekly dungeon quest is awful · Dec 24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2460006"
+                    },
+                    {
+                      "label": "Blizzards philosophy on gold farms · Dec 24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2460002"
+                    },
+                    {
+                      "label": "EU Too much gold ingame · Dec 23",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653436"
                     },
                     {
                       "label": "EU Can you stop nerfing gold farms · Dec 23–24",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653395"
+                    },
+                    {
+                      "label": "EU official gold farm mode · Dec 24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653649"
                     }
                   ]
                 }
@@ -533,10 +640,10 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Raid tuning",
+                "text": "Raid rewards",
                 "tone": "community"
               },
-              "title": "Raid difficulty, loot quantity and Paladin numbers draw long threads after the reset",
+              "title": "Raid difficulty, loot quantity and “why even raid?” threads test the reward loop",
               "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
               "badge": {
                 "text": "Split",
@@ -548,23 +655,23 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Raid difficulty: 82"
+                      "text": "Raid difficulty: 83"
                     },
                     {
-                      "text": "Don't roll paladin: 78"
+                      "text": "Why even raid?: 492"
                     },
                     {
-                      "text": "Loot quantity: 17 posts"
+                      "text": "Loot quantity: 18"
                     },
                     {
-                      "text": "Paladin class: 24 posts"
+                      "text": "Poverty simulator: 436"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Bellular brought up a good point on raid difficulty” reached 82 posts, 994 views and 53 likes by capture. The opener proposes optional per-boss hard modes in the style of Ulduar, with titles and bonus loot, instead of separate normal and heroic versions. “My Recommendation: don't roll a paladin” had 78 posts, 1,082 views and 40 likes, with a Paladin player describing clunky threat, setup-heavy abilities and gear stat competition. “World of Paladins: Paladins are incredibly over-represented as a class” reached 24 posts, 418 views and 14 likes, and “Increase quantity of loot on 10 and 20 man raid” 17 posts, 101 views and 3 likes after the opener said week three of Barrow Deeps brought no loot. On EU forums, “Ret pala the rock bottom dps” had 27 posts, 153 views and 9 likes from a player with 62 item level gear, and “Druids are raid bosses” 36 posts, 400 views and 58 likes. WoW Forever Progress now shows 106 Barrow Deeps clears, 2,007 Hyjal Summit clears and 2,918 Onyxia kills, up from the previous digest. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Don't roll a paladin](https://us.forums.blizzard.com/en/wow/t/2459576) · [World of Paladins](https://us.forums.blizzard.com/en/wow/t/2459792) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [EU Ret pala thread](https://eu.forums.blizzard.com/en/wow/t/653588) · [EU Druids are raid bosses](https://eu.forums.blizzard.com/en/wow/t/653470) · [WoW: Forever Metrics](metrics.html)"
+                  "text": "“Bellular brought up a good point on raid difficulty” reached 83 posts, 1,053 views and 54 likes by capture. The opener proposes optional per-boss hard modes in the style of Ulduar, with titles and bonus loot, instead of separate normal and heroic versions. “Increase quantity of loot on 10 and 20 man raid” had 18 posts, 165 views and 6 likes after the opener said week three of Barrow Deeps brought no loot, and “Forever was made for a younger audience” 65 posts, 998 views and 83 likes over raid length and reward. Longer-running threads add the same question: “So, why even raid?” stood at 492 posts, 5,415 views and 814 likes, “I'm tired of playing poverty simulator!” at 436 posts, 8,016 views and 1,073 likes, and “Why can't tanks wait?” at 190 posts, 2,122 views and 250 likes. On EU forums, “90 Felstriker runs later, I'm losing the will to play WoW Forever” had 19 posts, 307 views and 35 likes after the opener said the dagger had not dropped in 90 runs, and “Raid Ninja İtem” 13 posts, 205 views and 10 likes. WoW Forever Progress, read at 14:08 CET on Dec 24, shows 109 Barrow Deeps clears, 2,038 Hyjal Summit clears and 2,924 Onyxia kills, with 3,836 guilds holding at least one kill. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [Younger audience thread](https://us.forums.blizzard.com/en/wow/t/2459902) · [So, why even raid?](https://us.forums.blizzard.com/en/wow/t/2446949) · [Poverty simulator thread](https://us.forums.blizzard.com/en/wow/t/2450881) · [Why can't tanks wait?](https://us.forums.blizzard.com/en/wow/t/2459090) · [EU Felstriker thread](https://eu.forums.blizzard.com/en/wow/t/653568) · [EU Raid Ninja thread](https://eu.forums.blizzard.com/en/wow/t/653567) · [WoW: Forever Metrics](metrics.html)"
                 },
                 {
                   "type": "source_row",
@@ -574,24 +681,28 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/2459841"
                     },
                     {
-                      "label": "Don't roll a paladin · Dec 23–24",
-                      "href": "https://us.forums.blizzard.com/en/wow/t/2459576"
-                    },
-                    {
-                      "label": "World of Paladins · Dec 24",
-                      "href": "https://us.forums.blizzard.com/en/wow/t/2459792"
-                    },
-                    {
                       "label": "Increase raid loot quantity · Dec 24",
                       "href": "https://us.forums.blizzard.com/en/wow/t/2459976"
                     },
                     {
-                      "label": "EU Ret pala the rock bottom dps · Dec 24",
-                      "href": "https://eu.forums.blizzard.com/en/wow/t/653588"
+                      "label": "Forever was made for a younger audience · Dec 24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2459902"
                     },
                     {
-                      "label": "EU Druids are raid bosses · Dec 23–24",
-                      "href": "https://eu.forums.blizzard.com/en/wow/t/653470"
+                      "label": "So, why even raid? · Dec 11–24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2446949"
+                    },
+                    {
+                      "label": "I'm tired of playing poverty simulator! · Dec 15–24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2450881"
+                    },
+                    {
+                      "label": "EU 90 Felstriker runs · Dec 23–24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653568"
+                    },
+                    {
+                      "label": "WoW: Forever Metrics",
+                      "href": "metrics.html"
                     }
                   ]
                 }
@@ -604,10 +715,10 @@
                 "community-card"
               ],
               "kicker": {
-                "text": "Gear rewards",
+                "text": "PvP gear",
                 "tone": "community"
               },
-              "title": "Gear threads split between the Arcanum of Rapidity buff and PvP reward complaints",
+              "title": "Arcanum of Rapidity keeps casters in the PvP gear conversation as R14 and ranking threads stay active",
               "meta": "Wowhead / MaxDPS / WoW: Forever forum · Dec 22–24",
               "badge": {
                 "text": "Open",
@@ -629,7 +740,7 @@
                       "tone": "up"
                     },
                     {
-                      "text": "R14 weapons thread: 97",
+                      "text": "R14 weapons: 97 posts",
                       "tone": "warn"
                     },
                     {
@@ -637,7 +748,7 @@
                       "tone": "warn"
                     },
                     {
-                      "text": "EU PvP ranking: 35",
+                      "text": "EU PvP ranking: 42",
                       "tone": "warn"
                     }
                   ]
@@ -645,7 +756,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Wowhead reported on Dec 22 that Arcanum of Rapidity now grants +1% spell haste alongside melee and ranged speed, making the Dire Maul head and leg enchant useful to casters and healers. The tooltip MaxDPS recorded reads Haste +1%, where the old enchant read Attack Speed +1%, and ForeverChanges' Dec 22 entry notes its two effects now match Enchant Gloves - Minor Haste. In the same cache, oils, chili and several item procs lost their spell power scaling. On the forum, “R14 Weapons Needed to Be Buffed!” reached 97 posts, 1,617 views and 93 likes by capture, and “Is PvP Gear going to be updated as well?” stood at 212 posts, 19,182 views and 665 likes after being active through the morning. On EU forums, “PVP ranking system is a joke” had 35 posts, 247 views and 16 likes from a player who says they reached rank 12 and will hit rank 13 in two days while losing most games, and “Onyxia's Head Caster Rewards Is a Joke – Please Buff it accordingly” had 1 post and 38 views. Blizzard's official notes do not list the Arcanum or oil changes. [Wowhead Arcanum · Dec 22](https://www.wowhead.com/forever/news/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix-384328) · [Wowhead oils · Dec 22](https://www.wowhead.com/forever/news/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever-384329) · [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [R14 weapons thread](https://us.forums.blizzard.com/en/wow/t/2457940) · [PvP gear thread](https://us.forums.blizzard.com/en/wow/t/2450860) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU Onyxia head thread](https://eu.forums.blizzard.com/en/wow/t/653570)"
+                  "text": "Wowhead reported on Dec 22 that Arcanum of Rapidity now grants +1% spell haste alongside melee and ranged speed, making the Dire Maul head and leg enchant useful to casters and healers. The tooltip MaxDPS recorded reads Haste +1%, where the old enchant read Attack Speed +1%, and ForeverChanges' Dec 22 entry notes its two effects now match Enchant Gloves - Minor Haste. In the same cache, oils, chili and several item procs lost their spell power scaling. On the forum, “R14 Weapons Needed to Be Buffed!” reached 97 posts, 1,725 views and 93 likes by capture, and “Is PvP Gear going to be updated as well?” stood at 212 posts, 19,283 views and 667 likes after being active through the morning. On EU forums, “PVP ranking system is a joke” had 42 posts, 357 views and 19 likes from a player who says they reached rank 12 and will hit rank 13 in two days while losing most games, and “Onyxia's Head Caster Rewards Is a Joke – Please Buff it accordingly” had 1 post and 41 views. Blizzard's official notes do not list the Arcanum or oil changes. [Wowhead Arcanum · Dec 22](https://www.wowhead.com/forever/news/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix-384328) · [Wowhead oils · Dec 22](https://www.wowhead.com/forever/news/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever-384329) · [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [R14 weapons thread](https://us.forums.blizzard.com/en/wow/t/2457940) · [PvP gear thread](https://us.forums.blizzard.com/en/wow/t/2450860) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU Onyxia head thread](https://eu.forums.blizzard.com/en/wow/t/653570)"
                 },
                 {
                   "type": "source_row",
@@ -671,8 +782,12 @@
                       "href": "https://us.forums.blizzard.com/en/wow/t/2450860"
                     },
                     {
-                      "label": "EU PVP ranking system is a joke · Dec 23",
+                      "label": "EU PVP ranking system is a joke · Dec 23–24",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653556"
+                    },
+                    {
+                      "label": "EU Onyxia head rewards thread · Dec 23",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653570"
                     }
                   ]
                 }
@@ -687,8 +802,8 @@
                 "text": "Moderation",
                 "tone": "community"
               },
-              "title": "Addon ban and Temporary Economy Hold threads question automated enforcement",
-              "meta": "WoW: Forever forum (EU) / Half-Baked Warcraft · Dec 23–24",
+              "title": "Automated bans and economy holds draw appeals as EU support points to the appeal process",
+              "meta": "WoW: Forever forum (EU and US) / Half-Baked Warcraft · Dec 23–24",
               "badge": {
                 "text": "Reported",
                 "tone": "community",
@@ -699,24 +814,23 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Addon ban thread: 11"
+                      "text": "EU addon ban: 11 posts"
                     },
                     {
-                      "text": "Economy Hold: 6 posts"
+                      "text": "EU trading thread: 45"
                     },
                     {
-                      "text": "Automated appeal reply"
+                      "text": "EU Economy Hold: 6"
                     },
                     {
-                      "text": "Blizzard no reply",
-                      "tone": "warn"
+                      "text": "US false positives: 3"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "On EU forums, “Banned for making addon?” reached 11 posts, 102 views and 9 likes by capture. The opener says they were permanently banned for using hacks after making a Deathmark Rogue rotation addon, and that an appeal drew an automated reply; the poster also says a three-day economy ban followed a former guildmate sending 20 gold for an item. A separate EU thread about a Temporary Economy Hold had 6 posts, 108 views and 6 likes; its opener says moving gold from a main to a bank alt triggered a hold and argues normal transfers should not do so. Half-Baked Warcraft's Dec 23 Reagent Economy report also mentions a second player whose account went under a Temporary Economy Hold after a support ticket was closed as resolved. These are player accounts; Blizzard has not confirmed the reasons for the bans or holds in these threads. [EU addon ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU Economy Hold thread](https://eu.forums.blizzard.com/en/wow/t/653557) · [Half-Baked Warcraft Reagent Economy · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/)"
+                  "text": "On EU forums, “Banned for making addon?” reached 11 posts, 143 views and 10 likes by capture. The opener said a Deathmark Rogue rotation addon led to a permanent ban for hacks and that an appeal drew an automated reply; at 07:57 UTC on Dec 24 a Customer Support reply said the forum is not the appropriate place for ban discussions or appeals and pointed to the forum Code of Conduct. The thread's opener also said a three-day economy ban followed a former guildmate sending 20 gold for an item. A separate EU thread, “I got a Temporary Economy Hold - AI is not good, we need real people,” had 6 posts, 113 views and 6 likes after the opener said moving gold from a main to a bank alt triggered a hold. “Are we supposed to stop trading with other players to avoid account suspensions?” reached 45 posts, 431 views and 15 likes after the opener described a friend suspended for a month for a 50-gold direct trade of bracers that had been listed on the Auction House. On US forums, “False Positives in Automated Ban System and Need for Proper Human Review in WoW Forever” had 3 posts, 45 views and 1 like after the opener said a permanent suspension for economic abuse followed manual herb gathering and Auction House sales. Blizzard has not confirmed the reasons in these threads; Half-Baked Warcraft's Dec 23 Reagent Economy report also mentions a second player whose account went under a Temporary Economy Hold. [EU addon ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU trading thread](https://eu.forums.blizzard.com/en/wow/t/653367) · [EU Economy Hold thread](https://eu.forums.blizzard.com/en/wow/t/653557) · [US false positives thread](https://us.forums.blizzard.com/en/wow/t/2460042) · [Half-Baked Warcraft Reagent Economy · Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/)"
                 },
                 {
                   "type": "source_row",
@@ -726,8 +840,16 @@
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653593"
                     },
                     {
+                      "label": "EU Trading and suspensions thread · Dec 23–24",
+                      "href": "https://eu.forums.blizzard.com/en/wow/t/653367"
+                    },
+                    {
                       "label": "EU Temporary Economy Hold thread · Dec 23",
                       "href": "https://eu.forums.blizzard.com/en/wow/t/653557"
+                    },
+                    {
+                      "label": "US False Positives in Automated Ban System · Dec 24",
+                      "href": "https://us.forums.blizzard.com/en/wow/t/2460042"
                     },
                     {
                       "label": "Half-Baked Warcraft Reagent Economy · Dec 23",
@@ -751,31 +873,31 @@
             {
               "id": "KdElZPdKSoE",
               "title": "Even Blizzard Admits Forever Got Out of Hand",
-              "meta": "Bellular Warcraft · Dec 23, 2026 · ~230.9K views at capture · Analysis/Opinion",
+              "meta": "Bellular Warcraft · Dec 23, 2026 · ~318.7K views at capture · Analysis/Opinion",
               "why": "A 17:45 commentary video published Dec 23 at 23:31 CET with chapters on Forever's first patch date, the PTR, Hardcore rules, Patch 12.2 and the raid nerfs. It discusses Blizzard's response to the near-daily hotfixes and Hardcore's Feb 4 launch; its claims about a patch date and a raid-nerf typo come from the creator's reading, not from new official posts checked at capture."
             },
             {
               "id": "euDBw3-8icI",
               "title": "Wait Until January to Hit 60 in WoW Forever",
-              "meta": "NOHITJEROME · Dec 23, 2026 · ~66.9K views at capture · Analysis/Opinion",
+              "meta": "NOHITJEROME · Dec 23, 2026 · ~89.8K views at capture · Analysis/Opinion",
               "why": "An 8:25 video published Dec 23 at 23:33 CET with chapters on endgame philosophy, making gold while leveling, PvP rank, the Legacy system and pre-60 guilds. It argues that players who have not reached 60 should take their time; the clear-rate percentages in its description are the creator's own presentation and use a different basis from the fan tracker reported on WoW: Forever Metrics."
             },
             {
               "id": "ga7L3-wc81k",
               "title": "Blizzard Just Made It CLEAR & WoW Forever Is Staying CLASSIC",
-              "meta": "The Comeback Kids · Dec 23, 2026 · ~64.4K views at capture · Reporting",
+              "meta": "The Comeback Kids · Dec 23, 2026 · ~68.4K views at capture · Reporting",
               "why": "A 21:56 video published Dec 23 at 17:00 CET with chapters on the no-token statement, solo gold farm nerfs, Sonya Darkhallow, spell power consumable cuts, the Arcanum of Rapidity buff and Lacerating Strikes. Its description links a written Mobalytics article, and the chapters track public reports from Dec 21–22; the title's claim that Forever is staying Classic is the creators' framing."
             },
             {
               "id": "Zn1LPtmwCME",
               "title": "The BEST & WORST Performing Specs In WoW Forever, Some Players Are Getting Scammed & MORE WoW NEWS",
-              "meta": "Samiccus · Dec 23, 2026 · ~8.7K views at capture · Reporting",
+              "meta": "Samiccus · Dec 23, 2026 · ~9.3K views at capture · Reporting",
               "why": "A 17:35 roundup published Dec 23 at 16:00 CET. Its description links the Wowhead and Icy Veins articles it cites on the weekly 10-gold quest, Winter Veil hats, the Rogue Dire Maul nerf, reporting-system complaints, the raid-nerf problem and week-two DPS rankings."
             },
             {
               "id": "3pW42K-068o",
               "title": "WoW Forever Gold Farms That Still Work (After the Nerfs)",
-              "meta": "Boophie · Dec 23, 2026 · ~10.9K views at capture · Analysis/Opinion",
+              "meta": "Boophie · Dec 23, 2026 · ~14.6K views at capture · Analysis/Opinion",
               "why": "A 10:36 guide published Dec 23 at 20:59 CET that lists farms still working after the Krol'dok, Shaper's Terrace and Dire Maul nerfs, with prices it attributes to the US and EU auction houses, such as Elemental Earth at about 1g 16s and Living Essence at about 5g 99s. It is a creator guide with its own price capture, not official data."
             }
           ]
@@ -783,7 +905,7 @@
         {
           "type": "paragraph",
           "variant": "data-note",
-          "text": "**How videos are screened:** each watch page's title, description and chapter list were checked. Only videos discussing named public changes, client or community topics without fabricated leaks, reuploads or pure rage-bait are listed. The five videos below were screened for this digest and were published Dec 23, 2026 within the last 24 hours; they are classified Analysis/Opinion or Reporting. View counts are approximate at capture on Dec 24, 2026; no video is presented as an official Blizzard channel upload."
+          "text": "**How videos are screened:** each watch page's title, description and chapter list were checked. Only videos discussing named public changes, client or community topics without fabricated leaks, reuploads or pure rage-bait are listed. The five videos in this section were screened for this digest and were published Dec 23, 2026 within the last 24 hours; they are classified Analysis/Opinion or Reporting. View counts are approximate at capture on Dec 24, 2026; no video is presented as an official Blizzard channel upload."
         },
         {
           "type": "subhead",
@@ -803,7 +925,7 @@
                 "text": "Blizzard",
                 "tone": "announced"
               },
-              "title": "No new Forever blue post appeared overnight; the Dec 21 Mage thread stays the newest official tuning note",
+              "title": "No new Forever tuning post appeared by 14:08 CET; the Dec 21 Mage thread is still the newest official note",
               "meta": "Blizzard forum / ForeverChanges / Blue tracker · Dec 21–24",
               "blocks": [
                 {
@@ -813,7 +935,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The Dec 21 blue post raised seven Fire and Arcane abilities by 9% to 19% of base damage, left Frost out and promised more class changes in January. It went live on US realms with the Dec 22 reset and on EU realms with the Dec 23 reset. By 09:05 CET on Dec 24 the US thread had 713 posts, 62,774 views and 1,441 likes, and the EU mirror 223 posts, 9,236 views and 362 likes. No newer class-tuning blue post had appeared by capture, and the blue tracker feed read that morning listed recent posts for retail Midnight, Burning Crusade Classic and PTR threads rather than a new Forever note. A Dec 22 entry credited to Blizzard's notes adds line-of-sight limits to Hunter Volley and Mage Blizzard."
+                  "text": "The Dec 21 blue post raised seven Fire and Arcane abilities by 9% to 19% of base damage, left Frost out and promised more class changes in January. It went live on US realms with the Dec 22 reset and on EU realms with the Dec 23 reset. By capture the US thread had 713 posts, 63,198 views and 1,445 likes, and the EU mirror 223 posts, 9,348 views and 364 likes. No newer class-tuning blue post had appeared, and the blue tracker feed read that day listed recent posts for retail Midnight, Burning Crusade Classic and PTR threads rather than a new Forever note. A Dec 22 entry credited to Blizzard's notes adds line-of-sight limits to Hunter Volley and Mage Blizzard."
                 },
                 {
                   "type": "source_line",
@@ -840,7 +962,7 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "The Dec 19 letter followed a month of raid health cuts, class passes and the herb economy buff. It says the team intends a slower pace and will discuss future content and systems in the new year. The thread stood at 701 posts, 57,531 views and 3,261 likes at capture. No newer team letter or roadmap post appeared in the window. Meanwhile ForeverChanges' latest entry remains the Dec 23 01:15 UTC cache update giving Hunter and Warlock pets attack power and spell damage scaling against creature types, with no Blizzard notes, and MaxDPS still lists the Dec 22 hotfix as its newest build. Blizzard's Hardcore ruleset is still dated for Feb 4."
+                  "text": "The Dec 19 letter followed a month of raid health cuts, class passes and the herb economy buff. It says the team intends a slower pace and will discuss future content and systems in the new year. The thread stood at 701 posts, 57,699 views and 3,261 likes at capture. No newer team letter or roadmap post appeared in the window. Meanwhile ForeverChanges' latest entry remains the Dec 23 01:15 UTC cache update giving Hunter and Warlock pets attack power and spell damage scaling against creature types, with no Blizzard notes, and MaxDPS still lists the Dec 22 hotfix as its newest build. Blizzard's Hardcore ruleset is still dated for Feb 4."
                 },
                 {
                   "type": "source_line",
@@ -857,17 +979,21 @@
                 "text": "Support",
                 "tone": "community"
               },
-              "title": "Automated reviews draw complaints in the Reagent Economy and addon-ban threads",
-              "meta": "WoW: Forever forum / Half-Baked Warcraft · Dec 23–24",
+              "title": "EU Customer Support points ban appeals away from the forum as enforcement threads grow",
+              "meta": "WoW: Forever forum (EU and US) / Half-Baked Warcraft · Dec 23–24",
               "blocks": [
+                {
+                  "type": "quote",
+                  "text": "“The forum is not the appropriate place for ban discussions or appeals.” — Salliracal, Customer Support, Dec 24"
+                },
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "Two separate threads describe automated enforcement getting in the way of normal play. In the Reagent Economy bug thread surfaced by Half-Baked Warcraft on Dec 23, a second Rogue says a support ticket about blocked Poisons skill-ups was closed as resolved and the account went under a Temporary Economy Hold; the first player says a Legacy reset is the only way to keep raising the skill. On EU forums, the opener of “Banned for making addon?” says a Deathmark Rogue rotation addon led to a permanent ban for hacks and that an appeal drew an automated reply, and that receiving 20 gold for an old item brought a three-day economy ban. None of these accounts has been confirmed by Blizzard, and no blue reply appeared in either thread by capture."
+                  "text": "The reply came at 07:57 UTC in the EU “Banned for making addon?” thread, which had 11 posts, 143 views and 10 likes by capture. It pointed players to the forum Code of Conduct and did not address the opener's account details. EU threads on a Temporary Economy Hold (6 posts, 113 views, 6 likes) and a friend's month-long suspension after a 50-gold direct trade (45 posts, 431 views, 15 likes) stayed active, and a US thread on false positives in automated bans had 3 posts, 45 views and 1 like. None of the underlying account decisions has been confirmed by Blizzard."
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Half-Baked Warcraft — Reagent Economy, Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Reagent Economy bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [EU Banned for making addon?](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU Temporary Economy Hold thread](https://eu.forums.blizzard.com/en/wow/t/653557)"
+                  "text": "Sources: [EU Banned for making addon? · Dec 24](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU Temporary Economy Hold thread · Dec 23](https://eu.forums.blizzard.com/en/wow/t/653557) · [EU trading and suspensions thread · Dec 23–24](https://eu.forums.blizzard.com/en/wow/t/653367) · [US false positives thread · Dec 24](https://us.forums.blizzard.com/en/wow/t/2460042)"
                 }
               ]
             }
@@ -904,11 +1030,11 @@
                 "theme-card"
               ],
               "kicker": {
-                "text": "Hunter & Mage",
+                "text": "Hunter unrest",
                 "tone": "community"
               },
-              "title": "Hunter threads fill the overnight forum while Mage buffs stay live without a new official note",
-              "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
+              "title": "Hunter threads press for buffs while “Don't Buff Hunters” pushes back",
+              "meta": "WoW: Forever forum (US and EU) · Dec 22–24",
               "badge": {
                 "text": "Active",
                 "tone": "community",
@@ -918,11 +1044,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Hunters need a Christmas Miracle” reached 48 posts, 334 views and 70 likes by 09:05 CET, with “Hunter ammo issues” at 33 posts, 304 views and 41 likes and “Hunters and Focus” at 30 posts, 228 views and 37 likes. “Hunters Causing Wipes” had 54 posts, 598 views and 61 likes, and “So Hunter buffs when?” stood at 128 posts, 1,541 views and 324 likes. On EU forums, “Hunters should be an energy class” reached 116 posts, 764 views and 80 likes and “Can't PVP as a hunter?” 71 posts, 500 views and 44 likes. The Mage buffs from Dec 21 remain live on both regions and the US thread reached 713 posts, 62,774 views and 1,441 likes, with the EU mirror at 223 posts, 9,236 views and 362 likes. Replies in both Mage threads still press Frost and other specs left out of the Dec 21 post. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Hunters and Focus](https://us.forums.blizzard.com/en/wow/t/2459746) · [Hunters Causing Wipes](https://us.forums.blizzard.com/en/wow/t/2459610) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [EU energy class](https://eu.forums.blizzard.com/en/wow/t/653216)"
+                  "text": "“Hunters need a Christmas Miracle” reached 73 posts, 563 views and 102 likes by capture, with “Hunter ammo issues” at 35 posts, 419 views and 55 likes, “Hunters and Focus” at 31 posts, 311 views and 38 likes and “Hunters Causing Wipes” at 54 posts, 611 views and 62 likes. “So Hunter buffs when?” stood at 128 posts, 1,605 views and 334 likes; the counter-thread “Don't Buff Hunters” reached 238 posts, 2,570 views and 583 likes. On EU forums, “Hunters should be an energy class” reached 194 posts, 835 views and 100 likes, “Can't PVP as a hunter?” 77 posts, 551 views and 48 likes and “Give hunters focus” 20 posts, 57 views and 6 likes. The Mage buffs from Dec 21 remain live on both regions and the US thread reached 713 posts, 63,198 views and 1,445 likes, with the EU mirror at 223 posts, 9,348 views and 364 likes. No official Hunter tuning post had appeared by capture. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Hunters and Focus](https://us.forums.blizzard.com/en/wow/t/2459746) · [Hunters Causing Wipes](https://us.forums.blizzard.com/en/wow/t/2459610) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [EU energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU Give hunters focus](https://eu.forums.blizzard.com/en/wow/t/653648) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Hunters need a Christmas Miracle](https://us.forums.blizzard.com/en/wow/t/2459803) · [Hunter ammo issues](https://us.forums.blizzard.com/en/wow/t/2459796) · [Hunters and Focus](https://us.forums.blizzard.com/en/wow/t/2459746) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [EU Hunters should be an energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU Can't PVP as a hunter?](https://eu.forums.blizzard.com/en/wow/t/653422)"
+                  "text": "Sources: [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Hunters need a Christmas Miracle](https://us.forums.blizzard.com/en/wow/t/2459803) · [Hunter ammo issues](https://us.forums.blizzard.com/en/wow/t/2459796) · [Hunters and Focus](https://us.forums.blizzard.com/en/wow/t/2459746) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [EU Hunters should be an energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU Can't PVP as a hunter?](https://eu.forums.blizzard.com/en/wow/t/653422)"
                 }
               ]
             },
@@ -947,11 +1073,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "On EU forums, “Druid bearform is out of control” stood at 95 posts, 1,395 views and 107 likes and “If they nerf druid Im out” at 199 posts, 974 views and 115 likes, while a level 60 Druid opened “Druids are raid bosses” with 36 posts, 400 views and 58 likes and described 10k health and 69% armor mitigation in Bear Form. In the US, “Arms buffs were a huge mistake” reached 133 posts, 1,204 views and 98 likes, with the opener citing Mortal Strike and Overpower damage in blue and epic gear. “My Recommendation: don't roll a paladin” reached 78 posts, 1,082 views and 40 likes, and “World of Paladins: Paladins are incredibly over-represented as a class” 24 posts, 418 views and 14 likes. On EU forums, “Ret pala the rock bottom dps” had 27 posts, 153 views and 9 likes, and “Ret and rogue overturned in pvp” 8 posts, 175 views and 6 likes. [EU Druid bearform](https://eu.forums.blizzard.com/en/wow/t/652434) · [EU nerf druid thread](https://eu.forums.blizzard.com/en/wow/t/653404) · [EU Druids are raid bosses](https://eu.forums.blizzard.com/en/wow/t/653470) · [Arms buffs thread](https://us.forums.blizzard.com/en/wow/t/2459762) · [Don't roll a paladin](https://us.forums.blizzard.com/en/wow/t/2459576) · [World of Paladins](https://us.forums.blizzard.com/en/wow/t/2459792)"
+                  "text": "On EU forums, “Druid bearform is out of control” stood at 95 posts, 1,432 views and 108 likes and “If they nerf druid Im out” at 212 posts, 1,068 views and 121 likes, while a level 60 Druid opened “Druids are raid bosses” with 50 posts, 507 views and 60 likes and described 10k health and 69% armor mitigation in Bear Form. In the US, “Arms buffs were a huge mistake” reached 136 posts, 1,300 views and 109 likes, with the opener citing Mortal Strike and Overpower damage in blue and epic gear. “My Recommendation: don't roll a paladin” reached 78 posts, 1,092 views and 40 likes, and “World of Paladins: Paladins are incredibly over-represented as a class” 24 posts, 484 views and 16 likes. On EU forums, “Ret pala the rock bottom dps” had 27 posts, 188 views and 9 likes, “Why Are WoW Players Such Crybabies?” 17 posts, 182 views and 22 likes, and on US forums “Why did Blizzard just stealth nerf the bottom DPS spec?” 7 posts, 456 views and 2 likes over the oil and proc spell-power cuts. [EU Druid bearform](https://eu.forums.blizzard.com/en/wow/t/652434) · [EU nerf druid thread](https://eu.forums.blizzard.com/en/wow/t/653404) · [EU Druids are raid bosses](https://eu.forums.blizzard.com/en/wow/t/653470) · [Arms buffs thread](https://us.forums.blizzard.com/en/wow/t/2459762) · [Don't roll a paladin](https://us.forums.blizzard.com/en/wow/t/2459576) · [World of Paladins](https://us.forums.blizzard.com/en/wow/t/2459792) · [EU Ret pala](https://eu.forums.blizzard.com/en/wow/t/653588) · [EU Crybabies thread](https://eu.forums.blizzard.com/en/wow/t/653615) · [Stealth nerf thread](https://us.forums.blizzard.com/en/wow/t/2459954)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [EU Druid bearform is out of control](https://eu.forums.blizzard.com/en/wow/t/652434) · [EU If they nerf druid Im out](https://eu.forums.blizzard.com/en/wow/t/653404) · [EU Druids are raid bosses](https://eu.forums.blizzard.com/en/wow/t/653470) · [Arms buffs were a huge mistake](https://us.forums.blizzard.com/en/wow/t/2459762) · [Don't roll a paladin](https://us.forums.blizzard.com/en/wow/t/2459576) · [World of Paladins](https://us.forums.blizzard.com/en/wow/t/2459792) · [EU Ret pala the rock bottom dps](https://eu.forums.blizzard.com/en/wow/t/653588) · [Ret and rogue overturned in pvp](https://us.forums.blizzard.com/en/wow/t/2459763)"
+                  "text": "Sources: [EU Druid bearform is out of control](https://eu.forums.blizzard.com/en/wow/t/652434) · [EU If they nerf druid Im out](https://eu.forums.blizzard.com/en/wow/t/653404) · [EU Druids are raid bosses](https://eu.forums.blizzard.com/en/wow/t/653470) · [Arms buffs were a huge mistake](https://us.forums.blizzard.com/en/wow/t/2459762) · [Don't roll a paladin](https://us.forums.blizzard.com/en/wow/t/2459576) · [World of Paladins](https://us.forums.blizzard.com/en/wow/t/2459792) · [EU Ret pala the rock bottom dps](https://eu.forums.blizzard.com/en/wow/t/653588) · [Why Are WoW Players Such Crybabies?](https://eu.forums.blizzard.com/en/wow/t/653615) · [Why did Blizzard just stealth nerf the bottom DPS spec?](https://us.forums.blizzard.com/en/wow/t/2459954)"
                 }
               ]
             },
@@ -962,10 +1088,10 @@
                 "theme-card"
               ],
               "kicker": {
-                "text": "PvP queues",
+                "text": "PvP systems",
                 "tone": "community"
               },
-              "title": "Battleground queues, premades and a 'let them win' attitude dominate the morning forum",
+              "title": "PvP threads turn from premade complaints to what the endgame is supposed to be",
               "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
               "badge": {
                 "text": "Unresolved",
@@ -976,11 +1102,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“What's with this sudden 'let them win' mindset in battlegrounds?” opened on Dec 24 and reached 70 posts, 458 views and 21 likes by capture. “Fix BGs or I (and many others) will quit” had 46 posts, 558 views and 51 likes, “What is Going On With BG Queues” 16 posts, 154 views and 7 likes, and “WoW Forever BGs: Solo Alliance is being fed exclusively to Horde premades” 15 posts, 206 views and 9 likes. “Free Action Potions ruin WSG” had 12 posts, 285 views and 12 likes. On EU forums, “PVP ranking system is a joke” reached 35 posts, 247 views and 16 likes, “Alliance solo PvP on EU PvP – 89 logged battlegrounds. Blizzard, say something” 2 posts, 66 views and 7 likes, and “EU BGs are not working - DAY 8” 3 posts, 83 views and 2 likes. “Boycott WSG” remained active at 85 posts, 1,689 views and 111 likes. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [Solo Alliance thread](https://us.forums.blizzard.com/en/wow/t/2459903) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556)"
+                  "text": "New midday threads ask about structure rather than one class: “So what's the PvP Endgame supposed to be?” reached 18 posts, 144 views and 14 likes, “WoW: Forever Needs a Dedicated PvP Developer at the Helm” 11 posts, 94 views and 5 likes, and “Blizzard wants to control you” 31 posts, 315 views and 52 likes with the opener listing dungeon XP, gold-farm and PvP changes. “How were none of these lessons make it into Forever?” had 29 posts, 245 views and 22 likes over crowd control and diminishing returns. Queue threads stayed busy: “What's with this sudden 'let them win' mindset in battlegrounds?” reached 82 posts, 868 views and 28 likes, “Fix BGs or I (and many others) will quit” 46 posts, 567 views and 51 likes, and “What is Going On With BG Queues” 18 posts, 268 views and 13 likes. On EU forums, “PVP ranking system is a joke” had 42 posts, 357 views and 19 likes and “PvP Balance & Mechanics: Flash Bomb Acts as an Unbreakable 10s Stun on Druids” 5 posts, 45 views and 2 likes. [PvP endgame thread](https://us.forums.blizzard.com/en/wow/t/2460031) · [PvP developer thread](https://us.forums.blizzard.com/en/wow/t/2460026) · [Blizzard wants to control you](https://us.forums.blizzard.com/en/wow/t/2460016) · [Lessons thread](https://us.forums.blizzard.com/en/wow/t/2460004) · [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU Flash Bomb thread](https://eu.forums.blizzard.com/en/wow/t/653643)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs or I will quit](https://us.forums.blizzard.com/en/wow/t/2459618) · [What is Going On With BG Queues](https://us.forums.blizzard.com/en/wow/t/2459941) · [Solo Alliance fed to premades](https://us.forums.blizzard.com/en/wow/t/2459903) · [Free Action Potions ruin WSG](https://us.forums.blizzard.com/en/wow/t/2459695) · [EU PVP ranking system is a joke](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU 89 logged battlegrounds](https://eu.forums.blizzard.com/en/wow/t/653522) · [EU BGs are not working](https://eu.forums.blizzard.com/en/wow/t/653487) · [Boycott WSG](https://us.forums.blizzard.com/en/wow/t/2456528)"
+                  "text": "Sources: [So what's the PvP Endgame supposed to be?](https://us.forums.blizzard.com/en/wow/t/2460031) · [WoW: Forever Needs a Dedicated PvP Developer](https://us.forums.blizzard.com/en/wow/t/2460026) · [Blizzard wants to control you](https://us.forums.blizzard.com/en/wow/t/2460016) · [How were none of these lessons make it into Forever?](https://us.forums.blizzard.com/en/wow/t/2460004) · [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs or I will quit](https://us.forums.blizzard.com/en/wow/t/2459618) · [What is Going On With BG Queues](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU PVP ranking system is a joke](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU Flash Bomb thread](https://eu.forums.blizzard.com/en/wow/t/653643)"
                 }
               ]
             },
@@ -994,8 +1120,8 @@
                 "text": "Gold & economy",
                 "tone": "community"
               },
-              "title": "Farm cuts and the 10-gold weekly keep the gold debate split between too little and too much",
-              "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
+              "title": "Gold threads split between too little and too much as a new crystal route appears",
+              "meta": "WoW: Forever forum (US and EU) / Warcraft Tavern · Dec 23–24",
               "badge": {
                 "text": "Split",
                 "tone": "community",
@@ -1005,11 +1131,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 48 posts, 954 views and 50 likes, “Cant make gold at 60. This game is stupid” 20 posts, 565 views and 23 likes, and “Dear Devs, Please Tell Us How You Want Us to Make Gold!” 6 posts, 167 views and 4 likes. “Rogues and Druids can still solo DMT” had 6 posts, 138 views and 4 likes, and “Raid loot killed crafting, and thereby, the whole economy” 5 posts, 142 views and 1 like. On EU forums, “Too much gold ingame” argued the game has too much raw gold and asked for more sinks, reaching 61 posts, 498 views and 104 likes, while “Can you STOP nerfing every gold farm worth wasting time for?” had 29 posts, 571 views and 19 likes. Half-Baked Warcraft's Dec 23 report on the 10-gold three-dungeon weekly and Icy Veins' Dec 22 raid-cost piece keep the other side visible. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [Dear Devs thread](https://us.forums.blizzard.com/en/wow/t/2459777) · [Rogues and Druids DMT](https://us.forums.blizzard.com/en/wow/t/2459563) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395) · [Half-Baked Warcraft 10g weekly](https://halfbakedwarcraft.com/news/wow-forever-three-dungeon-weekly-10-gold/)"
+                  "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 56 posts, 1,234 views and 64 likes, “Cant make gold at 60. This game is stupid” 21 posts, 664 views and 25 likes, and “Dear Devs, Please Tell Us How You Want Us to Make Gold!” 6 posts, 179 views and 4 likes. “Weekly dungeon quest is awful” had 16 posts, 223 views and 7 likes, “Blizzards philosophy on gold farms makes sense” 11 posts, 191 views and 3 likes, and “Rogues and Druids can still solo DMT” 6 posts, 139 views and 4 likes. On EU forums, “Too much gold ingame” argued the game has too much raw gold and asked for more sinks, reaching 61 posts, 507 views and 104 likes, while “Can you STOP nerfing every gold farm worth wasting time for?” had 31 posts, 631 views and 22 likes and “Why not have a official gold farm mode” 5 posts, 73 views and 3 likes. Warcraft Tavern's Dec 23 report on Shaper's Terrace crystal transmutes adds a new player-found route to the same argument. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [Weekly dungeon quest thread](https://us.forums.blizzard.com/en/wow/t/2460006) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395) · [EU official gold farm mode](https://eu.forums.blizzard.com/en/wow/t/653649) · [Warcraft Tavern crystal route](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Blizzard, how do you want players to make gold?](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold at 60](https://us.forums.blizzard.com/en/wow/t/2459741) · [Dear Devs thread](https://us.forums.blizzard.com/en/wow/t/2459777) · [Rogues and Druids can still solo DMT](https://us.forums.blizzard.com/en/wow/t/2459563) · [Raid loot killed crafting](https://us.forums.blizzard.com/en/wow/t/2459816) · [EU Too much gold ingame](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU Can you stop nerfing every gold farm](https://eu.forums.blizzard.com/en/wow/t/653395) · [Half-Baked Warcraft 10g weekly](https://halfbakedwarcraft.com/news/wow-forever-three-dungeon-weekly-10-gold/) · [Icy Veins raid costs · Dec 22](https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-still-worried-about-raid-costs-after-blizzards-consumable-changes/)"
+                  "text": "Sources: [Blizzard, how do you want players to make gold?](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold at 60](https://us.forums.blizzard.com/en/wow/t/2459741) · [Weekly dungeon quest is awful](https://us.forums.blizzard.com/en/wow/t/2460006) · [EU Too much gold ingame](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU Can you stop nerfing every gold farm](https://eu.forums.blizzard.com/en/wow/t/653395) · [EU Why not have a official gold farm mode](https://eu.forums.blizzard.com/en/wow/t/653649) · [Warcraft Tavern crystal route](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/)"
                 }
               ]
             },
@@ -1023,7 +1149,7 @@
                 "text": "Raid & loot",
                 "tone": "community"
               },
-              "title": "Raid difficulty, loot quantity and lockouts draw replies after the tracker jump",
+              "title": "Raid rewards, loot quantity and long-running “why even raid?” threads draw replies after the tracker jump",
               "meta": "WoW: Forever forum (US and EU) · Dec 23–24",
               "badge": {
                 "text": "Active",
@@ -1034,11 +1160,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "“Bellular brought up a good point on raid difficulty” reached 82 posts, 994 views and 53 likes as players debated optional hard modes. “Increase quantity of loot on 10 and 20 man raid” had 17 posts, 101 views and 3 likes, “Forever was made for a younger audience” 42 posts, 545 views and 30 likes over raid length and reward, and “Make raid lockout every 2 weeks” 6 posts, 74 views and 1 like. “90 Felstriker runs later, I'm losing the will to play WoW Forever” on EU forums had 19 posts, 266 views and 32 likes after the opener said the dagger had not dropped in 90 runs, and “Without being able to pug I think Im out and many others that dont know it yet as well” 6 posts, 78 views and 2 likes. A morning thread on ninja looting in an Onyxia pug had 4 posts and 97 views. WoW Forever Progress, read at 09:05 CET on Dec 24, shows Hyjal Summit at 2,007 clears and Barrow Deeps at 106, both above the previous digest. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [Younger audience thread](https://us.forums.blizzard.com/en/wow/t/2459902) · [EU Felstriker thread](https://eu.forums.blizzard.com/en/wow/t/653568) · [EU pug lockout thread](https://eu.forums.blizzard.com/en/wow/t/653611) · [WoW: Forever Metrics](metrics.html)"
+                  "text": "“Bellular brought up a good point on raid difficulty” reached 83 posts, 1,053 views and 54 likes as players debated optional hard modes. “Increase quantity of loot on 10 and 20 man raid” had 18 posts, 165 views and 6 likes, and “Forever was made for a younger audience” 65 posts, 998 views and 83 likes over raid length and reward. “So, why even raid?” stood at 492 posts, 5,415 views and 814 likes and “I'm tired of playing poverty simulator!” at 436 posts, 8,016 views and 1,073 likes. “Why can't tanks wait?” had 190 posts, 2,122 views and 250 likes. On EU forums, “90 Felstriker runs later, I'm losing the will to play WoW Forever” had 19 posts, 307 views and 35 likes after the opener said the dagger had not dropped in 90 runs, and “Raid Ninja İtem” 13 posts, 205 views and 10 likes. WoW Forever Progress, read at 14:08 CET on Dec 24, shows 109 Barrow Deeps clears, 2,038 Hyjal Summit clears and 2,924 Onyxia kills, all above the previous digest. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [Younger audience thread](https://us.forums.blizzard.com/en/wow/t/2459902) · [So, why even raid?](https://us.forums.blizzard.com/en/wow/t/2446949) · [Poverty simulator](https://us.forums.blizzard.com/en/wow/t/2450881) · [Why can't tanks wait?](https://us.forums.blizzard.com/en/wow/t/2459090) · [EU Felstriker thread](https://eu.forums.blizzard.com/en/wow/t/653568) · [EU Raid Ninja thread](https://eu.forums.blizzard.com/en/wow/t/653567) · [WoW: Forever Metrics](metrics.html)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [Bellular raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Increase raid loot quantity](https://us.forums.blizzard.com/en/wow/t/2459976) · [Forever was made for a younger audience](https://us.forums.blizzard.com/en/wow/t/2459902) · [Make raid lockout every 2 weeks](https://us.forums.blizzard.com/en/wow/t/2459743) · [EU 90 Felstriker runs](https://eu.forums.blizzard.com/en/wow/t/653568) · [EU Without being able to pug](https://eu.forums.blizzard.com/en/wow/t/653611) · [WoW: Forever Metrics](metrics.html)"
+                  "text": "Sources: [Bellular raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Increase raid loot quantity](https://us.forums.blizzard.com/en/wow/t/2459976) · [Forever was made for a younger audience](https://us.forums.blizzard.com/en/wow/t/2459902) · [So, why even raid?](https://us.forums.blizzard.com/en/wow/t/2446949) · [I'm tired of playing poverty simulator!](https://us.forums.blizzard.com/en/wow/t/2450881) · [Why can't tanks wait?](https://us.forums.blizzard.com/en/wow/t/2459090) · [EU 90 Felstriker runs](https://eu.forums.blizzard.com/en/wow/t/653568) · [EU Raid Ninja İtem](https://eu.forums.blizzard.com/en/wow/t/653567) · [WoW: Forever Metrics](metrics.html)"
                 }
               ]
             },
@@ -1052,7 +1178,7 @@
                 "text": "Retention",
                 "tone": "community"
               },
-              "title": "'Release WOTLK Now', 'Dead game, uninstalled' and '42% Have Quit' capture the burnout threads",
+              "title": "Burnout threads, “Losing will to log in” and casual-vs-challenge posts keep retention at the center",
               "meta": "WoW: Forever forum (US and EU) · Dec 19–24",
               "badge": {
                 "text": "Long-running",
@@ -1063,11 +1189,11 @@
                 {
                   "type": "paragraph",
                   "variant": "plain",
-                  "text": "On EU forums, “Release WOTLK Now” reached 176 posts, 964 views and 270 likes and “Dead game, uninstalled” 84 posts, 770 views and 113 likes by capture. On US forums, “42% Have Quit” stood at 141 posts, 2,655 views and 187 likes, and the long-running “WoW Forever is over” at 919 posts, 28,393 views and 3,023 likes. “WoW Forever is the most single player MMORPG in history” had 35 posts, 629 views and 29 likes, “Why is the world so empty?” 67 posts, 654 views and 55 likes, and “The SD graphics toggle isn’t harmless if it rewrites my character, and ‘who cares?’ isn’t an answer” 44 posts, 267 views and 50 likes. Some threads push back: “I owe this forum an apology, and we need to stop doing Blizzard's job for them” reached 16 posts, 325 views and 24 likes, and on EU forums “Why Are WoW Players Such Crybabies?” had 10 posts, 69 views and 8 likes. The titles and percentages in these threads are player claims and opinions, not Blizzard data. [Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [Dead game, uninstalled](https://eu.forums.blizzard.com/en/wow/t/653439) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Single player MMORPG thread](https://us.forums.blizzard.com/en/wow/t/2459648) · [Empty world thread](https://us.forums.blizzard.com/en/wow/t/2459661) · [Apology thread](https://us.forums.blizzard.com/en/wow/t/2459858)"
+                  "text": "On EU forums, “Release WOTLK Now” reached 194 posts, 1,100 views and 287 likes and “Dead game, uninstalled” 84 posts, 806 views and 115 likes by capture. “There is no reason to play Forever for now” stood at 54 posts, 1,758 views and 154 likes, “You've turned the Classic journey into a watered-down version of Retail. What's the point?” at 53 posts, 776 views and 57 likes, and “Can we rething what Classic+ stand for for just a sec?” at 64 posts, 168 views and 32 likes. On US forums, “42% Have Quit” stood at 186 posts, 3,636 views and 222 likes, the long-running “WoW Forever is over” at 919 posts, 28,519 views and 3,026 likes, “Unsubbed, Deleted my 60 4 level 35s, Requested closure of battle.net account” at 114 posts, 3,022 views and 364 likes, and “WoW Forever needs a gameplay loop worth logging in for” at 60 posts, 1,029 views and 71 likes. New midday threads carried the same mood: “Losing will to log in” had 9 posts, 121 views and 11 likes after the opener described farming gold for five to ten hours to raid, and “Why can’t the game be satisfying for casuals as well as people who want a bit of challenge?” 30 posts, 191 views and 14 likes. Some threads push back: “I owe this forum an apology, and we need to stop doing Blizzard's job for them” reached 16 posts, 338 views and 30 likes. The titles and percentages in these threads are player claims and opinions, not Blizzard data. [Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [Dead game, uninstalled](https://eu.forums.blizzard.com/en/wow/t/653439) · [No reason to play thread](https://eu.forums.blizzard.com/en/wow/t/652475) · [Watered-down Retail thread](https://eu.forums.blizzard.com/en/wow/t/653378) · [Classic+ thread](https://eu.forums.blizzard.com/en/wow/t/653591) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Unsubbed thread](https://us.forums.blizzard.com/en/wow/t/2459163) · [Gameplay loop thread](https://us.forums.blizzard.com/en/wow/t/2458644) · [Losing will to log in](https://us.forums.blizzard.com/en/wow/t/2460041) · [Casual vs challenge](https://us.forums.blizzard.com/en/wow/t/2460038) · [Apology thread](https://us.forums.blizzard.com/en/wow/t/2459858)"
                 },
                 {
                   "type": "source_line",
-                  "text": "Sources: [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [EU Dead game, uninstalled](https://eu.forums.blizzard.com/en/wow/t/653439) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Most single player MMORPG](https://us.forums.blizzard.com/en/wow/t/2459648) · [Why is the world so empty?](https://us.forums.blizzard.com/en/wow/t/2459661) · [SD graphics toggle thread](https://us.forums.blizzard.com/en/wow/t/2459869) · [I owe this forum an apology](https://us.forums.blizzard.com/en/wow/t/2459858) · [EU Why Are WoW Players Such Crybabies?](https://eu.forums.blizzard.com/en/wow/t/653615)"
+                  "text": "Sources: [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [EU Dead game, uninstalled](https://eu.forums.blizzard.com/en/wow/t/653439) · [EU There is no reason to play Forever for now](https://eu.forums.blizzard.com/en/wow/t/652475) · [EU Watered-down Retail thread](https://eu.forums.blizzard.com/en/wow/t/653378) · [EU Classic+ thread](https://eu.forums.blizzard.com/en/wow/t/653591) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Unsubbed thread](https://us.forums.blizzard.com/en/wow/t/2459163) · [Gameplay loop thread](https://us.forums.blizzard.com/en/wow/t/2458644) · [Losing will to log in](https://us.forums.blizzard.com/en/wow/t/2460041) · [Casual vs challenge](https://us.forums.blizzard.com/en/wow/t/2460038) · [I owe this forum an apology](https://us.forums.blizzard.com/en/wow/t/2459858)"
                 }
               ]
             }
@@ -1077,37 +1203,37 @@
           "type": "deep_summary",
           "id": "deep-summary",
           "title_id": "deep-summary-title",
-          "title": "Deep Summary — A Quiet Official Front, a Busy Forum and a Tracker Jump",
-          "intro": "No new Blizzard Forever blue post or hotfix article appeared between Dec 23 and the 09:05 CET capture on Dec 24; the Dec 21 Mage tuning thread remains the newest official Forever post checked. Half-Baked Warcraft's Dec 23 report on a Reagent Economy bug is the only fresh news story found in the window, while overnight forum threads covered battleground queues, Hunter requests, gold routes, raid loot and burnout. WoW Forever Progress shows 106 Barrow Deeps clears, 2,007 Hyjal Summit clears and 2,918 Onyxia kills, with 3,835 guilds holding at least one kill and 208,531 level-60 characters in 3,690 tracked guilds. DistillNote's main census stays dated Dec 23 with 10,917,421 characters, 11.0% at level 60 and a median level of 25.",
+          "title": "Deep Summary — A New Gold Route, a Quiet Official Desk and a Forum Asking What Forever Is For",
+          "intro": "No new Blizzard Forever blue post or hotfix article appeared between Dec 23 and the 14:08 CET capture on Dec 24; the Dec 21 Mage tuning thread remains the newest official Forever post checked. Warcraft Tavern's Dec 23 report on a Shaper's Terrace crystal-transmutation route is the only fresh press story found in the window, while overnight and midday forum threads covered battleground queues, Hunter requests, gold routes, raid rewards and retention. The only new Blizzard-staff reply found in the window was a Customer Support post at 07:57 UTC in an EU addon-ban thread. WoW Forever Progress shows 109 Barrow Deeps clears, 2,038 Hyjal Summit clears and 2,924 Onyxia kills, with 3,836 guilds holding at least one kill and 208,836 level-60 characters in 3,691 tracked guilds. DistillNote's main census stays dated Dec 23 with 10,917,421 characters, 11.0% at level 60 and a median level of 25.",
           "takeaways": [
             {
               "num": "01",
-              "title": "A Rogue Legacy perk blocking Poisons skill-ups is the only fresh reported bug in the window, and Blizzard has not answered it.",
-              "text": "Half-Baked Warcraft reported on Dec 23 at 22:36 CET that Rogues with Reagent Economy stop gaining Poisons skill-ups from making poisons. The first player says the only workaround is a Legacy reset, then raising Poisons and buying the perk again; the second says the reset cost 10 gold, a support ticket was closed as resolved and the account went under a Temporary Economy Hold. Reagent Economy is in the Resourcefulness tree and removes vendor reagents from class abilities such as Vanish's Flash Powder, so it is meant to save gold on reagents, not to change skill progression. Blizzard had not replied in the bug thread at capture, when it had 3 posts, 54 views and 1 like. Any Rogue still leveling Poisons can raise the skill before buying the perk. [Half-Baked Warcraft](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [Reagent Economy Legacy Talent thread](https://us.forums.blizzard.com/en/wow/t/2459405)",
-              "tag": "Legacy bug"
+              "title": "Warcraft Tavern's Shaper's Terrace crystal route is the only fresh press story in the window, and its profit depends on the server economy.",
+              "text": "Warcraft Tavern published on Dec 23 at 18:17 UTC that Shaper's Terrace gives Un'goro Crater's colored power crystals another use: players clear bog elementals and tar oozes to reach the Achromatic Crystal, then transmute cheaper crystals into colors that sell for more on the Auction House. The report says Shadow Priests can do it solo and that other specializations probably can as well; it points to a creator video from Cyradys and a WeakAura from Jimmer that helps automate the process. The outlet says the return can currently double the investment but warns that the margin depends on each server's economy. WoW Forever News republished the briefing on Dec 24 at 09:02 UTC and labels it an emerging finding. [Warcraft Tavern](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW Forever News](https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea)",
+              "tag": "Gold route"
             },
             {
               "num": "02",
-              "title": "Battleground queues and premade matchmaking drive the largest overnight cluster of threads on both forums.",
-              "text": "“What's with this sudden 'let them win' mindset in battlegrounds?” reached 70 posts, 458 views and 21 likes by capture, while “Fix BGs or I (and many others) will quit” had 46 posts, 558 views and 51 likes and “What is Going On With BG Queues” 16 posts, 154 views and 7 likes. “WoW Forever BGs: Solo Alliance is being fed exclusively to Horde premades” had 15 posts, 206 views and 9 likes after the opener lost 16 of 17 matches, and “Free Action Potions ruin WSG” had 12 posts, 285 views and 12 likes. On EU forums, “PVP ranking system is a joke” had 35 posts, 247 views and 16 likes and “EU BGs are not working - DAY 8” 3 posts, 83 views and 2 likes. One EU player logged 89 battlegrounds and noted the scoreboard cannot show who queued together, so it cannot prove premades, only rank and performance gaps. No Blizzard reply on matchmaking had appeared by capture. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [Solo Alliance thread](https://us.forums.blizzard.com/en/wow/t/2459903) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556)",
-              "tag": "PvP queues"
+              "title": "The official tuning desk is still quiet, so the only new Blizzard voice in the window is support guidance in an EU ban thread.",
+              "text": "Blizzard's newest Forever blue post checked remains the Dec 21 Mage tuning thread, with its EU mirror dated 23 December, and the newest Forever hotfix article on Blizzard's news site remains Dec 18. The blue tracker feed read on Dec 24 showed no newer Forever post; recent entries covered retail Midnight, Burning Crusade Classic and PTR threads. At 07:57 UTC on Dec 24, Customer Support replied in the EU “Banned for making addon?” thread that the forum is not the appropriate place for ban discussions or appeals and pointed to the forum Code of Conduct; it did not address the opener's account. ForeverChanges' newest entry is still the Dec 23 01:15 UTC pet-scaling cache update, and MaxDPS still lists the Dec 22 hotfix as its newest build. [EU addon-ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [Blue tracker feed](https://blue-tracker.warcrafttavern.com/rss/all) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23)",
+              "tag": "Official desk"
             },
             {
               "num": "03",
-              "title": "Hunter threads ask for mana, ammo and pet fixes while the official tuning front stays on the Dec 21 Mage post.",
-              "text": "“Hunters need a Christmas Miracle” opened at 00:46 UTC on Dec 24 and reached 48 posts, 334 views and 70 likes, listing ammo and consumable costs, pet survival in raids, one bag slot lost to a quiver and a thin loot table across the three raids. “Hunter ammo issues” had 33 posts, 304 views and 41 likes, “Hunters and Focus” 30 posts, 228 views and 37 likes and “Swiftfeather Arrows” 29 posts, 496 views and 49 likes. “So Hunter buffs when?” stood at 128 posts, 1,541 views and 324 likes. On EU forums, “Hunters should be an energy class” reached 116 posts, 764 views and 80 likes and “Can't PVP as a hunter?” 71 posts, 500 views and 44 likes over Marksmanship mana. The Mage buffs from Dec 21 are live on both regions and the US thread reached 713 posts, 62,774 views and 1,441 likes, but no new official Hunter tuning post appeared in the window. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [EU energy class thread](https://eu.forums.blizzard.com/en/wow/t/653216) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)",
-              "tag": "Class tuning"
+              "title": "Hunter and PvP threads push past tuning numbers into the rules underneath.",
+              "text": "Hunter threads put mana, ammo costs, pet survival and bag and stable slots on the same list: “Hunters need a Christmas Miracle” reached 73 posts, 563 views and 102 likes, “Hunter ammo issues” 35 posts, 419 views and 55 likes, “Hunters and Focus” 31 posts, 311 views and 38 likes, and “So Hunter buffs when?” 128 posts, 1,605 views and 334 likes. The counter-thread “Don't Buff Hunters” reached 238 posts, 2,570 views and 583 likes, so the player base is not speaking with one voice. On EU forums, “Hunters should be an energy class” reached 194 posts, 835 views and 100 likes and “Give hunters focus” 20 posts, 57 views and 6 likes. PvP threads moved past a single queue complaint: “So what's the PvP Endgame supposed to be?” had 18 posts, 144 views and 14 likes, “WoW: Forever Needs a Dedicated PvP Developer at the Helm” 11 posts, 94 views and 5 likes, and “Blizzard wants to control you” 31 posts, 315 views and 52 likes. No official Hunter tuning post had appeared. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [EU energy class](https://eu.forums.blizzard.com/en/wow/t/653216) · [PvP Endgame](https://us.forums.blizzard.com/en/wow/t/2460031) · [PvP developer](https://us.forums.blizzard.com/en/wow/t/2460026) · [Blizzard wants to control you](https://us.forums.blizzard.com/en/wow/t/2460016)",
+              "tag": "Forum agenda"
             },
             {
               "num": "04",
-              "title": "Gold, raid loot and raid difficulty threads all ask what endgame progression is supposed to cost in time and gold.",
-              "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 48 posts, 954 views and 50 likes, and “Cant make gold at 60. This game is stupid” 20 posts, 565 views and 23 likes. On EU forums the complaint also points the other way: “Too much gold ingame” reached 61 posts, 498 views and 104 likes and asked for more sinks, while “Can you STOP nerfing every gold farm worth wasting time for?” had 29 posts, 571 views and 19 likes. Raid threads add pressure from the reward side: “Bellular brought up a good point on raid difficulty” had 82 posts, 994 views and 53 likes, “Increase quantity of loot on 10 and 20 man raid” 17 posts, 101 views and 3 likes, and “Raid loot killed crafting, and thereby, the whole economy” 5 posts, 142 views and 1 like. Half-Baked Warcraft's Dec 23 report on the 10-gold three-dungeon weekly and Icy Veins' Dec 22 raid-cost piece keep the cost of preparation in the same conversation. WoW Forever Progress now shows 106 Barrow Deeps clears, 2,007 Hyjal Summit clears and 2,918 Onyxia kills. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [Half-Baked Warcraft 10g weekly](https://halfbakedwarcraft.com/news/wow-forever-three-dungeon-weekly-10-gold/) · [Icy Veins raid costs](https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-still-worried-about-raid-costs-after-blizzards-consumable-changes/) · [WoW: Forever Metrics](metrics.html)",
+              "title": "Gold and raid-reward threads converge on the same complaint: the time and gold needed outside raids are squeezing the fun out of raiding.",
+              "text": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 56 posts, 1,234 views and 64 likes, “Cant make gold at 60. This game is stupid” 21 posts, 664 views and 25 likes, and “Weekly dungeon quest is awful” 16 posts, 223 views and 7 likes. On EU forums the complaint also points the other way: “Too much gold ingame” reached 61 posts, 507 views and 104 likes and asked for more sinks, while “Can you STOP nerfing every gold farm worth wasting time for?” had 31 posts, 631 views and 22 likes. Raid threads add pressure from the reward side: “Bellular brought up a good point on raid difficulty” had 83 posts, 1,053 views and 54 likes, “Increase quantity of loot on 10 and 20 man raid” 18 posts, 165 views and 6 likes, “So, why even raid?” 492 posts, 5,415 views and 814 likes, and “I'm tired of playing poverty simulator!” 436 posts, 8,016 views and 1,073 likes. Half-Baked Warcraft's Dec 23 report on the 10-gold three-dungeon weekly and Warcraft Tavern's new crystal route keep the cost of preparation in the same conversation. WoW Forever Progress now shows 109 Barrow Deeps clears, 2,038 Hyjal Summit clears and 2,924 Onyxia kills. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Weekly dungeon quest](https://us.forums.blizzard.com/en/wow/t/2460006) · [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [So, why even raid?](https://us.forums.blizzard.com/en/wow/t/2446949) · [Poverty simulator](https://us.forums.blizzard.com/en/wow/t/2450881) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [Warcraft Tavern crystal route](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW: Forever Metrics](metrics.html)",
               "tag": "Economy & raids"
             },
             {
               "num": "05",
-              "title": "Burnout threads and a 176-post 'Release WOTLK Now' call show patience thinning even as clears rise.",
-              "text": "On EU forums, “Release WOTLK Now” reached 176 posts, 964 views and 270 likes and “Dead game, uninstalled” 84 posts, 770 views and 113 likes. On US forums, “42% Have Quit” stood at 141 posts, 2,655 views and 187 likes, “WoW Forever is over” at 919 posts, 28,393 views and 3,023 likes and “WoW Forever is the most single player MMORPG in history” at 35 posts, 629 views and 29 likes. “Why is the world so empty?” had 67 posts, 654 views and 55 likes, and the SD graphics toggle thread 44 posts, 267 views and 50 likes. Some threads are more measured: “I owe this forum an apology, and we need to stop doing Blizzard's job for them” reached 16 posts, 325 views and 24 likes. The percentage in the “42% Have Quit” title is a poster's claim, not Blizzard data, and the tracker's rising clears measure tracked guilds rather than overall satisfaction. [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [EU Dead game, uninstalled](https://eu.forums.blizzard.com/en/wow/t/653439) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Most single player MMORPG](https://us.forums.blizzard.com/en/wow/t/2459648) · [Empty world thread](https://us.forums.blizzard.com/en/wow/t/2459661) · [Apology thread](https://us.forums.blizzard.com/en/wow/t/2459858) · [WoW: Forever Metrics](metrics.html)",
+              "title": "Retention threads keep testing the mood, but the tracker and forum replies show a split player base rather than one verdict.",
+              "text": "On EU forums, “Release WOTLK Now” reached 194 posts, 1,100 views and 287 likes and “Dead game, uninstalled” 84 posts, 806 views and 115 likes. “There is no reason to play Forever for now” stood at 54 posts, 1,758 views and 154 likes and “You've turned the Classic journey into a watered-down version of Retail. What's the point?” at 53 posts, 776 views and 57 likes. On US forums, “42% Have Quit” stood at 186 posts, 3,636 views and 222 likes, “WoW Forever is over” at 919 posts, 28,519 views and 3,026 likes, and new midday threads added “Losing will to log in” (9 posts, 121 views, 11 likes) and “Why can’t the game be satisfying for casuals as well as people who want a bit of challenge?” (30 posts, 191 views, 14 likes). Some threads push back: “I owe this forum an apology, and we need to stop doing Blizzard's job for them” reached 16 posts, 338 views and 30 likes, and “Why Are WoW Players Such Crybabies?” 17 posts, 182 views and 22 likes on EU forums. The percentage in the “42% Have Quit” title is a poster's claim, not Blizzard data, and the tracker's rising clears measure tracked guilds rather than overall satisfaction. [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [EU Dead game](https://eu.forums.blizzard.com/en/wow/t/653439) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477) · [Losing will to log in](https://us.forums.blizzard.com/en/wow/t/2460041) · [Casual vs challenge](https://us.forums.blizzard.com/en/wow/t/2460038) · [Apology thread](https://us.forums.blizzard.com/en/wow/t/2459858) · [EU Crybabies thread](https://eu.forums.blizzard.com/en/wow/t/653615) · [WoW: Forever Metrics](metrics.html)",
               "tag": "Retention"
             }
           ],
@@ -1116,10 +1242,10 @@
             "title": "What to watch next",
             "items": [
               "Whether Blizzard replies to the Reagent Economy bug thread or posts notes for the Dec 22–23 cache changes, and whether a Legacy reset stays the only workaround for Rogues leveling Poisons. [Bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23) · [MaxDPS](https://maxdps.com/forever/patch-notes/unlisted)",
-              "Whether the battleground threads keep growing past 70 posts for “let them win,” 46 for “Fix BGs or I will quit” and 16 for “What is Going On With BG Queues,” and whether EU players see any change after day 8. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU BGs day 8](https://eu.forums.blizzard.com/en/wow/t/653487)",
-              "Whether Hunter threads grow past 48 posts for “Hunters need a Christmas Miracle,” 33 for “Hunter ammo issues” and 30 for “Hunters and Focus,” and whether Blizzard answers before the January class pass. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)",
-              "Whether WoW Forever Progress climbs past 106 Barrow Deeps clears, 2,007 Hyjal Summit clears and 2,918 Onyxia kills, and whether DistillNote posts a new main census dated after Dec 23. [WoW: Forever Metrics](metrics.html) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [DistillNote](https://distillnote.com/meta/population)",
-              "Whether “Release WOTLK Now” grows past 176 posts and “42% Have Quit” past 141, or whether Blizzard addresses burnout in a new blue post or team letter. [Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [Letter thread](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)"
+              "Whether Hunter threads keep growing past 73 posts for “Hunters need a Christmas Miracle,” 128 for “So Hunter buffs when?” and 238 for “Don't Buff Hunters,” and whether any official Hunter tuning post appears before January. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [So Hunter buffs when?](https://us.forums.blizzard.com/en/wow/t/2458225) · [Don't Buff Hunters](https://us.forums.blizzard.com/en/wow/t/2458326) · [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893)",
+              "Whether WoW Forever Progress climbs past 109 Barrow Deeps clears, 2,038 Hyjal Summit clears and 2,924 Onyxia kills, and whether DistillNote posts a new main census dated after Dec 23. [WoW: Forever Metrics](metrics.html) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [DistillNote](https://distillnote.com/meta/population)",
+              "Whether “Losing will to log in,” “Why can’t the game be satisfying for casuals as well as people who want a bit of challenge?” and “Release WOTLK Now” keep gaining posts, or whether a new team letter addresses the mood. [Losing will to log in](https://us.forums.blizzard.com/en/wow/t/2460041) · [Casual vs challenge](https://us.forums.blizzard.com/en/wow/t/2460038) · [Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [Letter thread](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)",
+              "Whether the Shaper's Terrace crystal route holds its reported margin on live Auction Houses and whether Blizzard lists any of the Dec 22–23 cache changes in official notes. [Warcraft Tavern](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23) · [Blue tracker feed](https://blue-tracker.warcrafttavern.com/rss/all)"
             ]
           }
         },
@@ -1143,11 +1269,12 @@
                   {
                     "type": "bullets",
                     "items": [
-                      "Raid clears rose again: WoW Forever Progress, read at 09:05 CET on Dec 24, shows 106 guilds cleared Barrow Deeps 9/9, 2,007 cleared Hyjal Summit 13/13, 2,918 Onyxia kills and 108 Umbrinoth kills, with 3,835 guilds holding at least one kill and 208,531 level-60 characters in 3,690 tracked guilds. [WoW: Forever Metrics](metrics.html) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids)",
-                      "Mage buffs have been live on both regions since the Dec 22 US reset and Dec 23 EU reset, and the threads stay active at 713 posts, 62,774 views and 1,441 likes on US and 223 posts, 9,236 views and 362 likes on EU. [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-22)",
+                      "Raid clears rose again: WoW Forever Progress, read at 14:08 CET on Dec 24, shows 109 guilds cleared Barrow Deeps 9/9, 2,038 cleared Hyjal Summit 13/13, 2,924 Onyxia kills and 111 Umbrinoth kills, with 3,836 guilds holding at least one kill and 208,836 level-60 characters in 3,691 tracked guilds. [WoW: Forever Metrics](metrics.html) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids)",
+                      "Mage buffs have been live on both regions since the Dec 22 US reset and Dec 23 EU reset, and the threads stay active at 713 posts, 63,198 views and 1,445 likes on US and 223 posts, 9,348 views and 364 likes on EU. [US Mage thread](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893) · [EU Mage thread](https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-22)",
                       "Arcanum of Rapidity remains a caster option after the Dec 22 cache: the head and leg enchant now grants Haste +1%, adding spell haste to melee and ranged haste, and the missed drinks and foods gained 25% mana restoration. [Wowhead Arcanum, Dec 22](https://www.wowhead.com/forever/news/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix-384328) · [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-22)",
+                      "Warcraft Tavern's Dec 23 report gives players a new gold route in Shaper's Terrace: a solo Shadow Priest method converts cheaper Un'goro crystals into pricier ones, though the reported double return depends on the server's Auction House. [Warcraft Tavern, Dec 23](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW Forever News, Dec 24](https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea)",
                       "Half-Baked Warcraft's Dec 23 report gives Rogues a workaround for the Reagent Economy bug: raise Poisons before buying the perk, or pay for a Legacy reset and buy it back. The second player says the reset cost 10 gold. [Half-Baked Warcraft, Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278)",
-                      "The Dec 19 letter thread stayed active at 701 posts, 57,531 views and 3,261 likes, with players still engaging the team's promise that recent change volume will not be the norm. [Letter thread](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)"
+                      "The Dec 19 letter thread stayed active at 701 posts, 57,699 views and 3,261 likes, with players still engaging the team's promise that recent change volume will not be the norm. [Letter thread](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660)"
                     ]
                   }
                 ]
@@ -1169,12 +1296,12 @@
                   {
                     "type": "bullets",
                     "items": [
-                      "The Reagent Economy Legacy perk stops Poisons skill-ups for two Rogues, and the bug thread had 3 posts, 54 views and 1 like at capture with no Blizzard reply. One player says a Legacy reset is the only workaround; the second says the reset cost 10 gold, a support ticket was closed as resolved and the account went under a Temporary Economy Hold. [Half-Baked Warcraft, Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278)",
-                      "Battleground queues and premades dominate the morning forum: “What's with this sudden 'let them win' mindset in battlegrounds?” reached 70 posts, 458 views and 21 likes, “Fix BGs or I (and many others) will quit” 46 posts, 558 views and 51 likes, and “What is Going On With BG Queues” 16 posts, 154 views and 7 likes. On EU forums, “EU BGs are not working - DAY 8” had 3 posts, 83 views and 2 likes and “Alliance solo PvP on EU PvP – 89 logged battlegrounds” 2 posts, 66 views and 7 likes. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU day 8 thread](https://eu.forums.blizzard.com/en/wow/t/653487) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522)",
-                      "Hunter threads press for cheaper ammo, more mana and pet fixes: “Hunters need a Christmas Miracle” reached 48 posts, 334 views and 70 likes, “Hunter ammo issues” 33 posts, 304 views and 41 likes, “Hunters and Focus” 30 posts, 228 views and 37 likes, and on EU forums “Hunters should be an energy class” 116 posts, 764 views and 80 likes and “Can't PVP as a hunter?” 71 posts, 500 views and 44 likes. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [EU energy class thread](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/653422)",
-                      "Gold threads split in both directions: “Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 48 posts, 954 views and 50 likes and “Cant make gold at 60. This game is stupid” 20 posts, 565 views and 23 likes, while EU “Too much gold ingame” reached 61 posts, 498 views and 104 likes and “Can you STOP nerfing every gold farm worth wasting time for?” 29 posts, 571 views and 19 likes. “Rogues and Druids can still solo DMT” had 6 posts, 138 views and 4 likes. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395) · [DMT thread](https://us.forums.blizzard.com/en/wow/t/2459563)",
-                      "Raid rewards and retention draw long threads: “Bellular brought up a good point on raid difficulty” reached 82 posts, 994 views and 53 likes, “Increase quantity of loot on 10 and 20 man raid” 17 posts, 101 views and 3 likes, and EU “Release WOTLK Now” 176 posts, 964 views and 270 likes. “42% Have Quit” had 141 posts, 2,655 views and 187 likes and “WoW Forever is over” 919 posts, 28,393 views and 3,023 likes; the percentage in the first title is a poster's claim, not Blizzard data. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477)",
-                      "Automated enforcement is contested in two EU threads: “Banned for making addon?” had 11 posts, 102 views and 9 likes after the opener said a rotation addon led to a permanent ban and an automated appeal reply, and a thread about a Temporary Economy Hold had 6 posts, 108 views and 6 likes after the opener said a transfer to a bank alt triggered a hold. Blizzard has not confirmed either account. [EU addon ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU Economy Hold thread](https://eu.forums.blizzard.com/en/wow/t/653557)"
+                      "The Reagent Economy Legacy perk stops Poisons skill-ups for two Rogues, and the bug thread had 3 posts, 56 views and 1 like at capture with no Blizzard reply. One player says a Legacy reset is the only workaround; the second says the reset cost 10 gold, a support ticket was closed as resolved and the account went under a Temporary Economy Hold. A separate Legacy Talent thread had 17 posts, 268 views and 12 likes. [Half-Baked Warcraft, Dec 23](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Bug thread](https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278) · [Legacy Talent thread](https://us.forums.blizzard.com/en/wow/t/2459405)",
+                      "Battleground queues and premades dominate both forums: “What's with this sudden 'let them win' mindset in battlegrounds?” reached 82 posts, 868 views and 28 likes, “Fix BGs or I (and many others) will quit” 46 posts, 567 views and 51 likes, and “What is Going On With BG Queues” 18 posts, 268 views and 13 likes. On EU forums, “PVP ranking system is a joke” had 42 posts, 357 views and 19 likes, “EU BGs are not working - DAY 8” 3 posts, 84 views and 2 likes and “Alliance solo PvP on EU PvP – 89 logged battlegrounds” 2 posts, 68 views and 7 likes. [Let them win thread](https://us.forums.blizzard.com/en/wow/t/2459949) · [Fix BGs thread](https://us.forums.blizzard.com/en/wow/t/2459618) · [BG queues thread](https://us.forums.blizzard.com/en/wow/t/2459941) · [EU PvP ranking thread](https://eu.forums.blizzard.com/en/wow/t/653556) · [EU day 8 thread](https://eu.forums.blizzard.com/en/wow/t/653487) · [EU 89-BG thread](https://eu.forums.blizzard.com/en/wow/t/653522)",
+                      "Hunter threads press for cheaper ammo, more mana and pet fixes: “Hunters need a Christmas Miracle” reached 73 posts, 563 views and 102 likes, “Hunter ammo issues” 35 posts, 419 views and 55 likes, “Hunters and Focus” 31 posts, 311 views and 38 likes, and on EU forums “Hunters should be an energy class” 194 posts, 835 views and 100 likes and “Can't PVP as a hunter?” 77 posts, 551 views and 48 likes. No official Hunter tuning post had appeared by capture. [Christmas Miracle thread](https://us.forums.blizzard.com/en/wow/t/2459803) · [Ammo thread](https://us.forums.blizzard.com/en/wow/t/2459796) · [Focus thread](https://us.forums.blizzard.com/en/wow/t/2459746) · [EU energy class thread](https://eu.forums.blizzard.com/en/wow/t/653216) · [EU PvP thread](https://eu.forums.blizzard.com/en/wow/t/653422)",
+                      "Gold threads split in both directions: “Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)” reached 56 posts, 1,234 views and 64 likes, “Cant make gold at 60. This game is stupid” 21 posts, 664 views and 25 likes and “Weekly dungeon quest is awful” 16 posts, 223 views and 7 likes, while EU “Too much gold ingame” reached 61 posts, 507 views and 104 likes and “Can you STOP nerfing every gold farm worth wasting time for?” 31 posts, 631 views and 22 likes. [Gold question thread](https://us.forums.blizzard.com/en/wow/t/2459766) · [Cant make gold thread](https://us.forums.blizzard.com/en/wow/t/2459741) · [Weekly dungeon quest thread](https://us.forums.blizzard.com/en/wow/t/2460006) · [EU too much gold](https://eu.forums.blizzard.com/en/wow/t/653436) · [EU farm-nerf thread](https://eu.forums.blizzard.com/en/wow/t/653395)",
+                      "Raid rewards and retention draw long threads: “Bellular brought up a good point on raid difficulty” reached 83 posts, 1,053 views and 54 likes, “Increase quantity of loot on 10 and 20 man raid” 18 posts, 165 views and 6 likes, and EU “Release WOTLK Now” 194 posts, 1,100 views and 287 likes. “42% Have Quit” had 186 posts, 3,636 views and 222 likes and “WoW Forever is over” 919 posts, 28,519 views and 3,026 likes; the percentage in the first title is a poster's claim, not Blizzard data. [Raid difficulty thread](https://us.forums.blizzard.com/en/wow/t/2459841) · [Loot quantity thread](https://us.forums.blizzard.com/en/wow/t/2459976) · [EU Release WOTLK Now](https://eu.forums.blizzard.com/en/wow/t/653406) · [42% Have Quit](https://us.forums.blizzard.com/en/wow/t/2457880) · [WoW Forever is over](https://us.forums.blizzard.com/en/wow/t/2440477)",
+                      "Automated enforcement is contested across both regions: “Banned for making addon?” had 11 posts, 143 views and 10 likes after the opener described a permanent ban and an automated appeal reply, and a Customer Support reply said the forum is not the place for ban discussions or appeals. EU “Are we supposed to stop trading with other players to avoid account suspensions?” reached 45 posts, 431 views and 15 likes over a friend's month-long suspension after a 50-gold direct trade, an EU Temporary Economy Hold thread had 6 posts, 113 views and 6 likes, and a US false-positives thread had 3 posts, 45 views and 1 like. Blizzard has not confirmed the account details. [EU addon ban thread](https://eu.forums.blizzard.com/en/wow/t/653593) · [EU trading thread](https://eu.forums.blizzard.com/en/wow/t/653367) · [EU Economy Hold thread](https://eu.forums.blizzard.com/en/wow/t/653557) · [US false positives thread](https://us.forums.blizzard.com/en/wow/t/2460042)"
                     ]
                   }
                 ]
@@ -1197,23 +1324,13 @@
           "items": [
             {
               "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/reagent-economy-legacy-talent-prevents-rogues-from-gaining-poison-skill/2459278",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Reagent Economy” Legacy Talent prevents Rogues from gaining Poison skill",
-              "meta": "WoW: Forever forum · Dec 23 · 3 posts · 54 views · 1 like — a Rogue says Poisons stopped giving skill-ups after buying the Legacy perk and that a Legacy reset is the only workaround; a second player reports the same fault."
-            },
-            {
-              "type": "thread_card",
               "href": "https://us.forums.blizzard.com/en/wow/t/2459949",
               "pill": {
                 "text": "Official forum",
                 "tone": "community"
               },
-              "title": "“What's with this sudden 'let them win' mindset in battlegrounds?”",
-              "meta": "WoW: Forever forum · Dec 24 · 70 posts · 458 views · 21 likes — the opener says nine Alliance players in WSG made no attempt to defend the flag or stop the carrier."
+              "title": "“What's with this sudden \"let them win\" mindset in battlegrounds?”",
+              "meta": "WoW: Forever forum · Dec 24 · 82 posts · 868 views · 28 likes — the opener says nine Alliance players in WSG made no attempt to defend the flag or stop the carrier."
             },
             {
               "type": "thread_card",
@@ -1223,7 +1340,7 @@
                 "tone": "community"
               },
               "title": "“Fix BGs or I (and many others) will quit”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 46 posts · 558 views · 51 likes — a Horde player describes losing most WSG matches to premades and asks for matchmaking and rank-point changes."
+              "meta": "WoW: Forever forum · Dec 23–24 · 46 posts · 567 views · 51 likes — a Horde player describes losing most WSG matches to premades and asks for matchmaking and rank-point changes."
             },
             {
               "type": "thread_card",
@@ -1233,7 +1350,87 @@
                 "tone": "community"
               },
               "title": "“Hunters need a Christmas Miracle”",
-              "meta": "WoW: Forever forum · Dec 24 · 48 posts · 334 views · 70 likes — lists ammo and consumable costs, pet survival, bag and stable slots and a thin raid loot table."
+              "meta": "WoW: Forever forum · Dec 24 · 73 posts · 563 views · 102 likes — lists ammo and consumable costs, pet survival, bag and stable slots and a thin raid loot table."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2458225",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“So Hunter buffs when?”",
+              "meta": "WoW: Forever forum · Dec 22–24 · 128 posts · 1,605 views · 334 likes — asks when Hunter buffs will arrive while the class waits for an official tuning post."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2458326",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Don't Buff Hunters”",
+              "meta": "WoW: Forever forum · Dec 22–24 · 238 posts · 2,570 views · 583 likes — argues against buffing Hunters, a counterweight to the Christmas Miracle and ammo threads."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460016",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Blizzard wants to control you”",
+              "meta": "WoW: Forever forum · Dec 24 · 31 posts · 315 views · 52 likes — the opener lists dungeon XP, gold-farm and PvP changes as Blizzard narrowing how players can play."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460031",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“So what's the PvP Endgame supposed to be?”",
+              "meta": "WoW: Forever forum · Dec 24 · 18 posts · 144 views · 14 likes — asks what PvP is supposed to build toward when battlegrounds are the only venue."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460026",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“WoW: Forever Needs a Dedicated PvP Developer at the Helm”",
+              "meta": "WoW: Forever forum · Dec 24 · 11 posts · 94 views · 5 likes — calls for a dedicated PvP developer with clear ownership of PvP as a pillar."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460038",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Why can’t the game be satisfying for casuals as well as people who want a bit of challenge?”",
+              "meta": "WoW: Forever forum · Dec 24 · 30 posts · 191 views · 14 likes — asks for content that satisfies casual players and players who want a bit of challenge."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460041",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Losing will to log in”",
+              "meta": "WoW: Forever forum · Dec 24 · 9 posts · 121 views · 11 likes — the opener says farming gold for five to ten hours to raid is draining the will to log in."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460004",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“How were none of these lessons make it into Forever?”",
+              "meta": "WoW: Forever forum · Dec 24 · 29 posts · 245 views · 22 likes — the opener argues Forever repeated early PvP crowd-control lessons from 2005."
             },
             {
               "type": "thread_card",
@@ -1243,7 +1440,17 @@
                 "tone": "community"
               },
               "title": "“Blizzard, How do you WANT players to make gold, then? (Another Dungeon gold nerf)”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 48 posts · 954 views · 50 likes — asks the developers to explain how players are meant to earn gold after another dungeon farm cut."
+              "meta": "WoW: Forever forum · Dec 23–24 · 56 posts · 1,234 views · 64 likes — asks the developers to explain how players are meant to earn gold after another dungeon farm cut."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2460006",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Weekly dungeon quest is awful”",
+              "meta": "WoW: Forever forum · Dec 24 · 16 posts · 223 views · 7 likes — the opener says the weekly dungeon quest has never paid more than the 20-gold option."
             },
             {
               "type": "thread_card",
@@ -1253,117 +1460,17 @@
                 "tone": "community"
               },
               "title": "“Bellular brought up a good point on raid difficulty”",
-              "meta": "WoW: Forever forum · Dec 24 · 82 posts · 994 views · 53 likes — proposes optional per-boss hard modes like Ulduar instead of separate normal and heroic raids."
+              "meta": "WoW: Forever forum · Dec 24 · 83 posts · 1,053 views · 54 likes — proposes optional per-boss hard modes like Ulduar instead of separate normal and heroic raids."
             },
             {
               "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459762",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2446949",
               "pill": {
                 "text": "Official forum",
                 "tone": "community"
               },
-              "title": "“Arms buffs were a huge mistake”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 133 posts · 1,204 views · 98 likes — the opener says Arms Mortal Strike and Overpower damage in blue and epic gear shows the buffs were not checked for scaling."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459576",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“My Recommendation: don't roll a paladin”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 78 posts · 1,082 views · 40 likes — a Prot/Holy Paladin describes clunky threat, setup-heavy abilities, mana costs and stat competition."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459792",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“World of Paladins: Paladins are incredibly over-represented as a class”",
-              "meta": "WoW: Forever forum · Dec 24 · 24 posts · 418 views · 14 likes — argues Paladins are the most played class on both factions and asks for incentives to diversify."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459831",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Token why not?”",
-              "meta": "WoW: Forever forum · Dec 24 · 74 posts · 254 views · 43 likes — the opener argues a WoW Token would slow real-money trading and that opposition has no valid arguments."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653406",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Release WOTLK Now”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 176 posts · 964 views · 270 likes — the opener argues class balance, layering, gold and battleground queues show no clear development plan."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653439",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Dead game, uninstalled”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 84 posts · 770 views · 113 likes — a Warrior player lists class and raid complaints and says they are leaving."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653216",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Hunters should be an energy class”",
-              "meta": "WoW: Forever forum · Dec 22–24 · 116 posts · 764 views · 80 likes — argues mana does not fit Hunter itemization or class fantasy and asks for an energy resource."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/652434",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Druid bearform is out of control”",
-              "meta": "WoW: Forever forum · Dec 19–24 · 95 posts · 1,395 views · 107 likes — the opener calls Druids too tanky with heals, mobility, control and burst; “If they nerf druid Im out” adds 199 posts, 974 views and 115 likes."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653436",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Too much gold ingame”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 61 posts · 498 views · 104 likes — the opener argues raw gold entering the game is too high and asks for higher costs and more sinks."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653522",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Alliance solo PvP on EU PvP – 89 logged battlegrounds. Blizzard, say something”",
-              "meta": "WoW: Forever forum · Dec 23 · 2 posts · 66 views · 7 likes — one player's scoreboard data covers 89 battlegrounds and notes it cannot prove premades, only rank and performance gaps."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653593",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Banned for making addon?”",
-              "meta": "WoW: Forever forum · Dec 24 · 11 posts · 102 views · 9 likes — the opener says a rotation addon led to a permanent ban for hacks and that an appeal drew an automated reply."
+              "title": "“So, why even raid?”",
+              "meta": "WoW: Forever forum · Dec 11–24 · 492 posts · 5,415 views · 814 likes — a long-running argument over what raid rewards are worth the preparation time."
             },
             {
               "type": "thread_card",
@@ -1373,7 +1480,117 @@
                 "tone": "community"
               },
               "title": "“42% Have Quit”",
-              "meta": "WoW: Forever forum · Dec 21–24 · 141 posts · 2,655 views · 187 likes — a long-running thread arguing the game is losing players; the percentage in the title is the poster's claim."
+              "meta": "WoW: Forever forum · Dec 21–24 · 186 posts · 3,636 views · 222 likes — a long-running thread arguing the game is losing players; the percentage in the title is the poster's claim."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653406",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Release WOTLK Now”",
+              "meta": "WoW: Forever forum · Dec 23–24 · 194 posts · 1,100 views · 287 likes — the opener argues class balance, layering, gold and battleground queues show no clear development plan."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2459762",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Arms buffs were a huge mistake”",
+              "meta": "WoW: Forever forum · Dec 23–24 · 136 posts · 1,300 views · 109 likes — the opener says Arms Mortal Strike and Overpower damage in blue and epic gear shows the buffs were not checked for scaling."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653470",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Druids are raid bosses”",
+              "meta": "WoW: Forever forum · Dec 23–24 · 50 posts · 507 views · 60 likes — a level 60 Druid describes 10k health and 69% armor mitigation in Bear Form."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653593",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Banned for making addon?”",
+              "meta": "WoW: Forever forum · Dec 24 · 11 posts · 143 views · 10 likes — the opener describes a permanent ban for hacks after making a Deathmark Rogue rotation addon; Customer Support replied that the forum is not the place for ban appeals."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653367",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Are we supposed to stop trading with other players to avoid account suspensions?”",
+              "meta": "WoW: Forever forum · Dec 22–24 · 45 posts · 431 views · 15 likes — the opener describes a friend suspended for a month after a 50-gold direct trade of bracers."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653216",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Hunters should be an energy class”",
+              "meta": "WoW: Forever forum · Dec 22–24 · 194 posts · 835 views · 100 likes — argues mana does not fit Hunter itemization or class fantasy and asks for an energy resource."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653436",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Too much gold ingame”",
+              "meta": "WoW: Forever forum · Dec 23 · 61 posts · 507 views · 104 likes — the opener argues raw gold entering the game is too high and asks for higher costs and more sinks."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/652475",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“There is no reason to play Forever for now”",
+              "meta": "WoW: Forever forum · Dec 19–24 · 54 posts · 1,758 views · 154 likes — the opener argues there is no reason to play Forever right now; a long-running retention thread."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://eu.forums.blizzard.com/en/wow/t/653378",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“You've turned the Classic journey into a watered-down version of Retail. What's the point?”",
+              "meta": "WoW: Forever forum · Dec 22–24 · 53 posts · 776 views · 57 likes — argues Forever's Classic journey has been watered down toward Retail."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2459831",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“Token why not?”",
+              "meta": "WoW: Forever forum · Dec 24 · 74 posts · 258 views · 43 likes — the opener argues a WoW Token would slow real-money trading and that opposition has no valid arguments."
+            },
+            {
+              "type": "thread_card",
+              "href": "https://us.forums.blizzard.com/en/wow/t/2459869",
+              "pill": {
+                "text": "Official forum",
+                "tone": "community"
+              },
+              "title": "“The SD graphics toggle isn’t harmless if it rewrites my character, and \"who cares?\" isn’t an answer”",
+              "meta": "WoW: Forever forum · Dec 24 · 44 posts · 276 views · 50 likes — the opener argues the SD graphics toggle changes how other players see a character and should respect appearance choices."
             },
             {
               "type": "thread_card",
@@ -1383,37 +1600,7 @@
                 "tone": "community"
               },
               "title": "“I owe this forum an apology, and we need to stop doing Blizzard's job for them”",
-              "meta": "WoW: Forever forum · Dec 24 · 16 posts · 325 views · 24 likes — the opener apologizes for adding to forum toxicity and argues infighting distracts from legitimate feedback."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459869",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“The SD graphics toggle isn’t harmless if it rewrites my character, and ‘who cares?’ isn’t an answer”",
-              "meta": "WoW: Forever forum · Dec 24 · 44 posts · 267 views · 50 likes — the opener argues the SD toggle changes how other players see a character and should respect appearance choices."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://eu.forums.blizzard.com/en/wow/t/653568",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“90 Felstriker runs later, I'm losing the will to play WoW Forever”",
-              "meta": "WoW: Forever forum · Dec 23–24 · 19 posts · 266 views · 32 likes — a Horde Rogue says the dagger has not dropped in 90 runs."
-            },
-            {
-              "type": "thread_card",
-              "href": "https://us.forums.blizzard.com/en/wow/t/2459976",
-              "pill": {
-                "text": "Official forum",
-                "tone": "community"
-              },
-              "title": "“Increase quantity of loot on 10 and 20 man raid”",
-              "meta": "WoW: Forever forum · Dec 24 · 17 posts · 101 views · 3 likes — asks for more loot per boss after a Barrow Deeps boss dropped a single item."
+              "meta": "WoW: Forever forum · Dec 24 · 16 posts · 338 views · 30 likes — the opener apologizes for adding to forum toxicity and argues infighting distracts from legitimate feedback."
             }
           ]
         }
@@ -1423,10 +1610,10 @@
       "type": "note",
       "id": "sources",
       "paragraphs": [
-        "**Official & confirmed:** A blue tracker feed read on Dec 24 showed Blizzard's newest Forever blue post remains the Dec 21 “Mage Tuning Incoming - December 22” thread, with its EU mirror dated 23 December. The newest Forever hotfix article on Blizzard's news site remains Dec 18. No Blizzard blue post or news article had appeared by 09:05 CET for the Dec 22 oils, chili, Arcanum, drink or line-of-sight changes or the Dec 23 Hunter and Warlock pet-scaling cache entry. Blizzard's official Hardcore announcement supplies the Feb 4 launch date. The Dec 19 “A Letter From the WoW Forever Team” thread supplied the letter and quotation. Forum titles and post, view and like counts come from the official WoW: Forever US and EU forums read around 09:05 CET on December 24, 2026; counts are approximate and move after capture.",
-        "**Community & press:** Half-Baked Warcraft published on Dec 23 at 22:36 CET on the Reagent Economy Legacy perk blocking Rogue Poisons skill-ups, citing a Blizzard bug-forum thread. Wowhead's Dec 22 reports on oils and chili and the Arcanum of Rapidity, and Icy Veins' Dec 22 pieces on reporting-system concerns, raid costs, week-two DPS and hotfix summaries, were the newest press stories found; no newer Wowhead or Icy Veins story dated Dec 23–24 appeared before capture. Warcraft Tavern's newest Forever news story remains Dec 19, Wow Forever News' feed still ends with Dec 23 00:02 UTC items that summarize Icy Veins' Dec 22 reports, and ForeverChanges and MaxDPS still list Dec 22 as the latest build or hotfix. WoW Forever Progress and DistillNote supplied raid, roster and population data, reported separately on [WoW: Forever Metrics](metrics.html). [Half-Baked Warcraft Reagent Economy](https://halfbakedwarcraft.com/news/wow-forever-reagent-economy-rogue-poisons-skill/) · [Wowhead oils](https://www.wowhead.com/forever/news/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever-384329) · [Wowhead Arcanum](https://www.wowhead.com/forever/news/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix-384328) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23) · [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted) · [Blue tracker](https://blue-tracker.warcrafttavern.com/rss/all)",
-        "**Rumours, datamined and speculation:** ForeverChanges' Dec 23 Hunter and Warlock pet-scaling entry, its findings on the Dec 22 spells, drinks and item procs, and MaxDPS's unlisted changes page are datamined from client files and hotfix caches; Blizzard has not listed them in official notes. The Reagent Economy Poisons fault is a two-player forum report and the support-ticket and Temporary Economy Hold details are player accounts; Blizzard had not replied at capture. The EU addon ban and Temporary Economy Hold threads are player accounts and the stated ban reasons have not been confirmed by Blizzard. The “42% Have Quit” figure, “Release WOTLK Now” and token threads are player claims and opinions, not Blizzard data or announcements. Roster, raid and population figures come from independent fan sites, count tracked guilds or characters rather than unique players, and are not official Blizzard totals.",
-        "**Videos:** YouTube watch pages were screened by title, description and chapter list. Bellular Warcraft, NOHITJEROME and Boophie are classified Analysis/Opinion, and The Comeback Kids and Samiccus are classified Reporting; view counts are approximate at capture on December 24, 2026. This page was generated by the “WoW Forever digest — three times a day” automation on December 24, 2026 (captured 09:05 CET)."
+        "**Official & confirmed:** A blue tracker feed read on Dec 24 showed Blizzard's newest Forever blue post remains the Dec 21 “Mage Tuning Incoming - December 22” thread, with its EU mirror dated 23 December. The newest Forever hotfix article on Blizzard's news site remains Dec 18. No Blizzard blue post or news article had appeared by 14:08 CET for the Dec 22 oils, chili, Arcanum, drink or line-of-sight changes or the Dec 23 Hunter and Warlock pet-scaling cache entry. The only new Blizzard-staff reply found in the window was a Customer Support post at 07:57 UTC on Dec 24 in the EU “Banned for making addon?” thread, which said the forum is not the appropriate place for ban discussions or appeals and pointed to the forum Code of Conduct. Blizzard's official Hardcore announcement supplies the Feb 4 launch date. The Dec 19 “A Letter From the WoW Forever Team” thread supplied the letter and quotation. Forum titles and post, view and like counts come from the official WoW: Forever US and EU forums read around 14:08 CET on December 24, 2026; counts are approximate and move after capture.",
+        "**Community & press:** Warcraft Tavern published on Dec 23 at 18:17 UTC on a Shaper's Terrace crystal-transmutation gold route; WoW Forever News republished a briefing on it at 09:02 UTC on Dec 24. Half-Baked Warcraft's Dec 23 report on the Reagent Economy Legacy perk blocking Rogue Poisons skill-ups remains the lead bug story, and its homepage also carried Dec 23 items on Corrupted Cat figurines, Priest specs and the 10-gold three-dungeon weekly. Wowhead's Dec 22 reports on oils and chili and the Arcanum of Rapidity, and Icy Veins' Dec 22 pieces on reporting-system concerns, raid costs, week-two DPS and hotfix summaries, were the newest stories found from those outlets; no newer Wowhead or Icy Veins story appeared before capture. ForeverChanges still lists Dec 22 as its latest build and Dec 23 01:15 UTC as its newest cache entry, and MaxDPS still lists the Dec 22 hotfix as its newest build. WoW Forever Progress and DistillNote supplied raid, roster and population data, reported separately on [WoW: Forever Metrics](metrics.html). [Warcraft Tavern crystal route](https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/) · [WoW Forever News briefing](https://wow-forever.news/articles/wow-forever-shapers-terrace-crystal-transmute-gold-making-method-c2efe36194ea) · [Half-Baked Warcraft](https://halfbakedwarcraft.com/) · [Wowhead oils](https://www.wowhead.com/forever/news/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever-384329) · [Wowhead Arcanum](https://www.wowhead.com/forever/news/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix-384328) · [ForeverChanges](https://foreverchanges.pro/patch-notes#hotfix-2026-12-23) · [MaxDPS unlisted](https://maxdps.com/forever/patch-notes/unlisted)",
+        "**Rumours, datamined and speculation:** ForeverChanges' Dec 23 Hunter and Warlock pet-scaling entry, its findings on the Dec 22 spells, drinks and item procs, and MaxDPS's unlisted changes page are datamined from client files and hotfix caches; Blizzard has not listed them in official notes. Warcraft Tavern's crystal route is a creator-reported method whose returns depend on the Auction House; WoW Forever News labels it an emerging finding. The Reagent Economy Poisons fault is a two-player forum report and the support-ticket and Temporary Economy Hold details are player accounts; Blizzard had not replied in the bug thread at capture. The EU addon ban, EU trading suspension and Temporary Economy Hold threads are player accounts; a Customer Support reply addressed forum procedure but did not confirm the account details. The “42% Have Quit” figure, “Release WOTLK Now” and token threads are player claims and opinions, not Blizzard data or announcements. Roster, raid and population figures come from independent fan sites, count tracked guilds or characters rather than unique players, and are not official Blizzard totals.",
+        "**Videos:** YouTube watch pages were screened by title, description and chapter list. Bellular Warcraft, NOHITJEROME and Boophie are classified Analysis/Opinion, and The Comeback Kids and Samiccus are classified Reporting; view counts are approximate at capture on December 24, 2026. This page was generated by the “WoW Forever digest — three times a day” automation on December 24, 2026 (captured 14:08 CET)."
       ]
     }
   ]
