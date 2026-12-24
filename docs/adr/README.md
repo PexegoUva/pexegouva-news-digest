@@ -8,3 +8,4 @@
 - [ADR 0006 — Games Workshop editorial layer: embedded videos and official game logos](0006-games-workshop-editorial-layer.md)
 - [ADR 0007 — Report JSON data files and deterministic renderer](0007-report-json-data-and-deterministic-renderer.md)
 - [ADR 0008 — Three-times-daily refresh schedule on the Windows server](0008-three-times-daily-refresh-schedule.md)
+- [ADR 0009 — Videogames MMO Pulse & Calendar desk](0009-videogames-mmo-desk.md)

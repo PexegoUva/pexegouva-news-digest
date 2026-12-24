@@ -189,7 +189,19 @@ instead of inventing new shapes.
   `aria_label`. Tones: `accent`, `up`, `down`, `warn`.
 - `kpi_grid`: `items` (`{value, label, tone?}`; tone `accent`).
 - `timeline`: `label`, `steps` (`{date, status, event, state}`; status
-  `done|next|pending`).
+  `done|next|pending`). Used by `summary` blocks such as WoW News.
+- `mmo_desk`: the Videogames MMO Pulse & Calendar board. Requires `timeline`
+  (`{label, steps}`) and `games` (a non-empty list of `game_card` blocks, same
+  fields as `mmo_board`). Each timeline step needs `date` (display text),
+  `start` (`YYYY-MM-DD`), optional `end` (`YYYY-MM-DD`), `status`
+  (`done|next|pending`), `kind` (`patch|event|launch|deadline|industry`),
+  `game`, `event` (short title without repeating the game name) and `state`.
+  `done` steps are validated but never rendered or counted. The client also
+  hides any entry whose `end` is before the day the page is opened, and builds
+  the Today/Next up, This week and Window cards, filters, month calendar and
+  counts from that day onwards. `games` renders the By game rows, with facts,
+  bullets and sources inside the row. A `paragraph` with variant `mmo-note`
+  renders as a folded "Also this week" note.
 - `playbook_stack`: `items` of `playbook_card`.
 - `playbook_card`: `team` (`ork|bt`), `kicker`, `title`, `subtitle`,
   `source_date`, `tags` (`{text, accent?}`), `army_sheet`, `why`,
