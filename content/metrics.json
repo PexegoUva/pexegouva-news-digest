@@ -8,7 +8,7 @@
     "meta": [
       {
         "id": "last-updated",
-        "text": "Last updated Dec 25, 2026 · 14:05 CET"
+        "text": "Last updated Dec 25, 2026 · 18:15 CET"
       }
     ],
     "footer_date": "December 25, 2026"
@@ -30,21 +30,21 @@
             {
               "label": "Population, realms & levels · DistillNote",
               "href": "https://distillnote.com/meta/population",
-              "title": "Page data read Dec 25, 2026 at 14:05 CET; main census dated Dec 24"
+              "title": "Page data read Dec 25, 2026 at 18:15 CET; main census dated Dec 25"
             },
             {
               "label": "Raid clears · WoW Forever Progress",
               "href": "https://wowforeverprogress.com/en/raids",
-              "title": "Raid data read Dec 25, 2026 at 14:05 CET"
+              "title": "Raid data read Dec 25, 2026 at 18:15 CET"
             },
             {
               "label": "Class, role & spec mix · WoW Forever Progress",
               "href": "https://wowforeverprogress.com/en/class-distribution",
-              "title": "Roster data read Dec 25, 2026 at 14:05 CET"
+              "title": "Roster data read Dec 25, 2026 at 18:15 CET"
             }
           ],
           "pill": {
-            "text": "Census dated Dec 24 · read Dec 25 · raid and roster read Dec 25, 14:05 CET",
+            "text": "Census dated Dec 25 · read Dec 25 · raid and roster read Dec 25, 18:15 CET",
             "tone": "community"
           }
         },
@@ -52,12 +52,12 @@
           "type": "kpi_grid",
           "items": [
             {
-              "value": "11.02M",
+              "value": "11.17M",
               "label": "characters tracked across all realms & rulesets",
               "tone": "accent"
             },
             {
-              "value": "11.1%",
+              "value": "11.2%",
               "label": "of tracked characters are level 60"
             },
             {
@@ -76,9 +76,9 @@
             {
               "type": "chart_card",
               "title": "Characters by level band",
-              "subtitle": "Share of 11,017,525 tracked characters, level 10+",
+              "subtitle": "Share of 11,169,151 tracked characters, level 10+",
               "wide": true,
-              "pill": "Census dated Dec 24 · read Dec 25",
+              "pill": "Census dated Dec 25 · read Dec 25",
               "blocks": [
                 {
                   "type": "bar_chart",
@@ -88,47 +88,47 @@
                       "width": "36.0%",
                       "classes": [],
                       "value": "36.0%",
-                      "count": "3.97M"
+                      "count": "4.02M"
                     },
                     {
                       "label": "20–29",
-                      "width": "24.1%",
+                      "width": "24.2%",
                       "classes": [],
-                      "value": "24.1%",
-                      "count": "2.66M"
+                      "value": "24.2%",
+                      "count": "2.70M"
                     },
                     {
                       "label": "30–39",
-                      "width": "13.8%",
+                      "width": "13.7%",
                       "classes": [],
-                      "value": "13.8%",
-                      "count": "1.52M"
+                      "value": "13.7%",
+                      "count": "1.53M"
                     },
                     {
                       "label": "40–49",
-                      "width": "9.2%",
+                      "width": "9.1%",
                       "classes": [],
-                      "value": "9.2%",
-                      "count": "1.01M"
+                      "value": "9.1%",
+                      "count": "1.02M"
                     },
                     {
                       "label": "50–59",
                       "width": "5.8%",
                       "classes": [],
                       "value": "5.8%",
-                      "count": "639K"
+                      "count": "646K"
                     },
                     {
                       "label": "**60**",
-                      "width": "11.1%",
+                      "width": "11.2%",
                       "classes": [
                         "highlight"
                       ],
-                      "value": "11.1%",
-                      "count": "1.23M"
+                      "value": "11.2%",
+                      "count": "1.25M"
                     }
                   ],
-                  "aria_label": "Level distribution: 10–19 is 36.0%, 20–29 is 24.1%, 30–39 is 13.8%, 40–49 is 9.2%, 50–59 is 5.8%, level 60 is 11.1%."
+                  "aria_label": "Level distribution: 10–19 is 36.0%, 20–29 is 24.2%, 30–39 is 13.7%, 40–49 is 9.1%, 50–59 is 5.8%, level 60 is 11.2%."
                 }
               ]
             },
@@ -137,7 +137,7 @@
               "title": "Who has finished the first raids?",
               "subtitle": "Full-clear rate among tracked guilds with a kill in that raid, plus boss-by-boss kills",
               "wide": true,
-              "pill": "Live · Dec 25, 14:05 CET",
+              "pill": "Live · Dec 25, 18:15 CET",
               "blocks": [
                 {
                   "type": "raid_chart",
@@ -257,7 +257,7 @@
                           "id": "sonya-darkhallow",
                           "name": "Sonya Darkhallow",
                           "number": "#8",
-                          "kills": "1812",
+                          "kills": "1813",
                           "world_first": "POLAR · Dec 15",
                           "image": "assets/bosses/sonya-darkhallow-figur.webp"
                         },
@@ -425,20 +425,20 @@
                     }
                   ],
                   "aria_label": "Raid full-clear rate. Choose a raid to show its boss breakdown.",
-                  "note": "Raid data is tracker-observed, not a Blizzard official clear rate. All 23 listed raid bosses have recorded first kills. At the Dec 25, 2026 14:05 CET capture, WoW Forever Progress tracked 115 guilds cleared in Barrow Deeps (9/9, 3,733 guilds with a kill), 2,065 in Hyjal Summit (13/13, 3,615 with a kill) and 2,931 Onyxia kills (2,931 guilds with a kill), with 3,838 guilds holding at least one raid kill. Boss cards show tracked guilds with a kill on each boss, its first kill and date, and figurine renders from WoW Forever Progress; all 23 listed bosses use local renders. Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill. Barrow Deeps counts nine bosses including Umbrinoth; its boss card reports 118 guilds with a kill. Ravus and Darlissa lists Disband as the world-first guild on the tracker."
+                  "note": "Raid data is tracker-observed, not a Blizzard official clear rate. All 23 listed raid bosses have recorded first kills. At the Dec 25, 2026 18:15 CET capture, WoW Forever Progress tracked 115 guilds cleared in Barrow Deeps (9/9, 3,733 guilds with a kill), 2,065 in Hyjal Summit (13/13, 3,615 with a kill) and 2,931 Onyxia kills (2,931 guilds with a kill), with 3,838 guilds holding at least one raid kill. Boss cards show tracked guilds with a kill on each boss, its first kill and date, and figurine renders from WoW Forever Progress; all 23 listed bosses use local renders. Onyxia’s Lair is a single boss, so its “full clear” is any Onyxia kill. Barrow Deeps counts nine bosses including Umbrinoth; its boss card reports 118 guilds with a kill. Ravus and Darlissa lists Disband as the world-first guild on the tracker."
                 }
               ]
             },
             {
               "type": "chart_card",
               "title": "Class mix at level 60",
-              "subtitle": "211,455 level-60 characters in 3,696 tracked guilds",
+              "subtitle": "211,645 level-60 characters in 3,696 tracked guilds",
               "wide": true,
-              "pill": "Roster data · read Dec 25, 14:05 CET",
+              "pill": "Roster data · read Dec 25, 18:15 CET",
               "blocks": [
                 {
                   "type": "class_stack",
-                  "aria_label": "Level-60 class share: Paladin 13.6%, Druid 13.3%, Shaman 12.4%, Warrior 12.4%, Priest 10.9%, Hunter 10.8%, Rogue 9.3%, Mage 8.9%, Warlock 8.5%.",
+                  "aria_label": "Level-60 class share: Paladin 13.6%, Druid 13.3%, Shaman 12.4%, Warrior 12.4%, Priest 11.0%, Hunter 10.8%, Rogue 9.3%, Mage 8.9%, Warlock 8.5%.",
                   "items": [
                     {
                       "name": "Paladin",
@@ -466,8 +466,8 @@
                     },
                     {
                       "name": "Priest",
-                      "percent": "10.9%",
-                      "width": "10.9%",
+                      "percent": "11.0%",
+                      "width": "11.0%",
                       "color": "#268bd2"
                     },
                     {
@@ -501,64 +501,70 @@
             {
               "type": "chart_card",
               "title": "Census growth since launch",
-              "subtitle": "Characters at level 10+ across PvE, PvP, RP and RP-PvP in selected DistillNote readings from Nov 19 to Dec 24",
+              "subtitle": "Characters at level 10+ across PvE, PvP, RP and RP-PvP in selected DistillNote readings from Nov 19 to Dec 25",
               "wide": true,
-              "pill": "Census dated Dec 24 · read Dec 25",
+              "pill": "Census dated Dec 25 · read Dec 25",
               "blocks": [
                 {
                   "type": "bar_chart",
-                  "aria_label": "Census growth: 6,005,041 characters on Nov 19; 7,022,908 on Nov 23; 8,378,357 on Dec 1; 9,093,346 on Dec 7; 9,980,586 on Dec 15; 10,917,421 on Dec 23; 11,017,525 on Dec 24.",
+                  "aria_label": "Census growth: 6,005,041 characters on Nov 19; 7,022,908 characters on Nov 23; 8,378,357 characters on Dec 1; 9,093,346 characters on Dec 7; 9,980,586 characters on Dec 15; 10,917,421 characters on Dec 23; 11,017,525 characters on Dec 24; 11,169,151 characters on Dec 25.",
                   "items": [
                     {
                       "label": "Nov 19",
-                      "width": "54.5%",
+                      "width": "53.8%",
                       "classes": [],
                       "value": "6.01M"
                     },
                     {
                       "label": "Nov 23",
-                      "width": "63.7%",
+                      "width": "62.9%",
                       "classes": [],
                       "value": "7.02M"
                     },
                     {
                       "label": "Dec 1",
-                      "width": "76.0%",
+                      "width": "75.0%",
                       "classes": [],
                       "value": "8.38M"
                     },
                     {
                       "label": "Dec 7",
-                      "width": "82.5%",
+                      "width": "81.4%",
                       "classes": [],
                       "value": "9.09M"
                     },
                     {
                       "label": "Dec 15",
-                      "width": "90.6%",
+                      "width": "89.4%",
                       "classes": [],
                       "value": "9.98M"
                     },
                     {
                       "label": "Dec 23",
-                      "width": "99.1%",
+                      "width": "97.7%",
                       "classes": [],
                       "value": "10.92M"
                     },
                     {
                       "label": "Dec 24",
+                      "width": "98.6%",
+                      "classes": [],
+                      "value": "11.02M"
+                    },
+                    {
+                      "label": "Dec 25",
                       "width": "100%",
                       "classes": [
                         "highlight"
                       ],
-                      "value": "11.02M"
+                      "value": "11.17M"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "data-note",
-                  "text": "DistillNote’s daily ruleset totals rose from 6,005,041 characters on Nov 19 to 11,017,525 on Dec 24, a gain of 5,012,484 (+83.5%). The page lists no reading for Dec 5–6, Dec 9 or Dec 12; bars use the selected dates and scale to the Dec 24 total."
+                  "text": "DistillNote’s daily ruleset totals rose from 6,005,041 characters on Nov 19 to 11,169,151 on Dec 25, a gain of 5,164,110 (+86.0%). The page lists no reading for Dec 5–6, Dec 9 or Dec 12; bars use the selected dates and scale to the Dec 25 total."
                 },
                 {
                   "type": "source_row",
@@ -574,9 +580,9 @@
             {
               "type": "chart_card",
               "title": "Realms, factions and regions",
-              "subtitle": "Where the 11,017,525 census characters play, by ruleset, faction and region",
+              "subtitle": "Where the 11,169,151 census characters play, by ruleset, faction and region",
               "wide": true,
-              "pill": "Census dated Dec 24 · read Dec 25",
+              "pill": "Census dated Dec 25 · read Dec 25",
               "blocks": [
                 {
                   "type": "paragraph",
@@ -585,7 +591,7 @@
                 },
                 {
                   "type": "bar_chart",
-                  "aria_label": "Ruleset share: PvE 56.5% with 6.23M characters, PvP 36.0% with 3.97M, RP 4.6% with 502K, RP-PvP 2.9% with 320K.",
+                  "aria_label": "Ruleset share: PvE 56.5% with 6.31M characters, PvP 36.0% with 4.02M, RP 4.6% with 509K, RP-PvP 2.9% with 325K.",
                   "items": [
                     {
                       "label": "PvE",
@@ -594,7 +600,7 @@
                         "green"
                       ],
                       "value": "56.5%",
-                      "count": "6.23M"
+                      "count": "6.31M"
                     },
                     {
                       "label": "PvP",
@@ -603,7 +609,7 @@
                         "violet"
                       ],
                       "value": "36.0%",
-                      "count": "3.97M"
+                      "count": "4.02M"
                     },
                     {
                       "label": "RP",
@@ -613,7 +619,7 @@
                         "nonzero"
                       ],
                       "value": "4.6%",
-                      "count": "502K"
+                      "count": "509K"
                     },
                     {
                       "label": "RP-PvP",
@@ -623,7 +629,7 @@
                         "nonzero"
                       ],
                       "value": "2.9%",
-                      "count": "320K"
+                      "count": "325K"
                     }
                   ]
                 },
@@ -661,7 +667,7 @@
                 },
                 {
                   "type": "bar_chart",
-                  "aria_label": "Regional share: EU 49.0% with 5.40M characters, US 47.9% with 5.28M, KR 2.0% with 222K, TW 1.0% with 115K.",
+                  "aria_label": "Regional share: EU 49.0% with 5.48M characters, US 47.9% with 5.35M, KR 2.0% with 228K, TW 1.0% with 117K.",
                   "items": [
                     {
                       "label": "EU",
@@ -670,7 +676,7 @@
                         "green"
                       ],
                       "value": "49.0%",
-                      "count": "5.40M"
+                      "count": "5.48M"
                     },
                     {
                       "label": "US",
@@ -679,7 +685,7 @@
                         "violet"
                       ],
                       "value": "47.9%",
-                      "count": "5.28M"
+                      "count": "5.35M"
                     },
                     {
                       "label": "KR",
@@ -689,7 +695,7 @@
                         "nonzero"
                       ],
                       "value": "2.0%",
-                      "count": "222K"
+                      "count": "228K"
                     },
                     {
                       "label": "TW",
@@ -699,14 +705,14 @@
                         "nonzero"
                       ],
                       "value": "1.0%",
-                      "count": "115K"
+                      "count": "117K"
                     }
                   ]
                 },
                 {
                   "type": "paragraph",
                   "variant": "data-note",
-                  "text": "Faction balance varies by ruleset: RP realms lean Alliance (62.4% vs 37.6%) and PvE leans slightly Alliance (50.9% vs 49.1%), while PvP is nearly even (Alliance 50.2%, Horde 49.8%) and RP-PvP leans Horde (51.4%). Region counts are 5,403,855 EU, 5,276,082 US, 222,374 KR and 115,214 TW. Overall, Alliance holds 51.1% and Horde 48.9%; by region, Alliance leads in EU (52.1%), KR (52.1%) and TW (53.3%) while US leans Horde (50.1%)."
+                  "text": "Faction balance varies by ruleset: RP realms lean Alliance (62.4% vs 37.6%) and PvE leans slightly Alliance (50.9% vs 49.1%), while PvP is nearly even (Alliance 50.2%, Horde 49.8%) and RP-PvP leans Horde (51.4%). Region counts are 5,475,540 EU, 5,348,519 US, 228,028 KR and 117,064 TW. Across all realms, Alliance holds 51.1% and Horde 48.9%; by region, Alliance leads in EU (52.2%), KR (52.2%) and TW (53.4%) while US leans Horde (50.1%)."
                 },
                 {
                   "type": "source_row",
@@ -722,9 +728,9 @@
             {
               "type": "chart_card",
               "title": "Roles and top specs at level 60",
-              "subtitle": "211,455 level-60 characters in 3,696 tracked guilds, from WoW Forever Progress roster data",
+              "subtitle": "211,645 level-60 characters in 3,696 tracked guilds, from WoW Forever Progress roster data",
               "wide": true,
-              "pill": "Roster data · read Dec 25, 14:05 CET",
+              "pill": "Roster data · read Dec 25, 18:15 CET",
               "blocks": [
                 {
                   "type": "paragraph",
@@ -770,7 +776,7 @@
                 },
                 {
                   "type": "bar_chart",
-                  "aria_label": "Top specs at level 60: Enhancement Shaman 7.3% with 15,318 characters; Affliction Warlock 6.9% with 14,474 characters; Feral Druid 6.7% with 14,002 characters; Retribution Paladin 6.2% with 13,014 characters; Fury Warrior 6.1% with 12,889 characters; Shadow Priest 5.6% with 11,830 characters; Protection Paladin 5.4% with 11,369 characters; Beast Mastery Hunter 5.3% with 11,079 characters; Subtlety Rogue 5% with 10,429 characters; Protection Warrior 4.9% with 10,356 characters.",
+                  "aria_label": "Top specs at level 60: Enhancement Shaman 7.3% with 15,339 characters; Affliction Warlock 6.9% with 14,481 characters; Feral Druid 6.7% with 14,018 characters; Retribution Paladin 6.2% with 13,030 characters; Fury Warrior 6.1% with 12,879 characters; Shadow Priest 5.6% with 11,871 characters; Protection Paladin 5.4% with 11,372 characters; Beast Mastery Hunter 5.3% with 11,100 characters; Subtlety Rogue 5% with 10,451 characters; Protection Warrior 4.9% with 10,343 characters.",
                   "items": [
                     {
                       "label": "Enhancement Shaman",
@@ -779,70 +785,70 @@
                         "highlight"
                       ],
                       "value": "7.3%",
-                      "count": "15,318"
+                      "count": "15,339"
                     },
                     {
                       "label": "Affliction Warlock",
-                      "width": "94.5%",
+                      "width": "94.4%",
                       "classes": [],
                       "value": "6.9%",
-                      "count": "14,474"
+                      "count": "14,481"
                     },
                     {
                       "label": "Feral Druid",
                       "width": "91.4%",
                       "classes": [],
                       "value": "6.7%",
-                      "count": "14,002"
+                      "count": "14,018"
                     },
                     {
                       "label": "Retribution Paladin",
-                      "width": "85.0%",
+                      "width": "84.9%",
                       "classes": [],
                       "value": "6.2%",
-                      "count": "13,014"
+                      "count": "13,030"
                     },
                     {
                       "label": "Fury Warrior",
-                      "width": "84.1%",
+                      "width": "84.0%",
                       "classes": [],
                       "value": "6.1%",
-                      "count": "12,889"
+                      "count": "12,879"
                     },
                     {
                       "label": "Shadow Priest",
-                      "width": "77.2%",
+                      "width": "77.4%",
                       "classes": [],
                       "value": "5.6%",
-                      "count": "11,830"
+                      "count": "11,871"
                     },
                     {
                       "label": "Protection Paladin",
-                      "width": "74.2%",
+                      "width": "74.1%",
                       "classes": [],
                       "value": "5.4%",
-                      "count": "11,369"
+                      "count": "11,372"
                     },
                     {
                       "label": "Beast Mastery Hunter",
-                      "width": "72.3%",
+                      "width": "72.4%",
                       "classes": [],
                       "value": "5.3%",
-                      "count": "11,079"
+                      "count": "11,100"
                     },
                     {
                       "label": "Subtlety Rogue",
                       "width": "68.1%",
                       "classes": [],
                       "value": "5%",
-                      "count": "10,429"
+                      "count": "10,451"
                     },
                     {
                       "label": "Protection Warrior",
-                      "width": "67.6%",
+                      "width": "67.4%",
                       "classes": [],
                       "value": "4.9%",
-                      "count": "10,356"
+                      "count": "10,343"
                     }
                   ]
                 },
@@ -867,7 +873,7 @@
         {
           "type": "paragraph",
           "variant": "data-note",
-          "text": "**How to read this:** Census numbers count characters, not unique players, and Blizzard does not publish official population totals. DistillNote page data was read on Dec 25, 2026 at 14:05 CET. Its main census is dated Dec 24 with 11,017,525 characters, 11.1% at level 60 and a median level of 25. Its ruleset split is PvE 56.5% (6,226,250), PvP 36.0% (3,969,046), RP 4.6% (501,861) and RP-PvP 2.9% (320,368); Alliance holds 51.1% and Horde 48.9%. Its daily totals rose from 6,005,041 on Nov 19 to 11,017,525 on Dec 24, with gaps on Dec 5–6, Dec 9 and Dec 12. The page also lists a second reading of 4,337,797 characters dated Dec 24, read Dec 25, and a third of 9,923,608 dated Dec 21, each counting a different sample. WoW Forever Progress raid and roster pages were read on Dec 25, 2026 at 14:05 CET. Its raid view counts 23 bosses across three raids, and its roster view covers 211,455 level-60 characters in 3,696 tracked guilds, with tanks at 10.3% and healers at 14.4% of characters with a known role. DistillNote and WoW Forever Progress are independent fan sites with different samples, so their percentages should not be combined into one player count. The level, realm, class, role and raid charts describe different populations by design. Sources: [DistillNote population census](https://distillnote.com/meta/population) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [class distribution](https://wowforeverprogress.com/en/class-distribution). This page was generated by the “WoW Forever digest — three times a day” automation on December 25, 2026."
+          "text": "**How to read this:** Census numbers count characters, not unique players, and Blizzard does not publish official population totals. DistillNote page data was read on Dec 25, 2026 at 18:15 CET. Its main census is dated Dec 25 with 11,169,151 characters, 11.2% at level 60 and a median level of 25. Its ruleset split is PvE 56.5% (6,311,825), PvP 36.0% (4,023,891), RP 4.6% (508,839) and RP-PvP 2.9% (324,596); Alliance holds 51.1% and Horde 48.9%. Its daily totals rose from 6,005,041 on Nov 19 to 11,169,151 on Dec 25, with gaps on Dec 5–6, Dec 9 and Dec 12. The page also lists a second reading of 4,337,797 characters dated Dec 24, read Dec 25, and a third of 9,923,608 dated Dec 21, each counting a different sample. WoW Forever Progress raid and roster pages were read on Dec 25, 2026 at 18:15 CET. Its raid view counts 23 bosses across three raids, and its roster view covers 211,645 level-60 characters in 3,696 tracked guilds, with tanks at 10.3% and healers at 14.4% of characters with a known role. DistillNote and WoW Forever Progress are independent fan sites with different samples, so their percentages should not be combined into one player count. The level, realm, class, role and raid charts describe different populations by design. Sources: [DistillNote population census](https://distillnote.com/meta/population) · [WoW Forever Progress raids](https://wowforeverprogress.com/en/raids) · [class distribution](https://wowforeverprogress.com/en/class-distribution). This page was generated by the “WoW Forever digest — three times a day” automation on December 25, 2026 (captured 18:15 CET)."
         }
       ]
     }
