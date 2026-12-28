@@ -7,7 +7,7 @@
     "subtitle": "December 28, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-28 · 14:15 CET"
+        "text": "Updated 2026-12-28 · 18:15 CET"
       }
     ]
   },
@@ -16,26 +16,26 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories from the final Monday of 2026, updated at 14:15 CET; open the source links for the original reporting.",
+      "subtitle": "Six stories from the final Monday of 2026, updated at 18:15 CET; open the source links for the original reporting.",
       "tile_layout": "direct",
       "tiles": [
         {
           "status": "live",
           "label": "Cuba strike",
-          "title": "Cuba says one person was injured in the US strike on Havana and calls it 'cowardly'",
-          "text": "US forces struck a military facility and naval shipyard in Havana's port at 02:00 EST (07:00 GMT) on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. Trump said the strike destroyed Cuba's offensive drone and missile programme; Hegseth said F-35 jets under Southern Command carried it out. Cuban President Miguel Diaz-Canel said one person was injured, a small fire was put out and Cuba would do everything possible to avoid escalation while warning it would respond to any aggression. He called the US pretext 'slanderous and false'. US officials told CBS and CNN the strike hit four warehouse units, was limited and that no further strikes were planned unless Cuba retaliates; ABC sources said Washington warned senior Cuban leaders in advance.",
+          "title": "Cuba severs diplomatic ties with the US after the Havana strike and vows to answer any new attack",
+          "text": "US forces struck a military facility and naval shipyard in Havana's port at 02:00 EST (07:00 GMT) on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. Trump said the strike destroyed Cuba's offensive drone and missile programme; Hegseth said F-35 jets under Southern Command carried it out. President Miguel Diaz-Canel said one person was injured and a small fire was put out, and called the US pretext 'slanderous and false'. Cuban Foreign Minister Bruno Rodriguez later declared diplomatic relations with the US severed. At a press conference at Mar-a-Lago, Trump said Rubio would hold talks with senior Cuban leaders on Monday and Tuesday and warned that if they 'don't come up with the right answers, we're not finished'. Macron, UN Secretary-General Antonio Guterres, Germany, the UK and Canada said the strikes raised serious questions under international law or violated it; Colombia and Argentina backed the US. US officials told CBS and CNN the strike hit four warehouse units and was limited.",
           "links": [
             {
-              "label": "CNN · live · Dec 28",
-              "href": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+              "label": "Al Jazeera · Dec 28",
+              "href": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
             },
             {
-              "label": "Guardian · live · Dec 28",
-              "href": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+              "label": "BBC · Dec 28",
+              "href": "https://www.bbc.com/news/articles/ckeddn7gq3d1o"
             },
             {
               "label": "DW · live · Dec 28",
-              "href": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551"
+              "href": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551"
             }
           ],
           "image": {
@@ -100,20 +100,16 @@
         {
           "status": "live",
           "label": "Markets",
-          "title": "US futures slip after Cuba strike while chip stocks fall and oil rises",
-          "text": "At 13:37 CET, Dow futures fell 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1%, CNBC reported. Brent crude was at $81.21 a barrel at 04:23 ET (10:23 CET), up 0.4%, after spiking above $82 on the Cuba strike; Dutch TTF gas rose 2.6%. In Europe, the Stoxx 600 was up 0.13%, while London and Dublin were closed. Nvidia slid more than 2% premarket as Trump let the chip export bill become law without his signature; investors await FOMC minutes on Dec 30.",
+          "title": "US stocks fall after the Cuba strike as chip shares slide and oil gives back earlier gains",
+          "text": "At 12:15 ET (18:15 CET), the S&P 500 was down 0.3% at 7,407.04, the Nasdaq Composite was down 0.7% at 25,022.41 and the Dow Jones Industrial Average was down 0.1% at 50,507.07, Yahoo Finance data showed. Chip stocks led the decline: Micron fell about 3% and Nvidia more than 1%, CNBC reported, while memory names also reacted to a Pentagon notice scheduled for Dec 29 that removes Chinese chipmaker CXMT from its list of Chinese military companies. The 10-year Treasury yield was 5.03%, little changed. WTI crude fell 1.8% to $79.48 a barrel and Brent erased earlier gains after spiking above $82 on the strike; gold fell 1.2% to $3,603.60 and bitcoin lost 3.2% to $48,561. Investors await FOMC minutes on Dec 30.",
           "links": [
             {
               "label": "CNBC · live · Dec 28",
               "href": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
             },
             {
-              "label": "Yahoo Finance · Dec 28",
-              "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-            },
-            {
-              "label": "AP via Barchart · Dec 28",
-              "href": "https://www.barchart.com/story/news/9449371/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+              "label": "Yahoo Finance · live · Dec 28",
+              "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
             }
           ],
           "image": {
@@ -153,7 +149,7 @@
           "status": "debate",
           "label": "OpenAI proof",
           "title": "OpenAI posts a claimed proof of full BSD; an independent Lean check is still running",
-          "text": "OpenAI's math repository added eight manuscripts dated Dec 25 that claim a proof of the strong Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields, a Millennium Prize problem. The repository includes a Lean 4 formalisation released Dec 27. Michael Rubinstein of the University of Waterloo, who is running an independent check, reported that all 18,108 modules compiled with no errors, three external checkers accepted the full 11 GB proof export and post-build checks were still running at 13:19 UTC: 18,085 of 18,108 modules replayed, Comparator 2/11 and kernels 3/6. He estimated full completion in 12–24+ hours. OpenAI attributes the manuscripts to an unnamed internal model; the proof has not been certified by mathematicians.",
+          "text": "OpenAI's math repository added eight manuscripts dated Dec 25 that claim a proof of the strong Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields, a Millennium Prize problem. The repository includes a Lean 4 formalisation released Dec 27. Michael Rubinstein of the University of Waterloo, who is running an independent check, reported on his live status page at 17:14 UTC on Dec 28 that all 18,108 modules compiled with no errors, three external checkers accepted the full 11 GB proof export and post-build checks were still running: 18,085 of 18,108 modules replayed, Comparator 2/11 and kernels 3/6. He estimated full completion in 12–24+ hours. OpenAI attributes the manuscripts to an unnamed internal model; the proof has not been certified by mathematicians.",
           "links": [
             {
               "label": "OpenAI math · GitHub",
@@ -173,7 +169,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 28, 2026 at 14:15 CET.",
+      "strong": "Updated December 28, 2026 at 18:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -190,7 +186,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 14:15 CET on Dec 28. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and capture time.",
+          "text": "The five stories shaping the global picture at 18:15 CET on Dec 28. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and capture time.",
           "variant": "topic-note"
         },
         {
@@ -235,8 +231,8 @@
               "kicker": {
                 "text": "Cuba strike"
               },
-              "title": "Cuba says one person was injured in the US strike on Havana and warns it will respond to aggression",
-              "meta": "CNN · Guardian · BBC · DW · CNA · Dec 28",
+              "title": "Cuba severs diplomatic ties with the US after the Havana strike and vows to answer any new attack",
+              "meta": "Al Jazeera · BBC · DW · CNN · Guardian · Dec 28",
               "blocks": [
                 {
                   "type": "image",
@@ -246,15 +242,19 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. President Donald Trump said he ordered a \"precision strike\" at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme and called the operation \"completely successful\". Defence Secretary Pete Hegseth said F-35 jets under US Southern Command carried it out and warned that \"any retaliation will be met with overwhelming force\"."
+                  "text": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. President Donald Trump said he ordered a \"precision strike\" at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme and called the operation \"completely successful\". Defence Secretary Pete Hegseth said F-35 jets under US Southern Command carried it out. At a press conference at his Florida residence, Trump warned that any retaliation would be met with a \"crippling, devastating, and overwhelming attack\" and said he did not believe more military action would be necessary."
                 },
                 {
                   "type": "paragraph",
-                  "text": "US officials told BBC partner CBS News and CNN that the strike hit four warehouse units in Havana that housed military drones, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates. ABC News reported that Washington warned senior Cuban leaders in advance to convey the limited nature of the strike. Trump told the Wall Street Journal he did not expect additional strikes."
+                  "text": "Trump said Secretary of State Marco Rubio would hold talks with senior Cuban leaders on Monday and Tuesday, warning that if they \"don't come up with the right answers, we're not finished\". US officials told BBC partner CBS News and CNN that the strike hit four warehouse units in Havana that housed military drones, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates. ABC News reported that Washington warned senior Cuban leaders in advance; Trump told the Wall Street Journal he did not expect additional strikes."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Cuban President Miguel Diaz-Canel condemned the strike as \"a limited but completely unjustified attack\" and \"cowardly\", and said one person was injured and a small fire at the facility was extinguished. He called the US pretext \"utterly slanderous and false\", said Cuba had neither acquired nor developed weapons to attack US territory, and added that the Revolutionary Armed Forces were \"fully combat-ready\" while Havana would do everything possible to avoid a military escalation. Cuba's foreign ministry called the strike a \"flagrant violation of international law\" and an \"unjustified act of aggression\"."
+                  "text": "Cuban President Miguel Diaz-Canel condemned the strike as \"a limited but completely unjustified attack\" and \"cowardly\", and said one person was injured and a small fire at the facility was extinguished. He called the US pretext \"utterly slanderous and false\", said Cuba had neither acquired nor developed weapons to attack US territory, and said the Revolutionary Armed Forces were \"fully combat-ready\". Foreign Minister Bruno Rodriguez told a press conference that Cuba was severing diplomatic relations with the United States and said Raul Castro, Diaz-Canel and other senior officials would \"remain and fight and die for their country\". Rodriguez said no offensive weapons were held at the site. Cuba's deputy foreign minister called the strike an \"unjustified act of aggression\"."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "France's Emmanuel Macron and UN Secretary-General Antonio Guterres said the strikes violated international law, and Germany said it had not received sufficient information to judge a military intervention consistent with international law. The UK Foreign Office said it was \"concerned\" and not involved; Italy hoped US security concerns would be addressed in line with international law; Canada's Mark Carney said he was \"deeply concerned\"; Mexico rejected any threat or use of force; and Iran, Russia and China condemned the strike. EU foreign policy chief Kaja Kallas said military force raised serious questions about its legal basis and urged maximum restraint. Colombia's Abelardo de la Espriella and Argentina's Javier Milei backed the US action."
                 },
                 {
                   "type": "paragraph",
@@ -263,15 +263,27 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Trump said the strike destroyed a military facility and naval shipyard in Havana's port** and eliminated Cuba's offensive drone and missile programme",
-                    "**Diaz-Canel said one person was injured and Cuba's armed forces were \"fully combat-ready\"**, while Havana would seek to avoid escalation",
-                    "**US officials told CBS and CNN the strike hit four warehouse units at 02:00 EST** and was limited, with no further strikes planned unless Cuba retaliates",
-                    "**ABC sources said Washington warned senior Cuban leaders in advance**; Cuba's foreign ministry called the strike a \"flagrant violation of international law\""
+                    "**Cuba severed diplomatic relations with the US after the strike**, Foreign Minister Bruno Rodriguez said on Dec 28",
+                    "**Trump said the strike destroyed Cuba's offensive drone and missile programme** and warned retaliation would bring a \"crippling, devastating and overwhelming attack\"",
+                    "**Trump said Rubio would hold talks with senior Cuban leaders on Dec 28–29** and warned the US was \"not finished\" if they did not comply",
+                    "**Macron and UN Secretary-General Guterres said the strikes violated international law**; Germany, the UK, Canada and Mexico raised concerns while Colombia and Argentina supported the US"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
+                    {
+                      "label": "Al Jazeera · Cuba cuts ties · Dec 28",
+                      "href": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+                    },
+                    {
+                      "label": "BBC · Macron and UN · Dec 28",
+                      "href": "https://www.bbc.com/news/articles/ckeddn7gq3d1o"
+                    },
+                    {
+                      "label": "DW · live · Dec 28",
+                      "href": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551"
+                    },
                     {
                       "label": "CNN · live · Dec 28",
                       "href": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
@@ -279,18 +291,6 @@
                     {
                       "label": "Guardian · live · Dec 28",
                       "href": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-                    },
-                    {
-                      "label": "BBC · live · Dec 28",
-                      "href": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-                    },
-                    {
-                      "label": "DW · live · Dec 28",
-                      "href": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551"
-                    },
-                    {
-                      "label": "CNA · Dec 28",
-                      "href": "https://www.channelnewsasia.com/world/cuba-rejects-united-states-military-strikes-respond-6739606"
                     }
                   ]
                 }
@@ -556,7 +556,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels were captured at 14:15 CET on Dec 28. US cash stock and bond markets were due to reopen later on Monday after the Christmas break; futures and European markets were trading. Figures are attributed to their sources. This is market information only and not investment advice.",
+          "text": "Market levels were captured at 18:15 CET (12:15 ET) on Dec 28, during the US cash session. US stocks, bonds and commodities were trading after the Christmas break. Figures are attributed to their sources. This is market information only and not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -564,28 +564,28 @@
           "aria_label": "Market levels",
           "items": [
             {
-              "value": "-0.6%",
-              "label": "S&P 500 futures early on Dec 28, after the index rose 0.71% to 7,430.93 at the Dec 24 close; US cash markets were due to reopen at 15:30 CET",
+              "value": "7,407.04",
+              "label": "S&P 500 at 12:15 ET (18:15 CET) on Dec 28, down 0.3% on the day",
               "tone": "down",
-              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html)"
+              "note": "[Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)"
             },
             {
-              "value": "-1.1%",
-              "label": "Nasdaq-100 futures early on Dec 28, after the Nasdaq Composite gained 0.63% to 25,187.15 on Dec 24",
+              "value": "25,022.41",
+              "label": "Nasdaq Composite at 12:15 ET, down 0.7%, with chip and memory stocks among the decliners",
               "tone": "down",
-              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html) · [CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
             },
             {
-              "value": "-218 pts",
-              "label": "Dow Jones Industrial Average futures, down 0.4%, early on Dec 28 after the Dow rose 432.69 points, or 0.86%, to 50,539.15 on Dec 24",
+              "value": "50,507.07",
+              "label": "Dow Jones Industrial Average at 12:15 ET, down 32 points, or 0.1%, after falling 127 points at the open",
               "tone": "down",
-              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html) · [CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
             },
             {
-              "value": "5.032%",
-              "label": "10-year Treasury yield at the Dec 24 close, up less than 1 basis point; the 2-year yield was 4.86% and the 30-year 5.436%. US bond markets were closed from Dec 24 through the weekend",
+              "value": "5.03%",
+              "label": "10-year Treasury yield at 12:15 ET, little changed, as investors looked ahead to FOMC minutes on Dec 30",
               "tone": "warn",
-              "note": "[CNBC · Treasury yields · Dec 24](https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html) · [Investopedia · Dec 24](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12242026-12411135)"
+              "note": "[Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)"
             }
           ]
         },
@@ -602,8 +602,8 @@
               "kicker": {
                 "text": "Market open"
               },
-              "title": "US futures fall after the Cuba strike as chip stocks slide and oil rises",
-              "meta": "CNBC · Yahoo Finance · AP · Dec 28",
+              "title": "US stocks fall after the Cuba strike as chip shares slide and oil gives back earlier gains",
+              "meta": "Yahoo Finance · CNBC · Dec 28",
               "blocks": [
                 {
                   "type": "image",
@@ -613,11 +613,15 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "US stock futures fell on Monday after the US strike on Cuba and as chip stocks slipped, ahead of the final trading week of the year. Dow futures were down 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1% at 13:37 CET, CNBC reported. Nvidia slid more than 2%, Micron fell 3.3% and Sandisk 4.1% in early trading after Trump said he would let the chip export bill become law without his signature."
+                  "text": "US stocks fell on Monday after the US strike on Cuba, with chip and memory shares adding pressure in the final trading week of the year. At 12:15 ET (18:15 CET), the S&P 500 was down 0.3% at 7,407.04, the Nasdaq Composite was down 0.7% at 25,022.41 and the Dow Jones Industrial Average was down 32 points, or 0.1%, at 50,507.07, Yahoo Finance showed. CNBC reported Nvidia fell more than 1%, Micron about 3%, and AMD, Marvell and Sandisk roughly 2%."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Brent crude spiked above $82 a barrel after Trump's announcement and was at $81.21 at 04:23 ET (10:23 CET), up 0.4%; WTI rose 0.4% and Dutch TTF gas futures gained 2.6%. Gold fell 1% to $3,610.90 an ounce, bitcoin was down 3.4% and the dollar rose 0.3%. In Europe, the Stoxx 600 was up 0.13%, Germany's DAX 0.36%, France's CAC 40 0.15% and Italy's FTSE MIB 0.25%; London and Dublin were closed."
+                  "text": "Memory stocks also reacted to a Pentagon notice scheduled for publication on Dec 29 that removes Chinese chipmaker ChangXin Memory Technologies (CXMT) from the 1260H list of Chinese military companies, Yahoo Finance reported; Micron fell 3% and SK Hynix 4%. The 10-year Treasury yield was 5.03%, little changed. WTI crude was down 1.8% at $79.48 a barrel and Brent erased earlier gains after spiking above $82 on the strike, CNBC said. Gold fell 1.2% to $3,603.60 an ounce and bitcoin dropped 3.2% to $48,561.01, Yahoo Finance showed; the dollar was up 0.3%, CNBC reported."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Dallas Fed's manufacturing index jumped to 20.2 in December from 6.8 a month earlier, far above the 7.5 consensus in a Dow Jones survey, CNBC reported; employment slipped to 8. In Europe, the Stoxx 600 was up 0.13%, Germany's DAX 0.36%, France's CAC 40 0.15% and Italy's FTSE MIB 0.25%; London and Dublin were closed."
                 },
                 {
                   "type": "paragraph",
@@ -626,10 +630,10 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Dow futures fell 218 points, or 0.4%, S&P 500 futures 0.6% and Nasdaq-100 futures 1.1%** at 13:37 CET on Dec 28",
-                    "**Brent crude was at $81.21 a barrel at 04:23 ET, up 0.4%**, after spiking above $82 on the Cuba strike; Dutch TTF gas rose 2.6%",
-                    "**The S&P 500 closed at 7,430.93 on Dec 24**, up 0.71%; the Nasdaq Composite rose 0.63% to 25,187.15 and the Dow gained 0.86% to 50,539.15",
-                    "**FOMC minutes are due on Wednesday** after the Fed raised its target range to 4.00%–4.25% on Dec 9; November PCE inflation was 3.8%"
+                    "**At 12:15 ET the S&P 500 was down 0.3% at 7,407.04, the Nasdaq Composite 0.7% at 25,022.41 and the Dow 0.1% at 50,507.07**",
+                    "**Nvidia fell more than 1% and Micron about 3%**, CNBC reported; memory stocks also fell after a Pentagon notice said CXMT would be removed from the 1260H list",
+                    "**WTI crude fell 1.8% to $79.48 a barrel and gold 1.2% to $3,603.60**; bitcoin dropped 3.2% to $48,561.01 and the 10-year Treasury yield held at 5.03%",
+                    "**The Dallas Fed manufacturing index jumped to 20.2 in December**, above the 7.5 consensus; FOMC minutes are due on Dec 30"
                   ]
                 },
                 {
@@ -640,12 +644,8 @@
                       "href": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
                     },
                     {
-                      "label": "Yahoo Finance · Dec 28",
-                      "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-                    },
-                    {
-                      "label": "AP via Barchart · Dec 28",
-                      "href": "https://www.barchart.com/story/news/9449371/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+                      "label": "Yahoo Finance · live · Dec 28",
+                      "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
                     },
                     {
                       "label": "CNBC · chip bill · Dec 27",
@@ -872,7 +872,7 @@
         },
         {
           "type": "paragraph",
-          "text": "AI policy, model releases, legal disputes and security stories from Dec 21–28, updated at 14:15 CET on Dec 28. Company claims, legal allegations, research findings and opinion pieces are attributed to their authors and the outlets that reported them.",
+          "text": "AI policy, model releases, legal disputes and security stories from Dec 21–28, updated at 18:15 CET on Dec 28. Company claims, legal allegations, research findings and opinion pieces are attributed to their authors and the outlets that reported them.",
           "variant": "topic-note"
         },
         {
@@ -984,7 +984,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Michael Rubinstein of the University of Waterloo, who is running an independent check, reported on his live status page at 13:19 UTC on Dec 28 that all 18,108 Lean modules compiled with no errors and that the theorems use only Lean's three standard axioms. Post-build verification was still running: 18,085 of 18,108 modules had been replayed, Comparator had passed 2 of 11 challenge configurations, and independent kernel checks had passed 3 of 6. Three external checkers (nanoda, con-ron and con-leche) accepted the full 11 GB proof export. Rubinstein estimated the remaining single-threaded checks would take 12–24+ hours and said a successful check proves the formal statements, while auditing whether the definitions match the intended mathematics remains a human task."
+                  "text": "Michael Rubinstein of the University of Waterloo, who is running an independent check, reported on his live status page at 17:14 UTC on Dec 28 that all 18,108 Lean modules compiled with no errors and that the theorems use only Lean's three standard axioms. Post-build verification was still running: 18,085 of 18,108 modules had been replayed, Comparator had passed 2 of 11 challenge configurations, and independent kernel checks had passed 3 of 6. Three external checkers (nanoda, con-ron and con-leche) accepted the full 11 GB proof export; a solo leanchecker-paranoid rerun began at 17:04 UTC and lean4lean at 17:10 UTC. Rubinstein estimated the remaining single-threaded checks would take over the coming 12–24+ hours and said a successful check proves the formal statements, while auditing whether the definitions match the intended mathematics remains a human task."
                 },
                 {
                   "type": "paragraph",
@@ -995,7 +995,7 @@
                   "items": [
                     "**OpenAI posted eight manuscripts dated Dec 25 claiming a proof of strong BSD** for abelian varieties over number fields",
                     "**The Lean 4 formalisation covers 11 challenge statements** and all 18,108 modules compiled with no errors, the independent checker said",
-                    "**Post-build checks were still running at 13:19 UTC on Dec 28**: replay 18,085/18,108, Comparator 2/11, kernels 3/6",
+                    "**Post-build checks were still running at 17:14 UTC on Dec 28**: replay 18,085/18,108, Comparator 2/11, kernels 3/6",
                     "**Three external checkers accepted the 11 GB proof export**, but Rubinstein said auditing the definitions remains a human task"
                   ]
                 },
@@ -1411,12 +1411,20 @@
         },
         {
           "type": "paragraph",
-          "text": "Developer tooling, language releases, platform changelogs and supply-chain security from Dec 21–28, updated at 14:15 CET on Dec 28. Vendor announcements, benchmarks and study results are attributed to their publishers and labelled where they are self-reported or not yet independently reviewed.",
+          "text": "Developer tooling, language releases, platform changelogs and supply-chain security from Dec 21–28, updated at 18:15 CET on Dec 28. Vendor announcements, benchmarks and study results are attributed to their publishers and labelled where they are self-reported or not yet independently reviewed.",
           "variant": "topic-note"
         },
         {
           "type": "impact_row",
           "items": [
+            {
+              "text": "Grab fallback limits",
+              "tone": "fix"
+            },
+            {
+              "text": "Uber failover tests",
+              "tone": "fix"
+            },
             {
               "text": "OpenBSD Got",
               "tone": "fix"
@@ -1451,6 +1459,94 @@
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Grab resilience"
+              },
+              "title": "Grab redesigns its merchant data service to stop cache failures from cascading",
+              "meta": "InfoQ · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Grab redesigned its shared Merchant Data Service (MDS) to keep cache failures from overwhelming its database and disrupting dependent applications, InfoQ reported. The service supplies merchant information such as outlet operating status, order settings and configurations; it uses Redis for most reads and a database as the source of truth. When Redis became unreliable, cache timeouts fell back to the database, connection pressure rose and retries added more load."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The redesign adds a workload-aware admission controller with a shared token budget and three request classes: P0 for interactive reads, P1 for routine production reads and P2 for deferrable background workloads. It also isolates Redis connection pools and circuit breakers by class, adds runtime traffic controls and an opt-in client-side cache with configured freshness windows. In controlled load tests, admission control rejected excess fallback requests before they reached the database, and Grab reported lower average database CPU under heavy load. Future work includes end-to-end retry budgets and propagating server-validated priorities downstream."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Grab redesigned its shared Merchant Data Service after Redis failures sent too much fallback traffic to its database**",
+                    "**Requests are split into P0, P1 and P2 classes**, with a shared token budget and admission control limiting fallback work",
+                    "**Redis connection pools and circuit breakers are isolated by request class**; unclassified clients default to P2",
+                    "**Grab reported lower average database CPU under heavy load with the limiter on**; future work includes end-to-end retry budgets"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 28",
+                      "href": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/"
+                    },
+                    {
+                      "label": "Grab · engineering blog",
+                      "href": "https://engineering.grab.com/shared-merchant-data-service"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Uber failover"
+              },
+              "title": "Uber automates production failover tests with live traffic",
+              "meta": "InfoQ · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Uber built an internal platform called Muttloader to continuously test whether production services can handle regional failover, using live traffic rather than only large drills or simulated workloads, InfoQ reported. It redirects requests away from selected instances through Uber's Muttley load balancer, concentrating load on the remaining ones, while a PID controller adjusts traffic toward a target such as CPU utilisation."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Before a test, an eligibility validator checks capacity, traffic stability, topology and scaling. A health monitor tracks signals including CPU, memory, queue latency, response times and service alerts, and stops tests when degradation crosses safety thresholds. Uber said Muttloader has run tens of thousands of tests over five years and now performs about 2,000 a month across nearly 500 services. In late 2025 it found 39 critical services that could not meet predicted holiday failover demand, and Uber credits related work with returning more than 125,000 CPU cores since 2025. The company noted limits: stateful systems cannot always have traffic redistributed the same way, and noisy alerts, hardware differences and dependencies between services complicate tests."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Uber's Muttloader shifts live traffic onto fewer instances to reproduce regional failover load**, InfoQ reported",
+                    "**A PID controller holds a target load while a health monitor tracks hundreds of signals** and stops tests when thresholds are breached",
+                    "**Uber said it runs about 2,000 tests a month across nearly 500 services** and has executed tens of thousands over five years",
+                    "**In late 2025 the tests flagged 39 critical services for holiday failover capacity**; stateful systems and noisy alerts remain limits"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 28",
+                      "href": "https://www.infoq.com/news/2026/12/uber-failover-testing/"
+                    },
+                    {
+                      "label": "Uber · blog",
+                      "href": "https://www.uber.com/us/en/blog/validating-production-failovers/"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -1912,7 +2008,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–28, updated at 14:15 CET on Dec 28, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
+          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–28, updated at 18:15 CET on Dec 28, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
           "variant": "topic-note"
         },
         {
@@ -1959,7 +2055,7 @@
                 "text": "Lebanon blasts"
               },
               "title": "Three blasts rock Beirut's southern suburbs; Hezbollah MP blames a shoe factory accident",
-              "meta": "Al Jazeera · AP · Dec 28",
+              "meta": "Al Jazeera · AP · BBC · Dec 27–28",
               "blocks": [
                 {
                   "type": "image",
@@ -1980,12 +2076,17 @@
                   "text": "The blasts came two days after Israel killed Hezbollah commander Mohammad Ali Sharaf, also known as Bilal Abu Issa, in a strike late on Saturday in Dohet al-Hoss, about 10 kilometers (6 miles) southeast of Beirut. Hezbollah cancelled protests planned near Beirut airport to allow mourners to attend his funeral, AP reported. On Sunday Israel struck targets in the eastern Bekaa Valley, saying without evidence that they were Hezbollah facilities. Lebanese security sources and the Lebanese army said the strikes hit civilian homes, including in Nabi Chit. A 2020 blast at Beirut's port killed more than 200 people and injured at least 6,500."
                 },
                 {
+                  "type": "paragraph",
+                  "text": "Crowds of Hezbollah supporters attended the funeral of Bilal Abu Issa, the group's military chief killed in an Israeli strike, in Beirut on Sunday. Hezbollah executive council head Ali Damous told mourners the killing \"opens a new phase\" of US-Israeli escalation and would have dangerous consequences for Lebanon and the region, BBC reported. Lebanese President Joseph Aoun called the strike \"unacceptable\" and a violation of the ceasefire framework; Israel said it targeted Abu Issa at a hideout in the Mount Lebanon area to remove an immediate threat."
+                },
+                {
                   "type": "fact_chips",
                   "items": [
                     "**Three explosions hit Beirut's Madi neighbourhood in Dahiyeh** at about 01:21 local time on Dec 28",
                     "**Hezbollah MP Ibrahim al-Mousawi said chemical reactions at a shoe factory caused the blasts**, with no deaths or injuries",
                     "**Israeli army sources denied carrying out attacks in Beirut**, and security officials said no explosives were found",
-                    "**The blasts followed Israel's killing of Hezbollah military chief Mohammad Ali Sharaf on Dec 26** and strikes in the Bekaa Valley"
+                    "**The blasts followed Israel's killing of Hezbollah military chief Mohammad Ali Sharaf on Dec 26** and strikes in the Bekaa Valley",
+                    "**Crowds attended Bilal Abu Issa's funeral in Beirut on Sunday**; Hezbollah's Ali Damous warned the killing \"opens a new phase\" and Lebanese President Joseph Aoun called it \"unacceptable\""
                   ]
                 },
                 {
@@ -2002,6 +2103,10 @@
                     {
                       "label": "AP · Mideast roundup · Dec 28",
                       "href": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+                    },
+                    {
+                      "label": "BBC · Dec 27",
+                      "href": "https://www.bbc.com/news/articles/cw5yy4l24873o"
                     }
                   ]
                 }
@@ -2136,33 +2241,43 @@
               "kicker": {
                 "text": "Germany collapse"
               },
-              "title": "Four-storey block collapses in Leverkusen with 11 people missing",
-              "meta": "Stadt Leverkusen · Reuters · SCMP/dpa · Dec 28",
+              "title": "Two dead and several missing after a Leverkusen apartment block collapses",
+              "meta": "DW · Stadt Leverkusen · Reuters · SCMP/dpa · Dec 28",
               "blocks": [
                 {
-                  "type": "paragraph",
-                  "text": "A four-storey apartment building collapsed in Leverkusen's Alkenrath district at about 03:33 local time (02:33 GMT) on Monday, the city said. The fire brigade said it was searching the rubble for 11 missing people and that one person had been rescued. Fifteen people were registered as living at the address. The city said two adjoining buildings were evacuated as a precaution and opened a crisis team and a missing-persons information line."
+                  "type": "image",
+                  "src": "https://static.dw.com/image/80303546_6.jpg",
+                  "alt": "A rescue dog searches the rubble of the apartment building in Leverkusen.",
+                  "caption": "DW · Dec 28"
                 },
                 {
                   "type": "paragraph",
-                  "text": "Rescuers formed a human chain to pass pieces of debris down by hand, and heavy machinery had not yet been deployed, a dpa reporter said. Fires broke out repeatedly in the rubble and smoke was still rising, the city and emergency services said. Police received the first emergency call at 03:33, and broadcaster WDR reported that neighbours heard loud bangs resembling explosions before the collapse. A resident told WDR: \"There was a bang, and we ran out, and everything was in rubble and ashes.\""
+                  "text": "At least two people died and several others were missing after a four-storey apartment building partially collapsed in Leverkusen's Alkenrath district early on Monday, fire officers confirmed to WDR. The bodies were recovered from the rubble. Local media said 15 people lived in the building and three were away at the time; one person got out on their own and emergency crews rescued three others. Mayor Steffen Hebbel said he was \"deeply shaken\" and called it \"a sad day for Leverkusen\"."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The cause was unknown and authorities opened an investigation. The fire brigade asked the public to stay away from the area and keep access routes clear for emergency vehicles. Leverkusen is home to drugmaker and crop science group Bayer, Reuters noted."
+                  "text": "North Rhine-Westphalia interior minister Herbert Reul told WDR there had been an explosion in the upper part of the building. Neighbours called emergency services after hearing explosions at around 03:30 local time (02:30 GMT), the city said. The building had collapsed by the time crews arrived and flames initially kept rescuers back. About 300 emergency workers were at the scene, using search dogs and hand tools; a crane lifted heavy concrete slabs and two neighbouring buildings were evacuated. Residents said the building had no gas connection and used district heating. The cause remained unclear."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Rescuers made contact with people trapped under the rubble, a fire service spokesperson told ntv. The fire brigade asked the public to stay away and keep access routes clear, and the city opened a crisis team and a missing-persons information line. Police received the first emergency call at 03:33 and authorities opened an investigation."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Eleven people were missing and one was rescued** after the building collapsed at about 03:33 local time on Dec 28",
-                    "**Fifteen people were registered at the address**, and two adjoining buildings were evacuated",
-                    "**Rescuers were clearing debris by hand** while fires in the rubble hampered the search",
-                    "**The cause was unknown**; neighbours reported loud bangs before the collapse, WDR said"
+                    "**At least two people died and several were missing** after the collapse on Dec 28, fire officers told WDR",
+                    "**Fifteen people lived at the address; one escaped and three were rescued**, the mayor said, and two adjoining buildings were evacuated",
+                    "**The state interior minister said there had been an explosion in the upper part of the building**; neighbours heard bangs around 03:30",
+                    "**About 300 emergency workers were at the scene**; the building had district heating and no gas connection, and the cause was unclear"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
+                    {
+                      "label": "DW · Dec 28",
+                      "href": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577"
+                    },
                     {
                       "label": "Stadt Leverkusen · Dec 28",
                       "href": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
@@ -3108,7 +3223,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science and fusion research from Dec 21–28, updated at 14:15 CET on Dec 28, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA's Artemis III short stack began rolling to Pad 39B on Dec 28 ahead of a tanking test scheduled for Jan 6; dates are schedules that can change. The DEMO neutron and X-ray studies used different prototypes; JET's wave measurement establishes a signature under specific conditions, not power-plant heat loads; MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a draft budget proposal, not enacted spending, and EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measurements.",
+          "text": "Spaceflight, space science and fusion research from Dec 21–28, updated at 18:15 CET on Dec 28, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA's Artemis III short stack began rolling to Pad 39B on Dec 28 ahead of a tanking test scheduled for Jan 6; dates are schedules that can change. The DEMO neutron and X-ray studies used different prototypes; JET's wave measurement establishes a signature under specific conditions, not power-plant heat loads; MAST's merged-ring startup does not demonstrate power-plant startup. Blue Star Fusion's magnet deliveries are partner announcements, and its first machine is targeted for 2027 without demonstrated all-magnet operation or power generation. Japan's ¥85.5 billion figure is a draft budget proposal, not enacted spending, and EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measurements.",
           "variant": "topic-note"
         },
         {
@@ -3366,6 +3481,46 @@
                 "compact-card"
               ],
               "kicker": {
+                "text": "Blue Star magnets"
+              },
+              "title": "China's Blue Star Fusion starts batch machining of stellarator magnet components",
+              "meta": "Fusion Industry · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "China's high-temperature superconducting stellarator developer Blue Star Fusion has moved from prototyping to manufacturing components for its first experimental machine, Fusion Industry reported. On Dec 23, partner High-Field Technology announced delivery of the first batch of large modular coil inner frames and the start of batch machining of coil cases and conduction cooling plates."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The machine is to use 12 large modular coils, each roughly three metres across, with a profile tolerance of ±0.75 mm for its 316LN stainless-steel inner frame, according to High-Field Technology. The partners report five generations of coil design, prototyping and cryogenic verification over the past year and plan tests of multiple energised magnets in one another's fields. The first experimental machine is targeted for completion in 2027; all-magnet delivery, machine operation and power generation have not been demonstrated."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**High-Field Technology said on Dec 23 it delivered the first inner coil frames and began batch machining coil cases and cooling plates for Blue Star Fusion**",
+                    "**The first machine is to use 12 modular coils roughly three metres in size**, with a ±0.75 mm profile tolerance on the 316LN stainless-steel inner frame",
+                    "**The partners plan joint tests of multiple energised magnets** after five generations of coil design and cryogenic verification",
+                    "**The first experimental machine is targeted for 2027**, and Fusion Industry noted that all-magnet operation and power generation have not been demonstrated"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Fusion Industry · Dec 28",
+                      "href": "https://fusionindustry.jp/en/read/blue-star-fusion-stellarator-coil-batch-machining-20261223"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
                 "text": "Fusion imaging"
               },
               "title": "Neutron scans reveal hidden joints in DEMO fusion divertor prototypes",
@@ -3574,7 +3729,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. brechas.es and the CISA KEV catalog were checked at 14:15 CET on Dec 28.",
+          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. brechas.es and the CISA KEV catalog were checked at 18:15 CET on Dec 28.",
           "variant": "topic-note"
         },
         {
@@ -3582,10 +3737,10 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "576",
-              "label": "Documented breaches on brechas.es at its Dec 28 update, checked at 14:15 CET, with 393 companies and 121 institutions; the registry's risk breakdown is 69 very high, 269 high, 233 medium and 5 low",
+              "value": "579",
+              "label": "Documented breaches on brechas.es at its Dec 28 update, checked at 18:15 CET, with 396 companies and 121 institutions; the registry's risk breakdown is 69 very high, 272 high, 233 medium and 5 low",
               "tone": "warn",
-              "note": "[brechas.es · home](https://brechas.es/) · [Fnac](https://brechas.es/brecha/fnac-2026-12-28/) · [statistics](https://brechas.es/estadisticas/)"
+              "note": "[brechas.es · home](https://brechas.es/) · [statistics](https://brechas.es/estadisticas/) · [Alstom](https://brechas.es/brecha/alstom-2026-12-28/)"
             },
             {
               "value": "8,861",
@@ -3595,7 +3750,7 @@
             },
             {
               "value": "1,867",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog checked at 14:15 CET on Dec 28; recent additions included ServiceNow, Quantum CatDV and Movable Type flaws with Dec 25–26 deadlines",
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog at its Dec 23 update, checked at 18:15 CET on Dec 28; recent additions included ServiceNow, Quantum CatDV and Movable Type flaws with Dec 25–26 deadlines",
               "tone": "warn",
               "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [SecurityWeek · Dec 24](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)"
             },
@@ -3620,20 +3775,24 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry rises to 576 entries with a new Fnac notice on Dec 28",
-              "meta": "brechas.es · checked Dec 28, 14:15 CET",
+              "title": "Spanish breach registry rises to 579 entries with Alstom, Elestio and TDTprofesional notices",
+              "meta": "brechas.es · checked Dec 28, 18:15 CET",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "The Spanish public breach registry brechas.es listed 576 documented breaches, 393 companies and 121 institutions at its Dec 28 update, checked at 14:15 CET. Its risk breakdown was 69 very high, 269 high, 233 medium and 5 low, up from 571 entries on Dec 27. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
+                  "text": "The Spanish public breach registry brechas.es listed 579 documented breaches, 396 companies and 121 institutions at its Dec 28 update, checked at 18:15 CET. Its risk breakdown was 69 very high, 272 high, 233 medium and 5 low, up from 576 entries at 14:15 CET. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The newest entry was dated Dec 28. Fnac España told customers by email that someone without authorisation accessed a technical interface (API) on fnac.es and may have viewed personal data. brechas.es rated the case medium risk and listed name, email, date of birth, sex or nationality, membership number and favourite store as possibly exposed; it said Fnac excluded passwords, bank details and payment data. Fnac blocked access to the API, strengthened security and notified the AEPD, according to the registry. The registry said the date of the attack and the number of people affected were unknown, and that it had no evidence linking the case to Fnac Darty's separate French breach confirmed on Dec 21."
+                  "text": "Three new entries were dated Dec 28 alongside Fnac España. Alstom, the French train maker, emailed suppliers in English about an incident at a software company serving Inspire, a platform it uses to work with them; it did not name that company, said it had no evidence the incident affected recipients and said its own systems were safe. brechas.es rated the entry high risk and listed supplier names, tax IDs, addresses, emails, contacts, bank accounts and invoice or order details as possibly exposed; it used Dec 28 as the date because that was when it received the email."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The previous entries were dated Dec 27. Beneste Hoteles said someone downloaded customer data from a database hosted on Fideltour servers using Hotelinking credentials; Fideltour detected the downloads on Dec 18, and the hotel group said it found the origin in under 12 hours and reported the incident to the AEPD. brechas.es rated it high risk and noted fake WhatsApp or email messages asking customers to confirm bookings. ADT España emailed customers about possible unauthorised access to data on a platform run by a former provider, citing a configuration error that had been fixed; brechas.es rated it high risk and marked it \"Alcance por confirmar\". ADT said the PIN that disables alarms was not included and that the data could not be used to access or control systems."
+                  "text": "Elestio, an Irish company that runs open-source software on servers, told customers an attacker entered a development server on Dec 26, reached internal systems and used keys stored there to access client servers. brechas.es rated it high risk. It said Elestio had no evidence its account database was copied, but the attacker could have done so; on client servers reviewed, files with passwords and API keys were opened. TDTprofesional, a Málaga telecoms shop, told customers someone entered its servers on Dec 19 and copied customer and newsletter data. brechas.es rated it high risk and listed names, email, phone, addresses, NIF/CIF, orders and stored passwords, some protected with an old method, plus the last four digits and sometimes cardholder or expiry details for some Apple Pay, Google Pay or PayPal transactions; the shop said it had no evidence full card numbers or CVV codes were taken. It blocked access, restored from a backup, reset all customer passwords, enabled two-step verification, reported the incident to the AEPD and filed a police complaint."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fnac España, listed on Dec 28 at medium risk, told customers someone without authorisation may have viewed personal data through a technical interface (API) on fnac.es. brechas.es listed name, email, date of birth, sex or nationality, membership number and favourite store as possibly exposed; it said Fnac excluded passwords, bank details and payment data and had blocked the API, strengthened security and notified the AEPD. The registry said the number of people affected was unknown."
                 },
                 {
                   "type": "paragraph",
@@ -3642,9 +3801,9 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 576 documented breaches, 393 companies and 121 institutions** at its Dec 28 update, up from 571 on Dec 27",
-                    "**Its risk breakdown was 69 very high, 269 high, 233 medium and 5 low**; these are the registry's own estimates",
-                    "**The newest entry was Fnac España on Dec 28**, rated medium risk and marked as a possible API access incident; the number affected is unknown",
+                    "**brechas.es listed 579 documented breaches, 396 companies and 121 institutions** at its Dec 28 update, up from 576 at 14:15 CET",
+                    "**Its risk breakdown was 69 very high, 272 high, 233 medium and 5 low**; these are the registry's own estimates",
+                    "**New Dec 28 entries covered Alstom, Elestio and TDTprofesional**, all rated high risk, alongside the medium-risk Fnac España notice",
                     "**The AEPD received 1,771 breach notifications in November and 8,861 in January–November 2026**, up from 2,765 in all of 2025"
                   ]
                 },
@@ -3660,20 +3819,112 @@
                       "href": "https://brechas.es/estadisticas/"
                     },
                     {
+                      "label": "brechas.es · Alstom",
+                      "href": "https://brechas.es/brecha/alstom-2026-12-28/"
+                    },
+                    {
+                      "label": "brechas.es · Elestio",
+                      "href": "https://brechas.es/brecha/elestio-2026-12-28/"
+                    },
+                    {
+                      "label": "brechas.es · TDTprofesional",
+                      "href": "https://brechas.es/brecha/tdtprofesional-2026-12-28/"
+                    },
+                    {
                       "label": "brechas.es · Fnac",
                       "href": "https://brechas.es/brecha/fnac-2026-12-28/"
                     },
                     {
-                      "label": "brechas.es · Beneste",
-                      "href": "https://brechas.es/brecha/beneste-2026-12-27/"
-                    },
-                    {
-                      "label": "brechas.es · ADT",
-                      "href": "https://brechas.es/brecha/adt-2026-12-27/"
-                    },
-                    {
                       "label": "AEPD · November 2026 report",
                       "href": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Mistral AI"
+              },
+              "title": "Mistral says an intruder accessed some Vibe sandboxes and may have taken customer code",
+              "meta": "SecurityWeek · The Hacker News · brechas.es · Dec 24–28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Mistral AI is notifying customers that an unidentified intruder accessed a limited number of cloud sandboxes used by its Vibe coding and productivity tools, SecurityWeek and The Hacker News reported. The affected sandboxes were created on Nov 3 and 4 and were active during the attack; Mistral said data submitted to Vibe after Nov 4 was not exposed."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The company told customers it could not confirm precisely what data was in each sandbox or what was copied. Depending on use, it may have included source code from GitHub repositories, files uploaded to Vibe and the content and history of Vibe sessions. Mistral said the access was contained within a few hours, revoked stolen system credentials and decommissioned the affected sandboxes. It did not disclose how the attacker got in, when it detected the intrusion or how many customers were affected. Mistral began notifying affected customers on Dec 24 and confirmed the incident to AFP on Sunday. brechas.es listed the case on Dec 24 at high risk, citing code, files and keys."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Mistral said an intruder accessed a limited number of Vibe sandboxes created on Nov 3–4**; later data was not exposed",
+                    "**Possible exposure included GitHub source code, uploaded files and Vibe session histories**, the company told customers",
+                    "**Mistral said it contained the access within hours**, revoked stolen credentials and decommissioned the sandboxes",
+                    "**It did not say how many customers were affected**; brechas.es listed the case on Dec 24 at high risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 28",
+                      "href": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+                    },
+                    {
+                      "label": "The Hacker News · Dec 28",
+                      "href": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+                    },
+                    {
+                      "label": "brechas.es · Mistral",
+                      "href": "https://brechas.es/brecha/mistral-2026-12-24/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Vodafone UK"
+              },
+              "title": "Vodafone says a cyberattack hit parts of its UK digital business",
+              "meta": "SecurityWeek / AP · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Vodafone said on Sunday that some parts of its digital activities were hit by a cyberattack last week, while its communications services were not affected. The company detected unauthorised access to limited parts of its digital environment on Dec 22 and took affected services offline; it said it had seen no further suspicious activity since."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Vodafone said \"limited information\" about some customers was accessed and that affected users were notified by email on Sunday. Authorities and regulators were notified. Vodafone merged with Three last year to form VodafoneThree, Britain's biggest mobile network with about 28 million customers. AP noted the incident was the latest in a series of UK cyberattacks and that the Information Commissioner's Office said Britain was on track for its worst year for cyberattacks."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Vodafone said parts of its digital activities were hit by a cyberattack**; communications services were not affected",
+                    "**It detected unauthorised access to limited parts of its digital environment on Dec 22** and took affected services offline",
+                    "**Vodafone said limited information about some customers was accessed** and those affected were emailed on Sunday",
+                    "**Authorities and regulators were notified**; VodafoneThree has about 28 million UK customers"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek / AP · Dec 28",
+                      "href": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
                     }
                   ]
                 }
@@ -4426,43 +4677,43 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "At 14:15 CET on Dec 28, Cuba condemned the US strike on Havana's port and said one person was injured, while Washington said no further strikes were planned unless Cuba retaliates. Gaza's Health Ministry put the war's death toll at 75,000 as Israel's new government pressed on with military operations. Russian strikes killed four people in Ukraine and cut power in Kyiv before the next holiday truce. US futures fell after the Cuba strike and as chip stocks slipped, with Trump letting the chip export bill become law on Jan 1. OpenAI posted manuscripts claiming a proof of the full BSD conjecture while an independent Lean check continued; China's first comprehensive AI law got its first reading; and brechas.es rose to 576 entries with a new Fnac notice.",
+      "intro": "At 18:15 CET on Dec 28, Cuba severed diplomatic relations with the US and said it would answer any new attack, while Trump said Rubio would hold talks with Cuban leaders and warned the US was \"not finished\" if they did not comply. France and the UN said the strikes violated international law, and Germany, the UK, Canada and Mexico raised concerns. Gaza's Health Ministry put the war's death toll at 75,000, and Russian strikes killed four people in Ukraine before the next holiday truce. US stocks fell after the strike and as chip shares slid. OpenAI posted manuscripts claiming a proof of the full BSD conjecture while an independent Lean check continued; China's first comprehensive AI law got its first reading; and brechas.es rose to 579 entries, adding Alstom, Elestio and TDTprofesional alongside Fnac.",
       "takeaways": [
         {
           "num": "1",
-          "title": "Cuba calls the US strike on Havana 'cowardly' and says one person was injured",
+          "title": "Cuba severs ties with the US after the Havana strike and warns of a response to any new attack",
           "tag": "Cuba",
-          "text": "Trump said the US launched a precision strike at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme, destroying a military facility and naval shipyard in Havana's port. Hegseth said F-35 jets under Southern Command carried out the operation and warned that retaliation would meet overwhelming force. US officials told CBS and CNN the strike hit four warehouse units, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates; ABC sources said Washington warned senior Cuban leaders in advance. Diaz-Canel called the attack \"a limited but completely unjustified attack\" and \"cowardly\", said one person was injured, rejected the US justification as \"utterly slanderous and false\" and said Cuba's armed forces were fully combat-ready while Havana would seek to avoid escalation. [CNN · live · Dec 28](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk) · [Guardian · live · Dec 28](https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates) · [BBC · live · Dec 28](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [DW · Dec 28](https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551)"
+          "text": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. Trump said the strike at 02:00 EST (07:00 GMT) destroyed Cuba's offensive drone and missile programme, and Hegseth said F-35 jets under Southern Command carried it out. US officials told CBS and CNN the strike hit four warehouse units, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates. At a press conference at Mar-a-Lago, Trump warned that retaliation would bring a \"crippling, devastating, and overwhelming attack\" and said Rubio would hold talks with senior Cuban leaders on Monday and Tuesday; he warned that if they \"don't come up with the right answers, we're not finished\". Diaz-Canel called the attack \"a limited but completely unjustified attack\" and said one person was injured; Foreign Minister Bruno Rodriguez declared diplomatic relations with the US severed. Macron and UN Secretary-General Antonio Guterres said the strikes violated international law, while Germany, the UK, Canada and Mexico raised concerns and Colombia and Argentina backed the US. [Al Jazeera · Cuba cuts ties · Dec 28](https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks) · [BBC · Macron and UN · Dec 28](https://www.bbc.com/news/articles/ckeddn7gq3d1o) · [DW · live · Dec 28](https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551) · [CNN · live · Dec 28](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)"
         },
         {
           "num": "2",
           "title": "Gaza's death toll reaches 75,000 as Israel presses on and the Houthis escalate",
           "tag": "Gaza & Middle East",
-          "text": "Gaza's Health Ministry said 75,000 Palestinians had been killed since Oct 7, 2023, including 1,850 since the October 2025 ceasefire and 84 since Prime Minister Gadi Eisenkot's government took office on Dec 10. It identified the 75,000th fatality as Anwar Abu Riala, a 43-year-old nurse shot in northern Gaza City. Eisenkot's government says it will cooperate with the 20-point US ceasefire plan but has said Hamas must disarm and Gaza be demilitarised within 18 months. In Israel, Eisenkot vowed a \"firm hand\" after anti-government protests in Tel Aviv turned violent for a third weekend, with more than 100 arrests. In Lebanon, three blasts hit Beirut's southern suburbs two days after Israel killed Hezbollah commander Mohammad Ali Sharaf; a Hezbollah MP blamed a shoe factory accident. Yemen's Houthis claimed attacks on Saudi power stations, Jeddah port and a military headquarters in Jazan, and the Saudi-led coalition vowed a firm response. [AP · Gaza · Dec 28](https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425) · [AP · Mideast · Dec 27–28](https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f) · [Al Jazeera · Beirut · Dec 28](https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs) · [Xinhua · Houthis · Dec 28](https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html) · [SPA · Dec 27](https://www.spa.gov.sa/en/N2765962)"
+          "text": "Gaza's Health Ministry said 75,000 Palestinians had been killed since Oct 7, 2023, including 1,850 since the October 2025 ceasefire and 84 since Prime Minister Gadi Eisenkot's government took office on Dec 10. It identified the 75,000th fatality as Anwar Abu Riala, a 43-year-old nurse shot in northern Gaza City. Eisenkot's government says it will cooperate with the 20-point US ceasefire plan but has said Hamas must disarm and Gaza be demilitarised within 18 months. In Israel, Eisenkot vowed a \"firm hand\" after anti-government protests in Tel Aviv turned violent for a third weekend, with more than 100 arrests. In Lebanon, three blasts hit Beirut's southern suburbs two days after Israel killed Hezbollah commander Mohammad Ali Sharaf; a Hezbollah MP blamed a shoe factory accident. Crowds attended Sharaf's funeral in Beirut on Sunday, where Hezbollah's Ali Damous warned the killing \"opens a new phase\" and Lebanese President Joseph Aoun called it \"unacceptable\". Yemen's Houthis claimed attacks on Saudi power stations, Jeddah port and a military headquarters in Jazan, and the Saudi-led coalition vowed a firm response. [AP · Gaza · Dec 28](https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425) · [AP · Mideast · Dec 27–28](https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f) · [Al Jazeera · Beirut · Dec 28](https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs) · [BBC · Hezbollah funeral · Dec 27](https://www.bbc.com/news/articles/cw5yy4l24873o) · [Xinhua · Houthis · Dec 28](https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html)"
         },
         {
           "num": "3",
-          "title": "Russian strikes kill four in Ukraine as markets weigh the Cuba strike and chip law",
+          "title": "Russian strikes kill four in Ukraine as US stocks fall on the Cuba strike and chip losses",
           "tag": "Ukraine & markets",
-          "text": "Russian strikes killed four people in Ukraine on Monday, three in Zaporizhzhia and one in the Zhytomyr region, and DTEK reported blackouts in Kyiv and parts of the surrounding region. Lavrov told TASS Russia would not agree to a permanent ceasefire, while Zelensky warned of possible massive strikes before New Year's Eve; the next US-brokered truce is due from Dec 31 to Jan 2. In markets, Dow futures fell 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1% at 13:37 CET after the Cuba strike and as chip stocks slid. Brent crude rose 0.4% to $81.21 a barrel at 04:23 ET after spiking above $82. Trump said he would not sign the Export Controls Modernization Act but would let it become law on Jan 1; Nvidia slid more than 2% premarket. [AP · Ukraine · Dec 28](https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01) · [TASS · Dec 28](https://tass.com/politics/2241843) · [CNBC · markets · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [AP · chip bill · Dec 28](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d)"
+          "text": "Russian strikes killed four people in Ukraine on Monday, three in Zaporizhzhia and one in the Zhytomyr region, and DTEK reported blackouts in Kyiv and parts of the surrounding region. Lavrov told TASS Russia would not agree to a permanent ceasefire, while Zelensky warned of possible massive strikes before New Year's Eve; the next US-brokered truce is due from Dec 31 to Jan 2. In markets, US stocks fell after the Cuba strike and as chip shares slid. At 12:15 ET (18:15 CET), the S&P 500 was down 0.3% at 7,407.04, the Nasdaq Composite was down 0.7% at 25,022.41 and the Dow Jones Industrial Average was down 0.1% at 50,507.07. Nvidia fell more than 1% and Micron about 3%; memory stocks also reacted to a Pentagon notice that removes China's CXMT from the 1260H list. WTI crude was down 1.8% at $79.48 a barrel, gold fell 1.2% to $3,603.60 and bitcoin dropped 3.2% to $48,561.01, while the 10-year Treasury yield held at 5.03%. The Dallas Fed manufacturing index jumped to 20.2, above forecasts. Trump said he would not sign the Export Controls Modernization Act but would let it become law on Jan 1. [AP · Ukraine · Dec 28](https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01) · [TASS · Dec 28](https://tass.com/politics/2241843) · [Yahoo Finance · markets · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html) · [CNBC · markets · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [AP · chip bill · Dec 28](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d)"
         },
         {
           "num": "4",
-          "title": "AI policy, a contested proof claim and fresh breach disclosures",
+          "title": "AI policy, a contested proof claim and new breach disclosures",
           "tag": "AI & cyber",
-          "text": "China's draft AI law had its first reading with six chapters and 81 articles and a proposed tiered regulatory system, but it is not law. OpenAI posted eight manuscripts claiming a proof of the strong Birch and Swinnerton-Dyer conjecture and a Lean 4 formalisation; an independent check by Michael Rubinstein reported all 18,108 modules compiled and three external checkers accepted the export, but post-build replay, Comparator and kernel checks were still running at 13:19 UTC on Dec 28. Anthropic's Addy Osmani said a hidden Claude Desktop device-check test was turned off, and Google added Gemini safeguards against helping break widely used encryption. Singapore charged Megaspeed over 576 Nvidia-chip servers worth about $161.8 million. In security, brechas.es rose to 576 entries with a new Fnac notice; Blackboard took its learning platform offline worldwide after a breach; Rogers disclosed a second breach in 2026; PaperCut warned of AI-assisted zero-day attacks; Spark NZ said about 85,000 customers' data was accessed; and a South Korean lawmaker said a vendor breach exposed Samsung employee data. [Reuters · China AI · Dec 28](https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28) · [OpenAI math](https://github.com/openai/math) · [Independent check · Dec 28](https://mrubinst.github.io/openai-bsd-lean-check) · [SecurityWeek · Blackboard · Dec 28](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage) · [brechas.es · Fnac](https://brechas.es/brecha/fnac-2026-12-28/) · [NZ Herald · Spark · Dec 28](https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/)"
+          "text": "China's draft AI law had its first reading with six chapters and 81 articles and a proposed tiered regulatory system, but it is not law. OpenAI posted eight manuscripts claiming a proof of the strong Birch and Swinnerton-Dyer conjecture and a Lean 4 formalisation; an independent check by Michael Rubinstein reported all 18,108 modules compiled with no errors and three external checkers accepted the export, while post-build replay, Comparator and kernel checks were still running at 17:14 UTC on Dec 28. Singapore charged Megaspeed over 576 Nvidia-chip servers worth about $161.8 million. In security, brechas.es rose to 579 entries and added Alstom, Elestio and TDTprofesional alongside Fnac; Mistral disclosed that an intruder accessed some Vibe sandboxes; Vodafone said parts of its UK digital business were hit by a cyberattack; Blackboard took its learning platform offline worldwide; Rogers disclosed a second breach in 2026; PaperCut warned of AI-assisted zero-day attacks; Spark NZ said about 85,000 customers' data was accessed; and a South Korean lawmaker said a vendor breach exposed Samsung employee data. [Reuters · China AI · Dec 28](https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28) · [OpenAI math](https://github.com/openai/math) · [Independent check · Dec 28](https://mrubinst.github.io/openai-bsd-lean-check) · [SecurityWeek · Mistral · Dec 28](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) · [brechas.es · brechas](https://brechas.es/) · [SecurityWeek · Vodafone · Dec 28](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 28:** US cash stock and bond markets were due to reopen at 15:30 CET for the final trading week of 2026; watch chip stocks after Trump let the export bill become law and Megaspeed was charged. PaperCut planned fixes for PaperCut NG/MF at 23:00 UTC and said servers should stay offline until then. OpenAI's independent Lean check continued, with full post-build verification estimated at 12–24+ hours.",
-          "**Dec 29:** NASA planned US Spacewalk 104 no earlier than 7:30 a.m. EST to connect four fluid lines on the spare ISS cooling pump and move the failed pump to permanent storage. The Artemis III short stack rollout to Pad 39B began on Dec 28 and could take up to 12 hours.",
-          "**Dec 30:** The FOMC releases minutes of its Dec 9 meeting, when it raised rates to 4.00%–4.25%. Watch for detail on the inflation outlook after November PCE inflation of 3.8%.",
+          "**Dec 28:** Rubio was due to hold talks with senior Cuban leaders on Dec 28–29 after Cuba severed diplomatic ties. US markets close at 21:00 CET. PaperCut planned fixes for PaperCut NG/MF at 23:00 UTC and said servers should stay offline until then. OpenAI's independent Lean check continued, with full completion estimated at 12–24+ hours.",
+          "**Dec 29:** NASA planned US Spacewalk 104 no earlier than 7:30 a.m. EST to connect four fluid lines on the spare ISS cooling pump and move the failed pump to permanent storage. A Pentagon notice due for publication on Dec 29 was set to remove China's CXMT from the 1260H list. The Artemis III short stack rollout to Pad 39B began on Dec 28 and could take up to 12 hours.",
+          "**Dec 30:** The FOMC releases minutes of its Dec 9 meeting, when it raised rates to 4.00%–4.25%. Watch for detail on the inflation outlook after November PCE inflation of 3.8%. brechas.es and regulators may add detail on the Alstom, Elestio, TDTprofesional, Fnac, Mistral and Vodafone cases.",
           "**Dec 31–Jan 2, then Jan 6–8:** The next two US-brokered Ukraine truce windows are due around New Year and Orthodox Christmas. Lavrov has ruled out a permanent ceasefire and Zelensky warned of possible massive strikes before New Year. Watch whether the pauses hold and whether strikes on energy infrastructure continue.",
           "**Jan 1 and Jan 6–7:** The chip export law is due to take effect on Jan 1 without Trump's signature; China has threatened countermeasures. NASA's Artemis III tanking test is set for Jan 6 at 7 a.m. EST, with a news conference on Jan 7. China's legislature session runs through Dec 31 after the draft AI law's first reading.",
-          "**Ongoing and by March 2027:** brechas.es updates after reaching 576 entries; patching for PaperCut, Cacti, ActiveMQ, HaloPSA, Vim, ServiceNow, CatDV and Movable Type; entries marked \"Alcance por confirmar\" such as ADT and Blackboard remain open. UN agencies project famine in Nyirol, Uror and Akobo West in South Sudan's Jonglei State by March, with 8.7 million people projected to face crisis hunger or worse by July."
+          "**Ongoing and by March 2027:** brechas.es updates after reaching 579 entries; patching for PaperCut, Cacti, ActiveMQ, HaloPSA, Vim, ServiceNow, CatDV and Movable Type; entries marked \"Alcance por confirmar\" such as ADT and Blackboard remain open. UN agencies project famine in Nyirol, Uror and Akobo West in South Sudan's Jonglei State by March, with 8.7 million people projected to face crisis hunger or worse by July."
         ]
       }
     },
@@ -4470,13 +4721,13 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, Wired, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 14:15 CET on Dec 28, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Cuba details come from CNN, the Guardian, BBC, DW, ABC News, CNA and CNBC, with statements by Trump, Defence Secretary Pete Hegseth, Cuban President Miguel Diaz-Canel, Cuba's foreign ministry, US officials cited by CBS News and CNN, and ABC sources attributed to them. Gaza details come from AP, WTOP and WAFA, with Health Ministry figures, statements by Israeli officials and Foreign Minister Yair Lapid, and comments by Egypt attributed to those sources; the Health Ministry is part of the Hamas-led government and its counts do not distinguish civilians from militants. Ukraine details come from AP, BBC, TASS, Al Jazeera, The Hindu and Reuters syndication, with statements by Ukrainian regional officials, DTEK, Volodymyr Zelensky, Sergei Lavrov, Russia's defence ministry and Bryansk Governor Egor Kovalchuk attributed to them; Ukrainian and Russian strike claims were not independently verified. Hasina details come from BBC, Al Jazeera, DW and Reuters, with statements by Sheikh Hasina, prosecutor Aminul Islam and Bangladeshi authorities attributed to them. Houthi and Saudi details come from Xinhua, Reuters syndication, SPA and Arab News; the Houthi claims could not be independently verified, and the coalition confirmed an attack on a transformer at a Jeddah substation.",
-        "Lebanon details come from Al Jazeera and AP, with statements by Hezbollah MP Ibrahim al-Mousawi, Lebanese security sources, the Lebanese army and Israeli army sources; the cause of the Beirut blasts was attributed to Lebanese officials and was not independently determined. Israel protest details come from AP, CNN, the Guardian and Al Jazeera, with police figures and statements by Gadi Eisenkot, Yair Golan and Benjamin Netanyahu attributed to them. Serbia details come from BBC, Al Jazeera and AP, with CRTA preliminary results, Student List claims and comments by Radomir Saicic and Ursula von der Leyen attributed to them. Germany details come from the city of Leverkusen, Reuters and SCMP/dpa; the cause of the collapse had not been established. Chad details come from Al Jazeera, the Guardian, AP and Reuters syndication, with army statements and comments by Chad's president, the African Union and Emmanuel Macron attributed to them. Mozambique details come from AP, ABC News and Observador/Lusa, with police statements and comments by Archbishop Inácio Saúre attributed to them. Nigeria and Cameroon details come from Al Jazeera, AP and BBC, with statements by police, state governors, Cameroon's communications minister, President Paul Biya and Tiakola's label attributed to them. Ebola details come from NPR/AP, Al Jazeera and PBS/AP, with Congo Health Ministry figures and comments by health agencies attributed to them; the outbreak is caused by the Bundibugyo virus. Brazil fire details come from BBC, AP, Al Jazeera and O Globo, with local government, fire department and state officials attributed to them. Other global coverage draws on BBC, Al Jazeera, AP, DW, UN News, Reuters and other outlets linked on the cards.",
-        "Market data are information only and not investment advice. US cash stock and bond markets were closed from the Dec 24 close through the weekend and were due to reopen on Dec 28; the S&P 500, Nasdaq, Dow and Treasury levels in the snapshot are from the Dec 24 close, while futures, oil, European and Asian market levels were captured on Dec 28 from CNBC's live markets coverage and AP via Barchart. The Federal Reserve, inflation and billionaire-survey details come from CNBC and Al Jazeera, with the UBS survey of 111 billionaires published on Dec 3; the survey and wealth-manager comments are dated context.",
-        "AI coverage draws on Reuters, Xinhua, SCMP, OpenAI, BBC, Al Jazeera, CNBC, TechCrunch, The Next Web, Cybernews, Neowin and GitHub. China's draft AI law details come from Reuters, Xinhua and SCMP; a first reading does not make the proposal law. The BSD conjecture manuscripts and Lean formalisation are OpenAI's own repository; the independent check page is run by Michael Rubinstein at the University of Waterloo and reported post-build verification as still running at 13:19 UTC on Dec 28, so the proof has not been certified here. Anthropic's comments on the Claude Desktop device check come from Addy Osmani's posts on X and reporting by Cybernews and Neowin; Anthropic has not published a formal notice confirming the field list or number of accounts checked. The chip export bill details come from BBC, Al Jazeera, CNBC, AP and TechCrunch; reports by Axios and The Wall Street Journal about Trump's private text messages were cited by those outlets and not independently verified by the BBC. Megaspeed details come from BBC, Al Jazeera, CNBC and Singapore Police Force statements; the company has not responded publicly to the charges described. OpenAI's account of the EIM-1 agents is the company's own report, and comments by outside researchers quoted by Al Jazeera and TechCrunch are attributed to them. Google's Gemini cryptography changes are attributed to Google DeepMind via TechCrunch and The Next Web. Software coverage draws on the OpenBSD Journal and the OpenBSD commit, GitHub's changelog and blog, InfoQ, the Rust Blog and Node.js. Levent Alpöge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here; AWS, Aeneas, Signal Shot and other formal-verification projects are cited as examples by InfoQ. OpenFrogNano-4B benchmarks are Tiiny's self-reported figures or third-party video results, and the HashiCorp details come from Aikido Security's research and HashiCorp's bulletins as reported by InfoQ.",
-        "Space and fusion coverage draws on NASA, Space.com, Fusion Industry, ESA and the publishers linked on each card. NASA said the Artemis III short stack began rolling to Pad 39B shortly after 6 a.m. EST on Dec 28; rollout timing and the Jan 6 tanking test are NASA schedules that can change. Spacewalk details come from NASA's Dec 27 updates; Moon Base contract values and dates are from NASA's Dec 21 release; ESA's €260 million reallocation was agreed at the Dec 15 ministerial meeting and reported by Space.com on Dec 24. Fusion coverage draws on Fusion Industry's Dec 28 reports based on the 2021 IMAT neutron study and 2022 X-ray study of DEMO divertor prototypes, and on JET and MAST experiments; the studies examined different specimens, JET's wave measurement does not establish power-plant heat loads, and MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award; EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measured results.",
-        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others linked on the cards. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 14:15 CET on Dec 28 and showed 576 documented breaches, 393 companies and 121 institutions, with a risk breakdown of 69 very high, 269 high, 233 medium and 5 low, up from 571 entries on Dec 27. CISA's KEV catalog showed 1,867 entries at 14:15 CET on Dec 28. Blackboard details come from SecurityWeek and Blackboard's updates, with the case also listed by brechas.es on Dec 26; Rogers details come from SecurityWeek and Global News; PaperCut details come from SecurityWeek and PaperCut's advisory, and the company said Anthropic's researchers identified and reported the exploit chains; Spark details come from NZ Herald and Spark's statements; Samsung details come from Reuters via The Straits Times and a South Korean lawmaker's remarks citing the government cybersecurity agency. India bank details come from DW and statements by Saraswat Bank and Axis Bank; ScyllaDB details come from SecurityWeek and NebuSec; Hunt.io's AI-assisted campaign findings are attributed to Hunt.io via SecurityWeek; Omaha and MoneyGram details come from The Record and the cited statements and consent order."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Yahoo Finance, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, Wired, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 18:15 CET on Dec 28, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Cuba details come from Al Jazeera, BBC, CNN, the Guardian, DW, ABC News, CNA and CNBC, with statements by Trump, Defence Secretary Pete Hegseth, Cuban President Miguel Diaz-Canel, Foreign Minister Bruno Rodriguez and Cuba's foreign ministry, and comments by Emmanuel Macron, UN Secretary-General Antonio Guterres, the German government, the UK Foreign Office, Canada's Mark Carney, other governments and US officials cited by CBS News and CNN attributed to them. Gaza details come from AP, WTOP and WAFA, with Health Ministry figures, statements by Israeli officials and Foreign Minister Yair Lapid, and comments by Egypt attributed to those sources; the Health Ministry is part of the Hamas-led government and its counts do not distinguish civilians from militants. Ukraine details come from AP, BBC, TASS, Al Jazeera, The Hindu and Reuters syndication, with statements by Ukrainian regional officials, DTEK, Volodymyr Zelensky, Sergei Lavrov, Russia's defence ministry and Bryansk Governor Egor Kovalchuk attributed to them; Ukrainian and Russian strike claims were not independently verified. Hasina details come from BBC, Al Jazeera, DW and Reuters, with statements by Sheikh Hasina, prosecutor Aminul Islam and Bangladeshi authorities attributed to them. Houthi and Saudi details come from Xinhua, Reuters syndication, SPA and Arab News; the Houthi claims could not be independently verified, and the coalition confirmed an attack on a transformer at a Jeddah substation.",
+        "Lebanon details come from Al Jazeera, AP and BBC, with statements by Hezbollah MP Ibrahim al-Mousawi, Hezbollah's Ali Damous, Lebanese President Joseph Aoun, Lebanese security sources, the Lebanese army and Israeli army sources; the cause of the Beirut blasts was attributed to Lebanese officials and was not independently determined. Israel protest details come from AP, CNN, the Guardian and Al Jazeera, with police figures and statements by Gadi Eisenkot, Yair Golan and Benjamin Netanyahu attributed to them. Serbia details come from BBC, Al Jazeera and AP, with CRTA preliminary results, Student List claims and comments by Radomir Saicic and Ursula von der Leyen attributed to them. Germany details come from DW, the city of Leverkusen, Reuters and SCMP/dpa; the two deaths were confirmed by fire officers to WDR and the cause of the collapse had not been established. Chad details come from Al Jazeera, the Guardian, AP and Reuters syndication, with army statements and comments by Chad's president, the African Union and Emmanuel Macron attributed to them. Mozambique details come from AP, ABC News and Observador/Lusa, with police statements and comments by Archbishop Inácio Saúre attributed to them. Nigeria and Cameroon details come from Al Jazeera, AP and BBC, with statements by police, state governors, Cameroon's communications minister, President Paul Biya and Tiakola's label attributed to them. Ebola details come from NPR/AP, Al Jazeera and PBS/AP, with Congo Health Ministry figures and comments by health agencies attributed to them; the outbreak is caused by the Bundibugyo virus. Brazil fire details come from BBC, AP, Al Jazeera and O Globo, with local government, fire department and state officials attributed to them. Other global coverage draws on BBC, Al Jazeera, AP, DW, UN News, Reuters and other outlets linked on the cards.",
+        "Market data are information only and not investment advice. Snapshot quotes for the S&P 500, Nasdaq Composite, Dow Jones Industrial Average, 10-year Treasury yield, WTI crude, gold and bitcoin were captured at 18:15 CET (12:15 ET) on Dec 28 from Yahoo Finance's live market page, with intraday moves and the Dallas Fed reading from CNBC's live coverage and Yahoo Finance's live blog; the Dec 24 closes are from CNBC. Brent's move is described as CNBC reported it. The Federal Reserve, inflation and billionaire-survey details come from CNBC and Al Jazeera, with the UBS survey of 111 billionaires published on Dec 3; the survey and wealth-manager comments are dated context.",
+        "AI coverage draws on Reuters, Xinhua, SCMP, OpenAI, BBC, Al Jazeera, CNBC, TechCrunch, The Next Web, Cybernews, Neowin and GitHub. China's draft AI law details come from Reuters, Xinhua and SCMP; a first reading does not make the proposal law. The BSD conjecture manuscripts and Lean formalisation are OpenAI's own repository; the independent check page is run by Michael Rubinstein at the University of Waterloo and reported post-build verification as still running at 17:14 UTC on Dec 28, so the proof has not been certified here. Anthropic's comments on the Claude Desktop device check come from Addy Osmani's posts on X and reporting by Cybernews and Neowin; Anthropic has not published a formal notice confirming the field list or number of accounts checked. The chip export bill details come from BBC, Al Jazeera, CNBC, AP and TechCrunch; reports by Axios and The Wall Street Journal about Trump's private text messages were cited by those outlets and not independently verified by the BBC. Megaspeed details come from BBC, Al Jazeera, CNBC and Singapore Police Force statements; the company has not responded publicly to the charges described. OpenAI's account of the EIM-1 agents is the company's own report, and comments by outside researchers quoted by Al Jazeera and TechCrunch are attributed to them. Google's Gemini cryptography changes are attributed to Google DeepMind via TechCrunch and The Next Web. Software coverage draws on the OpenBSD Journal and the OpenBSD commit, GitHub's changelog and blog, InfoQ, the Rust Blog, Node.js, Grab's engineering blog and Uber's blog. Levent Alpöge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here; AWS, Aeneas, Signal Shot and other formal-verification projects are cited as examples by InfoQ. OpenFrogNano-4B benchmarks are Tiiny's self-reported figures or third-party video results, and the HashiCorp details come from Aikido Security's research and HashiCorp's bulletins as reported by InfoQ.",
+        "Space and fusion coverage draws on NASA, Space.com, Fusion Industry, ESA and the publishers linked on each card. NASA said the Artemis III short stack began rolling to Pad 39B shortly after 6 a.m. EST on Dec 28; rollout timing and the Jan 6 tanking test are NASA schedules that can change. Spacewalk details come from NASA's Dec 27 updates; Moon Base contract values and dates are from NASA's Dec 21 release; ESA's €260 million reallocation was agreed at the Dec 15 ministerial meeting and reported by Space.com on Dec 24. Fusion coverage draws on Fusion Industry's Dec 28 reports based on the 2021 IMAT neutron study and 2022 X-ray study of DEMO divertor prototypes, on JET and MAST experiments, and on High-Field Technology's Dec 23 announcement about Blue Star Fusion, which is a partner statement and has not demonstrated all-magnet operation or power generation; the studies examined different specimens, JET's wave measurement does not establish power-plant heat loads, and MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award; EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measured results.",
+        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others linked on the cards. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 18:15 CET on Dec 28 and showed 579 documented breaches, 396 companies and 121 institutions, with a risk breakdown of 69 very high, 272 high, 233 medium and 5 low, up from 576 entries at 14:15 CET. Its Dec 28 entries for Alstom, Elestio and TDTprofesional summarize emailed notices and registry wording and are attributed to brechas.es; the registry says it has not found public notices from Alstom, Elestio or TDTprofesional on their websites. CISA's KEV catalog showed 1,867 entries at 18:15 CET on Dec 28. Mistral details come from SecurityWeek, The Hacker News and brechas.es; Mistral's customer notice is the source for the possible exposed data and the company has not disclosed how many customers were affected. Vodafone details come from SecurityWeek's report of Associated Press reporting, with the company's statements attributed to it. Blackboard details come from SecurityWeek and Blackboard's updates, with the case also listed by brechas.es on Dec 26; Rogers details come from SecurityWeek and Global News; PaperCut details come from SecurityWeek and PaperCut's advisory, and the company said Anthropic's researchers identified and reported the exploit chains; Spark details come from NZ Herald and Spark's statements; Samsung details come from Reuters via The Straits Times and a South Korean lawmaker's remarks citing the government cybersecurity agency. India bank details come from DW and statements by Saraswat Bank and Axis Bank; ScyllaDB details come from SecurityWeek and NebuSec; Hunt.io's AI-assisted campaign findings are attributed to Hunt.io via SecurityWeek; Omaha and MoneyGram details come from The Record and the cited statements and consent order."
       ]
     }
   ]
