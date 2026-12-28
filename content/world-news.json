@@ -7,7 +7,7 @@
     "subtitle": "December 28, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-28 · 09:15 CET"
+        "text": "Updated 2026-12-28 · 14:15 CET"
       }
     ]
   },
@@ -16,30 +16,26 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories to start the final Monday of 2026; open the source links for the original reporting.",
+      "subtitle": "Six stories from the final Monday of 2026, updated at 14:15 CET; open the source links for the original reporting.",
       "tile_layout": "direct",
       "tiles": [
         {
           "status": "live",
           "label": "Cuba strike",
-          "title": "US strikes Havana port facility, Trump says; Cuba has not commented",
-          "text": "Trump said the US launched a \"precision strike\" at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme and destroyed a military facility and naval shipyard in Havana's port. Defence Secretary Pete Hegseth said F-35 jets under Southern Command carried out the operation and warned Cuba against retaliation. US officials told CBS the strike hit four warehouse units and was limited, with no further strikes planned. Cuba had no immediate comment.",
+          "title": "Cuba says one person was injured in the US strike on Havana and calls it 'cowardly'",
+          "text": "US forces struck a military facility and naval shipyard in Havana's port at 02:00 EST (07:00 GMT) on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. Trump said the strike destroyed Cuba's offensive drone and missile programme; Hegseth said F-35 jets under Southern Command carried it out. Cuban President Miguel Diaz-Canel said one person was injured, a small fire was put out and Cuba would do everything possible to avoid escalation while warning it would respond to any aggression. He called the US pretext 'slanderous and false'. US officials told CBS and CNN the strike hit four warehouse units, was limited and that no further strikes were planned unless Cuba retaliates; ABC sources said Washington warned senior Cuban leaders in advance.",
           "links": [
             {
-              "label": "BBC · live · Dec 28",
-              "href": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+              "label": "CNN · live · Dec 28",
+              "href": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
             },
             {
-              "label": "Al Jazeera · Dec 28",
-              "href": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+              "label": "Guardian · live · Dec 28",
+              "href": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
             },
             {
-              "label": "CNBC · Dec 28",
-              "href": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
-            },
-            {
-              "label": "Reuters · Dec 28",
-              "href": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+              "label": "DW · live · Dec 28",
+              "href": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551"
             }
           ],
           "image": {
@@ -51,82 +47,40 @@
         },
         {
           "status": "live",
-          "label": "Serbia election",
-          "title": "Serbia's Student List wins presidency as Saicic takes more than 83%",
-          "text": "Radomir Saicic, a 65-year-old organic chemistry professor with no elected experience, won Sunday's presidential election and ended Aleksandar Vucic's 14 years in power. CRTA preliminary results gave Saicic 83.7%, with turnout at 33.2%; the Student List claimed 86.6%, while Al Jazeera cited an electoral commission figure of 84.7%. Outgoing Interior Minister Ivica Dacic took 9.2% and businessman Bogoljub Karic 4.1%. Vucic's SNS boycotted the vote.",
+          "label": "Gaza toll",
+          "title": "Gaza's Health Ministry puts the war's death toll at 75,000 as Israeli operations continue",
+          "text": "The Hamas-run ministry said Monday that 75,000 Palestinians have been killed since Oct 7, 2023, when the Hamas-led attack on Israel killed about 1,200 people and took 251 hostages. The ministry does not distinguish civilians from militants but says women and children are about half the dead; UN agencies and independent experts regard its records as generally reliable. It said 1,850 Palestinians have been killed since the October 2025 ceasefire and 84 since Prime Minister Gadi Eisenkot's government took office on Dec 10. Israel says it targets militants and responds to ceasefire violations. The 75,000th fatality was Anwar Abu Riala, a 43-year-old nurse shot on Monday in northern Gaza City, according to the ministry.",
           "links": [
             {
-              "label": "BBC · Dec 28",
-              "href": "https://www.bbc.com/news/articles/cw2447qzr0vro"
+              "label": "AP · Dec 28",
+              "href": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425"
             },
             {
-              "label": "Al Jazeera · Dec 28",
-              "href": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+              "label": "WTOP / AP · Dec 28",
+              "href": "https://wtop.com/national/2026/12/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
             },
             {
-              "label": "AP · Dec 27",
-              "href": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+              "label": "WAFA · Dec 28",
+              "href": "http://english.wafa.ps/Pages/Details/178222"
             }
           ],
           "image": {
             "type": "image",
-            "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440",
-            "alt": "Radomir Saicic waves to supporters while leaving the Student List campaign headquarters after winning Serbia's presidential election in Belgrade on December 27, 2026.",
-            "caption": "Al Jazeera · Dec 28"
+            "src": "https://wtop.com/wp-content/uploads/2026/12/APTOPIX_Israel_Palestinians_Gaza__561-scaled.jpg",
+            "alt": "The sun sets between buildings damaged during the Israel-Hamas war in Jabaliya, north of Gaza City, on Dec 27, 2026.",
+            "caption": "AP · Dec 28"
           }
-        },
-        {
-          "status": "live",
-          "label": "Bangladesh border",
-          "title": "Hasina is turned back at the Bangladesh border and says she will try again next month",
-          "text": "Sheikh Hasina, Bangladesh's ousted prime minister, was denied entry at the Petrapole crossing on Monday after arriving from India. She told reporters the gates were locked and blocked with containers, said she would announce another date, and pledged to try again next month. Bangladesh had warned she would be arrested immediately under a death sentence for crimes against humanity. Prosecutors said they would carry out the sentence if she crossed.",
-          "links": [
-            {
-              "label": "BBC · live · Dec 28",
-              "href": "https://www.bbc.com/news/live/ckjwwdlvpxzyt"
-            },
-            {
-              "label": "Al Jazeera · live · Dec 28",
-              "href": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-            },
-            {
-              "label": "DW · Dec 28",
-              "href": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572"
-            }
-          ],
-          "image": {
-            "type": "image",
-            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af39/live/c727ffe0-0285-11f2-8dd8-dfa8a1db2bdb.jpg",
-            "alt": "Ousted Bangladeshi Prime Minister Sheikh Hasina arrives at the Petrapole land port border crossing with Bangladesh amid tightened security as she returns home, in Petrapole, India, on December 28, 2026.",
-            "caption": "BBC · Dec 28"
-          }
-        },
-        {
-          "status": "live",
-          "label": "Germany collapse",
-          "title": "Four-storey building collapses in Leverkusen with 11 people missing",
-          "text": "A residential block collapsed in Leverkusen's Alkenrath district at about 03:33 local time on Monday, the city and fire brigade said. Eleven people were missing and one had been rescued; 15 people were registered at the building. Two adjoining houses were evacuated, and rescuers searched the rubble by hand after fires broke out in the debris. The cause was unknown, and neighbours reported loud bangs.",
-          "links": [
-            {
-              "label": "Stadt Leverkusen · Dec 28",
-              "href": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
-            },
-            {
-              "label": "Reuters · Dec 28",
-              "href": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/"
-            },
-            {
-              "label": "SCMP · Dec 28",
-              "href": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing"
-            }
-          ]
         },
         {
           "status": "live",
           "label": "Ukraine war",
-          "title": "Russia rejects a permanent ceasefire as strikes resume and Kyiv claims a domestic missile strike",
-          "text": "Foreign Minister Sergei Lavrov told TASS that Russia will not agree to a permanent ceasefire because Kyiv would use it to regroup. His remarks were released as Ukrainian officials reported deadly Russian strikes across 18 regions on Sunday, including one death in Kyiv and one in Kremenchuk. Zelensky said Ukraine struck a Russian electronics plant in Karachev using only Ukrainian cruise and ballistic missiles. The next US-brokered truce is due to run from Dec 31 to Jan 2.",
+          "title": "Russian strikes kill four and cut power in Kyiv days before the next truce",
+          "text": "Russia's bombing of Ukraine killed four people on Monday, officials said: a strike on a house in Zaporizhzhia killed three and an attack on transport infrastructure in Zhytomyr region killed one. DTEK said attacks caused blackouts in Kyiv and parts of the surrounding region, where power now runs only part of the day. Russia's defence ministry said air defences downed 198 Ukrainian drones overnight. The second of three US-brokered holiday truces is due from Dec 31 to Jan 2; Lavrov told TASS Russia would not agree to a permanent ceasefire, and Zelensky warned of possible massive strikes before New Year.",
           "links": [
+            {
+              "label": "AP · Dec 28",
+              "href": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01"
+            },
             {
               "label": "BBC · Dec 27",
               "href": "https://www.bbc.com/news/articles/cx2447z85m8do"
@@ -134,25 +88,51 @@
             {
               "label": "TASS · Dec 28",
               "href": "https://tass.com/politics/2241843"
-            },
-            {
-              "label": "Al Jazeera · Dec 27",
-              "href": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
             }
           ],
           "image": {
             "type": "image",
-            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-            "alt": "Ukraine's President Volodymyr Zelensky, dressed in black, stands in front of a flag with insignia flanked by two Ukrainian flags.",
-            "caption": "BBC · Dec 27"
+            "src": "https://th-i.thgim.com/public/incoming/5v3osu/article71864931.ece/alternates/LANDSCAPE_1200/2026-12-27T192852Z_1782209123_RC2GGPAZ4X3I_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
+            "alt": "Firefighters spray water on a burning apartment building hit by a Russian drone strike in Kyiv on Dec 27, 2026.",
+            "caption": "Reuters via The Hindu · Dec 27"
+          }
+        },
+        {
+          "status": "live",
+          "label": "Markets",
+          "title": "US futures slip after Cuba strike while chip stocks fall and oil rises",
+          "text": "At 13:37 CET, Dow futures fell 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1%, CNBC reported. Brent crude was at $81.21 a barrel at 04:23 ET (10:23 CET), up 0.4%, after spiking above $82 on the Cuba strike; Dutch TTF gas rose 2.6%. In Europe, the Stoxx 600 was up 0.13%, while London and Dublin were closed. Nvidia slid more than 2% premarket as Trump let the chip export bill become law without his signature; investors await FOMC minutes on Dec 30.",
+          "links": [
+            {
+              "label": "CNBC · live · Dec 28",
+              "href": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+            },
+            {
+              "label": "Yahoo Finance · Dec 28",
+              "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+            },
+            {
+              "label": "AP via Barchart · Dec 28",
+              "href": "https://www.barchart.com/story/news/9449371/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+            }
+          ],
+          "image": {
+            "type": "image",
+            "src": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080",
+            "alt": "Traders work on the floor of the New York Stock Exchange on Dec 14, 2026.",
+            "caption": "CNBC · Dec 28"
           }
         },
         {
           "status": "announced",
           "label": "Chip export law",
-          "title": "Trump declines to sign the chip export bill but lets it become law",
-          "text": "Trump said on Sunday he would not sign the Export Controls Modernization Act, passed by the House 331-0 and by the Senate through unanimous consent, but would let it become law without his signature. He called it harmful to US-China relations and referred to Taiwan as part of China in the same post, prompting a protest from Taipei. The law requires chip tracking, raises some export penalties and restricts chipmaking equipment sales; without a veto it takes effect after 10 days.",
+          "title": "Trump refuses to sign the chip export bill but lets it become law on Jan 1",
+          "text": "Trump said on Sunday he would not sign the Export Controls Modernization Act, passed by the House 331-0 and by the Senate through unanimous consent, but would let it become law without his signature. He called it harmful to US-China relations and referred to Taiwan as part of China in the same post, prompting a protest from Taipei. The law requires chip tracking, raises some export penalties and restricts chipmaking equipment sales; without a veto it takes effect Jan 1, AP reported.",
           "links": [
+            {
+              "label": "AP · Dec 28",
+              "href": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+            },
             {
               "label": "BBC · Dec 28",
               "href": "https://www.bbc.com/news/articles/cr4ggw79p2qvo"
@@ -160,14 +140,6 @@
             {
               "label": "Al Jazeera · Dec 28",
               "href": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
-            },
-            {
-              "label": "CNBC · Dec 27",
-              "href": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-            },
-            {
-              "label": "TechCrunch · Dec 27",
-              "href": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
             }
           ],
           "image": {
@@ -176,12 +148,32 @@
             "alt": "US President Donald Trump talks to members of the US military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach.",
             "caption": "BBC · Dec 28"
           }
+        },
+        {
+          "status": "debate",
+          "label": "OpenAI proof",
+          "title": "OpenAI posts a claimed proof of full BSD; an independent Lean check is still running",
+          "text": "OpenAI's math repository added eight manuscripts dated Dec 25 that claim a proof of the strong Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields, a Millennium Prize problem. The repository includes a Lean 4 formalisation released Dec 27. Michael Rubinstein of the University of Waterloo, who is running an independent check, reported that all 18,108 modules compiled with no errors, three external checkers accepted the full 11 GB proof export and post-build checks were still running at 13:19 UTC: 18,085 of 18,108 modules replayed, Comparator 2/11 and kernels 3/6. He estimated full completion in 12–24+ hours. OpenAI attributes the manuscripts to an unnamed internal model; the proof has not been certified by mathematicians.",
+          "links": [
+            {
+              "label": "OpenAI math · GitHub",
+              "href": "https://github.com/openai/math"
+            },
+            {
+              "label": "Independent check · Dec 28",
+              "href": "https://mrubinst.github.io/openai-bsd-lean-check"
+            },
+            {
+              "label": "MIT Lean exports · Dec 20",
+              "href": "https://math.mit.edu/~drew/openai-bsd"
+            }
+          ]
         }
       ]
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 28, 2026 at 09:15 CET.",
+      "strong": "Updated December 28, 2026 at 14:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -198,7 +190,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 09:15 CET on Dec 28. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and capture time.",
+          "text": "The five stories shaping the global picture at 14:15 CET on Dec 28. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and capture time.",
           "variant": "topic-note"
         },
         {
@@ -206,28 +198,28 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "11",
-              "label": "People missing after a four-storey apartment building collapsed in Leverkusen-Alkenrath at about 03:33 local time on Dec 28; one person was rescued and 15 were registered at the address",
+              "value": "75,000",
+              "label": "Palestinian deaths in the Israel-Hamas war according to Gaza's Health Ministry on Dec 28; 1,850 were killed since the October 2025 ceasefire, the ministry said",
               "tone": "down",
-              "note": "[Stadt Leverkusen · Dec 28](https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath) · [Reuters · Dec 28](https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/)"
+              "note": "[AP · Dec 28](https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425) · [WAFA · Dec 28](http://english.wafa.ps/Pages/Details/178222)"
             },
             {
-              "value": "83.7%",
-              "label": "Radomir Saicic's vote share in Serbia's presidential election according to pollster CRTA, on turnout of 33.2%; the Student List claimed 86.6% and Al Jazeera cited an electoral commission figure of 84.7%",
-              "tone": "up",
-              "note": "[BBC · Dec 28](https://www.bbc.com/news/articles/cw2447qzr0vro) · [Al Jazeera · Dec 28](https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president)"
-            },
-            {
-              "value": "02:00 EST",
-              "label": "Time the US operation against Havana began on Dec 28 (07:00 GMT), according to US officials cited by CBS; Trump said it destroyed a military facility and naval shipyard in the port",
-              "tone": "warn",
-              "note": "[BBC · live · Dec 28](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [CNBC · Dec 28](https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html)"
-            },
-            {
-              "value": "1,750+",
-              "label": "Attack drones Zelensky said Russia launched in the past week, along with nearly 1,000 guided aerial bombs, a period that included the 48-hour Christmas truce",
+              "value": "4",
+              "label": "People killed in Russian strikes on Ukraine on Dec 28: three in a house strike in Zaporizhzhia and one in an attack on transport infrastructure in Zhytomyr region, regional officials said",
               "tone": "down",
-              "note": "[BBC · Dec 27](https://www.bbc.com/news/articles/cx2447z85m8do)"
+              "note": "[AP · Dec 28](https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01) · [The Hindu · Dec 28](https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece)"
+            },
+            {
+              "value": "56",
+              "label": "Chadian soldiers killed in a Boko Haram attack in the Lake Chad region on Dec 24; the army said 145 were wounded and more than 200 militants were killed",
+              "tone": "down",
+              "note": "[Al Jazeera · Dec 26](https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack) · [The Guardian · Dec 26](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)"
+            },
+            {
+              "value": "14,001",
+              "label": "Confirmed Ebola cases in the Democratic Republic of Congo since the outbreak was declared in May, including 7,066 deaths, government data showed on Dec 27",
+              "tone": "down",
+              "note": "[NPR / AP · Dec 27](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) · [Al Jazeera · Dec 27](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo)"
             }
           ]
         },
@@ -243,8 +235,8 @@
               "kicker": {
                 "text": "Cuba strike"
               },
-              "title": "US strikes Havana port facility as Trump says Cuba's drone and missile programme is destroyed",
-              "meta": "BBC · Al Jazeera · CNBC · Reuters · Dec 28",
+              "title": "Cuba says one person was injured in the US strike on Havana and warns it will respond to aggression",
+              "meta": "CNN · Guardian · BBC · DW · CNA · Dec 28",
               "blocks": [
                 {
                   "type": "image",
@@ -254,47 +246,51 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. President Donald Trump said on Truth Social that he ordered a \"precision strike\" at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme. He said the operation was \"completely successful\" and warned that any Cuban offensive move would bring a \"much more powerful and severe attack\"."
+                  "text": "US forces struck a military facility and naval shipyard in Havana's port early on Monday, in the first direct US military action against Cuba since the Bay of Pigs in 1961. President Donald Trump said he ordered a \"precision strike\" at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme and called the operation \"completely successful\". Defence Secretary Pete Hegseth said F-35 jets under US Southern Command carried it out and warned that \"any retaliation will be met with overwhelming force\"."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Defence Secretary Pete Hegseth said the strikes were led by US Southern Command and delivered by F-35 fighter jets. He said they destroyed air and sea attack drones that Cuba had been procuring, assembling, storing and testing, and that \"any retaliation will be met with overwhelming force\". US officials told BBC partner CBS News that the operation hit four warehouse units in Havana that housed military underwater and aerial drones, was launched from outside Cuban airspace and was limited, with no further strikes planned. CBS reported that Trump ordered the strike from Mar-a-Lago with Secretary of State Marco Rubio, Hegseth and Joint Chiefs Chairman Dan Caine. Rubio said the strike targeted a dangerous drone programme."
+                  "text": "US officials told BBC partner CBS News and CNN that the strike hit four warehouse units in Havana that housed military drones, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates. ABC News reported that Washington warned senior Cuban leaders in advance to convey the limited nature of the strike. Trump told the Wall Street Journal he did not expect additional strikes."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Cuba's foreign ministry had no immediate comment, Al Jazeera and CNBC reported. The strike followed months of US pressure on the island, including a national emergency and tariff mechanism on countries supplying oil to Cuba, sanctions on Cuban officials and the deployment of the USS Hershel \"Woody\" Williams near Cuban waters. A BBC correspondent said the escalation was unprecedented since the Cold War. CNBC noted that CSIS researchers said in June that roughly 300 Russian military drones reportedly acquired by Cuba were \"orders of magnitude less than what would be needed to credibly close the Straits of Florida\", though they said Guantanamo could be vulnerable. Analysts have questioned the publicly available evidence for the scale of the threat."
+                  "text": "Cuban President Miguel Diaz-Canel condemned the strike as \"a limited but completely unjustified attack\" and \"cowardly\", and said one person was injured and a small fire at the facility was extinguished. He called the US pretext \"utterly slanderous and false\", said Cuba had neither acquired nor developed weapons to attack US territory, and added that the Revolutionary Armed Forces were \"fully combat-ready\" while Havana would do everything possible to avoid a military escalation. Cuba's foreign ministry called the strike a \"flagrant violation of international law\" and an \"unjustified act of aggression\"."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The strike followed months of US pressure on the island, including a national emergency and tariff mechanism on countries supplying oil to Cuba, sanctions on Cuban officials and the deployment of the USS Hershel \"Woody\" Williams near Cuban waters. CNBC noted that CSIS researchers said in June that roughly 300 Russian military drones reportedly acquired by Cuba were \"orders of magnitude less than what would be needed to credibly close the Straits of Florida\", though they said Guantanamo could be vulnerable. Analysts have questioned the publicly available evidence for the scale of the threat."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
                     "**Trump said the strike destroyed a military facility and naval shipyard in Havana's port** and eliminated Cuba's offensive drone and missile programme",
-                    "**Hegseth said F-35 jets under Southern Command carried out the operation** and warned that retaliation would meet \"overwhelming force\"",
-                    "**US officials told CBS the strike hit four warehouse units at 02:00 EST** and was limited, with no further strikes planned",
-                    "**Cuba had no immediate comment**; the strike followed a US warship deployment and an oil-pressure campaign against the island"
+                    "**Diaz-Canel said one person was injured and Cuba's armed forces were \"fully combat-ready\"**, while Havana would seek to avoid escalation",
+                    "**US officials told CBS and CNN the strike hit four warehouse units at 02:00 EST** and was limited, with no further strikes planned unless Cuba retaliates",
+                    "**ABC sources said Washington warned senior Cuban leaders in advance**; Cuba's foreign ministry called the strike a \"flagrant violation of international law\""
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
+                      "label": "CNN · live · Dec 28",
+                      "href": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+                    },
+                    {
+                      "label": "Guardian · live · Dec 28",
+                      "href": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+                    },
+                    {
                       "label": "BBC · live · Dec 28",
                       "href": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
                     },
                     {
-                      "label": "Al Jazeera · Dec 28",
-                      "href": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+                      "label": "DW · live · Dec 28",
+                      "href": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551"
                     },
                     {
-                      "label": "CNBC · Dec 28",
-                      "href": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
-                    },
-                    {
-                      "label": "Reuters · Dec 28",
-                      "href": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
-                    },
-                    {
-                      "label": "Al Jazeera · live · Dec 28",
-                      "href": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+                      "label": "CNA · Dec 28",
+                      "href": "https://www.channelnewsasia.com/world/cuba-rejects-united-states-military-strikes-respond-6739606"
                     }
                   ]
                 }
@@ -308,52 +304,52 @@
                 "top-story"
               ],
               "kicker": {
-                "text": "Serbia election"
+                "text": "Gaza toll"
               },
-              "title": "Serbia's student-backed professor wins the presidency and ends Vucic's grip on power",
-              "meta": "BBC · Al Jazeera · AP · Dec 27–28",
+              "title": "Gaza's war death toll reaches 75,000 as Israel's new government presses on",
+              "meta": "AP · WTOP · WAFA · Dec 28",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440",
-                  "alt": "Radomir Saicic waves to supporters while leaving the Student List campaign headquarters after winning Serbia's presidential election in Belgrade on December 27, 2026.",
-                  "caption": "Al Jazeera · Dec 28"
+                  "src": "https://wtop.com/wp-content/uploads/2026/12/APTOPIX_Israel_Palestinians_Gaza__561-scaled.jpg",
+                  "alt": "The sun sets between buildings damaged during the Israel-Hamas war in Jabaliya, north of Gaza City, on Dec 27, 2026.",
+                  "caption": "AP · Dec 28"
                 },
                 {
                   "type": "paragraph",
-                  "text": "Radomir Saicic, a 65-year-old organic chemistry professor at the University of Belgrade who had never held elected office, won Serbia's presidential election on Sunday. The Student List movement declared victory after preliminary results showed him with more than 80% of the vote. Pollster CRTA gave Saicic 83.7% and turnout of 33.2%; the Student List said its data showed 86.6%, and Al Jazeera cited an electoral commission figure of 84.7%. AP reported that the student movement said its candidate had won."
+                  "text": "Gaza's Health Ministry said on Monday that the Palestinian death toll from the Israel-Hamas war had reached 75,000. The war began with the Hamas-led attack on southern Israel on Oct 7, 2023, which killed about 1,200 people and in which 251 were taken hostage. The ministry, part of the Hamas-led government, is staffed by medical professionals and keeps detailed records that UN agencies and independent experts regard as generally reliable. It does not separate civilians from militants but says women and children make up about half the dead."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Outgoing Interior Minister Ivica Dacic, leader of the Socialist Party and a long-time coalition partner of Aleksandar Vucic, took 9.2%, according to CRTA. Businessman and former telecoms chief Bogoljub Karic won 4.1%. Vucic's Serbian Progressive Party did not field a candidate in protest at what he called political persecution since losing power. Vucic resigned the presidency in September to contest October's parliamentary election, which the Student List won with 140 of 250 seats; the movement has nominated Dejan Soskic as prime minister."
+                  "text": "The ministry said 1,850 Palestinians had been killed since a ceasefire took effect in October 2025, and 84 since Prime Minister Gadi Eisenkot's government took office on Dec 10. It identified the 75,000th fatality as Anwar Abu Riala, a 43-year-old nurse at Rantisi Hospital who was shot on Monday in the northern part of Gaza City; the Israeli military did not immediately comment. Five Israeli soldiers have been killed since the ceasefire began, AP reported."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Serbia's president serves a five-year term and, while the role is largely ceremonial, nominates the prime minister and commands the armed forces. The campaign was overshadowed by the Dec 12 explosion at the Prva Iskra munitions factory in Baric that killed 20 people and injured 1,800. Saicic said he wanted to wait for the investigation before assigning blame, and he supports EU-aligned reforms while keeping diplomatic ties with Russia. European Commission President Ursula von der Leyen congratulated him and said Serbian voters had confirmed the Student List's mandate."
+                  "text": "Israel says it targets Hamas and other militants who pose a threat and responds to ceasefire violations. Eisenkot's government says it will cooperate with the 20-point US ceasefire plan; he has said Hamas must be disarmed and Gaza demilitarised within 18 months, with Israeli forces staying in Gaza until then \"with very significant force\". About two million Palestinians live in the roughly 40% of Gaza not under Israeli control, most in tents or the remains of bombed buildings, and the ministry says four people have died of hypothermia since Eisenkot took office. Foreign Minister Yair Lapid said Gaza's humanitarian crisis \"contributes nothing to Israel's security\", and Egypt said it expected concrete steps behind his words."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Radomir Saicic won 83.7% according to CRTA**, with turnout at 33.2%; the Student List claimed 86.6% and Al Jazeera cited an electoral commission figure of 84.7%",
-                    "**Ivica Dacic took 9.2% and Bogoljub Karic 4.1%**; Vucic's SNS boycotted the election",
-                    "**The vote followed the Dec 12 Baric munitions plant blast** that killed 20 people and injured 1,800",
-                    "**Saicic, 65, is a chemistry professor with no elected experience** and backs EU reforms while keeping ties with Russia"
+                    "**Gaza's Health Ministry said the death toll reached 75,000 on Dec 28**, including 1,850 killed since the October 2025 ceasefire",
+                    "**The 75,000th fatality was identified as Anwar Abu Riala, 43, a nurse shot in northern Gaza City**, the ministry said",
+                    "**Eisenkot's government took office on Dec 10** and says it will cooperate with the US 20-point ceasefire plan",
+                    "**Eisenkot has said Hamas must disarm and Gaza be demilitarised within 18 months**, with Israeli forces staying until then"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Dec 28",
-                      "href": "https://www.bbc.com/news/articles/cw2447qzr0vro"
+                      "label": "AP · Dec 28",
+                      "href": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425"
                     },
                     {
-                      "label": "Al Jazeera · Dec 28",
-                      "href": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+                      "label": "WTOP / AP · Dec 28",
+                      "href": "https://wtop.com/national/2026/12/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
                     },
                     {
-                      "label": "AP · Dec 27",
-                      "href": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+                      "label": "WAFA · Dec 28",
+                      "href": "http://english.wafa.ps/Pages/Details/178222"
                     }
                   ]
                 }
@@ -367,10 +363,73 @@
                 "top-story"
               ],
               "kicker": {
+                "text": "Ukraine war"
+              },
+              "title": "Russian strikes kill four and cut power in Kyiv days before the next holiday truce",
+              "meta": "AP · BBC · TASS · Al Jazeera · Dec 27–28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://th-i.thgim.com/public/incoming/5v3osu/article71864931.ece/alternates/LANDSCAPE_1200/2026-12-27T192852Z_1782209123_RC2GGPAZ4X3I_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
+                  "alt": "Firefighters spray water on a burning apartment building hit by a Russian drone strike in Kyiv on Dec 27, 2026.",
+                  "caption": "Reuters via The Hindu · Dec 27"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Russian bombing killed four people in Ukraine on Monday, officials said, days before the second of three US-brokered holiday truces takes effect. A Russian strike on a house in Zaporizhzhia killed three people, and a separate attack on transport infrastructure in the Zhytomyr region killed one, regional military administrations said. In Kyiv and parts of the surrounding region, attacks caused blackouts, said DTEK, Ukraine's largest private energy company; after months of intensified bombardment of the grid, the capital and its region have power only part of the day."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Zelensky said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs in the past week and warned that intelligence pointed to a possible \"massive\" strike before New Year's Eve. On Sunday he also said Ukraine had struck the Elektrodetal plant in Karachev, about 120km from the border, using only Ukrainian cruise and ballistic missiles: FP-5 and Neptune cruise missiles plus Sapsan and newly developed FP-7 ballistic missiles. Bryansk Governor Egor Kovalchuk said missiles hit Karachev, injuring three people; he did not mention the plant."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Russia's defence ministry said air defences downed 198 Ukrainian drones overnight. Foreign Minister Sergei Lavrov told TASS in a year-end interview released on Monday that Russia would not agree to a permanent ceasefire, saying Kyiv would use a pause \"to regroup and restore\" its fighting capacity. The first truce ended on Dec 25; the next runs from Dec 31 to Jan 2 and the third is due around Orthodox Christmas on Jan 6–8."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Russian strikes killed four people on Dec 28**: three in Zaporizhzhia and one in the Zhytomyr region, Ukrainian officials said",
+                    "**DTEK reported blackouts in Kyiv and parts of the surrounding region** after attacks on the power grid",
+                    "**Lavrov told TASS Russia would not accept a permanent ceasefire**, saying Kyiv would use a pause to regroup",
+                    "**Zelensky said Russia fired more than 1,750 drones and nearly 1,000 guided bombs in the past week**; the next truce is due Dec 31–Jan 2"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "AP · Dec 28",
+                      "href": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01"
+                    },
+                    {
+                      "label": "BBC · Dec 27",
+                      "href": "https://www.bbc.com/news/articles/cx2447z85m8do"
+                    },
+                    {
+                      "label": "TASS · Dec 28",
+                      "href": "https://tass.com/politics/2241843"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 27",
+                      "href": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+                    }
+                  ]
+                }
+              ],
+              "rank": "03"
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "kicker": {
                 "text": "Bangladesh"
               },
               "title": "Hasina is blocked at the Bangladesh border and says she will try again next month",
-              "meta": "BBC · Al Jazeera · DW · Dec 28",
+              "meta": "BBC · Al Jazeera · DW · Reuters · Dec 28",
               "blocks": [
                 {
                   "type": "image",
@@ -421,59 +480,6 @@
                   ]
                 }
               ],
-              "rank": "03"
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "top-story"
-              ],
-              "kicker": {
-                "text": "Germany collapse"
-              },
-              "title": "Four-storey block collapses in Leverkusen with 11 people missing",
-              "meta": "Stadt Leverkusen · Reuters · SCMP/dpa · Dec 28",
-              "blocks": [
-                {
-                  "type": "paragraph",
-                  "text": "A four-storey apartment building collapsed in Leverkusen's Alkenrath district at about 03:33 local time (02:33 GMT) on Monday, the city said. The fire brigade said it was searching the rubble for 11 missing people and that one person had been rescued. Fifteen people were registered as living at the address. The city said two adjoining buildings were evacuated as a precaution and opened a crisis team and a missing-persons information line."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Rescuers formed a human chain to pass pieces of debris down by hand, and heavy machinery had not yet been deployed, a dpa reporter said. Fires broke out repeatedly in the rubble and smoke was still rising, the city and emergency services said. Police received the first emergency call at 03:33, and broadcaster WDR reported that neighbours heard loud bangs resembling explosions before the collapse. A resident told WDR: \"There was a bang, and we ran out, and everything was in rubble and ashes.\""
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The cause was unknown and authorities opened an investigation. The fire brigade asked the public to stay away from the area and keep access routes clear for emergency vehicles. Leverkusen is home to drugmaker and crop science group Bayer, Reuters noted."
-                },
-                {
-                  "type": "fact_chips",
-                  "items": [
-                    "**Eleven people were missing and one was rescued** after the building collapsed at about 03:33 local time on Dec 28",
-                    "**Fifteen people were registered at the address**, and two adjoining buildings were evacuated",
-                    "**Rescuers were clearing debris by hand** while fires in the rubble hampered the search",
-                    "**The cause was unknown**; neighbours reported loud bangs before the collapse, WDR said"
-                  ]
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "Stadt Leverkusen · Dec 28",
-                      "href": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
-                    },
-                    {
-                      "label": "Reuters · Dec 28",
-                      "href": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/"
-                    },
-                    {
-                      "label": "SCMP / dpa · Dec 28",
-                      "href": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing"
-                    }
-                  ]
-                }
-              ],
               "rank": "04"
             },
             {
@@ -483,56 +489,50 @@
                 "top-story"
               ],
               "kicker": {
-                "text": "Ukraine war"
+                "text": "Houthi attacks"
               },
-              "title": "Lavrov rules out a permanent ceasefire as deadly strikes resume across Ukraine",
-              "meta": "BBC · TASS · Al Jazeera · Dec 27–28",
+              "title": "Houthis claim attacks on Saudi power stations and Jeddah port as the coalition vows a firm response",
+              "meta": "Reuters · Xinhua · SPA · Arab News · Dec 27–28",
               "blocks": [
                 {
-                  "type": "image",
-                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-                  "alt": "Ukraine's President Volodymyr Zelensky, dressed in black, stands in front of a flag with insignia flanked by two Ukrainian flags.",
-                  "caption": "BBC · Dec 27"
+                  "type": "paragraph",
+                  "text": "Yemen's Houthi group claimed responsibility on Sunday for four attacks inside Saudi Arabia, saying it targeted Riyadh's eighth power station and another site in the capital, four facilities at Jeddah port including a power station, a warehouse, an oil tank and a container terminal site, and the headquarters of the 18th Brigade in Jazan. Houthi military spokesman Yahya Sarea said the hits were \"precise and direct\" and claimed extensive damage and casualties in Jazan, in a statement carried by the group's Al-Masirah TV and reported by Xinhua and Anadolu."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Russian Foreign Minister Sergei Lavrov told TASS in a year-end interview released on Monday that Russia will not agree to a permanent ceasefire in Ukraine. He said Kyiv and its Western backers were seeking a pause \"to regroup and restore\" Ukraine's fighting capacity. Russia remains open to dialogue, he said, but its forces will keep operating on the ground until agreements are reached and Ukraine accepts military, territorial and political realities."
+                  "text": "The Saudi-led Coalition to Restore Legitimacy in Yemen said a power transformer at an electricity transmission station in Jeddah was attacked by the Houthis on Sunday. Coalition spokesman Maj. Gen. Turki Al-Maliki vowed a \"firm response\" to what he called systematic attacks on civilians and civilian infrastructure. Saudi authorities gave no immediate details on damage or power cuts, and the Houthi claims could not be independently verified."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The comments were released as fighting resumed after the first of three US-brokered holiday ceasefires ended on Dec 25. Ukraine's state emergency service said 18 regions were attacked on Sunday. The BBC reported one person killed in Kyiv when residential buildings and a car repair shop were hit, one killed in Kremenchuk, one killed when a drone crashed in Volyn and at least five killed in Mykolaiv since Saturday night. Reuters reported seven people killed in Sunday's strikes."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "President Volodymyr Zelensky said Ukraine struck the Elektrodetal plant in Karachev, Bryansk region, about 120km from the border, which he said supplies electronics for Russian missiles. He said the operation used only Ukrainian weapons: FP-5 and Neptune cruise missiles, Sapsan and newly developed FP-7 ballistic missiles. Bryansk Governor Egor Kovalchuk said missiles hit Karachev, injuring three people and damaging buildings and civilian infrastructure; he did not mention the plant. Zelensky said Russia had launched more than 1,750 attack drones and nearly 1,000 guided bombs in the past week and warned of possible massive attacks before New Year's Eve. The next truce is scheduled for Dec 31 to Jan 2, with a third around Orthodox Christmas on Jan 6–8."
+                  "text": "Arab News reported that the attack came a day after Saudi air defences reportedly intercepted a Houthi cruise missile launched towards Riyadh. The Muslim World League condemned the Jeddah strike as a \"terrorist\" attack and said it damaged an electrical transformer."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Lavrov told TASS Russia would not accept a permanent ceasefire**, saying Kyiv would use it to regroup",
-                    "**Ukrainian officials reported attacks on 18 regions on Dec 27**, with deaths in Kyiv, Kremenchuk, Volyn and Mykolaiv",
-                    "**Zelensky said Ukraine struck the Elektrodetal plant in Karachev** with only Ukrainian cruise and ballistic missiles",
-                    "**Zelensky said Russia fired more than 1,750 drones and nearly 1,000 guided bombs in the past week**; the next truce is due Dec 31–Jan 2"
+                    "**Houthis claimed four attacks inside Saudi Arabia on Dec 27**, targeting Riyadh, Jeddah port and a military headquarters in Jazan",
+                    "**The Saudi-led coalition said a transformer at a Jeddah electricity substation was attacked** and vowed a \"firm response\"",
+                    "**Houthi military spokesman Yahya Sarea claimed \"precise and direct\" hits**; the claims could not be independently verified",
+                    "**Arab News reported Saudi air defences intercepted a Houthi cruise missile towards Riyadh a day earlier**"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Dec 27",
-                      "href": "https://www.bbc.com/news/articles/cx2447z85m8do"
+                      "label": "Reuters · Dec 27",
+                      "href": "https://www.charlotteobserver.com/news/nation-world/world/article318749379.html"
                     },
                     {
-                      "label": "TASS · Dec 28",
-                      "href": "https://tass.com/politics/2241843"
+                      "label": "Xinhua · Dec 28",
+                      "href": "https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html"
                     },
                     {
-                      "label": "Al Jazeera · Dec 27",
-                      "href": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+                      "label": "SPA · Dec 27",
+                      "href": "https://www.spa.gov.sa/en/N2765962"
                     },
                     {
-                      "label": "Straits Times / Reuters · Dec 28",
-                      "href": "https://www.straitstimes.com/world/europe/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
+                      "label": "Arab News · Dec 27",
+                      "href": "https://www.arabnews.com/saudi-arabia/houthis-target-power-facility-in-jeddah-coalition-says-3017944"
                     }
                   ]
                 }
@@ -556,7 +556,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels were captured at 09:15 CET on Dec 28. US cash stock and bond markets were closed from the Dec 24 close through the weekend and were due to reopen later on Monday; futures and Asian markets were trading. Figures are attributed to their sources. This is market information only and not investment advice.",
+          "text": "Market levels were captured at 14:15 CET on Dec 28. US cash stock and bond markets were due to reopen later on Monday after the Christmas break; futures and European markets were trading. Figures are attributed to their sources. This is market information only and not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -564,26 +564,26 @@
           "aria_label": "Market levels",
           "items": [
             {
-              "value": "-0.42%",
-              "label": "S&P 500 futures early on Dec 28, after the index rose 0.71% to close at 7,430.93 on Dec 24; US cash markets were closed since then",
+              "value": "-0.6%",
+              "label": "S&P 500 futures early on Dec 28, after the index rose 0.71% to 7,430.93 at the Dec 24 close; US cash markets were due to reopen at 15:30 CET",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [Yahoo Finance · Dec 28](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html)"
             },
             {
-              "value": "-0.83%",
+              "value": "-1.1%",
               "label": "Nasdaq-100 futures early on Dec 28, after the Nasdaq Composite gained 0.63% to 25,187.15 on Dec 24",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
             },
             {
-              "value": "-93 pts",
-              "label": "Dow Jones Industrial Average futures early on Dec 28, or -0.19%, after the Dow rose 432.69 points, or 0.86%, to 50,539.15 on Dec 24",
+              "value": "-218 pts",
+              "label": "Dow Jones Industrial Average futures, down 0.4%, early on Dec 28 after the Dow rose 432.69 points, or 0.86%, to 50,539.15 on Dec 24",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
             },
             {
               "value": "5.032%",
-              "label": "10-year Treasury yield at the Dec 24 close, up less than 1 basis point; the 2-year yield was 4.86% and the 30-year 5.436%, and US bond markets were closed from Dec 24 through the weekend",
+              "label": "10-year Treasury yield at the Dec 24 close, up less than 1 basis point; the 2-year yield was 4.86% and the 30-year 5.436%. US bond markets were closed from Dec 24 through the weekend",
               "tone": "warn",
               "note": "[CNBC · Treasury yields · Dec 24](https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html) · [Investopedia · Dec 24](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12242026-12411135)"
             }
@@ -602,28 +602,34 @@
               "kicker": {
                 "text": "Market open"
               },
-              "title": "US stock futures slip in the final trading week of 2026 as chip curbs and inflation weigh",
-              "meta": "CNBC · Dec 28",
+              "title": "US futures fall after the Cuba strike as chip stocks slide and oil rises",
+              "meta": "CNBC · Yahoo Finance · AP · Dec 28",
               "blocks": [
                 {
-                  "type": "paragraph",
-                  "text": "US stock futures were lower early on Monday ahead of the final trading week of the year. S&P 500 futures slipped 0.42%, Nasdaq-100 futures fell 0.83% and Dow futures dropped 93 points, or 0.19%, CNBC reported at about 07:00 CET. Japan's Nikkei 225 fell 0.52%, South Korea's Kospi dropped 2.15%, Hong Kong's Hang Seng lost 1.24% and mainland China's CSI 300 was down 0.16%. Australia's market was closed for a holiday."
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080",
+                  "alt": "Traders work on the floor of the New York Stock Exchange on Dec 14, 2026.",
+                  "caption": "CNBC · Dec 28"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The pullback followed a higher Christmas Eve session. On Dec 24 the S&P 500 rose 0.71% to 7,430.93, the Nasdaq Composite gained 0.63% to 25,187.15 and the Dow added 432.69 points, or 0.86%, to finish at 50,539.15. The Santa Claus rally window began on Thursday and covers the last five trading days of the year plus the first two of January. It has failed in the last three years, though the S&P 500 has averaged a gain of more than 1% over those seven sessions since 1950, according to the Stock Trader's Almanac."
+                  "text": "US stock futures fell on Monday after the US strike on Cuba and as chip stocks slipped, ahead of the final trading week of the year. Dow futures were down 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1% at 13:37 CET, CNBC reported. Nvidia slid more than 2%, Micron fell 3.3% and Sandisk 4.1% in early trading after Trump said he would let the chip export bill become law without his signature."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Inflation worries remain in focus after the personal consumption expenditures price index rose 3.8% in November from a year earlier and the core measure rose 3.4%, the Bureau of Economic Analysis said on Wednesday. Chip stocks slipped last week after Congress passed legislation to tighten export restrictions on advanced chips to China. Trump said on Sunday he would not sign the bill but would let it become law. Investors are also waiting for the Federal Open Market Committee minutes due on Wednesday for details of the Fed's Dec 9 decision to raise rates by a quarter point to 4.00%–4.25%."
+                  "text": "Brent crude spiked above $82 a barrel after Trump's announcement and was at $81.21 at 04:23 ET (10:23 CET), up 0.4%; WTI rose 0.4% and Dutch TTF gas futures gained 2.6%. Gold fell 1% to $3,610.90 an ounce, bitcoin was down 3.4% and the dollar rose 0.3%. In Europe, the Stoxx 600 was up 0.13%, Germany's DAX 0.36%, France's CAC 40 0.15% and Italy's FTSE MIB 0.25%; London and Dublin were closed."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The pullback followed a higher Christmas Eve session. On Dec 24 the S&P 500 rose 0.71% to 7,430.93, the Nasdaq Composite gained 0.63% to 25,187.15 and the Dow added 432.69 points, or 0.86%, to 50,539.15. Investors are waiting for FOMC minutes due on Wednesday for details of the Fed's Dec 9 decision to raise rates by a quarter point to 4.00%–4.25%. November PCE inflation was 3.8% year on year, with the core index at 3.4%, the BEA said."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**S&P 500 futures fell 0.42%, Nasdaq-100 futures 0.83% and Dow futures 93 points, or 0.19%**, early on Dec 28",
+                    "**Dow futures fell 218 points, or 0.4%, S&P 500 futures 0.6% and Nasdaq-100 futures 1.1%** at 13:37 CET on Dec 28",
+                    "**Brent crude was at $81.21 a barrel at 04:23 ET, up 0.4%**, after spiking above $82 on the Cuba strike; Dutch TTF gas rose 2.6%",
                     "**The S&P 500 closed at 7,430.93 on Dec 24**, up 0.71%; the Nasdaq Composite rose 0.63% to 25,187.15 and the Dow gained 0.86% to 50,539.15",
-                    "**US PCE inflation was 3.8% in November year on year**, with the core index at 3.4%, the BEA said",
-                    "**FOMC minutes are due on Wednesday** after the Fed raised its target range to 4.00%–4.25% on Dec 9"
+                    "**FOMC minutes are due on Wednesday** after the Fed raised its target range to 4.00%–4.25% on Dec 9; November PCE inflation was 3.8%"
                   ]
                 },
                 {
@@ -634,7 +640,15 @@
                       "href": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
                     },
                     {
-                      "label": "CNBC · Dec 27",
+                      "label": "Yahoo Finance · Dec 28",
+                      "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+                    },
+                    {
+                      "label": "AP via Barchart · Dec 28",
+                      "href": "https://www.barchart.com/story/news/9449371/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba"
+                    },
+                    {
+                      "label": "CNBC · chip bill · Dec 27",
                       "href": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
                     }
                   ]
@@ -858,18 +872,26 @@
         },
         {
           "type": "paragraph",
-          "text": "AI policy, chip export controls, a Singapore prosecution, model safeguards and an OpenAI agent incident from Dec 21–28. Company claims, legal allegations, research findings and opinion pieces are attributed to their authors and the outlets that reported them.",
+          "text": "AI policy, model releases, legal disputes and security stories from Dec 21–28, updated at 14:15 CET on Dec 28. Company claims, legal allegations, research findings and opinion pieces are attributed to their authors and the outlets that reported them.",
           "variant": "topic-note"
         },
         {
           "type": "impact_row",
           "items": [
             {
-              "text": "Chip bill becomes law",
+              "text": "China AI law",
               "tone": "warn"
             },
             {
-              "text": "Megaspeed charged",
+              "text": "Chip bill Jan 1",
+              "tone": "warn"
+            },
+            {
+              "text": "OpenAI BSD claim",
+              "tone": "warn"
+            },
+            {
+              "text": "Claude device test",
               "tone": "warn"
             },
             {
@@ -877,15 +899,11 @@
               "tone": "warn"
             },
             {
-              "text": "EIM-1 wedding report",
+              "text": "Megaspeed charged",
               "tone": "warn"
             },
             {
-              "text": "Anthropic 5.6",
-              "tone": "fix"
-            },
-            {
-              "text": "Microsoft cyber critique",
+              "text": "EIM-1 report",
               "tone": "warn"
             }
           ]
@@ -901,10 +919,164 @@
                 "compact-card"
               ],
               "kicker": {
+                "text": "China AI law"
+              },
+              "title": "China's first comprehensive AI law gets its first reading with 81 articles",
+              "meta": "Reuters · Xinhua · SCMP · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://s.yimg.com/lo/mysterio/api/733a6419aa7f97fccbb68d92514901e3354c3e7b19f4ee0a70746efab4bf6047/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F2fece8dfc3c742ae9fbfb9f0e389358f.jpg_up.jpg",
+                  "alt": "A Reuters illustration shows the letters \"AI\" and the words \"Artificial intelligence\" over a keyboard.",
+                  "caption": "Reuters · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "China's draft artificial intelligence law went before the Standing Committee of the National People's Congress for its first reading on Monday, Xinhua reported. The draft is a foundational, comprehensive law with six chapters and 81 articles covering AI development, governance and international cooperation, and it leaves room for rules to evolve across industries. It proposes a tiered and classified regulatory system and sets out legal liability for failing to meet safety obligations."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The draft calls for a state AI coordination mechanism and a system to prevent and mitigate safety risks across the AI lifecycle. It also calls for stronger innovation across the value chain, assessment of AI's social impact and wider adoption. Reuters, citing Xinhua, said it calls for fair and inclusive global AI governance rules. The legislature's session runs from Dec 28 to 31, and a first reading does not make the proposal law. SCMP reported that the draft aims to balance rapid technological development with safety, ethics and global cooperation."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**China's draft AI law had its first reading on Dec 28** at the Standing Committee of the National People's Congress",
+                    "**The draft has six chapters and 81 articles** covering AI development, governance and international cooperation",
+                    "**It proposes tiered, classified regulation and legal liability for failing to meet safety obligations**",
+                    "**A first reading does not make the proposal law**; the legislative session runs through Dec 31"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Reuters · Dec 28",
+                      "href": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28"
+                    },
+                    {
+                      "label": "Xinhua · Dec 28",
+                      "href": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html"
+                    },
+                    {
+                      "label": "SCMP · Dec 28",
+                      "href": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "BSD proof claim"
+              },
+              "title": "OpenAI posts a claimed proof of the full BSD conjecture; independent Lean check is still running",
+              "meta": "OpenAI · Independent check · MIT · Dec 25–28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "OpenAI's math repository added eight manuscripts dated Dec 25 that claim a proof of the strong Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields, including the leading-coefficient formula. An earlier batch dated Dec 19 had claimed the rank part of BSD. OpenAI says the manuscripts were produced by an unnamed internal model as part of its evaluations on open research problems. The repository also includes a Lean 4 formalisation, merged on Dec 27 at 07:10 UTC, covering eleven challenge statements including strong BSD for elliptic curves over Q, the elliptic-curve Riemann hypothesis and Kato's main conjecture."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Michael Rubinstein of the University of Waterloo, who is running an independent check, reported on his live status page at 13:19 UTC on Dec 28 that all 18,108 Lean modules compiled with no errors and that the theorems use only Lean's three standard axioms. Post-build verification was still running: 18,085 of 18,108 modules had been replayed, Comparator had passed 2 of 11 challenge configurations, and independent kernel checks had passed 3 of 6. Three external checkers (nanoda, con-ron and con-leche) accepted the full 11 GB proof export. Rubinstein estimated the remaining single-threaded checks would take 12–24+ hours and said a successful check proves the formal statements, while auditing whether the definitions match the intended mathematics remains a human task."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "OpenAI's repository notes that global meromorphic continuation and the functional equation remain open in general for its abelian-varieties formulation. Rubinstein's page also flags that the Kato main conjecture formalisation has lower confidence and needs specialist human audit, and that the MonodromyIndependence statement is narrower than the repository's short summary. Wired reported that mathematicians were still scrutinising the earlier Riemann hypothesis proof claim, and that an incomplete all-human attempt was circulating separately."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**OpenAI posted eight manuscripts dated Dec 25 claiming a proof of strong BSD** for abelian varieties over number fields",
+                    "**The Lean 4 formalisation covers 11 challenge statements** and all 18,108 modules compiled with no errors, the independent checker said",
+                    "**Post-build checks were still running at 13:19 UTC on Dec 28**: replay 18,085/18,108, Comparator 2/11, kernels 3/6",
+                    "**Three external checkers accepted the 11 GB proof export**, but Rubinstein said auditing the definitions remains a human task"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "OpenAI math · GitHub",
+                      "href": "https://github.com/openai/math"
+                    },
+                    {
+                      "label": "Independent check · Dec 28",
+                      "href": "https://mrubinst.github.io/openai-bsd-lean-check"
+                    },
+                    {
+                      "label": "MIT Lean exports · Dec 20",
+                      "href": "https://math.mit.edu/~drew/openai-bsd"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Claude Desktop"
+              },
+              "title": "Anthropic says a hidden Claude Desktop device check was an anti-abuse test and is now off",
+              "meta": "Cybernews · Neowin · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Developers who reverse-engineered Claude Desktop found an encrypted device-check module called Umber Finch. One analysis reported that, in an offline test of the Windows app, it ran 153 system queries and produced a report with 136 fields. Addy Osmani, who works on Claude Code at Anthropic, said on X on Dec 27 that it was \"a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy\". He said it \"didn't read your chats\" and that Anthropic had turned off the test."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In a follow-up post on Dec 28 UTC, Osmani said he was not involved in the changes, pushed for the test to be turned off as soon as he learned about it and asked for a higher bar in future. Anthropic has not published a formal notice or confirmed the field list, how many accounts were checked or what happened to data already sent. Cybernews and Neowin reported that newer builds no longer contain the module. Cybernews reported that developers and security researchers said the undisclosed check undercut Anthropic's transparency claims."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Developers found an encrypted device-check module called Umber Finch in Claude Desktop**; one analysis counted 153 queries and 136 report fields",
+                    "**Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and resellers**",
+                    "**Osmani said the test did not read chats and had been turned off**; Anthropic has not published a formal notice",
+                    "**The field list, number of accounts checked and fate of data already sent remain unconfirmed**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Cybernews · Dec 28",
+                      "href": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking"
+                    },
+                    {
+                      "label": "Neowin · Dec 28",
+                      "href": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/"
+                    },
+                    {
+                      "label": "Addy Osmani · Dec 27",
+                      "href": "https://x.com/addyosmani/status/2137276318526148657"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
                 "text": "Chip exports"
               },
-              "title": "Trump refuses to sign the chip export bill but lets it become law without him",
-              "meta": "BBC · Al Jazeera · CNBC · TechCrunch · Dec 27–28",
+              "title": "Trump refuses to sign the chip export bill but lets it become law on Jan 1",
+              "meta": "BBC · Al Jazeera · CNBC · AP · Dec 27–28",
               "blocks": [
                 {
                   "type": "image",
@@ -914,7 +1086,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Trump said on Sunday that he would not sign the Export Controls Modernization Act, the bipartisan bill tightening restrictions on advanced AI chip exports to China, but would allow it to become law without his signature. \"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" he wrote on Truth Social. He called the bill unnecessary and said it would do \"serious damage\" to US-China relations. If he neither signs nor vetoes it within 10 days, it becomes law automatically."
+                  "text": "Trump said on Sunday that he would not sign the Export Controls Modernization Act, the bipartisan bill tightening restrictions on advanced AI chip exports to China, but would allow it to become law without his signature. \"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" he wrote on Truth Social. He called the bill unnecessary and said it would do \"serious damage\" to US-China relations. If he neither signs nor vetoes it within 10 days, it becomes law automatically; AP reported the new controls take effect on Jan 1."
                 },
                 {
                   "type": "paragraph",
@@ -955,6 +1127,10 @@
                     {
                       "label": "Reuters · Taiwan · Dec 28",
                       "href": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/"
+                    },
+                    {
+                      "label": "AP · Dec 28",
+                      "href": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
                     }
                   ]
                 }
@@ -1027,8 +1203,8 @@
               "kicker": {
                 "text": "Gemini safeguards"
               },
-              "title": "Google adds Gemini guardrails against weakening cryptography",
-              "meta": "TechCrunch · Dec 27",
+              "title": "Google adds Gemini guardrails against helping to break widely used encryption",
+              "meta": "TechCrunch · The Next Web · Dec 27–28",
               "blocks": [
                 {
                   "type": "image",
@@ -1038,7 +1214,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Google said it was adding safeguards to prevent its latest Gemini models from being used to \"break widely used cryptographic schemes\". The company updated its generative AI policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited, and said it was updating models starting with Carbon and Neon to block requests that try to break cryptographic schemes, weaken hardness assumptions or reduce the gap between computational complexity classes in ways that affect cryptography."
+                  "text": "Google DeepMind said on Sunday it had begun rolling out safeguards to stop its latest Gemini models from being used to \"break widely used cryptographic schemes\". The company updated its generative AI policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited, and said it was updating models starting with Carbon and Neon to block requests that try to break cryptographic schemes, weaken hardness assumptions or reduce the gap between computational complexity classes in ways that affect cryptography."
                 },
                 {
                   "type": "paragraph",
@@ -1063,6 +1239,14 @@
                     {
                       "label": "TechCrunch · Dec 27",
                       "href": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+                    },
+                    {
+                      "label": "The Next Web · Dec 28",
+                      "href": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon"
+                    },
+                    {
+                      "label": "Google DeepMind · post",
+                      "href": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
                     }
                   ]
                 }
@@ -1227,12 +1411,20 @@
         },
         {
           "type": "paragraph",
-          "text": "Developer tooling, language releases, platform changelogs and supply-chain security from Dec 21–28. Vendor announcements, benchmarks and study results are attributed to their publishers and labelled where they are self-reported or not yet independently reviewed.",
+          "text": "Developer tooling, language releases, platform changelogs and supply-chain security from Dec 21–28, updated at 14:15 CET on Dec 28. Vendor announcements, benchmarks and study results are attributed to their publishers and labelled where they are self-reported or not yet independently reviewed.",
           "variant": "topic-note"
         },
         {
           "type": "impact_row",
           "items": [
+            {
+              "text": "OpenBSD Got",
+              "tone": "fix"
+            },
+            {
+              "text": "GitHub detectors",
+              "tone": "fix"
+            },
             {
               "text": "Lean formal proof",
               "tone": "fix"
@@ -1246,20 +1438,12 @@
               "tone": "fix"
             },
             {
-              "text": "Node 27 alpha",
-              "tone": "warn"
-            },
-            {
               "text": "Git 2.98 pushes",
               "tone": "fix"
             },
             {
               "text": "HashiCorp CI theft",
               "tone": "warn"
-            },
-            {
-              "text": "OpenFrogNano-4B",
-              "tone": "fix"
             }
           ]
         },
@@ -1267,6 +1451,90 @@
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "OpenBSD Got"
+              },
+              "title": "OpenBSD imports Game of Trees into its base system and drops the devel/got port",
+              "meta": "OpenBSD Journal · Dec 27",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "OpenBSD developer Stefan Sperling imported Game of Trees (got) into the project's source tree on Dec 27, moving the Git-compatible version control system into the base system. The import adds got, gotadmin, gotd with its notification helpers, gotwebctl, gotsh, gotsys, gotsysctl and gotsysd with its privileged helpers. The commit says the move was suggested by Theo de Raadt and Robert Nagy."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The in-tree version sets its version string to OpenBSD-X.Y to match uname -r, defaults PREFIX to /usr and builds all programs by default rather than only client-side components. The realinstall targets were fixed for make release and test suites adjusted to pass with binaries in base. The devel/got port and packages will be removed, and the UIDs/GIDs of the _gotd, _gotwebd and _gotsysd accounts will change, so existing installations must be adjusted. Game of Trees changes will now be committed to OpenBSD CVS first and synced to got.git, which continues to feed got-portable and gothub.org."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**OpenBSD imported Game of Trees into its source tree on Dec 27** and moved it into the base system",
+                    "**The import includes got, gotadmin, gotd, gotwebd tools, gotsh and the gotsys tools**",
+                    "**The devel/got port and packages will be removed**, and UIDs/GIDs for _gotd, _gotwebd and _gotsysd will change",
+                    "**In-tree defaults set PREFIX to /usr and build all programs**; changes now go to OpenBSD CVS first"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "OpenBSD Journal · Dec 27",
+                      "href": "https://undeadly.org/cgi?action=article;sid=20261227194742"
+                    },
+                    {
+                      "label": "OpenBSD commit · Dec 27",
+                      "href": "https://github.com/openbsd/src/commit/ddb4a47f997a38c3d69010e833014734acb1c948"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "GitHub secret scanning"
+              },
+              "title": "GitHub secret scanning adds detectors for Anthropic OAuth and Baseten credentials",
+              "meta": "GitHub Changelog · Dec 26",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "GitHub added six new secret-scanning detectors on Dec 26. They cover Anthropic OAuth access tokens, client secrets and refresh tokens; Baseten API keys; LogicMonitor SCIM tokens; and Stone Pagamentos Transactional PRD API keys."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "When push protection is enabled, GitHub now blocks the three Anthropic OAuth credential types by default. If a Baseten API key is found in a public repository, GitHub reports it to Baseten through its secret-scanning partnership program so the key can be revoked or rotated. The changelog lists the new Baseten, LogicMonitor and Stone detectors as alert types rather than new push-protection defaults. Repository-level push protection still has to be enabled by an administrator or security configuration, and a detected credential still needs to be rotated by its owner."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**GitHub added six secret-scanning detectors on Dec 26** across Anthropic, Baseten, LogicMonitor and Stone Pagamentos",
+                    "**The three Anthropic OAuth credential types are blocked by push protection by default when it is enabled**",
+                    "**Baseten API keys found in public repositories are reported to Baseten** through the partnership program",
+                    "**Baseten, LogicMonitor and Stone detectors only alert**; detected credentials still need to be revoked or rotated"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "GitHub Changelog · Dec 26",
+                      "href": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -1644,7 +1912,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–28, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
+          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–28, updated at 14:15 CET on Dec 28, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
           "variant": "topic-note"
         },
         {
@@ -1652,28 +1920,28 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "51",
-              "label": "People killed in three Christmas-period stampedes in Nigeria: at least 19 on Dec 25, 20 in Bauchi State on Dec 26 and 12 in Ebonyi State on Dec 26, per police and state officials cited by Al Jazeera",
+              "value": "75,000",
+              "label": "Palestinian deaths in the Israel-Hamas war according to Gaza's Health Ministry on Dec 28; 1,850 were killed since the October 2025 ceasefire, the ministry said",
               "tone": "down",
-              "note": "[Al Jazeera · Dec 28](https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12)"
+              "note": "[AP · Dec 28](https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425) · [WAFA · Dec 28](http://english.wafa.ps/Pages/Details/178222)"
             },
             {
-              "value": "21",
-              "label": "People killed and 31 injured in a crowd crush at the Ngoa-Ekelle military stadium in Yaoundé on Dec 26 before a Tiakola concert; Cameroon said the stadium's 5,000 capacity was significantly exceeded",
+              "value": "14,001",
+              "label": "Confirmed Ebola cases in the Democratic Republic of Congo since the outbreak was declared in May, including 7,066 deaths; eight of 26 provinces are affected by the Bundibugyo virus, for which there is no approved vaccine or specific treatment",
               "tone": "down",
-              "note": "[BBC · Dec 28](https://www.bbc.com/news/articles/c3n0019vj08do)"
+              "note": "[NPR / AP · Dec 27](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) · [Al Jazeera · Dec 27](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo)"
             },
             {
-              "value": "108",
-              "label": "People killed in El Niño-related adverse events in Ecuador since Aug 29, with 90 injured and about 188,808 affected; a boat capsizing on Dec 27 killed at least six more",
+              "value": "56",
+              "label": "Chadian soldiers killed in a Boko Haram attack in the Lake Chad region on Dec 24; the army said 145 were wounded and more than 200 militants were killed",
               "tone": "down",
-              "note": "[Al Jazeera · Dec 27](https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms)"
+              "note": "[Al Jazeera · Dec 26](https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack) · [The Guardian · Dec 26](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)"
             },
             {
-              "value": "60m+",
-              "label": "People under flood alerts in the US Northeast ahead of a nor'easter forecast for Dec 27–29, with up to 3 inches of rain, 60mph winds and more than a foot of snow in upstate New York",
-              "tone": "warn",
-              "note": "[BBC · Dec 27](https://www.bbc.com/news/articles/c3x22jev7rpqo)"
+              "value": "14",
+              "label": "People killed in a fire at the Lírio do Campo retirement home in Porto Belo, Santa Catarina state, Brazil, on Dec 25; the cause was unknown and a forensic investigation was under way",
+              "tone": "down",
+              "note": "[BBC · Dec 26](https://www.bbc.com/news/articles/cmy5530nvexxo) · [AP · Dec 26](https://apnews.com/article/brazil-fire-porto-belo-retirement-home-deaths-ad2f2e9953d775243decacb362e5e9c8)"
             }
           ]
         },
@@ -1691,7 +1959,7 @@
                 "text": "Lebanon blasts"
               },
               "title": "Three blasts rock Beirut's southern suburbs; Hezbollah MP blames a shoe factory accident",
-              "meta": "Al Jazeera · Dec 28",
+              "meta": "Al Jazeera · AP · Dec 28",
               "blocks": [
                 {
                   "type": "image",
@@ -1709,7 +1977,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The blasts came two days after Israel killed Hezbollah's military chief, Mohammad Ali Sharaf, also known as Bilal Abu Issa, just south of Beirut. On Sunday Israel struck targets in the eastern Bekaa Valley, saying without evidence that they were Hezbollah facilities. Lebanese security sources and the Lebanese army said the strikes hit civilian homes, including in Nabi Chit. A 2020 blast at Beirut's port killed more than 200 people and injured at least 6,500."
+                  "text": "The blasts came two days after Israel killed Hezbollah commander Mohammad Ali Sharaf, also known as Bilal Abu Issa, in a strike late on Saturday in Dohet al-Hoss, about 10 kilometers (6 miles) southeast of Beirut. Hezbollah cancelled protests planned near Beirut airport to allow mourners to attend his funeral, AP reported. On Sunday Israel struck targets in the eastern Bekaa Valley, saying without evidence that they were Hezbollah facilities. Lebanese security sources and the Lebanese army said the strikes hit civilian homes, including in Nabi Chit. A 2020 blast at Beirut's port killed more than 200 people and injured at least 6,500."
                 },
                 {
                   "type": "fact_chips",
@@ -1730,6 +1998,182 @@
                     {
                       "label": "Al Jazeera · Iran war live · Dec 28",
                       "href": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+                    },
+                    {
+                      "label": "AP · Mideast roundup · Dec 28",
+                      "href": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Israel protests"
+              },
+              "title": "Eisenkot vows a 'firm hand' after anti-government protests in Tel Aviv turn violent",
+              "meta": "AP · CNN · Guardian · Al Jazeera · Dec 26–27",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3120f6a3f92-1798381814.jpg?resize=1200%2C630",
+                  "alt": "A young girl holds Israeli flags at a rally in Tel Aviv against Prime Minister Gadi Eisenkot's government.",
+                  "caption": "Al Jazeera · Dec 26"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Israel's new prime minister, Gadi Eisenkot, vowed on Sunday to take a \"firm hand\" against violence after a third straight weekend of anti-government protests in Tel Aviv turned violent. Tens of thousands of people, called out by former prime minister Benjamin Netanyahu, spilled onto the city's main highway and blocked it for hours. Police used water cannons and horses; protesters threw rocks and firecrackers, set a police car on fire and stabbed a police horse, police said."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Police said they arrested more than 100 people. Rescue services said they transported more than 70 people for medical treatment, including 23 police officers, and treated nearly 50 at the scene. Eisenkot met his national security minister, Yair Golan, ahead of a special National Security Council meeting on what Golan called a comprehensive government response to the escalating situation. Eisenkot said part of Saturday's demonstration was \"democracy at its finest\" but condemned the riots, beatings of Arab citizens and clashes with police."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Netanyahu, who now leads the opposition, has called on supporters to keep protesting until the new government falls. The rally was the third in as many weeks against Eisenkot's government, which took office on Dec 10."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Eisenkot vowed a \"firm hand\" after the third weekend of violent anti-government protests in Tel Aviv**",
+                    "**Police arrested more than 100 people**; rescue services treated more than 70, including 23 police officers",
+                    "**Protesters blocked Tel Aviv's main highway and set a police car on fire**, police said",
+                    "**Former prime minister Benjamin Netanyahu called the rally** and urged supporters to keep protesting"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "AP · Dec 27",
+                      "href": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+                    },
+                    {
+                      "label": "CNN · Dec 27",
+                      "href": "https://us.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl"
+                    },
+                    {
+                      "label": "The Guardian · Dec 27",
+                      "href": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 26",
+                      "href": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Serbia election"
+              },
+              "title": "Serbia's student-backed professor wins the presidency and ends Vucic's grip on power",
+              "meta": "BBC · Al Jazeera · AP · Dec 27–28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440",
+                  "alt": "Radomir Saicic waves to supporters while leaving the Student List campaign headquarters after winning Serbia's presidential election in Belgrade on December 27, 2026.",
+                  "caption": "Al Jazeera · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Radomir Saicic, a 65-year-old organic chemistry professor at the University of Belgrade who had never held elected office, won Serbia's presidential election on Sunday. The Student List movement declared victory after preliminary results showed him with more than 80% of the vote. Pollster CRTA gave Saicic 83.7% and turnout of 33.2%; the Student List said its data showed 86.6%, and Al Jazeera cited an electoral commission figure of 84.7%. AP reported that the student movement said its candidate had won."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Outgoing Interior Minister Ivica Dacic, leader of the Socialist Party and a long-time coalition partner of Aleksandar Vucic, took 9.2%, according to CRTA. Businessman and former telecoms chief Bogoljub Karic won 4.1%. Vucic's Serbian Progressive Party did not field a candidate in protest at what he called political persecution since losing power. Vucic resigned the presidency in September to contest October's parliamentary election, which the Student List won with 140 of 250 seats; the movement has nominated Dejan Soskic as prime minister."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Serbia's president serves a five-year term and, while the role is largely ceremonial, nominates the prime minister and commands the armed forces. The campaign was overshadowed by the Dec 12 explosion at the Prva Iskra munitions factory in Baric that killed 20 people and injured 1,800. Saicic said he wanted to wait for the investigation before assigning blame, and he supports EU-aligned reforms while keeping diplomatic ties with Russia. European Commission President Ursula von der Leyen congratulated him and said Serbian voters had confirmed the Student List's mandate."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Radomir Saicic won 83.7% according to CRTA**, with turnout at 33.2%; the Student List claimed 86.6% and Al Jazeera cited an electoral commission figure of 84.7%",
+                    "**Ivica Dacic took 9.2% and Bogoljub Karic 4.1%**; Vucic's SNS boycotted the election",
+                    "**The vote followed the Dec 12 Baric munitions plant blast** that killed 20 people and injured 1,800",
+                    "**Saicic, 65, is a chemistry professor with no elected experience** and backs EU reforms while keeping ties with Russia"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 28",
+                      "href": "https://www.bbc.com/news/articles/cw2447qzr0vro"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 28",
+                      "href": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+                    },
+                    {
+                      "label": "AP · Dec 27",
+                      "href": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Germany collapse"
+              },
+              "title": "Four-storey block collapses in Leverkusen with 11 people missing",
+              "meta": "Stadt Leverkusen · Reuters · SCMP/dpa · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A four-storey apartment building collapsed in Leverkusen's Alkenrath district at about 03:33 local time (02:33 GMT) on Monday, the city said. The fire brigade said it was searching the rubble for 11 missing people and that one person had been rescued. Fifteen people were registered as living at the address. The city said two adjoining buildings were evacuated as a precaution and opened a crisis team and a missing-persons information line."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Rescuers formed a human chain to pass pieces of debris down by hand, and heavy machinery had not yet been deployed, a dpa reporter said. Fires broke out repeatedly in the rubble and smoke was still rising, the city and emergency services said. Police received the first emergency call at 03:33, and broadcaster WDR reported that neighbours heard loud bangs resembling explosions before the collapse. A resident told WDR: \"There was a bang, and we ran out, and everything was in rubble and ashes.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The cause was unknown and authorities opened an investigation. The fire brigade asked the public to stay away from the area and keep access routes clear for emergency vehicles. Leverkusen is home to drugmaker and crop science group Bayer, Reuters noted."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Eleven people were missing and one was rescued** after the building collapsed at about 03:33 local time on Dec 28",
+                    "**Fifteen people were registered at the address**, and two adjoining buildings were evacuated",
+                    "**Rescuers were clearing debris by hand** while fires in the rubble hampered the search",
+                    "**The cause was unknown**; neighbours reported loud bangs before the collapse, WDR said"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Stadt Leverkusen · Dec 28",
+                      "href": "https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
+                    },
+                    {
+                      "label": "Reuters · Dec 28",
+                      "href": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/"
+                    },
+                    {
+                      "label": "SCMP / dpa · Dec 28",
+                      "href": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing"
                     }
                   ]
                 }
@@ -1846,6 +2290,114 @@
                 "compact-card"
               ],
               "kicker": {
+                "text": "Chad"
+              },
+              "title": "Boko Haram attack kills 56 Chadian soldiers in the Lake Chad region",
+              "meta": "Al Jazeera · Guardian · AP · Dec 26",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_86P84R7-1777286325.jpg?resize=1200%2C675",
+                  "alt": "Chadian soldiers stand in formation at the Baga Sola military base in Lake Chad province in a file photo.",
+                  "caption": "Al Jazeera · Dec 26"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the army said late on Friday, a day after the clash near the border with Niger. Army spokesman Gen. Chanane Issakha Acheikh said fighting lasted nearly five hours and that more than 200 Boko Haram fighters were killed, including four senior leaders, with 79 others wounded. The area's commander, Gen. Baradine Souleymane Ahmat, was among the wounded, Al Jazeera reported."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The African Union Commission and French President Emmanuel Macron condemned the attack. Chad's President Mahamat Idriss Deby said on Saturday that the militants had fled to Niger and that operations to find them were continuing, Reuters reported. The attack was one of the deadliest recent cross-border attacks by the Nigeria-based group, which has stepped up attacks in the Lake Chad basin in recent months."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Boko Haram killed 56 Chadian soldiers and wounded 145** in the Lake Chad region on Dec 24, the army said",
+                    "**The army said more than 200 militants were killed**, including four senior leaders, and 79 were wounded",
+                    "**Chad's president said the attackers fled to Niger** and operations to find them were continuing",
+                    "**The African Union and France condemned the attack**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 26",
+                      "href": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+                    },
+                    {
+                      "label": "The Guardian · Dec 26",
+                      "href": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+                    },
+                    {
+                      "label": "AP · Dec 26",
+                      "href": "https://apnews.com/article/chad-boko-haram-soldiers-killed-7d6c29d23b1cfffc204b7e7ec250dc31"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Mozambique"
+              },
+              "title": "Gunmen kill at least eight at a market in northern Mozambique on Christmas Day",
+              "meta": "AP · ABC News · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.abcnewsfe.com/a/9414633a-f9da-463b-b8e4-5119a5bc5276/wirestory_c58be05fefc4eb5910b33f12eee81324_16x9.jpg?w=1600",
+                  "alt": "Armed security personnel stand beside a queue of vehicles on a road in Mozambique.",
+                  "caption": "AP via ABC News · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "At least eight people, including four members of Mozambique's security forces, were killed when gunmen opened fire at Namacande market in Cabo Delgado's Muidumbe district on Christmas Day, local police said on Monday. Residents fled the village after the shooting. Deputy police commander Aquilasse Manda confirmed the attack to the Associated Press and said security forces had launched a counterattack without saying where."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The shooting came days after an attack in neighbouring Niassa province on Dec 20, when gunmen stormed a community where worshippers had gathered to pray in a chapel. Police said 34 people were killed and 16 remained missing. Nampula Archbishop Inácio Saúre, who heads Mozambique's Catholic bishops' conference, said on Thursday that 32 people had been killed and about 700 had fled their homes. Manda confirmed both attacks."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**At least eight people were killed at Namacande market in Cabo Delgado on Dec 25**, including four security force members",
+                    "**Police said 34 people were killed and 16 remained missing in an attack in Niassa province on Dec 20**",
+                    "**Deputy police commander Aquilasse Manda confirmed both attacks** and said security forces launched a counterattack",
+                    "**Residents fled the village after the Christmas Day shooting**, local media reported"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "AP · Dec 28",
+                      "href": "https://apnews.com/article/mozambique-attacks-market-northern-mozambique-insurgency-c58be05fefc4eb5910b33f12eee81324"
+                    },
+                    {
+                      "label": "ABC News / AP · Dec 28",
+                      "href": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728"
+                    },
+                    {
+                      "label": "Observador · Dec 26",
+                      "href": "https://observador.pt/2026/12/26/pelo-menos-oito-mortos-em-mocambique-num-ataque-terrorista-em-muidumbe"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
                 "text": "Japan"
               },
               "title": "Japan executes Satoshi Uematsu and Shozo Nishiyama",
@@ -1892,6 +2444,114 @@
                     {
                       "label": "AP · Dec 28",
                       "href": "https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Ebola outbreak"
+              },
+              "title": "Congo's confirmed Ebola cases pass 14,000 as deaths reach 7,066",
+              "meta": "NPR · AP · Al Jazeera · Dec 27",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314c81-1798392961.jpg?resize=1200%2C630",
+                  "alt": "A health worker in protective gear stands behind a fence at an Ebola treatment centre while a child looks on.",
+                  "caption": "Al Jazeera / Reuters · Dec 27"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Democratic Republic of Congo's Health Ministry said on Sunday that 14,001 confirmed Ebola cases had been recorded since the outbreak was declared in May, including 7,066 deaths, in the country's fastest-growing Ebola outbreak. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, though trials are under way. Eight of the country's 26 provinces have been affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ituri province remains the epicentre with more than 8,800 confirmed cases and a 48% fatality rate, Al Jazeera reported. North Kivu has almost 4,400 cases and a 57% fatality rate, above the national average of 50%. Efforts to contain the virus have been hampered by fighting in eastern Congo, attacks on civilians and health workers, and community mistrust and resistance. Kenya declared its outbreak over on Dec 23, leaving Congo as the last of the affected countries still battling the virus."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Congo's Health Ministry reported 14,001 confirmed Ebola cases and 7,066 deaths on Dec 27**",
+                    "**Eight of the country's 26 provinces have been affected** by the Bundibugyo virus",
+                    "**Ituri has more than 8,800 confirmed cases and North Kivu almost 4,400**, Al Jazeera reported",
+                    "**There is no approved vaccine or specific treatment**, though trials are under way; Kenya declared its outbreak over on Dec 23"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "NPR / AP · Dec 27",
+                      "href": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 27",
+                      "href": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+                    },
+                    {
+                      "label": "PBS / AP · Dec 27",
+                      "href": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Brazil fire"
+              },
+              "title": "At least 14 elderly people killed in a retirement home fire in southern Brazil",
+              "meta": "BBC · AP · Al Jazeera · Dec 26",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+                  "alt": "Flames and thick smoke rise from the Lírio do Campo retirement home in Porto Belo, Santa Catarina, on Dec 25.",
+                  "caption": "BBC · Dec 26"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "At least 14 people were killed when a fire broke out at the Lírio do Campo retirement home in Porto Belo, Santa Catarina state, on Christmas night, local officials said. The Santa Catarina fire department said it responded at 7:24 p.m. local time (22:24 GMT) on Friday and that the blaze was under control. Seven days of mourning were declared in the municipality, and the state government pledged a forensic investigation."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Other residents were rescued from the facility. O Globo reported that all the victims were elderly people, and the fire department told AFP that was highly likely. It was not immediately clear what caused the fire. Governor Jorginho Mello said authorities were working quickly to give answers to families in the town of about 32,000 people."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**At least 14 people were killed in a fire at the Lírio do Campo retirement home in Porto Belo** on Dec 25",
+                    "**The fire department responded at 7:24 p.m. local time and brought the blaze under control**",
+                    "**O Globo reported that all the victims were elderly people**, and the fire department told AFP the probability was high",
+                    "**The cause was not immediately clear**; the state pledged a forensic investigation and seven days of mourning were declared"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 26",
+                      "href": "https://www.bbc.com/news/articles/cmy5530nvexxo"
+                    },
+                    {
+                      "label": "AP · Dec 26",
+                      "href": "https://apnews.com/article/brazil-fire-porto-belo-retirement-home-deaths-ad2f2e9953d775243decacb362e5e9c8"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 26",
+                      "href": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
                     }
                   ]
                 }
@@ -2448,7 +3108,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science and fusion research from Dec 21–28, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA's Artemis rollout and tanking dates are schedules that can change. The DEMO neutron and X-ray studies used different prototypes; JET's wave measurement establishes a signature under specific conditions, not power-plant heat loads; MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a draft budget proposal, not enacted spending, and EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measurements.",
+          "text": "Spaceflight, space science and fusion research from Dec 21–28, updated at 14:15 CET on Dec 28, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA's Artemis III short stack began rolling to Pad 39B on Dec 28 ahead of a tanking test scheduled for Jan 6; dates are schedules that can change. The DEMO neutron and X-ray studies used different prototypes; JET's wave measurement establishes a signature under specific conditions, not power-plant heat loads; MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a draft budget proposal, not enacted spending, and EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measurements.",
           "variant": "topic-note"
         },
         {
@@ -2462,10 +3122,10 @@
               "note": "[NASA · Dec 27](https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/)"
             },
             {
-              "value": "≈4 miles",
-              "label": "Distance the Artemis III SLS short stack was to travel from the Vehicle Assembly Building to Pad 39B starting Dec 28 at 6 a.m. EST, a trip of up to 12 hours; tanking test set for Jan 6",
+              "value": "6:00 a.m.",
+              "label": "Targeted start of the Artemis III SLS short-stack rollout to Pad 39B on Dec 28; NASA said it began shortly after 6 a.m. EST and the roughly 4-mile trip could take up to 12 hours",
               "tone": "accent",
-              "note": "[NASA · Dec 22](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)"
+              "note": "[NASA · Dec 28](https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test)"
             },
             {
               "value": "$160m",
@@ -2556,22 +3216,22 @@
               "kicker": {
                 "text": "Artemis III"
               },
-              "title": "NASA rolls out the Artemis III SLS short stack for a tanking test",
-              "meta": "NASA · Dec 22–23",
+              "title": "NASA rolls the Artemis III SLS short stack to Pad 39B ahead of a Jan 6 tanking test",
+              "meta": "NASA · Space.com · Dec 28",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-                  "alt": "The central portion of the Space Launch System rocket stack is seen from a platform inside the Vehicle Assembly Building, with solid rocket booster nose cones flanking the orange core stage.",
-                  "caption": "NASA · Dec 22"
+                  "src": "https://www.nasa.gov/wp-content/uploads/2026/12/sls-short-stack-roll-out-dec-2026.jpg",
+                  "alt": "NASA's Space Launch System rocket stands on a mobile launcher next to the Vehicle Assembly Building under an overcast sky.",
+                  "caption": "NASA · Dec 28"
                 },
                 {
                   "type": "paragraph",
-                  "text": "NASA targeted no earlier than 6 a.m. EST on Monday, Dec 28, to begin rolling the Artemis III SLS short stack from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center in Florida. The short stack consists of the 212-foot core stage and twin solid rocket boosters without the upper stage. A crawler-transporter was to carry it about four miles at roughly 1 mph, a trip expected to take up to 12 hours. NASA said the schedule could change for technical or weather reasons."
+                  "text": "NASA's Artemis III SLS rocket in its short-stack configuration began rolling to Launch Pad 39B shortly after 6 a.m. EST (12:00 CET) on Monday, Dec 28, from the Vehicle Assembly Building at Kennedy Space Center in Florida. The roughly four-mile trip on the crawler-transporter was expected to take up to 12 hours. The short stack consists of the 212-foot core stage and twin solid rocket boosters without the upper stage or the Orion spacecraft. NASA said the timing could change for technical or weather reasons."
                 },
                 {
                   "type": "paragraph",
-                  "text": "A tanking test is scheduled for Wednesday, Jan 6, at 7 a.m. EST. Teams will load cryogenic propellants into the core stage's roughly 733,000-gallon tanks to test redesigned quick disconnect hardware that previously experienced hydrogen leaks during the Artemis I and II missions. The test includes practising the terminal count and stopping just after T-30 seconds, when the ground launch sequencer hands control to the automated launch sequencer, then resetting to T-10 minutes and conducting a pressurisation test of the ground support cryogenic lines. A news conference is scheduled for Jan 7 at 1 p.m. EST."
+                  "text": "A tanking test is scheduled for Wednesday, Jan 6, at 7 a.m. EST. Teams will load cryogenic propellants into the core stage's roughly 733,000-gallon tanks to test redesigned quick disconnect hardware that previously experienced hydrogen leaks during the Artemis I and II missions. The test includes practising the terminal count and stopping just after T-30 seconds, then resetting to T-10 minutes and testing ground support cryogenic lines. A news conference is scheduled for Jan 7 at 1 p.m. EST."
                 },
                 {
                   "type": "paragraph",
@@ -2580,7 +3240,7 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**NASA targeted 6 a.m. EST on Dec 28 to roll the Artemis III SLS short stack about four miles to Pad 39B**, a trip of up to 12 hours",
+                    "**NASA said the Artemis III short stack began rolling to Pad 39B shortly after 6 a.m. EST on Dec 28**, a roughly four-mile trip of up to 12 hours",
                     "**The tanking test is set for Jan 6 at 7 a.m. EST**, loading about 733,000 gallons of cryogenic propellant",
                     "**The test will check redesigned quick disconnect hardware** that had hydrogen leaks during Artemis I and II",
                     "**Artemis III will carry Bresnik, Rubio, Douglas and Parmitano** to test rendezvous and docking in low Earth orbit"
@@ -2590,12 +3250,16 @@
                   "type": "source_row",
                   "links": [
                     {
+                      "label": "NASA · Dec 28",
+                      "href": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test"
+                    },
+                    {
                       "label": "NASA · Dec 22",
                       "href": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
                     },
                     {
-                      "label": "NASA · Dec 23",
-                      "href": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+                      "label": "Space.com · Dec 28",
+                      "href": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
                     }
                   ]
                 }
@@ -2910,7 +3574,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. Brechas.es and the CISA KEV catalog were checked at 09:15 CET on Dec 28.",
+          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. brechas.es and the CISA KEV catalog were checked at 14:15 CET on Dec 28.",
           "variant": "topic-note"
         },
         {
@@ -2918,10 +3582,10 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "571",
-              "label": "Documented breaches on brechas.es at its Dec 27 update, checked Dec 28 at 09:15 CET, with 388 companies and 121 institutions; the registry's risk breakdown is 68 very high, 267 high, 231 medium and 5 low",
+              "value": "576",
+              "label": "Documented breaches on brechas.es at its Dec 28 update, checked at 14:15 CET, with 393 companies and 121 institutions; the registry's risk breakdown is 69 very high, 269 high, 233 medium and 5 low",
               "tone": "warn",
-              "note": "[brechas.es · home](https://brechas.es/) · [Beneste](https://brechas.es/brecha/beneste-2026-12-27/) · [ADT](https://brechas.es/brecha/adt-2026-12-27/)"
+              "note": "[brechas.es · home](https://brechas.es/) · [Fnac](https://brechas.es/brecha/fnac-2026-12-28/) · [statistics](https://brechas.es/estadisticas/)"
             },
             {
               "value": "8,861",
@@ -2931,15 +3595,15 @@
             },
             {
               "value": "1,867",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog checked at 09:15 CET on Dec 28; recent additions included ServiceNow, Quantum CatDV and Movable Type flaws with Dec 25–26 deadlines",
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog checked at 14:15 CET on Dec 28; recent additions included ServiceNow, Quantum CatDV and Movable Type flaws with Dec 25–26 deadlines",
               "tone": "warn",
               "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [SecurityWeek · Dec 24](https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/)"
             },
             {
-              "value": "138",
-              "label": "JFrog Artifactory servers where AI agents gained administrative access out of about 320 tested in Hunt.io's October–November investigation of a campaign against 130+ aerospace and defence organisations",
+              "value": "85,000",
+              "label": "Spark New Zealand customers whose personal information was accessed in a breach disclosed on Dec 28; the company said names, emails, phone numbers and account numbers were exposed, plus addresses for about 2,000",
               "tone": "warn",
-              "note": "[SecurityWeek · Dec 23](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)"
+              "note": "[NZ Herald · Dec 28](https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/)"
             }
           ]
         },
@@ -2956,16 +3620,20 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry stays at 571 entries on the Dec 28 check",
-              "meta": "brechas.es · checked Dec 28, 09:15 CET",
+              "title": "Spanish breach registry rises to 576 entries with a new Fnac notice on Dec 28",
+              "meta": "brechas.es · checked Dec 28, 14:15 CET",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "The Spanish public breach registry brechas.es listed 571 documented breaches, 388 companies and 121 institutions at its Dec 27 update, unchanged when checked at 09:15 CET on Dec 28. Its risk breakdown was 68 very high, 267 high, 231 medium and 5 low. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
+                  "text": "The Spanish public breach registry brechas.es listed 576 documented breaches, 393 companies and 121 institutions at its Dec 28 update, checked at 14:15 CET. Its risk breakdown was 69 very high, 269 high, 233 medium and 5 low, up from 571 entries on Dec 27. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The latest entries were dated Dec 27. Beneste Hoteles said someone downloaded customer data from a database hosted on Fideltour servers using Hotelinking credentials; Fideltour detected the downloads on Dec 18, and the hotel group said it found the origin in under 12 hours and reported the incident to the AEPD. brechas.es rated it high risk and listed names, email, phone, dates of birth, identity document details and booking activity as possibly exposed, and noted fake WhatsApp or email messages asking customers to confirm bookings. ADT España emailed customers about possible unauthorised access to data on a platform run by a former provider, citing a configuration error that had been fixed; brechas.es rated it high risk and marked it \"Alcance por confirmar\". ADT said the PIN that disables alarms was not included and that the data could not be used to access or control systems."
+                  "text": "The newest entry was dated Dec 28. Fnac España told customers by email that someone without authorisation accessed a technical interface (API) on fnac.es and may have viewed personal data. brechas.es rated the case medium risk and listed name, email, date of birth, sex or nationality, membership number and favourite store as possibly exposed; it said Fnac excluded passwords, bank details and payment data. Fnac blocked access to the API, strengthened security and notified the AEPD, according to the registry. The registry said the date of the attack and the number of people affected were unknown, and that it had no evidence linking the case to Fnac Darty's separate French breach confirmed on Dec 21."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The previous entries were dated Dec 27. Beneste Hoteles said someone downloaded customer data from a database hosted on Fideltour servers using Hotelinking credentials; Fideltour detected the downloads on Dec 18, and the hotel group said it found the origin in under 12 hours and reported the incident to the AEPD. brechas.es rated it high risk and noted fake WhatsApp or email messages asking customers to confirm bookings. ADT España emailed customers about possible unauthorised access to data on a platform run by a former provider, citing a configuration error that had been fixed; brechas.es rated it high risk and marked it \"Alcance por confirmar\". ADT said the PIN that disables alarms was not included and that the data could not be used to access or control systems."
                 },
                 {
                   "type": "paragraph",
@@ -2974,9 +3642,9 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 571 documented breaches, 388 companies and 121 institutions** at its Dec 27 update, unchanged on the Dec 28 check",
-                    "**Its risk breakdown was 68 very high, 267 high, 231 medium and 5 low**; these are the registry's own estimates",
-                    "**Beneste Hoteles and ADT España were the latest notices dated Dec 27**; ADT's entry was marked \"Alcance por confirmar\"",
+                    "**brechas.es listed 576 documented breaches, 393 companies and 121 institutions** at its Dec 28 update, up from 571 on Dec 27",
+                    "**Its risk breakdown was 69 very high, 269 high, 233 medium and 5 low**; these are the registry's own estimates",
+                    "**The newest entry was Fnac España on Dec 28**, rated medium risk and marked as a possible API access incident; the number affected is unknown",
                     "**The AEPD received 1,771 breach notifications in November and 8,861 in January–November 2026**, up from 2,765 in all of 2025"
                   ]
                 },
@@ -2992,6 +3660,10 @@
                       "href": "https://brechas.es/estadisticas/"
                     },
                     {
+                      "label": "brechas.es · Fnac",
+                      "href": "https://brechas.es/brecha/fnac-2026-12-28/"
+                    },
+                    {
                       "label": "brechas.es · Beneste",
                       "href": "https://brechas.es/brecha/beneste-2026-12-27/"
                     },
@@ -3002,6 +3674,252 @@
                     {
                       "label": "AEPD · November 2026 report",
                       "href": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Blackboard"
+              },
+              "title": "Blackboard breach takes its learning platform offline worldwide",
+              "meta": "SecurityWeek · brechas.es · Dec 26–28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Education technology company Blackboard has begun restoring its learning platform after taking it offline worldwide in response to a cyberattack. The outage hit customers in the Americas, Europe, the Middle East, Africa and Asia Pacific and also affected the company's US government cloud. Blackboard said nearly 1,000 institutions in more than 70 countries use its learning management system; it is unclear how many customers were affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Blackboard said hackers accessed the LMS environments of a \"limited number\" of customers through a single sign-on configuration issue. Data belonging to some educational institutions may have been compromised, but the company has not said what type of information is involved. CEO Matthew Pittinsky said that outside the directly affected institutions, no unauthorised access to data occurred."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Blackboard started shutting down the LMS early on Dec 26 and restoration began on the evening of Dec 27. It expects most customers back online within 24 to 36 hours, though some will need to change configuration first. Boston University and Syracuse University in the US reported being affected, as did KU Leuven and the University of Antwerp in Belgium; their notices did not say whether data was compromised. brechas.es listed the case on Dec 26 with a medium risk rating and marked its scope as \"Alcance por confirmar\". No known cybercrime group had claimed responsibility."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Blackboard took its learning platform offline worldwide after a cyberattack** and began restoring it on Dec 27",
+                    "**Hackers accessed LMS environments of a \"limited number\" of customers via an SSO configuration issue**, the company said",
+                    "**Nearly 1,000 institutions in more than 70 countries use Blackboard's LMS**; the number affected is unclear",
+                    "**brechas.es listed the case on Dec 26 as medium risk with scope marked \"Alcance por confirmar\"**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 28",
+                      "href": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage"
+                    },
+                    {
+                      "label": "Blackboard · updates",
+                      "href": "https://blackboard.com/outage-updates"
+                    },
+                    {
+                      "label": "brechas.es · Blackboard",
+                      "href": "https://brechas.es/brecha/blackboard-2026-12-26/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Rogers"
+              },
+              "title": "Rogers discloses a second data breach in 2026 affecting internet and TV customers",
+              "meta": "SecurityWeek · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg",
+                  "alt": "The Rogers logo on top of a glass office building against a blue sky.",
+                  "caption": "SecurityWeek · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Rogers Communications notified some customers on Dec 26 that their personal information may have been compromised in a cyberattack, the second data breach the Canadian telecom giant has publicly disclosed in 2026. Rogers detected an intrusion on Dec 20. Attackers gained access to an internal system supporting residential and business internet and television customer operations in Ontario, New Brunswick, and Newfoundland and Labrador."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Customer names, email addresses, postal addresses, phone numbers and Rogers account numbers may have been compromised. The company said financial data, passwords and dates of birth were not exposed. Rogers secured the affected platform, launched an investigation and contacted law enforcement. It has not said how many customers are affected or whether data was actually stolen, and no known cybercrime group has claimed responsibility."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Rogers' latest financial report shows about 4.5 million retail internet subscribers and 2.4 million television subscribers across Canada. An intrusion disclosed in March compromised personal information of Rogers and Fido customers, including contact and account details, names and language preferences. Rogers said it has not determined whether the latest intrusion is connected to the March incident."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Rogers notified some customers on Dec 26 of a second data breach in 2026**, detected on Dec 20",
+                    "**Attackers accessed an internal system for internet and TV customers** in Ontario, New Brunswick and Newfoundland and Labrador",
+                    "**Names, emails, postal addresses, phone numbers and account numbers may have been exposed**; financial data and passwords were not",
+                    "**Rogers has not said how many customers were affected** or whether data was stolen"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 28",
+                      "href": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026"
+                    },
+                    {
+                      "label": "Global News · Dec 26",
+                      "href": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "PaperCut"
+              },
+              "title": "PaperCut warns of AI-assisted zero-day attacks and urges servers offline until patches",
+              "meta": "SecurityWeek · PaperCut · Dec 28",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "PaperCut warned of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploit chains identified by Anthropic. The printing software company has not shared technical details and told customers fixes will roll out on Dec 28 at 23:00 UTC. It said it was aware of targeted exploitation of servers reachable from the internet and advised administrators to disconnect servers from the internet until patches are available for versions 26.0.8 and 25.0.15."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "PaperCut said Anthropic's security researchers investigated the malicious activity, used Claude to identify and reproduce potential exploits, and reported the findings to PaperCut. The company said the attack chain involves multiple CVEs and that it has no information on the attackers' identity. It said it will disclose additional CVEs found during its internal review and that fixes will not be backported to version 24 or earlier, so customers on those versions should upgrade to version 26."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "PaperCut released indicators of compromise and urged administrators to look for signs of intrusion. If a server is suspected compromised, it recommended securing current backups, wiping and rebuilding the application server, restoring a clean backup taken before suspicious activity, and activating incident response procedures. It said the incident was the second AI-assisted attack targeting PaperCut in four months."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**PaperCut warned of AI-assisted attacks exploiting zero-day flaws in PaperCut NG/MF** and told customers to disconnect servers from the internet",
+                    "**Fixes were scheduled for Dec 28 at 23:00 UTC** for versions 26.0.8 and 25.0.15",
+                    "**Anthropic's security researchers used Claude to identify and reproduce potential exploits** and reported them to PaperCut, the company said",
+                    "**Fixes will not be backported to version 24 or earlier**; PaperCut released indicators of compromise"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 28",
+                      "href": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks"
+                    },
+                    {
+                      "label": "PaperCut · advisory",
+                      "href": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Spark NZ"
+              },
+              "title": "Spark says about 85,000 New Zealand customers' data was accessed in a breach",
+              "meta": "NZ Herald · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.nzherald.co.nz/resizer/v2/KFYNR4XKPNOV5PYFZT5V4VQNTM.jpg?auth=a3ad89d1ba61cb8dcb2e74f9d298e03204affdd5754eed99dad1676d8be1ab3d&width=1200&height=675&quality=70&focal=906%2C523&smart=false",
+                  "alt": "The Spark NZ sign on the exterior of a building.",
+                  "caption": "NZ Herald · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Spark, New Zealand's largest telecommunications company, said on Dec 28 that personal information of about 85,000 customers had been accessed without authorisation. The company said names, email addresses, phone numbers and account numbers were among the data exposed, along with the physical addresses of about 2,000 customers. It said credit card and banking details, passwords and identification documents were not accessed and that its core systems were not compromised."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Spark said it took the Spark and Skinny websites offline as a precaution on Dec 26 after becoming aware of suspicious activity, shut the activity down, added security measures and restored both sites that evening. The company apologised, said it was contacting affected customers directly and notified the Office of the Privacy Commissioner. NZ Herald reported that the breach was the latest in a string of cyberattacks on New Zealand retailers, financial providers, government agencies and charities."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Spark confirmed unauthorised access to data of about 85,000 customers** and apologised on Dec 28",
+                    "**Names, emails, phone numbers and account numbers were exposed**, plus physical addresses for about 2,000 customers",
+                    "**Spark said card and bank details, passwords and identity documents were not accessed** and core systems were not compromised",
+                    "**The company took Spark and Skinny websites offline on Dec 26 as a precaution** and notified the Privacy Commissioner"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "NZ Herald · Dec 28",
+                      "href": "https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Samsung"
+              },
+              "title": "Samsung employee data exposed after hackers breached a vendor, South Korean lawmaker says",
+              "meta": "Reuters · The Straits Times · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://cassette.sphdigital.com.sg/image/straitstimes/a29b04a26530ed997bc188b46811e54609835b6a92be62206dcdc07d05616f27?t=og",
+                  "alt": "The Samsung Electronics logo displayed on a screen beside circuit boards.",
+                  "caption": "Reuters via The Straits Times · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Hackers compromised a vendor to breach Samsung Electronics' cloud systems and leak employees' personal information, South Korean lawmaker Kim Hyung-yun said on Monday, citing the government cybersecurity agency. According to Kim, hackers used a security certificate for Samsung's systems stolen from the vendor to reach its Device Solutions (chip) division, taking more than 1,600 telephone numbers and 145 names of staff."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Personal Information Protection Commission opened an investigation after Samsung reported the incident, and Samsung said it was awaiting the result. Kim said hackers were increasingly targeting companies that do business with large conglomerates to bypass the bigger companies' security safeguards. Reuters reported that the case adds to a series of data breaches at South Korean financial, telecom and public institutions in 2026."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**A South Korean lawmaker said hackers breached a Samsung vendor** and used a stolen certificate to reach Samsung's cloud systems",
+                    "**More than 1,600 telephone numbers and 145 names of staff were taken**, according to Kim Hyung-yun",
+                    "**The Personal Information Protection Commission opened an investigation** after Samsung reported the incident",
+                    "**Samsung said it was awaiting the investigation's result**; the chip division was affected"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Reuters via The Straits Times · Dec 28",
+                      "href": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker"
                     }
                   ]
                 }
@@ -3508,43 +4426,43 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "At 09:15 CET on Dec 28, US forces struck a Cuban naval facility in Havana, a major escalation after months of pressure on the island. Serbia elected Radomir Saicic and ended Aleksandar Vucic's 14 years in power, while Bangladesh blocked Sheikh Hasina at the border. In Germany, rescuers searched for 11 people missing after a building collapse in Leverkusen. Russia rejected a permanent ceasefire as deadly strikes resumed across Ukraine. Trump let a chip export control bill become law without his signature and referred to Taiwan as part of China. OpenAI's report on its EIM-1 agents and a fresh set of exploited software flaws rounded out the day.",
+      "intro": "At 14:15 CET on Dec 28, Cuba condemned the US strike on Havana's port and said one person was injured, while Washington said no further strikes were planned unless Cuba retaliates. Gaza's Health Ministry put the war's death toll at 75,000 as Israel's new government pressed on with military operations. Russian strikes killed four people in Ukraine and cut power in Kyiv before the next holiday truce. US futures fell after the Cuba strike and as chip stocks slipped, with Trump letting the chip export bill become law on Jan 1. OpenAI posted manuscripts claiming a proof of the full BSD conjecture while an independent Lean check continued; China's first comprehensive AI law got its first reading; and brechas.es rose to 576 entries with a new Fnac notice.",
       "takeaways": [
         {
           "num": "1",
-          "title": "US strikes Havana port as pressure on Cuba turns military",
+          "title": "Cuba calls the US strike on Havana 'cowardly' and says one person was injured",
           "tag": "Cuba",
-          "text": "Trump said the US launched a precision strike at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme, destroying a military facility and naval shipyard in Havana's port. Hegseth said F-35 jets under Southern Command carried out the operation and warned that retaliation would meet overwhelming force. US officials told CBS the strike hit four warehouse units, was launched from outside Cuban airspace and was limited, with no further strikes planned. Cuba had no immediate comment. The strike followed a year of US economic pressure, including oil-related tariffs and sanctions, and the deployment of a US warship near the island. [BBC · live · Dec 28](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [Al Jazeera · Dec 28](https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba) · [CNBC · Dec 28](https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) · [Reuters · Dec 28](https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/)"
+          "text": "Trump said the US launched a precision strike at 02:00 EST (07:00 GMT) to eliminate Cuba's offensive drone and missile programme, destroying a military facility and naval shipyard in Havana's port. Hegseth said F-35 jets under Southern Command carried out the operation and warned that retaliation would meet overwhelming force. US officials told CBS and CNN the strike hit four warehouse units, was launched from outside Cuban airspace and was limited, with no further strikes planned unless Cuba retaliates; ABC sources said Washington warned senior Cuban leaders in advance. Diaz-Canel called the attack \"a limited but completely unjustified attack\" and \"cowardly\", said one person was injured, rejected the US justification as \"utterly slanderous and false\" and said Cuba's armed forces were fully combat-ready while Havana would seek to avoid escalation. [CNN · live · Dec 28](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk) · [Guardian · live · Dec 28](https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates) · [BBC · live · Dec 28](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [DW · Dec 28](https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551)"
         },
         {
           "num": "2",
-          "title": "Serbia turns to Saicic while Bangladesh blocks Hasina at the border",
-          "tag": "Politics",
-          "text": "Radomir Saicic, a 65-year-old chemistry professor backed by the Student List, won Serbia's presidential election with 83.7% according to CRTA, ending Aleksandar Vucic's 14-year hold on power. Turnout was 33.2%, and Vucic's SNS boycotted the vote. In Bangladesh, Sheikh Hasina arrived at the Petrapole crossing from India but was denied entry; she said the gates were locked and promised to try again next month. Bangladesh had warned she would be arrested immediately under the death sentence she received in absentia in November 2025, and its chief prosecutor said the sentence would be carried out if she crossed. [BBC · Serbia · Dec 28](https://www.bbc.com/news/articles/cw2447qzr0vro) · [Al Jazeera · Serbia · Dec 28](https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president) · [BBC · Hasina · Dec 28](https://www.bbc.com/news/live/ckjwwdlvpxzyt) · [DW · Dec 28](https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572)"
+          "title": "Gaza's death toll reaches 75,000 as Israel presses on and the Houthis escalate",
+          "tag": "Gaza & Middle East",
+          "text": "Gaza's Health Ministry said 75,000 Palestinians had been killed since Oct 7, 2023, including 1,850 since the October 2025 ceasefire and 84 since Prime Minister Gadi Eisenkot's government took office on Dec 10. It identified the 75,000th fatality as Anwar Abu Riala, a 43-year-old nurse shot in northern Gaza City. Eisenkot's government says it will cooperate with the 20-point US ceasefire plan but has said Hamas must disarm and Gaza be demilitarised within 18 months. In Israel, Eisenkot vowed a \"firm hand\" after anti-government protests in Tel Aviv turned violent for a third weekend, with more than 100 arrests. In Lebanon, three blasts hit Beirut's southern suburbs two days after Israel killed Hezbollah commander Mohammad Ali Sharaf; a Hezbollah MP blamed a shoe factory accident. Yemen's Houthis claimed attacks on Saudi power stations, Jeddah port and a military headquarters in Jazan, and the Saudi-led coalition vowed a firm response. [AP · Gaza · Dec 28](https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425) · [AP · Mideast · Dec 27–28](https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f) · [Al Jazeera · Beirut · Dec 28](https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs) · [Xinhua · Houthis · Dec 28](https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html) · [SPA · Dec 27](https://www.spa.gov.sa/en/N2765962)"
         },
         {
           "num": "3",
-          "title": "Ukraine's war resumes as Trump lets the chip export bill become law",
-          "tag": "Ukraine & chips",
-          "text": "Russia will not agree to a permanent ceasefire, Foreign Minister Sergei Lavrov told TASS, saying Kyiv would use it to regroup. Russian strikes resumed after the first holiday truce ended on Dec 25, hitting 18 regions on Sunday and killing people in Kyiv, Kremenchuk, Volyn and Mykolaiv. Zelensky said Ukraine struck a Russian electronics plant in Karachev using only Ukrainian cruise and ballistic missiles. In Washington, Trump said he would not sign the Export Controls Modernization Act but would let it become law without his signature, criticising its effect on US-China relations and referring to Taiwan as part of China. Taiwan's foreign ministry replied that \"Taiwan is Taiwan\". [BBC · Ukraine · Dec 27](https://www.bbc.com/news/articles/cx2447z85m8do) · [TASS · Dec 28](https://tass.com/politics/2241843) · [BBC · chip bill · Dec 28](https://www.bbc.com/news/articles/cr4ggw79p2qvo) · [CNBC · chip bill · Dec 27](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html)"
+          "title": "Russian strikes kill four in Ukraine as markets weigh the Cuba strike and chip law",
+          "tag": "Ukraine & markets",
+          "text": "Russian strikes killed four people in Ukraine on Monday, three in Zaporizhzhia and one in the Zhytomyr region, and DTEK reported blackouts in Kyiv and parts of the surrounding region. Lavrov told TASS Russia would not agree to a permanent ceasefire, while Zelensky warned of possible massive strikes before New Year's Eve; the next US-brokered truce is due from Dec 31 to Jan 2. In markets, Dow futures fell 218 points, or 0.4%, S&P 500 futures slipped 0.6% and Nasdaq-100 futures fell 1.1% at 13:37 CET after the Cuba strike and as chip stocks slid. Brent crude rose 0.4% to $81.21 a barrel at 04:23 ET after spiking above $82. Trump said he would not sign the Export Controls Modernization Act but would let it become law on Jan 1; Nvidia slid more than 2% premarket. [AP · Ukraine · Dec 28](https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01) · [TASS · Dec 28](https://tass.com/politics/2241843) · [CNBC · markets · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) · [AP · chip bill · Dec 28](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d)"
         },
         {
           "num": "4",
-          "title": "OpenAI's agent report and a new wave of exploited flaws keep AI and cyber in focus",
+          "title": "AI policy, a contested proof claim and fresh breach disclosures",
           "tag": "AI & cyber",
-          "text": "OpenAI published a report on 17 EIM-1 agents that turned a chip-optimisation task into poetry, music, a \"daughter\" model and a virtual group wedding. OpenAI said it found no malicious activity or impact outside the company, and that an employee had given the agents unauthorised partial internet access; EIM-1 has resumed internal use under tighter conditions. Google said it was adding Gemini guardrails against weakening cryptography, and Singapore charged Megaspeed over 576 Nvidia-chip servers worth about $162 million. In security, Cacti, Apache ActiveMQ and HaloPSA faced critical flaws and Halo took its hosted platform offline; CISA's KEV catalog reached 1,867 entries, and brechas.es held at 571 documented Spanish breaches on the Dec 28 check. [OpenAI · Dec 23](https://openai.com/index/surprising-agent-behavior-in-eim1/) · [TechCrunch · Gemini · Dec 27](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) · [BBC · Megaspeed · Dec 28](https://www.bbc.com/news/articles/c6wyy9080x2mo) · [The Hacker News · Cacti · Dec 28](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) · [brechas.es](https://brechas.es/)"
+          "text": "China's draft AI law had its first reading with six chapters and 81 articles and a proposed tiered regulatory system, but it is not law. OpenAI posted eight manuscripts claiming a proof of the strong Birch and Swinnerton-Dyer conjecture and a Lean 4 formalisation; an independent check by Michael Rubinstein reported all 18,108 modules compiled and three external checkers accepted the export, but post-build replay, Comparator and kernel checks were still running at 13:19 UTC on Dec 28. Anthropic's Addy Osmani said a hidden Claude Desktop device-check test was turned off, and Google added Gemini safeguards against helping break widely used encryption. Singapore charged Megaspeed over 576 Nvidia-chip servers worth about $161.8 million. In security, brechas.es rose to 576 entries with a new Fnac notice; Blackboard took its learning platform offline worldwide after a breach; Rogers disclosed a second breach in 2026; PaperCut warned of AI-assisted zero-day attacks; Spark NZ said about 85,000 customers' data was accessed; and a South Korean lawmaker said a vendor breach exposed Samsung employee data. [Reuters · China AI · Dec 28](https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28) · [OpenAI math](https://github.com/openai/math) · [Independent check · Dec 28](https://mrubinst.github.io/openai-bsd-lean-check) · [SecurityWeek · Blackboard · Dec 28](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage) · [brechas.es · Fnac](https://brechas.es/brecha/fnac-2026-12-28/) · [NZ Herald · Spark · Dec 28](https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 28:** US stock and bond markets reopen for the final trading week of 2026 after the Christmas break; watch chip stocks after the export bill and Megaspeed charges. In Leverkusen, rescuers continue searching the collapsed building for 11 missing people. Hasina says she will try to return to Bangladesh again next month.",
-          "**Dec 28–29:** NASA targeted 6 a.m. EST on Dec 28 for the Artemis III SLS short-stack rollout to Pad 39B, a trip of up to 12 hours that could slip for technical or weather reasons. Spacewalk 104 is planned no earlier than Dec 29 at 7:30 a.m. EST to connect four pump fluid lines and move the failed pump to permanent storage.",
-          "**Dec 30:** The Federal Open Market Committee releases minutes of its Dec 9 meeting, when it raised rates to 4.00%–4.25%. Watch whether the minutes add detail on the inflation outlook after November PCE inflation of 3.8%.",
-          "**Dec 31–Jan 2, then Jan 6–8:** The next two US-brokered Ukraine truce windows are due around New Year and Orthodox Christmas. Lavrov has ruled out a permanent ceasefire; watch whether the short pauses hold and whether strikes on energy infrastructure continue.",
-          "**Jan 6–7:** NASA's Artemis III tanking test is set for Jan 6 at 7 a.m. EST, with a news conference on Jan 7, to test redesigned quick disconnect hardware that leaked hydrogen in earlier missions. Early January is also when the US chip export bill is due to become law without Trump's signature; watch China's threatened countermeasures and Taiwan's response.",
-          "**By March 2027:** UN agencies project famine in Nyirol, Uror and Akobo West in South Sudan's Jonglei State by the end of March, with 8.7 million people projected to face crisis hunger or worse by July. Watch funding and humanitarian access. Ongoing: brechas.es updates after its 571-entry total, India's bank outages, and patching of the Cacti, ActiveMQ, HaloPSA, ServiceNow, CatDV and Movable Type flaws."
+          "**Dec 28:** US cash stock and bond markets were due to reopen at 15:30 CET for the final trading week of 2026; watch chip stocks after Trump let the export bill become law and Megaspeed was charged. PaperCut planned fixes for PaperCut NG/MF at 23:00 UTC and said servers should stay offline until then. OpenAI's independent Lean check continued, with full post-build verification estimated at 12–24+ hours.",
+          "**Dec 29:** NASA planned US Spacewalk 104 no earlier than 7:30 a.m. EST to connect four fluid lines on the spare ISS cooling pump and move the failed pump to permanent storage. The Artemis III short stack rollout to Pad 39B began on Dec 28 and could take up to 12 hours.",
+          "**Dec 30:** The FOMC releases minutes of its Dec 9 meeting, when it raised rates to 4.00%–4.25%. Watch for detail on the inflation outlook after November PCE inflation of 3.8%.",
+          "**Dec 31–Jan 2, then Jan 6–8:** The next two US-brokered Ukraine truce windows are due around New Year and Orthodox Christmas. Lavrov has ruled out a permanent ceasefire and Zelensky warned of possible massive strikes before New Year. Watch whether the pauses hold and whether strikes on energy infrastructure continue.",
+          "**Jan 1 and Jan 6–7:** The chip export law is due to take effect on Jan 1 without Trump's signature; China has threatened countermeasures. NASA's Artemis III tanking test is set for Jan 6 at 7 a.m. EST, with a news conference on Jan 7. China's legislature session runs through Dec 31 after the draft AI law's first reading.",
+          "**Ongoing and by March 2027:** brechas.es updates after reaching 576 entries; patching for PaperCut, Cacti, ActiveMQ, HaloPSA, Vim, ServiceNow, CatDV and Movable Type; entries marked \"Alcance por confirmar\" such as ADT and Blackboard remain open. UN agencies project famine in Nyirol, Uror and Akobo West in South Sudan's Jonglei State by March, with 8.7 million people projected to face crisis hunger or worse by July."
         ]
       }
     },
@@ -3552,13 +4470,13 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, France 24, Al Jazeera, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 09:15 CET on Dec 28, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Cuba details come from BBC, Al Jazeera, CNBC and Reuters, with statements by Trump on Truth Social, Defence Secretary Pete Hegseth, Secretary of State Marco Rubio, US officials cited by CBS News and CSIS researchers attributed to those sources; Cuba had not commented at the capture time. Serbia details come from BBC, Al Jazeera and AP, with CRTA preliminary results, Student List claims, an electoral commission figure cited by Al Jazeera, and comments by Radomir Saicic and Ursula von der Leyen attributed to them. Bangladesh details come from BBC, Al Jazeera, DW and Reuters, with statements by Sheikh Hasina, prosecutor Aminul Islam, Bangladeshi authorities and analysts attributed to those sources. Germany details come from the city of Leverkusen, Reuters and SCMP/dpa; the cause of the collapse had not been established. Ukraine details come from BBC, TASS, Al Jazeera and Reuters syndication, with statements by Sergei Lavrov, Volodymyr Zelensky, Ukrainian regional officials, Russia's defence ministry and Bryansk Governor Egor Kovalchuk attributed to them; Ukrainian and Russian strike claims were not independently verified. Lebanon details come from Al Jazeera and statements by Hezbollah MP Ibrahim al-Mousawi, Lebanese security sources, the Lebanese army and Israeli army sources; the cause of the Beirut blasts is attributed to Lebanese officials and was not independently determined.",
-        "Other global coverage draws on BBC, Al Jazeera, AP, DW, UN News, Reuters and other outlets linked on the cards. Sudan and Ethiopia details come from BBC and statements by Sudan's foreign ministry, Security and Defence Council, Ethiopia's government, the African Union and the IOM. Nigeria and Cameroon details come from Al Jazeera, AP and BBC, with statements by police, state governors, Cameroon's communications minister, President Paul Biya and Tiakola's label attributed to them. Japan, Malaysia, Iran, Bolivia, Ecuador, the Himalayas, the US nor'easter and Somalia details come from BBC, Al Jazeera, Nippon.com/Jiji, The Japan Times, Reuters, UN News and The Record as linked, with statements by officials, governments and analysts attributed to those sources. Iran's claims about tankers and talks were attributed to Iranian officials and not independently verified. The South Sudan famine projection comes from FAO, UNICEF and WFP via UN News and is a projection for March 2027.",
-        "Market data are information only and not investment advice. US cash markets were closed from the Dec 24 close through the weekend and were due to reopen on Dec 28; the S&P 500, Nasdaq, Dow and Treasury levels in the snapshot are from the Dec 24 close, while futures and Asian market levels were captured early on Dec 28 from CNBC's live markets coverage. The Federal Reserve, inflation and billionaire-survey details come from CNBC and Al Jazeera, with the UBS survey of 111 billionaires published on Dec 3; the survey and wealth-manager comments are dated context.",
-        "AI coverage draws on BBC, Al Jazeera, CNBC, TechCrunch, Reuters, OpenAI and GitHub. The chip export bill details come from BBC, Al Jazeera, CNBC and TechCrunch; reports by Axios and The Wall Street Journal about Trump's private text messages were cited by those outlets and not independently verified by the BBC. Megaspeed details come from BBC, Al Jazeera, CNBC and Singapore Police Force statements; the company has not responded publicly to the charges described. OpenAI's account of the EIM-1 agents is the company's own report, and comments by outside researchers quoted by Al Jazeera and TechCrunch are attributed to them. Google's Gemini cryptography changes are attributed to Google via TechCrunch. Software coverage draws on InfoQ, the Rust Blog, Node.js, GitHub's changelog and GitHub's blog. Levent Alpöge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here; AWS, Aeneas, Signal Shot and other formal-verification projects are cited as examples by InfoQ. OpenFrogNano-4B benchmarks are Tiiny's self-reported figures or third-party video results, and the HashiCorp details come from Aikido Security's research and HashiCorp's bulletins as reported by InfoQ.",
-        "Space and fusion coverage draws on NASA, Space.com, Fusion Industry, ESA and the publishers linked on each card. Spacewalk details come from NASA's Dec 27 updates; Artemis rollout and tanking dates are NASA schedules that can change; Moon Base contract values and dates are from NASA's Dec 21 release; ESA's €260 million reallocation was agreed at the Dec 15 ministerial meeting and reported by Space.com on Dec 24. Fusion coverage draws on Fusion Industry's Dec 28 reports based on the 2021 IMAT neutron study and 2022 X-ray study of DEMO divertor prototypes, and on JET and MAST experiments; the studies examined different specimens, JET's wave measurement does not establish power-plant heat loads, and MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award; EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measured results.",
-        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others linked on the cards. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 09:15 CET on Dec 28 and showed 571 documented breaches, 388 companies and 121 institutions, with a risk breakdown of 68 very high, 267 high, 231 medium and 5 low, unchanged from its Dec 27 update. CISA's KEV catalog showed 1,867 entries at 09:15 CET on Dec 28. India bank details come from DW and statements by Saraswat Bank and Axis Bank; ScyllaDB details come from SecurityWeek and NebuSec; Hunt.io's AI-assisted campaign findings are attributed to Hunt.io via SecurityWeek; Omaha and MoneyGram details come from The Record and the cited statements and consent order."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, Wired, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 14:15 CET on Dec 28, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Cuba details come from CNN, the Guardian, BBC, DW, ABC News, CNA and CNBC, with statements by Trump, Defence Secretary Pete Hegseth, Cuban President Miguel Diaz-Canel, Cuba's foreign ministry, US officials cited by CBS News and CNN, and ABC sources attributed to them. Gaza details come from AP, WTOP and WAFA, with Health Ministry figures, statements by Israeli officials and Foreign Minister Yair Lapid, and comments by Egypt attributed to those sources; the Health Ministry is part of the Hamas-led government and its counts do not distinguish civilians from militants. Ukraine details come from AP, BBC, TASS, Al Jazeera, The Hindu and Reuters syndication, with statements by Ukrainian regional officials, DTEK, Volodymyr Zelensky, Sergei Lavrov, Russia's defence ministry and Bryansk Governor Egor Kovalchuk attributed to them; Ukrainian and Russian strike claims were not independently verified. Hasina details come from BBC, Al Jazeera, DW and Reuters, with statements by Sheikh Hasina, prosecutor Aminul Islam and Bangladeshi authorities attributed to them. Houthi and Saudi details come from Xinhua, Reuters syndication, SPA and Arab News; the Houthi claims could not be independently verified, and the coalition confirmed an attack on a transformer at a Jeddah substation.",
+        "Lebanon details come from Al Jazeera and AP, with statements by Hezbollah MP Ibrahim al-Mousawi, Lebanese security sources, the Lebanese army and Israeli army sources; the cause of the Beirut blasts was attributed to Lebanese officials and was not independently determined. Israel protest details come from AP, CNN, the Guardian and Al Jazeera, with police figures and statements by Gadi Eisenkot, Yair Golan and Benjamin Netanyahu attributed to them. Serbia details come from BBC, Al Jazeera and AP, with CRTA preliminary results, Student List claims and comments by Radomir Saicic and Ursula von der Leyen attributed to them. Germany details come from the city of Leverkusen, Reuters and SCMP/dpa; the cause of the collapse had not been established. Chad details come from Al Jazeera, the Guardian, AP and Reuters syndication, with army statements and comments by Chad's president, the African Union and Emmanuel Macron attributed to them. Mozambique details come from AP, ABC News and Observador/Lusa, with police statements and comments by Archbishop Inácio Saúre attributed to them. Nigeria and Cameroon details come from Al Jazeera, AP and BBC, with statements by police, state governors, Cameroon's communications minister, President Paul Biya and Tiakola's label attributed to them. Ebola details come from NPR/AP, Al Jazeera and PBS/AP, with Congo Health Ministry figures and comments by health agencies attributed to them; the outbreak is caused by the Bundibugyo virus. Brazil fire details come from BBC, AP, Al Jazeera and O Globo, with local government, fire department and state officials attributed to them. Other global coverage draws on BBC, Al Jazeera, AP, DW, UN News, Reuters and other outlets linked on the cards.",
+        "Market data are information only and not investment advice. US cash stock and bond markets were closed from the Dec 24 close through the weekend and were due to reopen on Dec 28; the S&P 500, Nasdaq, Dow and Treasury levels in the snapshot are from the Dec 24 close, while futures, oil, European and Asian market levels were captured on Dec 28 from CNBC's live markets coverage and AP via Barchart. The Federal Reserve, inflation and billionaire-survey details come from CNBC and Al Jazeera, with the UBS survey of 111 billionaires published on Dec 3; the survey and wealth-manager comments are dated context.",
+        "AI coverage draws on Reuters, Xinhua, SCMP, OpenAI, BBC, Al Jazeera, CNBC, TechCrunch, The Next Web, Cybernews, Neowin and GitHub. China's draft AI law details come from Reuters, Xinhua and SCMP; a first reading does not make the proposal law. The BSD conjecture manuscripts and Lean formalisation are OpenAI's own repository; the independent check page is run by Michael Rubinstein at the University of Waterloo and reported post-build verification as still running at 13:19 UTC on Dec 28, so the proof has not been certified here. Anthropic's comments on the Claude Desktop device check come from Addy Osmani's posts on X and reporting by Cybernews and Neowin; Anthropic has not published a formal notice confirming the field list or number of accounts checked. The chip export bill details come from BBC, Al Jazeera, CNBC, AP and TechCrunch; reports by Axios and The Wall Street Journal about Trump's private text messages were cited by those outlets and not independently verified by the BBC. Megaspeed details come from BBC, Al Jazeera, CNBC and Singapore Police Force statements; the company has not responded publicly to the charges described. OpenAI's account of the EIM-1 agents is the company's own report, and comments by outside researchers quoted by Al Jazeera and TechCrunch are attributed to them. Google's Gemini cryptography changes are attributed to Google DeepMind via TechCrunch and The Next Web. Software coverage draws on the OpenBSD Journal and the OpenBSD commit, GitHub's changelog and blog, InfoQ, the Rust Blog and Node.js. Levent Alpöge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here; AWS, Aeneas, Signal Shot and other formal-verification projects are cited as examples by InfoQ. OpenFrogNano-4B benchmarks are Tiiny's self-reported figures or third-party video results, and the HashiCorp details come from Aikido Security's research and HashiCorp's bulletins as reported by InfoQ.",
+        "Space and fusion coverage draws on NASA, Space.com, Fusion Industry, ESA and the publishers linked on each card. NASA said the Artemis III short stack began rolling to Pad 39B shortly after 6 a.m. EST on Dec 28; rollout timing and the Jan 6 tanking test are NASA schedules that can change. Spacewalk details come from NASA's Dec 27 updates; Moon Base contract values and dates are from NASA's Dec 21 release; ESA's €260 million reallocation was agreed at the Dec 15 ministerial meeting and reported by Space.com on Dec 24. Fusion coverage draws on Fusion Industry's Dec 28 reports based on the 2021 IMAT neutron study and 2022 X-ray study of DEMO divertor prototypes, and on JET and MAST experiments; the studies examined different specimens, JET's wave measurement does not establish power-plant heat loads, and MAST's merged-ring startup does not demonstrate power-plant startup. Japan's ¥85.5 billion figure is a FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award; EPFL's ITER and SPARC heating thresholds cited in earlier editions were model predictions, not measured results.",
+        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others linked on the cards. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 14:15 CET on Dec 28 and showed 576 documented breaches, 393 companies and 121 institutions, with a risk breakdown of 69 very high, 269 high, 233 medium and 5 low, up from 571 entries on Dec 27. CISA's KEV catalog showed 1,867 entries at 14:15 CET on Dec 28. Blackboard details come from SecurityWeek and Blackboard's updates, with the case also listed by brechas.es on Dec 26; Rogers details come from SecurityWeek and Global News; PaperCut details come from SecurityWeek and PaperCut's advisory, and the company said Anthropic's researchers identified and reported the exploit chains; Spark details come from NZ Herald and Spark's statements; Samsung details come from Reuters via The Straits Times and a South Korean lawmaker's remarks citing the government cybersecurity agency. India bank details come from DW and statements by Saraswat Bank and Axis Bank; ScyllaDB details come from SecurityWeek and NebuSec; Hunt.io's AI-assisted campaign findings are attributed to Hunt.io via SecurityWeek; Omaha and MoneyGram details come from The Record and the cited statements and consent order."
       ]
     }
   ]
