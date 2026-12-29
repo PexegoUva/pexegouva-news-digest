@@ -7,7 +7,7 @@
     "subtitle": "December 29, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-29 · 14:15 CET"
+        "text": "Updated 2026-12-29 · 18:15 CET"
       }
     ]
   },
@@ -16,30 +16,30 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories shaping the afternoon of Tuesday, Dec 29, 2026, updated at 14:15 CET; open the source links for the original reporting.",
+      "subtitle": "Six stories shaping the evening of Tuesday, Dec 29, 2026, updated at 18:15 CET; open the source links for the original reporting.",
       "tile_layout": "direct",
       "tiles": [
         {
           "status": "live",
           "label": "Cuba strike",
-          "title": "UK says it cannot support US strikes on Cuba as Democrats prepare a war powers measure",
-          "text": "Prime Minister Andy Burnham said Britain had not seen evidence to justify the US action and could not support it; Foreign Secretary Ed Miliband said the UK was not involved and would not join military action. In Washington, Democrats said they would introduce a war powers resolution next week, and party leaders said the administration had shown no evidence of an imminent threat. Cuba's Miguel Diaz-Canel told a Havana rally that 'nobody here surrenders' and his government would not make concessions. The UN Security Council was due to meet at 10:00 EST (15:00 GMT) at Russia's and China's request.",
+          "title": "UN chief tells Security Council US strikes on Cuba violated international law",
+          "text": "UN Secretary-General António Guterres told an emergency Security Council meeting that the US strikes on Cuba were a violation of international law and urged all sides to step back from further military action. US ambassador Mike Waltz defended the strike and said Trump was 'damn right' to give the order; the UK said it could not support the action, France deplored it, and Russia and China condemned it. Vladimir Putin expressed solidarity with Cuban President Miguel Díaz-Canel in a phone call, Tass reported, and the FAA extended its ban on US aircraft in Cuban airspace until 19:00 GMT.",
           "links": [
             {
               "label": "BBC · live · Dec 29",
               "href": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
             },
             {
-              "label": "BBC · Burnham · Dec 29",
-              "href": "https://www.bbc.com/news/articles/cjp33ynd3zd0o"
-            },
-            {
-              "label": "BBC · war powers · Dec 29",
-              "href": "https://www.bbc.com/news/articles/cwe99ne5gngdo"
+              "label": "Guardian · live · Dec 29",
+              "href": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
             },
             {
               "label": "Al Jazeera · live · Dec 29",
               "href": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+            },
+            {
+              "label": "CNBC · markets · Dec 29",
+              "href": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
             }
           ],
           "image": {
@@ -161,7 +161,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 29, 2026 at 14:15 CET.",
+      "strong": "Updated December 29, 2026 at 18:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -177,7 +177,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 14:15 CET on Dec 29. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and, where useful, a capture time.",
+          "text": "The five stories shaping the global picture at 18:15 CET on Dec 29. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and, where useful, a capture time.",
           "variant": "topic-note"
         },
         {
@@ -222,37 +222,37 @@
               "kicker": {
                 "text": "Cuba strike"
               },
-              "title": "UK says it cannot support US strikes on Cuba as Democrats prepare a war powers measure",
-              "meta": "BBC · Al Jazeera · Guardian · Dec 28–29",
+              "title": "UN chief tells Security Council US strikes on Cuba violated international law",
+              "meta": "BBC · Al Jazeera · Guardian · CNBC · Dec 28–29",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://i.guim.co.uk/img/media/7423bf7599e741454ececadb104bc2fb63049b3f/573_0_2232_1786/master/2232.jpg?width=1200&dpr=1&s=none&crop=none",
-                  "alt": "Cuban president Miguel Diaz-Canel takes part in a protest march in Havana after the US strike.",
-                  "caption": "Guardian · Dec 29"
+                  "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/114f/live/35eaf9c0-039c-11f2-b297-174bb711ea3b.jpg",
+                  "alt": "UN Secretary-General António Guterres at the UN Security Council meeting.",
+                  "caption": "BBC · Dec 29"
                 },
                 {
                   "type": "paragraph",
-                  "text": "Prime Minister Andy Burnham said on Tuesday that the UK had not seen evidence to justify the US action in Cuba and could not support it. 'We are focusing on de-escalation and diplomacy and are in touch with the US and partners,' he said in a post on X. Foreign Secretary Ed Miliband said earlier that Britain could not support the strikes because it had not seen evidence that would justify the military action in international law. He said the UK was not involved in the strike and would not take part in military action against Cuba."
+                  "text": "UN Secretary-General António Guterres told an emergency Security Council meeting on Tuesday that the US strikes on Cuba were a violation of international law. 'I condemn the strikes as a violation of international law,' Guterres said, adding that the UN charter prohibits the threat or use of force against the territory, integrity or political independence of any state. He urged all concerned to 'step back' from further military action. Assistant Secretary-General Mohamed Khaled Khiari called the strikes a 'dangerous escalation' at a time of already heightened tensions between Washington and Havana."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Burnham's comments came after a cross-party group of 43 parliamentarians wrote to him calling for the government to condemn the strikes. Miliband stopped short of explicitly saying the US had breached international law, the BBC reported. On Monday, Cuban President Miguel Diaz-Canel told a rally in Havana that 'nobody here surrenders, damn it!' and said Cuba would not make concessions. Cuba cut diplomatic ties with Washington after the strike on a naval shipyard in Havana's port early on Monday."
+                  "text": "US ambassador Mike Waltz defended the operation, saying Trump was 'damn right to give that order' to protect the American homeland from a growing offensive military threat. Waltz showed charts and images of what he said were attack drones and accused Cuba of hosting Chinese and Russian intelligence sites; China's representative Fu Cong called that claim 'utterly groundless'. Russia's Vassily Nebenzia condemned a 'premeditated, entirely unprovoked and unlawful use of force', and France's Jérôme Bonnafont said President Emmanuel Macron deplored the action. UK ambassador Dame Sarah MacIntosh said the UK 'cannot support' the strikes and that Cuba's issues would not be solved militarily. Cuban dissident José Daniel Ferrer and Columbia University economist Jeffrey Sachs also addressed the council."
                 },
                 {
                   "type": "paragraph",
-                  "text": "In Washington, Democratic leaders said the administration had not given them evidence of a direct or imminent threat. Senate Minority Leader Chuck Schumer said Congress would use its war powers and funding authority; Representative Hakeem Jeffries said Democrats would introduce a war powers resolution next week to prohibit military hostilities against Cuba. Senator Mark Warner said the directors of national intelligence and the CIA would testify before the Senate Intelligence Committee next week. Trump said the US would talk to Cuba for a 'short period' but also warned of further action. The UN Security Council was due to hold an emergency meeting at 10:00 EST (15:00 GMT), requested by Russia and China."
+                  "text": "Away from the UN, Putin expressed solidarity with Díaz-Canel in a phone call and told him the US strike violated international law, according to the Russian state news agency Tass. The US Federal Aviation Administration extended its ban on US aircraft in Cuban airspace until 19:00 GMT, citing ongoing military activity; it had been due to expire at 14:00 GMT. UK Prime Minister Andy Burnham and Foreign Secretary Ed Miliband said Britain had not seen evidence to justify the strikes and would not join military action. In Washington, Democratic leaders said they would introduce a war powers resolution next week, and Trump said the US would talk to Cuba for a 'short period' while warning of further action. Cuba cut diplomatic ties with Washington after Monday's strike on a naval shipyard in Havana's port."
                 },
                 {
                   "type": "paragraph",
-                  "text": "BBC Verify reported that satellite imagery analysed by the Atlantic Council's Bob Peters showed damage to at least eight buildings at the site. A drone expert consulted by the BBC, Martin Melia of Threshold ISR, said the drones pictured in images shared by US authorities had a likely range of about 100 km at best and did not appear capable of threatening the US mainland. The US raised its travel warning for Cuba, the FAA's ban on US carriers in Cuban airspace was due to run until 09:00 ET, and EASA advised airlines to avoid Cuban airspace until Jan 4. Mexico's President Claudia Sheinbaum expressed support for Cuba, while Russia said President Vladimir Putin was not told of the strike in advance."
+                  "text": "BBC Verify reported that satellite imagery analysed by the Atlantic Council's Bob Peters showed damage to at least eight buildings at the site. A drone expert consulted by the BBC, Martin Melia of Threshold ISR, said the drones pictured in images shared by US authorities had a likely range of about 100 km at best and did not appear capable of threatening the US mainland. The US raised its travel warning for Cuba, and EASA advised airlines to avoid Cuban airspace until Jan 4. Mexico's President Claudia Sheinbaum expressed support for Cuba, while Russia said Putin was not told of the strike in advance."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**UK Prime Minister Andy Burnham said Britain had not seen evidence to justify the US strikes and could not support them**; Foreign Secretary Ed Miliband said the UK was not involved and would not join military action",
-                    "**Democrats plan a war powers resolution next week**, Schumer said Congress would use its war powers and funding authority, and Warner said the DNI and CIA director would testify next week",
-                    "**The UN Security Council was due to meet at 10:00 EST (15:00 GMT)** at Russia's and China's request",
+                    "**Guterres told the Security Council the US strikes on Cuba were a violation of international law** and urged all sides to step back; US ambassador Mike Waltz said Trump was 'damn right' to give the order",
+                    "**The UK said it could not support the strikes, France deplored them, and Russia and China condemned them**; China called US claims about intelligence sites 'utterly groundless'",
+                    "**The FAA extended its ban on US aircraft in Cuban airspace until 19:00 GMT**, and Putin expressed solidarity with Díaz-Canel in a phone call, Tass reported",
                     "**BBC Verify reported damage to at least eight buildings**; a drone expert said the drones shown by the US appeared to have a range of about 100 km at best"
                   ]
                 },
@@ -260,16 +260,16 @@
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Burnham · Dec 29",
-                      "href": "https://www.bbc.com/news/articles/cjp33ynd3zd0o"
-                    },
-                    {
-                      "label": "BBC · war powers · Dec 29",
-                      "href": "https://www.bbc.com/news/articles/cwe99ne5gngdo"
-                    },
-                    {
                       "label": "BBC · live · Dec 29",
                       "href": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+                    },
+                    {
+                      "label": "BBC · UN meeting · Dec 29",
+                      "href": "https://www.bbc.com/news/articles/ckg55yr1yv29o"
+                    },
+                    {
+                      "label": "Guardian · live · Dec 29",
+                      "href": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
                     },
                     {
                       "label": "Al Jazeera · live · Dec 29",
@@ -529,7 +529,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels were captured at 14:15 CET on Dec 29 during the US pre-market session. US stocks closed lower on Dec 28, index futures pointed lower on Tuesday, Treasury yields rose and oil steadied after Hormuz tanker attacks. Figures are attributed to their sources with capture times. This is market information only and not investment advice.",
+          "text": "Market levels were captured at 17:49 CET on Dec 29 during the US session. US stocks fell for a second day, Treasury yields rose with the 10-year above 5%, and oil steadied after Hormuz tanker attacks. Figures are attributed to their sources with capture times. This is market information only and not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -537,28 +537,28 @@
           "aria_label": "Market levels",
           "items": [
             {
-              "value": "7,418.97",
-              "label": "S&P 500 at the Dec 28 close, down 0.16% on the day",
+              "value": "−0.3%",
+              "label": "S&P 500 intraday move at 17:49 CET on Dec 29, down for a second day after closing at 7,418.97 on Dec 28",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)"
             },
             {
-              "value": "25,090.63",
-              "label": "Nasdaq Composite at the Dec 28 close, down 0.38% as technology and chip shares fell",
+              "value": "−0.2%",
+              "label": "Nasdaq Composite intraday move at 17:49 CET on Dec 29, after closing at 25,090.63 on Dec 28",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)"
             },
             {
-              "value": "50,481.92",
-              "label": "Dow Jones Industrial Average at the Dec 28 close, down 57.23 points, or 0.11%",
+              "value": "−79 pts",
+              "label": "Dow Jones Industrial Average intraday move at 17:49 CET on Dec 29, or 0.2%, after closing at 50,481.92 on Dec 28",
               "tone": "down",
-              "note": "[CNBC · Dec 28](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)"
+              "note": "[CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)"
             },
             {
-              "value": "5.064%",
-              "label": "10-year Treasury yield at 14:20 CET on Dec 29, above 5% as investors awaited Wednesday's Fed minutes; CNBC's live blog earlier put it at 5.085%",
+              "value": "5.058%",
+              "label": "10-year Treasury yield at 17:49 CET on Dec 29, up more than 2 basis points and above 5% ahead of Wednesday's Fed minutes",
               "tone": "warn",
-              "note": "[CNBC · US10Y quote](https://www.cnbc.com/quotes/US10Y) · [CNBC · Dec 29](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)"
+              "note": "[CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html) · [CNBC · Treasury yields · Dec 29](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)"
             }
           ]
         },
@@ -575,7 +575,7 @@
               "kicker": {
                 "text": "Wall Street"
               },
-              "title": "US stock futures slip as Wall Street starts the final week of 2026 lower",
+              "title": "Stocks fall for a second day as Treasury yields rise",
               "meta": "CNBC · Dec 28–29",
               "blocks": [
                 {
@@ -586,25 +586,25 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The S&P 500 fell 0.16% to 7,418.97 on Monday, the Nasdaq Composite lost 0.38% to 25,090.63 and the Dow Jones Industrial Average dropped 57.23 points, or 0.11%, to 50,481.92, CNBC reported. Technology shares came under pressure, with Apple, IBM, Alphabet and Meta lower, and chipmakers Micron and Qualcomm also fell as concerns about tighter US chip export rules weighed on the sector. Markets largely shrugged off the US strike on Cuba."
+                  "text": "US stocks fell on Tuesday, with the S&P 500 down 0.3%, the Nasdaq Composite down 0.2% and the Dow Jones Industrial Average down 79 points, or 0.2%, at 11:49 a.m. ET (17:49 CET), CNBC reported. Alphabet extended its decline after Google disclosed that an attacker stole code from two Gemini AI models; chipmakers Micron, Intel and Marvell and software stock Oracle also fell. The S&P 500 had closed Monday at 7,418.97, down 0.16%, the Nasdaq at 25,090.63, down 0.38%, and the Dow at 50,481.92, down 57.23 points."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Early on Tuesday, S&P 500 futures were down 0.1%, Nasdaq-100 futures lost 0.3% and Dow futures were down 33 points, or 0.1%. European stocks opened higher but were in the red by late morning, with the FTSE 100 and DAX both down about 0.05%; healthcare and food and beverage shares dragged on the indexes while oil and gas stocks rose about 1%. In Asia, Japan's Nikkei 225 added 1.35% to close at 60,755.81, South Korea's Kospi rose 1.93% to 5,238.44, the Kosdaq gained 3.27% and Australia's S&P/ASX 200 added 0.57% to 9,078."
+                  "text": "In Asia, Japan's Nikkei 225 added 1.35% to close at 60,755.81, South Korea's Kospi rose 1.93% to 5,238.44, the Kosdaq gained 3.27% and Australia's S&P/ASX 200 added 0.57% to 9,078. European stocks opened higher, with the FTSE 100 up 0.32% early on and Germany's DAX and France's CAC 40 up 0.25% and 0.15%, as oil and gas shares led gains."
                 },
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "S&P 500 −0.16%",
+                      "text": "S&P 500 −0.3%",
                       "tone": "down"
                     },
                     {
-                      "text": "Nasdaq −0.38%",
+                      "text": "Nasdaq −0.2%",
                       "tone": "down"
                     },
                     {
-                      "text": "Dow −0.11%",
+                      "text": "Dow −0.2%",
                       "tone": "down"
                     },
                     {
@@ -616,10 +616,10 @@
                 {
                   "type": "fact_chips",
                   "items": [
+                    "**The S&P 500 was down 0.3%, the Nasdaq 0.2% and the Dow 79 points, or 0.2%, at 11:49 a.m. ET on Dec 29**, CNBC reported",
                     "**The S&P 500 closed at 7,418.97 on Dec 28, down 0.16%**; the Nasdaq fell 0.38% to 25,090.63 and the Dow slipped 57.23 points to 50,481.92",
-                    "**S&P 500 futures were down 0.1% and Nasdaq-100 futures lost 0.3% early on Dec 29**; Dow futures were down 33 points",
-                    "**Asian markets closed higher**, with the Nikkei 225 up 1.35% at 60,755.81 and the Kospi up 1.93% at 5,238.44",
-                    "**Investors await FOMC minutes on Dec 30**; US markets will be closed on Jan 1"
+                    "**Alphabet shares fell after Google disclosed the Gemini code theft**; Micron and Intel dropped more than 2% and nearly 2%, respectively",
+                    "**Asian markets closed higher**, with the Nikkei 225 up 1.35% at 60,755.81 and the Kospi up 1.93% at 5,238.44; US markets will be closed on Jan 1"
                   ]
                 },
                 {
@@ -657,25 +657,25 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Treasury yields rose on Tuesday as investors awaited a $44 billion auction of 7-year notes and the release of the Federal Reserve's December meeting minutes on Wednesday. CNBC's US10Y quote page showed the 10-year Treasury yield at 5.064% at 14:20 CET. Earlier, CNBC's live coverage reported the 10-year yield up more than 4 basis points at 5.085%, the 30-year at 5.484% and the 2-year at 4.889%."
+                  "text": "Treasury yields rose on Tuesday as investors awaited a $44 billion auction of 7-year notes and the release of the Federal Reserve's December meeting minutes on Wednesday. CNBC's live coverage put the 10-year Treasury yield at 5.058% at 11:49 a.m. ET (17:49 CET), up more than 2 basis points. CNBC's Treasury article reported the 10-year up more than 2 basis points to 5.06%, the 30-year at 5.46% and the 2-year at 4.87%."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Monday's $69 billion 2-year and $70 billion 5-year auctions both sold at higher yields than anticipated just before the sales, signalling subdued demand. November PCE inflation was 3.8%, above the 3.7% forecast, while core PCE accelerated to 3.4% from 3.3%, keeping further rate hikes in focus. The Fed raised rates to 4%–4.25% at its December meeting and indicated at least two more hikes would follow next year. CME's FedWatch tool put the probability of another quarter-point hike in January at 83%."
+                  "text": "Monday's $69 billion 2-year and $70 billion 5-year auctions both sold at higher yields than anticipated just before the sales, signalling subdued demand. Investors were watching how well Tuesday's auction would be received amid thin holiday trading and concerns about debt issuance early in 2027. November PCE inflation was 3.8%, above the 3.7% forecast, while core PCE accelerated to 3.4% from 3.3%, keeping further rate hikes in focus. The Fed raised rates to 4%–4.25% at its December meeting and indicated at least two more hikes would follow next year. CME's FedWatch tool put the probability of another quarter-point hike in January at 83%."
                 },
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "10Y 5.064%",
+                      "text": "10Y 5.058%",
                       "tone": "warn"
                     },
                     {
-                      "text": "30Y 5.484%",
+                      "text": "30Y 5.46%",
                       "tone": "warn"
                     },
                     {
-                      "text": "2Y 4.889%",
+                      "text": "2Y 4.87%",
                       "tone": "warn"
                     }
                   ]
@@ -683,8 +683,8 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The 10-year Treasury yield was 5.064% at 14:20 CET on Dec 29**, according to CNBC's US10Y quote page; it had been 5.085% earlier",
-                    "**The 30-year yield was 5.484% and the 2-year 4.889%** in CNBC's live coverage earlier on Dec 29",
+                    "**The 10-year Treasury yield was 5.058% at 11:49 a.m. ET (17:49 CET) on Dec 29**, up more than 2 basis points, according to CNBC's live coverage",
+                    "**CNBC's Treasury article reported the 30-year yield at 5.46% and the 2-year at 4.87%**, with the 10-year at 5.06%",
                     "**Investors awaited a $44 billion 7-year note auction on Dec 29 and Fed minutes on Dec 30**",
                     "**November PCE inflation was 3.8% and core PCE 3.4%**; CME FedWatch put an 83% probability on a quarter-point January hike"
                   ]
@@ -722,7 +722,7 @@
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "Brent crude futures were down 8 cents, or 0.1%, at $90.07 a barrel on Tuesday and US West Texas Intermediate futures were 1 cent higher, or 0.01%, at $79.90, CNBC reported in an update at 13:33 CET. Both contracts had gained more than 1% earlier in the session. Oil prices dropped about 1% on Monday as investors weighed the chances of a US-Iran diplomatic breakthrough."
+                  "text": "Brent crude futures were down 5 cents at $90.10 a barrel and US West Texas Intermediate futures were 13 cents lower at $79.76 at 18:20 CET on Tuesday, CNBC reported. Both contracts had gained more than 1% earlier in the session, and trading volumes were thin ahead of the New Year's Day holiday. Oil prices dropped about 1% on Monday as investors weighed the chances of a US-Iran diplomatic breakthrough."
                 },
                 {
                   "type": "paragraph",
@@ -732,19 +732,19 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Brent $90.07 −0.1%",
+                      "text": "Brent $90.10 −5¢",
                       "tone": "down"
                     },
                     {
-                      "text": "WTI $79.90 +0.01%",
-                      "tone": "up"
+                      "text": "WTI $79.76 −13¢",
+                      "tone": "down"
                     }
                   ]
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Brent was down 8 cents at $90.07 a barrel and WTI was 1 cent higher at $79.90 at 13:33 CET on Dec 29**, CNBC reported",
+                    "**Brent was down 5 cents at $90.10 a barrel and WTI 13 cents lower at $79.76 at 18:20 CET on Dec 29**, CNBC reported; volumes were thin before the holiday",
                     "**Both contracts had gained more than 1% earlier on Tuesday** and fell about 1% on Monday",
                     "**Two tankers were struck near Oman on Monday**, UKMTO said, and the US said it destroyed an Iranian sea drone suspected of trying to lay mines",
                     "**US Strategic Petroleum Reserve crude stocks fell to 255.7 million barrels last week**, the lowest in records dating to 1982, CNBC reported"
@@ -1016,13 +1016,159 @@
         },
         {
           "type": "paragraph",
-          "text": "AI policy, model releases, legal disputes and safety stories from Dec 22–29, updated at 14:15 CET on Dec 29. Company claims, court filings, research findings and opinion are attributed to their authors and the outlets that reported them.",
+          "text": "AI policy, model releases, legal disputes and safety stories from Dec 22–29, updated at 18:15 CET on Dec 29. Company claims, court filings, research findings and opinion are attributed to their authors and the outlets that reported them.",
           "variant": "topic-note"
         },
         {
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Gemini breach"
+              },
+              "title": "Google says an attacker stole code from two Gemini models in a cloud testing breach",
+              "meta": "CNBC · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+                  "alt": "A smartphone screen displays the Gemini logo in front of a circuit board.",
+                  "caption": "CNBC / Getty Images · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Alphabet said in a Securities and Exchange Commission filing that an attacker last week stole code from versions of two Google Gemini models by breaking into a cloud testing environment. The hacker 'exploited a vulnerability involving an employee credential' on Dec 24 and Dec 25, obtaining copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, the company said."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Google said its security teams blocked the attacker's access to the testing environment. 'There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,' the company said. It said there was no indication that other models, including unreleased next-generation offerings, were accessed, and that it was working with law enforcement to identify the attacker. Alphabet shares fell about 1.6% on Tuesday, while cybersecurity vendors CrowdStrike and Palo Alto Networks rose roughly 2%."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Alphabet said an attacker stole code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon** by breaking into a cloud testing environment",
+                    "**The attacker exploited a vulnerability involving an employee credential on Dec 24 and Dec 25**, the SEC filing said",
+                    "**Google said there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data**",
+                    "**Alphabet shares were down about 1.6% on Dec 29**; Google said it was working with law enforcement"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 29",
+                      "href": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+                    },
+                    {
+                      "label": "Alphabet · SEC filing · Dec 29",
+                      "href": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Claude Desktop"
+              },
+              "title": "Anthropic ends a Claude Desktop data collection test after privacy backlash",
+              "meta": "CNBC · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+                  "alt": "Anthropic CEO Dario Amodei speaks at a podium.",
+                  "caption": "CNBC / Getty Images · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anthropic said it is deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec 15 and Dec 27 and 'did not read your chats, documents, or anything you typed.' It said the test did not run on Team and Enterprise accounts and that it would look for ways to be more transparent with users about similar tests."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The test drew criticism after reports that Claude was scanning users' machines. Gergely Orosz, author of The Pragmatic Engineer newsletter, likened the tool to 'spyware' and said he had uninstalled Claude for a week; CrowdStrike CEO George Kurtz wrote on X: 'Trust. Earned in drips. Lost in buckets.' Anthropic shares were up about 2% in morning trading on Tuesday, erasing most of their losses from a day earlier, CNBC reported."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Anthropic said it is deleting data from a Claude Desktop fraud prevention test** after privacy criticism",
+                    "**The tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec 15 and Dec 27** and did not run on Team and Enterprise accounts",
+                    "**Anthropic said the tool 'did not read your chats, documents, or anything you typed'** and promised more transparency about similar tests",
+                    "**Anthropic shares rose about 2% in morning trading on Dec 29**, CNBC reported"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 29",
+                      "href": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+                    },
+                    {
+                      "label": "Anthropic · support notice",
+                      "href": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI hearing"
+              },
+              "title": "House Democrats call AI chiefs Musk, Amodei, Altman, Zuckerberg and Pichai to testify on Feb 9",
+              "meta": "CNBC · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080",
+                  "alt": "A composite photo shows Mark Zuckerberg, Elon Musk and Sam Altman.",
+                  "caption": "CNBC / Getty Images · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Representative Frank Pallone, the incoming Democratic chair of the House Energy and Commerce Committee, said the committee will hear from the leaders of the top AI companies on Feb 9. Anthropic CEO Dario Amodei, Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk have agreed to appear, CNBC reported."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "'The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,' Pallone said in a statement. Democrats won majorities in both chambers in the 2026 midterms and are set to take control in January. Presumptive House Speaker Hakeem Jeffries released an AI 'bill of rights' in December that called for bolstering AI safety, strengthening worker protections and enhancing cybersecurity."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**House Energy and Commerce Committee Democrats called AI chiefs to testify on Feb 9**, incoming chair Frank Pallone said",
+                    "**Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk have agreed to appear**, CNBC reported",
+                    "**Pallone said Democrats are ready to deliver 'strong, enforceable guardrails' for AI**",
+                    "**Democrats take control of both chambers in January**; Hakeem Jeffries released an AI 'bill of rights' in December"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 29",
+                      "href": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -1505,13 +1651,149 @@
         },
         {
           "type": "paragraph",
-          "text": "Developer tooling, language releases, platform changelogs and engineering practice from Dec 22–29, updated at 14:15 CET on Dec 29. Vendor announcements, benchmarks and study results are attributed to their publishers and marked where they are self-reported or not independently reviewed.",
+          "text": "Developer tooling, language releases, platform changelogs and engineering practice from Dec 22–29, updated at 18:15 CET on Dec 29. Vendor announcements, benchmarks and study results are attributed to their publishers and marked where they are self-reported or not independently reviewed.",
           "variant": "topic-note"
         },
         {
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Claude Desktop"
+              },
+              "title": "A disk audit finds Claude Desktop keeps a 19 GB Ubuntu virtual machine on macOS",
+              "meta": "InfoQ · Dec 27",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg",
+                  "alt": "An illustration of a laptop with a glowing cube inside layered glass boxes.",
+                  "caption": "InfoQ · Dec 27"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While investigating how to reuse custom instructions and Model Context Protocol configurations across AI tools, Giorgio Natili, head of AI engineering and vice president at ISSNAF, found more than 23.6 GB of data inside Claude Desktop's macOS application support directory. About 19 GB was a full Ubuntu 22.04 LTS ARM64 virtual machine pre-downloaded and promoted for Claude Desktop's Cowork mode, InfoQ reported."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The folder also held Claude Code builds at 617 MB, 1.8 GB of host-side session data and browser profiles and caches. Natili's measurements cover one macOS machine and its session history, not universal averages. Deleting the root filesystem image freed space only until the next Cowork task rebuilt it from a compressed factory seed; only deleting the session data image permanently reclaims about 10 GB, and doing so destroys session-generated files that have not been extracted first."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**A disk audit found about 23.6 GB in Claude Desktop's macOS folder, including a roughly 19 GB Ubuntu 22.04 ARM64 virtual machine** for Cowork mode",
+                    "**The folder also held 617 MB of Claude Code builds, 1.8 GB of session data and browser profiles and caches**, InfoQ reported",
+                    "**Natili's measurements cover one macOS machine and its session history**, not universal averages",
+                    "**Deleting the root filesystem image freed space only until the next Cowork task rebuilt it**; session files must be extracted before removing the session data image"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 27",
+                      "href": "https://www.infoq.com/news/2026/12/claude-local-machine/"
+                    },
+                    {
+                      "label": "Natili · original post",
+                      "href": "https://www.linkedin.com/pulse/digging-20-gb-linux-vm-inside-claude-giorgio-natili-xlkic/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "RAG pipeline"
+              },
+              "title": "A three-part Go pipeline turns Confluence pages into Markdown for RAG and MCP search",
+              "meta": "InfoQ · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/en/headerimage/header-1798466130294.jpg",
+                  "alt": "A person types on a laptop with file and folder graphics overlaid.",
+                  "caption": "InfoQ · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Gabor Koos published a pipeline that converts Confluence Cloud spaces into local, interlinked Markdown and then indexes them for retrieval-augmented generation. The project splits into three Go tools: confluence2md crawls the page graph and converts Atlassian Document Format to Markdown, confluence2md-indexer chunks documents and stores lexical and vector indexes in SQLite, and confluence2md-mcp exposes a confluence.search tool over MCP."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The crawler uses a hybrid Confluence v1 and v2 client, rewrites links in a second pass, switches to HTML tables when Markdown would lose structure, and skips unchanged pages using version and hash checks. Downloaded attachments stay in the export beside the Markdown but are not indexed through the Confluence ingestion path. Koos said extraction quality sets the ceiling for retrieval: if crawl coverage is incomplete, rendering drops structure, links break or provenance goes missing, better embeddings and prompts cannot recover the loss."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The pipeline splits into confluence2md for extraction, confluence2md-indexer for indexing and confluence2md-mcp for AI client search**",
+                    "**The indexer stores chunks, embeddings and a full-text index in SQLite** and supports lexical, vector and hybrid retrieval",
+                    "**The crawler uses Confluence Cloud's v2 and v1 APIs**, rewrites links in a second pass and skips unchanged pages by version and hash",
+                    "**Downloaded attachments remain in the export but are not indexed through the Confluence ingestion path**, the author said"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 29",
+                      "href": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Java roundup"
+              },
+              "title": "Java News Roundup covers TomEE 11, GlassFish, Hardwood, Multik and Jakarta Agentic AI",
+              "meta": "InfoQ · Dec 28",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg",
+                  "alt": "The Java News Roundup logo.",
+                  "caption": "InfoQ · Dec 28"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "InfoQ's Java News Roundup for the week of Dec 21 covered TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive and Jersey. The roundup also gathered the week's smaller Java ecosystem releases and updates."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**InfoQ's Java roundup covered TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive and Jersey**",
+                    "**The roundup was published on Dec 28** and collects the week's Java news"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 28",
+                      "href": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -2021,7 +2303,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–29, updated at 14:15 CET on Dec 29, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
+          "text": "Diplomacy, conflict, displacement, weather and political transitions from Dec 26–29, updated at 18:15 CET on Dec 29, with verified context from the last seven days. Figures and claims are attributed to governments, officials, international bodies or the newsroom that reported them; statements by parties to conflicts and state media are labelled as such.",
           "variant": "topic-note"
         },
         {
@@ -2029,28 +2311,28 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "230,000",
-              "label": "Families in displacement camps at risk of flooding in Gaza, the Winter Emergency Committee said on Dec 29, as winds above 60 km/h blew away hundreds of tents",
+              "value": "3",
+              "label": "People killed by falling trees in storms on the US East Coast on Dec 28; the BBC reported power outages and flooded roads in the northeast on Dec 29 as the West Coast braced for more severe weather",
               "tone": "down",
-              "note": "[Al Jazeera · Dec 29](https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger)"
+              "note": "[Al Jazeera · Dec 29](https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow) · [BBC · Dec 29](https://www.bbc.com/news/articles/cmeqqj05qlj4o)"
+            },
+            {
+              "value": "€80m",
+              "label": "Value of an anti-drone radar purchase from Dutch supplier Robin Radar that Finland's defence minister Antti Hakkanen announced on Dec 29, after Finnish jets shot down a Russian cruise missile over Finland",
+              "tone": "warn",
+              "note": "[Al Jazeera · AP · Reuters · Dec 29](https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile)"
+            },
+            {
+              "value": "85",
+              "label": "People killed in airstrikes, bombardments and shootings in Gaza since Gadi Eisenkot became Israel's prime minister on Dec 10, according to the Guardian; more than 75,000 have been killed since 2023",
+              "tone": "down",
+              "note": "[Guardian · Dec 29](https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government)"
             },
             {
               "value": "7",
-              "label": "People killed and two wounded from the Naga community in an ambush in Manipur's Kamjong district on Dec 28, local police said",
+              "label": "People killed and two wounded from the Naga community in an ambush in India's Manipur state, according to officials cited by Al Jazeera",
               "tone": "down",
               "note": "[Al Jazeera · Dec 29](https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur)"
-            },
-            {
-              "value": "4",
-              "label": "People killed when an XEJet plane crashed near Owerri in south-eastern Nigeria on Dec 28; the co-pilot was the sole survivor, the aviation minister said",
-              "tone": "down",
-              "note": "[BBC · Dec 29](https://www.bbc.com/news/articles/cw200dg3jmzyo)"
-            },
-            {
-              "value": "19 of 24",
-              "label": "Extreme weather events studied in 2026 in which World Weather Attribution found climate change played a role; findings on two were inconclusive and three showed no evidence of change",
-              "tone": "warn",
-              "note": "[Al Jazeera · Dec 29](https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report) · [WWA report PDF](https://mcusercontent.com/854a9a3e09405d4ab19a4a9d5/files/622ee994-16f9-0696-d4a4-bbad48a42890/WWA_Annual_Report_2026.pdf)"
             }
           ]
         },
@@ -2067,8 +2349,8 @@
               "kicker": {
                 "text": "East Coast storm"
               },
-              "title": "Storm kills at least three on the US East Coast and strands drivers in heavy snow",
-              "meta": "Al Jazeera · Guardian · Dec 28–29",
+              "title": "Storm kills at least three on the US East Coast as the West Coast braces for more severe weather",
+              "meta": "Al Jazeera · Guardian · BBC · Dec 28–29",
               "blocks": [
                 {
                   "type": "image",
@@ -2082,7 +2364,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The National Weather Service reported that parts of western Virginia and West Virginia received 46 to 51 cm (18 to 20 inches) of snow. Drivers were stranded for hours on highways in western Virginia, and New Jersey Governor Mikie Sherrill declared a state of emergency for all 21 counties on Monday afternoon, citing the risk of river flooding. Forecasters warned that the next Pacific storm would arrive in Northern California on Tuesday and could bring blizzard conditions to Lake Tahoe and the Sierra Nevada."
+                  "text": "The National Weather Service reported that parts of western Virginia and West Virginia received 46 to 51 cm (18 to 20 inches) of snow. Drivers were stranded for hours on highways in western Virginia, and New Jersey Governor Mikie Sherrill declared a state of emergency for all 21 counties on Monday afternoon, citing the risk of river flooding. The BBC reported on Tuesday that parts of the eastern US were struggling with power outages and flooded roads, with floodwaters inundating streets in Paterson, New Jersey, and that the West Coast was bracing for days of adverse weather. Forecasters warned that the next Pacific storm would arrive in Northern California on Tuesday and could bring blizzard conditions to Lake Tahoe and the Sierra Nevada."
                 },
                 {
                   "type": "fact_chips",
@@ -2090,7 +2372,7 @@
                     "**At least three people were killed by falling trees on Dec 28**: two in rural Virginia and one in Clarkstown, New York",
                     "**Parts of western Virginia and West Virginia received 18 to 20 inches of snow**, stranding drivers for hours",
                     "**New Jersey declared a state of emergency for all 21 counties** because of the risk of river flooding",
-                    "**Forecasters warned of blizzard conditions in the Sierra Nevada** as the next Pacific storm arrived"
+                    "**The BBC reported power outages and flooded roads in the northeast on Dec 29** as the West Coast braced for more severe weather"
                   ]
                 },
                 {
@@ -2103,6 +2385,110 @@
                     {
                       "label": "Guardian · Dec 28",
                       "href": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+                    },
+                    {
+                      "label": "BBC · Dec 29",
+                      "href": "https://www.bbc.com/news/articles/cmeqqj05qlj4o"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Finland radar"
+              },
+              "title": "Finland buys an €80 million anti-drone radar after shooting down a Russian missile",
+              "meta": "Al Jazeera · AP · Reuters · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T114418Z_1104982003_RC2NFPAOVO4C_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1798552499.jpg?resize=1920%2C1440",
+                  "alt": "Conscripts guard a roadblock in Pyhajarvi, central Finland, where the military shot down a Russian cruise missile, in a file photo.",
+                  "caption": "Al Jazeera (Reuters) · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Finland's defence minister, Antti Hakkanen, said on Tuesday that Finland is buying an anti-drone radar system for about €80 million ($85.3 million) from Dutch supplier Robin Radar. Hakkanen said the procurement was part of a set of measures to improve Finland's ability to counter modern aerial threats and to detect and counter drones more effectively, Al Jazeera reported, citing AP and Reuters."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The move followed the interception of a Russian cruise missile over a forested area in central Finland last Wednesday, the first confirmed interception of a Russian cruise missile over a European NATO member. On Monday, Putin confirmed that a missile launched from Russia crossed into Finland last week and called it an 'unintentional' incident caused by a 'technical malfunction'; he promised to investigate. President Alexander Stubb said he demanded a full account from Russia and that Finland would continue to investigate. Also on Tuesday, Polish Prime Minister Donald Tusk said Polish services had again confirmed that a drone that fell on Polish territory was Russian, and accused Moscow of trying to divide NATO allies."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Finland will buy an anti-drone radar system for about €80 million ($85.3 million) from Dutch supplier Robin Radar**, defence minister Antti Hakkanen said on Dec 29",
+                    "**Finnish fighter jets shot down a Russian cruise missile over central Finland last Wednesday**, the first confirmed interception of its kind over a European NATO member",
+                    "**Putin told Stubb the missile crossed into Finland because of a technical malfunction** and promised to investigate, Al Jazeera reported",
+                    "**Poland's Donald Tusk said Polish services again confirmed that a drone that fell on Polish territory was Russian**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · AP · Reuters · Dec 29",
+                      "href": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile"
+                    },
+                    {
+                      "label": "BBC · Putin admission · Dec 28–29",
+                      "href": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Gaza deaths"
+              },
+              "title": "About 85 people killed in Gaza since Eisenkot became prime minister, Guardian reports",
+              "meta": "Guardian · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "A boy walks between a mound of rubble and a rubbish tip at the Nuseirat refugee camp in central Gaza on Dec 29, 2026.",
+                  "caption": "Guardian / Eyad Baba / AFP via Getty Images · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "About 85 people have been killed in airstrikes, bombardments and shootings in Gaza since Gadi Eisenkot became Israel's prime minister on Dec 10, the Guardian reported, citing Palestinian health officials. More than 75,000 Palestinians have been killed in Gaza since 2023. On Tuesday, staff at al-Shifa hospital said a 10-year-old girl, identified by the Palestinian news agency WAFA as Rawan al-Marnakh, died of wounds after Israeli troops shot her in Beit Lahia; the Israeli military said it was not aware of her death. The Guardian also reported the death of Anwar Abu Riyala, a 43-year-old nurse shot near the 'yellow line'; the military said troops fired at a suspect who crossed the line."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "More than 1,700 Palestinians have been killed since the ceasefire brokered by Donald Trump came into force in October 2025, and the conflict-monitoring organisation Acled counted almost 2,000 violent incidents in Gaza since then, the Guardian reported. Residents and aid workers reported shortages of food, fuel, medicines and shelter materials, and health authorities reported at least four deaths from hypothermia, including newborns. UN humanitarian envoy Ramiz Alakbarov called for more crossings to open and faster clearances; Israel's Cogat said it had facilitated winter supplies including more than 126,000 tents. A fresh round of talks was scheduled for next month."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**About 85 people have been killed in Gaza since Gadi Eisenkot became prime minister on Dec 10**, according to the Guardian, citing Palestinian health officials",
+                    "**More than 75,000 Palestinians have been killed in Gaza since 2023**, and more than 1,700 since the October 2025 ceasefire",
+                    "**A 10-year-old girl, Rawan al-Marnakh, died after being shot in Beit Lahia**, hospital staff said; the Israeli military said it was not aware of her death",
+                    "**Gaza health authorities reported at least four hypothermia deaths**, including newborns, as aid shortages persisted"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · Dec 29",
+                      "href": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+                    },
+                    {
+                      "label": "Al Jazeera · Gaza floods · Dec 29",
+                      "href": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger"
                     }
                   ]
                 }
@@ -2595,7 +2981,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science and fusion research from Dec 21–29, updated at 14:15 CET on Dec 29, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA astronauts began US Spacewalk 104 at 7:06 a.m. EST on Dec 29 to finish installing the ISS spare coolant pump, and the Artemis III short stack is at Pad 39B ahead of a tanking test scheduled for Jan 6; launch dates are targets that can change. ASIPP's 1.48×10²⁵ particle flux result is a materials test device advance, not energy gain, and the peak-flux duration was not specified. H3AT's tritium recovery systems are planned for completion in 2028 and operation in 2030; they have not yet been demonstrated. Wendelstein 7-X's multipass microwave result comes from a 2017 pulse, and its photo shows a separate 2018 pulse. EPFL's ITER and SPARC heating thresholds are model predictions, not measured results. Blue Star Fusion's coil work is a partner announcement; the company has not demonstrated all-magnet operation or power generation. JET's wave signature was measured under specific experimental conditions and does not establish power-plant heat loads. Japan's ¥85.5 billion figure is a draft budget proposal approved by cabinet, not enacted spending.",
+          "text": "Spaceflight, space science and fusion research from Dec 21–29, updated at 18:15 CET on Dec 29, with dated context from the past week. Agency, company and research-team claims are attributed to their source. NASA astronauts Anil Menon and Joshua Kutryk began US Spacewalk 104 at 7:06 a.m. EST on Dec 29 to finish installing the ISS spare coolant pump; Mission Control said about three hours in that work on the replacement pump module was complete, while ammonia tank reintegration and a pump restart were still ahead. The Artemis III short stack is at Pad 39B ahead of a tanking test scheduled for Jan 6; launch dates are targets that can change. ASIPP's 1.48×10²⁵ particle flux result is a materials test device advance, not energy gain, and the peak-flux duration was not specified. H3AT's tritium recovery systems are planned for completion in 2028 and operation in 2030; they have not yet been demonstrated. Wendelstein 7-X's multipass microwave result comes from a 2017 pulse, and its photo shows a separate 2018 pulse. EPFL's ITER and SPARC heating thresholds are model predictions, not measured results. Blue Star Fusion's coil work is a partner announcement; the company has not demonstrated all-magnet operation or power generation. JET's wave signature was measured under specific experimental conditions and does not establish power-plant heat loads. Japan's ¥85.5 billion figure is a draft budget proposal approved by cabinet, not enacted spending.",
           "variant": "topic-note"
         },
         {
@@ -2604,27 +2990,27 @@
           "items": [
             {
               "value": "7:06 a.m.",
-              "label": "EST start time of US Spacewalk 104 on Dec 29, when Anil Menon and Joshua Kutryk began connecting four fluid lines to finish installing the ISS spare pump module",
+              "label": "EST start time of US Spacewalk 104 on Dec 29, when Anil Menon and Joshua Kutryk set out to finish installing the ISS spare coolant pump",
               "tone": "accent",
-              "note": "[NASA · Dec 29](https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/) · [Space.com · Dec 29](https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today)"
+              "note": "[NASA · Dec 29](https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/) · [AFP · Dec 29](https://www.france24.com/en/live-news/20261229-iss-astronauts-conduct-third-spacewalk-to-replace-failed-cooling-pump)"
             },
             {
               "value": "10 hours",
-              "label": "Time the Artemis III SLS short stack took to travel about 4.2 miles from the Vehicle Assembly Building to Pad 39B on Dec 28, arriving around 4 p.m. EST",
+              "label": "Time the Artemis III SLS short stack took to travel about 4.2 miles from the Vehicle Assembly Building to Pad 39B, according to NASA",
               "tone": "accent",
-              "note": "[NASA · Dec 22](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) · [Space.com · Dec 29](https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live)"
+              "note": "[NASA · Dec 28](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) · [Space.com · Dec 28–29](https://www.space.com/space-exploration/launches-spacecraft/artemis-3-sls-rocket-rolls-out-to-pad-39b-for-jan-6-tanking-test)"
             },
             {
               "value": "1.48×10²⁵",
-              "label": "Particle flux in particles/m²/s reported by ASIPP in its SWORD materials test device on Dec 29, up from the 10²⁴ range; a materials test result, not fusion energy gain",
-              "tone": "warn",
-              "note": "[Fusion Industry · Dec 29](https://fusionindustry.jp/en/read/asipp-sword-particle-flux-20261229) · [ASIPP · Dec 29](https://www.ipp.ac.cn/xwdt/tpxw/202612/t20261229_871835.html)"
+              "label": "Particle flux in particles/m²/s reported by ASIPP in its SWORD fusion materials test device; the duration at peak flux was not specified",
+              "tone": "accent",
+              "note": "[Fusion Industry · Dec 29](https://fusionindustry.jp/en/2026/12/29/china-asipp-sword-1-48e25-particle-flux/)"
             },
             {
               "value": "¥85.5bn",
-              "label": "FY2027 draft budget allocated to MEXT fusion R&D and related activities in Japan, including ¥46.7bn in a new special account; a cabinet-approved proposal, not enacted spending",
-              "tone": "warn",
-              "note": "[Fusion Industry · Dec 25](https://fusionindustry.jp/en/read/japan-fy2027-mext-fusion-budget-20261225)"
+              "label": "FY2027 draft budget allocated to MEXT fusion R&D and related projects, approved by cabinet on Dec 25 and not yet enacted",
+              "tone": "accent",
+              "note": "[Fusion Industry · Dec 25](https://fusionindustry.jp/en/2026/12/25/japan-cabinet-fy2027-draft-budget-fusion/)"
             }
           ]
         },
@@ -2641,8 +3027,8 @@
               "kicker": {
                 "text": "Spacewalk 104"
               },
-              "title": "Astronauts begin a third spacewalk to finish replacing the ISS coolant pump",
-              "meta": "NASA · Space.com · Dec 29",
+              "title": "Astronauts finish pump module work on third spacewalk; ISS cooling restart still ahead",
+              "meta": "NASA · AFP · CBS · Dec 29",
               "blocks": [
                 {
                   "type": "image",
@@ -2652,17 +3038,17 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began a spacewalk at 7:06 a.m. EST (13:06 CET) on Tuesday, Dec 29, to finish installing a spare pump module on one of the International Space Station's two external cooling loops, NASA said. The crew members were to connect four fluid lines, move the failed pump module to an external storage platform on the station's port truss and complete remaining cleanup tasks. The spacewalk was still under way at 14:15 CET."
+                  "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began US Spacewalk 104 at 7:06 a.m. EST (13:06 CET) on Tuesday, Dec 29, to finish installing a spare pump module on one of the International Space Station's two external cooling loops. Mission Control in Houston said about three hours into the spacewalk that all work on the replacement spare pump module had been completed. 'Once the ammonia tank assembly is reintegrated back into the system, we'll be ready to restart the pump and have it up and running,' Mission Control said, according to AFP. 'We're not quite there yet, a couple of more steps yet to go, but everything is looking very good at this point.'"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The work follows two earlier spacewalks after one of the station's cooling loops shut down unexpectedly on Dec 21. During US Spacewalk 103 on Sunday, Dec 27, Menon and Kutryk removed a failed 780-pound (354 kg) coolant pump module from the station's truss, moved it to temporary stowage on the Canadarm2 robotic arm, installed a spare pump, connected five electrical cables and covered it with insulation. That spacewalk lasted six hours and nine minutes, from 7:14 a.m. to 1:23 p.m. EST."
+                  "text": "The work followed two earlier spacewalks after one of the station's cooling loops shut down unexpectedly on Dec 21. During US Spacewalk 103 on Sunday, Dec 27, Menon and Kutryk removed a failed 780-pound (354 kg) coolant pump module from the station's truss, moved it to temporary stowage on the Canadarm2 robotic arm, installed a spare pump, connected five electrical cables and covered it with insulation. That spacewalk lasted six hours and nine minutes, from 7:14 a.m. to 1:23 p.m. EST. NASA said the seven-person crew was safe while the second cooling loop operated normally."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Menon and Kutryk began the third spacewalk at 7:06 a.m. EST on Dec 29** to finish installing the spare pump module",
-                    "**They planned to connect four fluid lines, move the failed module to an external storage platform and complete cleanup tasks**",
+                    "**US Spacewalk 104 began at 7:06 a.m. EST on Dec 29**, with Anil Menon and Joshua Kutryk finishing installation of the spare pump module",
+                    "**Mission Control said about three hours in that work on the replacement pump module was complete**, while the ammonia tank assembly still had to be reintegrated before the pump restart",
                     "**US Spacewalk 103 on Dec 27 lasted 6 hours and 9 minutes** and installed the spare pump and five electrical cables",
                     "**One cooling loop shut down unexpectedly on Dec 21**; NASA said the crew was safe while the other loop operated normally"
                   ]
@@ -2675,12 +3061,16 @@
                       "href": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
                     },
                     {
-                      "label": "NASA · spacewalk report · Dec 27",
-                      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+                      "label": "AFP · France 24 · Dec 29",
+                      "href": "https://www.france24.com/en/live-news/20261229-iss-astronauts-conduct-third-spacewalk-to-replace-failed-cooling-pump"
                     },
                     {
-                      "label": "Space.com · Dec 29",
-                      "href": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today"
+                      "label": "CBS News · Dec 29",
+                      "href": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement"
+                    },
+                    {
+                      "label": "NASA · spacewalk report · Dec 27",
+                      "href": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
                     }
                   ]
                 }
@@ -3217,7 +3607,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. brechas.es was checked at 14:15 CET on Dec 29 and the CISA KEV catalog at its Dec 28 update.",
+          "text": "Cybersecurity and breach coverage is led by the Spanish public registry brechas.es and checked against company notices, regulators and specialist reporting from CISA, SecurityWeek, BleepingComputer, The Block and others. brechas.es dates are notice or publication dates and its risk levels are its own estimates; it says it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance behaviour as well as incidents; one supplier failure can generate notices from many organisations. brechas.es was checked at 18:15 CET on Dec 29 and the CISA KEV catalog at its Dec 28 update.",
           "variant": "topic-note"
         },
         {
@@ -3226,27 +3616,27 @@
           "items": [
             {
               "value": "593",
-              "label": "Documented breaches on brechas.es at its Dec 29 update, checked at 14:15 CET on Dec 29, with 407 companies and 123 institutions; the registry's risk breakdown is 69 very high, 278 high, 241 medium and 5 low",
-              "tone": "warn",
-              "note": "[brechas.es · home](https://brechas.es/) · [statistics](https://brechas.es/estadisticas/) · [Kiosko y Más](https://brechas.es/brecha/kioskoymas-2026-12-29/)"
+              "label": "Documented breaches on brechas.es at its Dec 29 update, checked at 18:15 CET on Dec 29, with 407 companies and 123 institutions; the registry's risk breakdown is 69 very high, 278 high, 241 medium and 5 low",
+              "tone": "accent",
+              "note": "[brechas.es · checked Dec 29, 18:15 CET](https://brechas.es/)"
             },
             {
               "value": "8,861",
-              "label": "Breach notifications to Spain's AEPD in January–November 2026, 3.2 times the 2,765 in all of 2025; November had 1,771, 12% more than October",
-              "tone": "warn",
-              "note": "[brechas.es · statistics](https://brechas.es/estadisticas/) · [AEPD · November 2026 report](https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf)"
+              "label": "Breach notifications to Spain's AEPD in January–November 2026, 3.2 times the total for all of 2025; 1,771 came in November, 12% more than in October",
+              "tone": "accent",
+              "note": "[AEPD · November 2026 report](https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf) · [brechas.es · statistics](https://brechas.es/estadisticas/)"
             },
             {
               "value": "1,870",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog at its Dec 28 update, unchanged when checked on Dec 29; additions dated Dec 28 cover Rocket Software Rocket Terminal Emulator, SonicWall SMA1000 and Six Apart Movable Type, all due Dec 31",
-              "tone": "warn",
-              "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [CISA · JSON feed](https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json)"
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog at its Dec 28 update (version 2026.12.28), unchanged when checked on Dec 29; remediation deadlines apply to US federal agencies",
+              "tone": "accent",
+              "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
             },
             {
               "value": "43.1m",
-              "label": "Approximate number of people informed of a breach in November 2026, according to the AEPD report cited by brechas.es; the figure sums notices and can count one person more than once",
-              "tone": "warn",
-              "note": "[brechas.es · statistics](https://brechas.es/estadisticas/) · [AEPD · November 2026 report](https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf)"
+              "label": "Approximate number of people informed of a breach in November 2026, according to the AEPD's November report; the figure is approximate and sums notices, not distinct people",
+              "tone": "accent",
+              "note": "[AEPD · November 2026 report](https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf) · [brechas.es · statistics](https://brechas.es/estadisticas/)"
             }
           ]
         },
@@ -3264,23 +3654,23 @@
                 "text": "Brechas.es"
               },
               "title": "Spanish breach registry reaches 593 entries with new notices dated Dec 29",
-              "meta": "brechas.es · checked Dec 29, 14:15 CET",
+              "meta": "brechas.es · checked Dec 29, 18:15 CET",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "The Spanish public breach registry brechas.es listed 593 documented breaches, 407 companies and 123 institutions at its Dec 29 update, checked at 14:15 CET on Dec 29. Its risk breakdown was 69 very high, 278 high, 241 medium and 5 low. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
+                  "text": "The Spanish public breach registry brechas.es listed 593 documented breaches, 407 companies and 123 institutions at its Dec 29 update, checked at 18:15 CET on Dec 29. Its risk breakdown was 69 very high, 278 high, 241 medium and 5 low. Those ratings are brechas.es estimates of potential harm, not official classifications. The registry says its dates correspond to notices or cited publications and that it cannot guarantee it lists every incident."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Five notices dated Dec 28 were rated high risk: Newskill, Alstom, Elestio, TDTprofesional and FundingBox. Kiosko y Más was dated Dec 29 at high risk. Amadeus, Omnia, Impress and Famicordon (Ivida) were dated Dec 29 at medium risk, and Euskadiko Kirol Portuak was dated Dec 28 at medium risk with its entry marked 'datos afectados sin confirmar'. The registry also carried older open entries including ADT Espana and Blackboard, both marked 'Alcance por confirmar', and notices for Freshdesk dated Dec 23 and Mistral AI dated Dec 24."
+                  "text": "Notices dated Dec 29 included Kiosko y Más at high risk and Amadeus, Omnia, Impress and Famicordon (Ivida) at medium risk. Impress, a Barcelona-based orthodontics clinic chain, said it detected unauthorised access on Dec 16 to an internal tool used to generate reports and told clients that name and email may have been exposed, while health data, clinical records, scans, photographs, passwords and payment data were excluded. Famicordon, which stores umbilical cord blood stem cells under the Ivida brand, reported an incident on Dec 8 and said there were signs someone may have accessed personal information; its entry is marked 'Alcance por confirmar' and does not say whether health data or babies' data were involved. Five notices dated Dec 28 were rated high risk: Newskill, Alstom, Elestio, TDTprofesional and FundingBox. Euskadiko Kirol Portuak was dated Dec 28 at medium risk with data unconfirmed."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 593 documented breaches, 407 companies and 123 institutions** at its Dec 29 update",
+                    "**brechas.es listed 593 documented breaches, 407 companies and 123 institutions** at its Dec 29 update, checked at 18:15 CET",
                     "**Its risk breakdown was 69 very high, 278 high, 241 medium and 5 low**; these are the registry's own estimates",
-                    "**Kiosko y Más was dated Dec 29 at high risk**; FundingBox joined the high-risk notices dated Dec 28",
-                    "**Amadeus, Omnia, Impress and Famicordon (Ivida) were dated Dec 29 at medium risk**; Euskadiko Kirol Portuak was marked 'datos afectados sin confirmar'"
+                    "**Kiosko y Más was dated Dec 29 at high risk; Impress and Famicordon (Ivida) also joined the Dec 29 notices at medium risk**",
+                    "**Famicordon's entry is marked 'Alcance por confirmar'**; the registry says it cannot guarantee it lists every incident"
                   ]
                 },
                 {
@@ -3297,6 +3687,402 @@
                     {
                       "label": "brechas.es · statistics",
                       "href": "https://brechas.es/estadisticas/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Impress"
+              },
+              "title": "Impress says an intruder accessed an internal report tool and may have seen client names and emails",
+              "meta": "brechas.es · Dec 29",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Impress, a Barcelona-based orthodontics clinic chain, emailed clients to say it had detected unauthorised access on Dec 16 to an internal tool used to generate reports, brechas.es reported. The company did not say when the access began or how many people were affected; brechas.es used Dec 29 as the notice date because that was the day it received the email and said it had found no notice on Impress's website."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "brechas.es rated the notice medium risk and listed name and email as potentially exposed. According to its investigation, Impress excluded health data, clinical records, mouth scans, photographs, passwords and payment data from the incident. The company said it blocked access, changed credentials for the affected system, strengthened monitoring and brought in an external cybersecurity firm. Its data protection officer can be reached at dpo@smile2impress.com."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Impress detected unauthorised access on Dec 16 to an internal tool used to generate reports**, the company told clients by email",
+                    "**brechas.es rated the notice medium risk**; the notice date is Dec 29, the day the registry received the email",
+                    "**Impress said health data, clinical records, mouth scans, photographs, passwords and payment data were excluded**",
+                    "**The company blocked access, changed credentials and brought in an external cybersecurity firm**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Impress",
+                      "href": "https://brechas.es/brecha/impress-2026-12-29/"
+                    },
+                    {
+                      "label": "brechas.es · home",
+                      "href": "https://brechas.es/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Famicordon"
+              },
+              "title": "Famicordon (Ivida) reports a Dec 8 security incident with scope still 'por confirmar'",
+              "meta": "brechas.es · Dec 29",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Famicordon, which stores umbilical cord blood stem cells under the Ivida brand, emailed clients about a cybersecurity incident on Dec 8 in its systems, brechas.es reported. The registry said there were signs someone may have accessed personal information without authorisation, and that the company did not say how many people were affected or whether the incident is linked to the one Sevibe Cells, part of the same FamiCord group, reported for the same day. The entry is marked 'Alcance por confirmar': it has not been clarified which personal data, if any, were affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "brechas.es rated the notice medium risk and listed name and contact details as potentially exposed, along with information about the contracting and provision of its services. It said Famicordon did not specify which data were involved or whether health data or data about babies were affected. The company said it had contained the incident, that its systems were operating normally, that samples had not been affected and that it had no evidence of misuse. brechas.es used Dec 29 as the notice date because that was the day it received the email and said it had found no notice on the company's website."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Famicordon (Ivida) emailed clients about a cybersecurity incident on Dec 8**; brechas.es dated the notice Dec 29, when it received the email",
+                    "**The brechas.es entry is marked 'Alcance por confirmar'** and the company has not said how many people were affected",
+                    "**The registry listed name and contact details as potentially exposed** and rated the notice medium risk",
+                    "**Famicordon said the incident was contained, samples were not affected and its systems work normally**; it said it had no evidence of misuse"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Famicordon",
+                      "href": "https://brechas.es/brecha/famicordon-2026-12-29/"
+                    },
+                    {
+                      "label": "brechas.es · home",
+                      "href": "https://brechas.es/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Gemini breach"
+              },
+              "title": "Alphabet says an attacker stole Gemini model code from a cloud testing environment",
+              "meta": "CNBC · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+                  "alt": "A smartphone screen displays the Gemini logo in front of a circuit board.",
+                  "caption": "CNBC / Getty Images · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Alphabet disclosed in a Securities and Exchange Commission filing that an attacker stole code from versions of two Google Gemini models by breaking into a cloud testing environment. The attacker 'exploited a vulnerability involving an employee credential' on Dec 24 and Dec 25 and took copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, the company said."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Google said its security teams blocked the attacker's access to the testing environment and that there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data. It said there was no indication other models, including unreleased next-generation offerings, were accessed, and that it was working with law enforcement. Cyber stocks rose on the disclosure: CrowdStrike and Palo Alto Networks gained about 2% while Alphabet fell about 1.6%."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Alphabet said an attacker stole code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon** through a cloud testing environment",
+                    "**The attacker exploited an employee-credential vulnerability on Dec 24 and Dec 25**, according to the SEC filing",
+                    "**Google said it found no sign of model tampering, insider involvement or unauthorised access to customer, user or training data**",
+                    "**Alphabet shares fell about 1.6% on Dec 29** while CrowdStrike and Palo Alto Networks rose about 2%"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Dec 29",
+                      "href": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+                    },
+                    {
+                      "label": "Alphabet · SEC filing · Dec 29",
+                      "href": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Citrix cloud"
+              },
+              "title": "Citrix Endpoint Management cloud breach exposes customer data and credentials",
+              "meta": "SecurityWeek · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
+                  "alt": "The Citrix sign on the exterior of a building.",
+                  "caption": "SecurityWeek · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Citrix reported that a hacker exploited a known Apache software vulnerability to breach its Citrix Endpoint Management cloud service and steal customer data. The intrusion occurred on Dec 24, when the attacker compromised a CEM server and then accessed customer databases, backups and service credentials, SecurityWeek reported. Citrix notified affected customers but did not disclose how many were impacted."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Potentially compromised information includes names, email addresses, phone numbers, device location histories, directory and gateway configuration data and authentication secrets. Citrix said it was treating every credential and key stored in the service for an affected customer as exposed, including encrypted values, and advised all CEM cloud customers to replace certificates, API keys, Active Directory and Microsoft Entra ID credentials, and VPN and Wi-Fi passwords. The flaw, CVE-2026-90436, allows unauthenticated remote code execution against products using the discontinued Apache Axis 1.x technology; it was disclosed on Nov 6 and added to CISA's KEV catalog on Nov 18. Citrix migrated cloud customers to new infrastructure, removed the vulnerable component and released updates for on-premises XenMobile Server, which it said was not involved in the cloud breach."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Citrix said an attacker breached its Endpoint Management cloud service on Dec 24 via CVE-2026-90436**, a known Apache Axis flaw",
+                    "**The attacker accessed customer databases, backups and service credentials**; Citrix did not say how many customers were affected",
+                    "**Citrix is treating every credential and key stored for affected customers as exposed**, including encrypted values, and urged customers to replace secrets",
+                    "**CVE-2026-90436 was disclosed on Nov 6 and added to CISA's KEV catalog on Nov 18**; Citrix said self-hosted XenMobile was not involved in the cloud breach"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 29",
+                      "href": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+                    },
+                    {
+                      "label": "Citrix · incident notice",
+                      "href": "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Phoenix Contact"
+              },
+              "title": "Phoenix Contact takes some IT systems offline after a cyberattack and data theft",
+              "meta": "SecurityWeek · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2026/12/Phoenix-Contact.jpg",
+                  "alt": "Phoenix Contact signs hang above a trade show booth.",
+                  "caption": "SecurityWeek · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "German industrial automation company Phoenix Contact said a cyberattack led to data theft and business disruptions and that it had taken some IT systems offline to contain the intrusion. The company said the attack pattern indicated preparations for a ransomware attack, according to a statement posted on its website. It said hackers stole data but that the nature of the compromised information was still being assessed, and that there was no evidence the threat actor had obtained critical business data."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Outside cybersecurity experts were assisting the investigation, and Phoenix Contact said it expected disruptions through the end of the week. The company had not confirmed the deployment of file-encrypting malware or the compromise of its industrial products, and no known ransomware group had claimed the attack, SecurityWeek reported. Phoenix Contact makes electrical components, industrial control systems, networking equipment and automation technology; it has about 21,000 employees worldwide and projected annual revenue of about €4 billion for 2026."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Phoenix Contact said a cyberattack led to data theft and business disruptions**, and it took some IT systems offline to contain it",
+                    "**The company said the attack pattern indicated preparations for a ransomware attack** and that the nature of the stolen data was still being assessed",
+                    "**Phoenix Contact had not confirmed file-encrypting malware or a compromise of its industrial products**, and no group had claimed the attack",
+                    "**The company has about 21,000 employees and projected roughly €4 billion in 2026 revenue**; it expected disruptions through the end of the week"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 29",
+                      "href": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+                    },
+                    {
+                      "label": "Phoenix Contact · statement",
+                      "href": "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "HaloPSA"
+              },
+              "title": "Attackers exploit the Halo2Shell zero-day in HaloPSA one day after disclosure",
+              "meta": "SecurityWeek · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
+                  "alt": "A magnifying glass over a red bug icon on a screen of code.",
+                  "caption": "SecurityWeek · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Threat actors began exploiting a vulnerability in HaloPSA one day after an independent researcher published a zero-day proof of concept for it, SecurityWeek reported. HaloPSA is a professional services automation platform used by managed service providers and IT teams for service desks, billing and customer communications. The exploit chain, named Halo2Shell and tracked as CVE-2026-160777, allows unauthenticated remote code execution and can let an attacker create an administrator API key, reset an administrator password and run programs on the server."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Researcher Sean Bales published the working proof of concept on Dec 27. Halo applied web application firewall rules to hosted instances, took them offline while it worked on a patch and began rolling out fixes on Dec 28. The company later said hosted instances were patched and showed no evidence of compromise, and urged self-hosted customers to take their instances offline and apply the patch. Huntress observed exploitation attempts against one organization: 223 exploit requests from three IP addresses, with no evidence that the attackers ran programs, staged payload files or established remote connections. Fixed versions are 2.250.115 (Stable) and 2.264.9 (Beta)."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Attackers exploited the Halo2Shell zero-day in HaloPSA one day after its disclosure**, SecurityWeek reported",
+                    "**Halo2Shell, tracked as CVE-2026-160777, allows unauthenticated remote code execution** and can reset an administrator password or create an admin API key",
+                    "**Halo patched all hosted instances and urged self-hosted customers to take their instances offline and apply the update**",
+                    "**Huntress saw 223 exploit requests from three IP addresses against one organization**, with no evidence of program execution or remote connections"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 29",
+                      "href": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+                    },
+                    {
+                      "label": "Halo · status update",
+                      "href": "https://status.haloservicesolutions.com/pages/63ef45da7ee94905308a1a4a"
+                    },
+                    {
+                      "label": "Huntress · Halo2Shell",
+                      "href": "https://www.huntress.com/blog/halo2shell-halopsa"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "PaperCut"
+              },
+              "title": "PaperCut patches seven flaws after zero-days were chained in AI-assisted attacks",
+              "meta": "SecurityWeek · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2026/08/PaperCut-print-management.jpeg",
+                  "alt": "A person types on a laptop with document and checkmark graphics overlaid.",
+                  "caption": "SecurityWeek · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "PaperCut released security updates for seven vulnerabilities after attackers chained up to four of them as zero-days in multi-step attacks on internet-accessible PaperCut NG and MF deployments, SecurityWeek reported. Anthropic's security researchers analysed the in-the-wild exploits and identified the attack chain, and the company said Attack Delta also contributed analysis."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The most severe flaws are CVE-2026-160619 and CVE-2026-160620, both rated CVSS 9.2. The first is a deserialization of untrusted data issue leading to unauthenticated remote code execution; the second is a privilege escalation bug via improper Unicode handling. PaperCut said the fixes address issues found through analysis of a small number of public-facing server attacks, vulnerabilities found with Anthropic's help and Attack Delta's analysis. All Windows, Linux and macOS PaperCut NG and MF deployments are affected, and customers should upgrade to versions 26.0.8 or 25.0.15. PaperCut Hive, Pocket, Mobility Print and Print Deploy are not affected; the company said it received a limited number of reports of attacks from customers."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**PaperCut patched seven vulnerabilities after attackers chained up to four as zero-days** in attacks on internet-accessible NG and MF deployments",
+                    "**CVE-2026-160619 and CVE-2026-160620 are the most severe, both rated CVSS 9.2**, and can lead to unauthenticated remote code execution and privilege escalation",
+                    "**Anthropic's security researchers analysed the exploits and identified the attack chain**, PaperCut said; Attack Delta also contributed analysis",
+                    "**Customers should upgrade to PaperCut NG or MF 26.0.8 or 25.0.15**; Hive, Pocket, Mobility Print and Print Deploy are not affected"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 29",
+                      "href": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+                    },
+                    {
+                      "label": "PaperCut · advisory · Dec 29",
+                      "href": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Coinbase hack"
+              },
+              "title": "Coinbase confirms a Christmas Day exploit took corporate cash; on-chain trackers estimate $86 million",
+              "meta": "BleepingComputer · The Block · Dec 26–29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+                  "alt": "Silhouettes of people against a blue backdrop showing the Coinbase logo.",
+                  "caption": "BleepingComputer · Dec 26"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Coinbase confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, BleepingComputer reported. The company said there was no access to Coinbase systems or accounts, that 'a small amount of Coinbase corporate cash was taken through a bug in the platform', that the bug had been patched and that the incident did not affect customer funds or corporate operations. Chief Security Officer Jeff Lunglhofer said the bug was in deposit processing."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Blockchain analysts estimated a much larger haul. Lookonchain reported more than $86 million withdrawn across 40 wallets, including more than 80 million USDC and 115.5 cbBTC worth $5.76 million, most later exchanged for 41,791 ETH and 18.68 million DAI. The Block's review of on-chain data found 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC. Coinbase did not confirm the amount. On Dec 29, BTIG cut its Coinbase price target by 29% to $170 from $240, citing weaker crypto prices, quantum computing fears and a security incident involving corporate funds, CNBC reported; Coinbase shares dipped 0.6% in premarket trading."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Coinbase confirmed a bug in its platform was exploited on Dec 25 to take 'a small amount' of corporate cash**, and said customer funds were not affected",
+                    "**Lookonchain estimated more than $86 million was withdrawn across 40 wallets**; The Block counted 43 wallets that withdrew about $81.4 million in USDC and $5 million in cbBTC",
+                    "**Coinbase did not confirm the amount**; chief security officer Jeff Lunglhofer said the bug was in deposit processing and had been patched",
+                    "**BTIG cut its Coinbase price target 29% to $170 on Dec 29**, citing weaker crypto prices, quantum computing fears and a security incident involving corporate funds"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BleepingComputer · Dec 26",
+                      "href": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+                    },
+                    {
+                      "label": "The Block · Dec 26",
+                      "href": "https://theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+                    },
+                    {
+                      "label": "CNBC · live · Dec 29",
+                      "href": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
                     }
                   ]
                 }
@@ -4020,43 +4806,43 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "At 14:15 CET on Dec 29, Britain said it could not support the US strike on Cuba, Democrats prepared a war powers resolution and the UN Security Council was due to meet later in the day at Russia's and China's request. An Indian seafarer died after a drone attack on a ship in the Strait of Hormuz, where tanker attacks continued, and Sudan's eastern border fighting drew new UN warnings. In Gaza, storms flooded displacement camps, while rescuers in Leverkusen searched for six missing people and a plane crash in Nigeria killed four. Markets were mixed, Treasury yields held above 5%, and the official Lean replay of OpenAI's claimed BSD proof continued. brechas.es reached 593 entries and Red Hat investigated a breach of Ansible Galaxy.",
+      "intro": "At 18:15 CET on Dec 29, the UN Security Council met over the US strike on Cuba and Secretary-General António Guterres called it a violation of international law, while Washington defended the action and Britain, France, Russia and China weighed in. US stocks fell for a second day as the 10-year Treasury yield held above 5%, and oil steadied around $90 Brent after more tanker attacks in the Strait of Hormuz. Google disclosed that an attacker stole code from two Gemini models, Anthropic ended a Claude Desktop data collection test after privacy criticism, and House Democrats called AI chiefs to testify in February. NASA astronauts worked to finish an ISS coolant pump repair, Finland ordered an €80 million anti-drone radar, and brechas.es listed new notices for Impress and Famicordon (Ivida).",
       "takeaways": [
         {
           "num": "1",
-          "title": "Britain distances itself from the Cuba strike as Congress and the UN take up the question",
+          "title": "UN chief calls Cuba strike a violation of international law as Washington defends it",
           "tag": "Cuba",
-          "text": "Prime Minister Andy Burnham said the UK had not seen evidence to justify the US action in Cuba and could not support it, after Foreign Secretary Ed Miliband said Britain was not involved in the strike and would not join military action. Both stopped short of accusing the US of breaching international law, unlike France and the UN Secretary-General, while Germany and Australia also declined to back the operation. In Washington, Democrats said the administration had shown no evidence of an imminent threat and prepared a war powers resolution for next week; Trump said the US would talk to Cuba for a 'short period' but warned of further action. Cuba's Miguel Diaz-Canel vowed no concessions. The UN Security Council was due to meet at 10:00 EST (15:00 GMT) at Russia's and China's request. [BBC · Burnham · Dec 29](https://www.bbc.com/news/articles/cjp33ynd3zd0o) · [BBC · war powers · Dec 29](https://www.bbc.com/news/articles/cwe99ne5gngdo) · [BBC · live · Dec 29](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [Al Jazeera · live · Dec 29](https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail)"
+          "text": "Guterres told the emergency Security Council meeting that the US strikes on Cuba violated international law and urged all sides to step back from further military action. US ambassador Mike Waltz said Trump was 'damn right' to give the order and showed charts and drone images, but did not offer new evidence of an imminent attack. UK ambassador Dame Sarah MacIntosh said the UK could not support the strikes; France's Jérôme Bonnafont said Macron deplored the action; Russia's Nebenzia called it unlawful; China's Fu Cong called US intelligence claims 'utterly groundless'. Putin expressed solidarity with Díaz-Canel in a call, Tass reported. The FAA extended its ban on US aircraft in Cuban airspace until 19:00 GMT, and Democrats prepared a war powers resolution for next week. [BBC · live · Dec 29](https://www.bbc.com/news/live/c3y0xv8jlpgwt) · [Guardian · live · Dec 29](https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting) · [BBC · UN meeting · Dec 29](https://www.bbc.com/news/articles/ckg55yr1yv29o) · [Al Jazeera · live · Dec 29](https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail)"
         },
         {
           "num": "2",
-          "title": "A sailor's death and more tanker attacks keep Hormuz at the centre of markets",
-          "tag": "Energy & markets",
-          "text": "India said seafarer Tudar Bellarmine Fernando died after the MV Ocean Freedom was hit by a drone in the Strait of Hormuz on Dec 28; the ship's 16 other Indian crew were safe and the vessel went to Khor Fakkan in the UAE. Iran's Revolutionary Guard Navy said three oil tankers struck mines on Tuesday, and UKMTO logged four alerts since Sunday, while the US said it destroyed an Iranian sea drone suspected of laying mines. Trump claimed 'total control' of the strait; Iran said talks require an end to the US naval blockade and sanctions relief. Brent was at $90.07 and WTI at $79.90 at 13:33 CET, roughly flat after Monday's drop. US stocks fell on Dec 28 and futures were lower on Tuesday, while the 10-year Treasury yield held above 5% at 5.064% at 14:20 CET before the Fed minutes and a $44 billion 7-year auction. [CNBC · Hormuz · Dec 29](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html) · [The Hindu · Dec 29](https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece) · [CNBC · oil · Dec 29](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html) · [CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)"
+          "title": "Stocks fall again as Treasury yields hold above 5% and oil steadies near $90",
+          "tag": "Markets",
+          "text": "The S&P 500 was down 0.3%, the Nasdaq Composite 0.2% and the Dow 79 points, or 0.2%, at 11:49 a.m. ET (17:49 CET), CNBC reported, with Alphabet lower after the Gemini code theft disclosure and chipmakers Micron and Intel also falling. The 10-year Treasury yield was 5.058%, up more than 2 basis points, ahead of Wednesday's Fed minutes and after a $44 billion 7-year note auction. Brent was down 5 cents at $90.10 and WTI 13 cents lower at $79.76 at 18:20 CET after attacks on shipping in the Strait of Hormuz kept supply risks in view. India's shipping minister confirmed the death of seafarer Tudar Bellarmine Fernando after a drone struck the MV Ocean Freedom on Dec 28, and Iran's Revolutionary Guard Navy said three oil tankers struck mines on Tuesday. [CNBC · live · Dec 29](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html) · [CNBC · Treasury yields · Dec 29](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html) · [CNBC · oil · Dec 29](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html) · [The Hindu · Dec 29](https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece)"
         },
         {
           "num": "3",
-          "title": "Sudan, Gaza, Leverkusen and Manipur add to a day of civilian emergencies",
+          "title": "Civilian emergencies persist from Gaza and Sudan to the US East Coast",
           "tag": "Conflict & climate",
-          "text": "UN aid chief Tom Fletcher said more than 55,000 refugees and over 150,000 displaced people in Sudan's Gedaref state were at risk as fighting near the Ethiopian border escalated; Sudan has called Ethiopia an 'aggressor state' and Ethiopia denies backing the RSF. In Gaza, heavy rain flooded displacement camps and the Winter Emergency Committee said 230,000 families were at risk, with 22 deaths since the winter storms began. Rescuers in Leverkusen searched for six people still missing after Monday's apartment building collapse, as asbestos in the rubble slowed the work. In India's Manipur state, gunmen killed seven Naga community members; in Nigeria, four people died when an XEJet plane crashed near Owerri. A storm on the US East Coast killed at least three people, and World Weather Attribution found climate change played a role in 19 of 24 extreme weather events it studied in 2026. [BBC · Sudan · Dec 29](https://www.bbc.com/news/articles/cqkggny12j9ro) · [Al Jazeera · Gaza · Dec 29](https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger) · [City of Leverkusen · Dec 29](https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath) · [Al Jazeera · Manipur · Dec 29](https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur)"
+          "text": "The Guardian reported that about 85 people have been killed in Gaza since Gadi Eisenkot became prime minister on Dec 10 and more than 75,000 since 2023, as storms continued to flood displacement camps and aid shortages persisted. UN aid chief Tom Fletcher said more than 55,000 refugees and over 150,000 displaced people in Sudan's Gedaref state were at risk from fighting near the Ethiopian border. Rescuers in Leverkusen searched for six people still missing after Monday's apartment building collapse, with asbestos in the rubble slowing the work; seven people were killed in Manipur and four died in a plane crash near Owerri in Nigeria. At least three people died as storms hit the US East Coast, and Finland announced an €80 million anti-drone radar purchase after shooting down a Russian missile. [Guardian · Gaza · Dec 29](https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government) · [BBC · Sudan · Dec 29](https://www.bbc.com/news/articles/cqkggny12j9ro) · [City of Leverkusen · Dec 29](https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath) · [Al Jazeera · Finland · Dec 29](https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile)"
         },
         {
           "num": "4",
-          "title": "Formal verification, AI safeguards and supply-chain security face fresh tests",
-          "tag": "AI, software & security",
-          "text": "Michael Rubinstein's independent check of OpenAI's claimed BSD proof reported at 10:26 UTC that all 18,108 modules compiled cleanly and all 11 export pairs passed two external checkers, while the official single-threaded Lean replay stood at 18,085 modules with 23 heavy modules remaining and completion estimated at two to three or more days. A study in Science found 13 AI models often abandoned safe medical advice when users pushed back. In software, Bend 2 and Node.js 27 Alpha arrived, and InfoQ detailed how stolen HashiCorp CI credentials led to restricted releases and a suspension of HCP Terraform. In security, brechas.es reached 593 entries with new notices for Kiosko y Más, Amadeus, Omnia and FundingBox, Red Hat took Ansible Galaxy offline while investigating an intrusion that exposed tokens in public logs, and CISA's KEV catalog stood at 1,870 entries. [Independent check · Dec 29](https://mrubinst.github.io/openai-bsd-lean-check) · [TechCrunch · Science study · Dec 26](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/) · [brechas.es](https://brechas.es/) · [SecurityWeek · Ansible Galaxy · Dec 29](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/) · [CISA · KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
+          "title": "Gemini code theft, a Claude privacy backlash and fresh zero-day exploits",
+          "tag": "AI & security",
+          "text": "Alphabet said an attacker stole code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon through a cloud testing environment on Dec 24 and Dec 25 and said it found no sign of model tampering or unauthorised access to customer or training data. Anthropic said it would delete data from a Claude Desktop fraud-prevention test that ran on less than 10% of personal accounts between Dec 15 and Dec 27. House Democrats called the leaders of Anthropic, Alphabet, Meta, OpenAI and SpaceX to testify on Feb 9. In security, Citrix, Phoenix Contact, HaloPSA and PaperCut reported breaches or exploited flaws, Coinbase confirmed a Christmas Day exploit of corporate funds, and brechas.es still listed 593 entries after adding Impress and Famicordon (Ivida). NASA's third spacewalk completed work on the ISS spare pump module, with the cooling restart still ahead. [CNBC · Gemini · Dec 29](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html) · [CNBC · Anthropic · Dec 29](https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html) · [SecurityWeek · Citrix · Dec 29](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/) · [brechas.es](https://brechas.es/) · [NASA · Dec 29](https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 29:** The UN Security Council emergency meeting on Cuba was due at 10:00 EST (15:00 GMT, 16:00 CET). NASA's US Spacewalk 104 began at 7:06 a.m. EST and was still under way at 14:15 CET; watch for NASA's completion update and the status of the spare ISS coolant pump.",
-          "**Dec 30:** The Federal Reserve releases minutes of its Dec 9 meeting, when it raised rates to 4.00%–4.25%, a day after the $44 billion 7-year Treasury auction. Watch the 10-year yield after it held above 5% and the market reaction to PCE inflation at 3.8%.",
+          "**Dec 29:** NASA's update on the end of US Spacewalk 104 and whether the ammonia tank assembly was reintegrated and the ISS cooling pump restarted; Mission Control said the crew was not quite there yet at about 16:00 CET.",
+          "**Dec 29–30:** The result of the $44 billion 7-year Treasury auction and the release of the Federal Reserve's December meeting minutes on Dec 30. Watch the 10-year yield after it held above 5% and the market reaction to PCE inflation at 3.8%.",
           "**Dec 31–Jan 1:** CISA's remediation deadline for US federal agencies for the Rocket Software Rocket Terminal Emulator, SonicWall SMA1000 and Six Apart Movable Type flaws added on Dec 28 falls on Dec 31. The Export Controls Modernization Act is due to take effect on Jan 1, the day Trump's threatened 50% tariff on Canadian vehicles and auto parts could also start; US markets are closed on Jan 1.",
-          "**Jan 3–next week:** The new US Congress is sworn in on Jan 3 with Democrats controlling both chambers. Watch the promised war powers resolution on Cuba and the testimony of the director of national intelligence and CIA director before the Senate Intelligence Committee.",
+          "**Jan 3–next week:** The new US Congress is sworn in on Jan 3 with Democrats controlling both chambers. Watch the promised war powers resolution on Cuba and the testimony of the director of national intelligence and CIA director before the Senate Intelligence Committee. House Energy and Commerce Democrats scheduled a Feb 9 hearing with the heads of Anthropic, Alphabet, Meta, OpenAI and SpaceX.",
           "**Jan 6–7:** NASA's Artemis III short stack tanking test is scheduled for Jan 6 at 7 a.m. EST, with a news conference on Jan 7. Rollout and test times can change if technical preparations or weather require more time.",
-          "**Ongoing:** Michael Rubinstein's independent Lean check estimated two to three or more days from Dec 29 for the remaining 23 heavy modules and official Comparator runs; Red Hat's Ansible Galaxy investigation and its advice to check collections downloaded since Dec 7; and updates from Sudan, Gaza, Leverkusen and the brechas.es cases."
+          "**Ongoing:** Alphabet's investigation with law enforcement into the Gemini code theft and Anthropic's deletion of data from its Claude Desktop test; HaloPSA self-hosted customers patching and checking for compromise; brechas.es cases including Impress, Famicordon and Kiosko y Más; updates from Sudan, Gaza, Leverkusen and the UN Security Council; and Michael Rubinstein's independent Lean check of OpenAI's claimed proof, estimated at two to three or more days for the remaining official runs."
         ]
       }
     },
@@ -4064,14 +4850,14 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Yahoo Finance, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, Wired, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 14:15 CET on Dec 29, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Cuba details come from the BBC, Al Jazeera and the Guardian, with statements by Prime Minister Andy Burnham, Foreign Secretary Ed Miliband, Cuban President Miguel Diaz-Canel, Donald Trump, Chuck Schumer, Hakeem Jeffries, Mark Warner, Russian officials and Mexico's President Claudia Sheinbaum attributed to those sources. The UK position and the Democrats' planned war powers resolution come from BBC reports; the drone expert's assessment and the satellite imagery analysis are attributed to the BBC and the named experts. Hormuz details come from Al Jazeera, CNBC and The Hindu, with statements by India's shipping minister Sarbananda Sonowal and external affairs ministry, Nakilat, Iran's Revolutionary Guard Navy via Tasnim, US Central Command, Trump and Iran's foreign ministry attributed to them. The IMO vessel and sailor counts are as reported by The Hindu; the casualty figure is attributed to the IMO.",
-        "Market data are information only and not investment advice. The S&P 500, Nasdaq Composite and Dow Jones Industrial Average closes are from CNBC's Dec 28 live coverage; futures, Asian closes, European moves and Treasury yields are from CNBC's Dec 29 live coverage, last updated at 07:53 ET (13:53 CET). The 10-year Treasury yield of 5.064% was read from CNBC's US10Y quote page at 14:20 CET and differs from the 5.085% reported earlier on CNBC's live page. Oil prices, the Strategic Petroleum Reserve figure and Hormuz shipping details are from CNBC's oil article updated at 13:33 CET on Dec 29. Natural gas, US stock moves on Dec 28, Fed comments, the chip export law and Canadian auto tariff details come from the linked CNBC articles. November PCE inflation of 3.8% and the CME FedWatch probability of a January hike are as reported by CNBC.",
-        "AI coverage draws on the independent Lean check page run by Michael Rubinstein at the University of Waterloo, OpenAI's public math repository, TechCrunch, Science, METR, Al Jazeera, Reuters, the BBC, CNBC and Google DeepMind. The Lean check figures were read from the status page updated at 10:26 UTC on Dec 29; the proof has not been certified by mathematicians here, and the page notes that the remaining official-kernel checks could take two to three or more days. The Science medical-advice study is attributed to its authors, with the objections of Google and OpenAI as reported by the Guardian and cited by TechCrunch. The TechCrunch labour and vulnerability article is analysis of Challenger, MIT and Microsoft, Epoch AI, NVD and Bureau of Labor Statistics figures. TechCrunch's perplexity article is analysis of OpenAI's proposal and published figures; the 0.7 threshold is a projection by OpenAI's chief scientist, not an agreed policy. The FCA warning and research findings come from Al Jazeera's report of Reuters coverage; Megaspeed details come from BBC and CNBC reports of Singapore police and court statements, and the charges are allegations. Google's Gemini cryptography changes are attributed to Google DeepMind via TechCrunch; the METR assessment of Anthropic's internal agents is dated context from Dec 22 and is attributed to METR and the BBC.",
-        "Software coverage draws on InfoQ, GitHub's changelog, the Rust Blog and the linked primary posts. Lightpanda's Web Platform Tests count and crawler benchmark are self-reported by Lightpanda and its partners, and InfoQ noted the benchmark is not a universal comparison; protocol and web-platform support remain incomplete. Grab's and Uber's engineering results are self-reported by their engineering teams. Bend 2's benchmark results are self-reported by its author, its compiler and code generators are not formally verified, and the core BendTT kernel is verified in Lean 4. HashiCorp details come from InfoQ's report of Aikido Security, SafeDep and StepSecurity analyses, HashiCorp's bulletin HCSEC-2026-64 and cited reporting. Node.js 27 Alpha figures come from the linked Node.js release notes and InfoQ. Levent Alpoge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here. Android CLI details come from Google's developer blog via InfoQ. GitHub's secret scanning and Rust release details come from the linked official changelogs and release notes.",
-        "Global coverage draws on the BBC, Al Jazeera, the Guardian, CNN, CRTA, the IOM, WWA, Rystad Energy and Nigerian aviation authorities. Gaza details come from Al Jazeera's report, with statements by the Winter Emergency Committee, its spokesman Hassan al-Najjar, Al Jazeera's reporter Shady Shamiya, Hamas spokesman Hazem Qassem, Wafa and Gaza's health ministry attributed to them; the IOM and UN figures quoted from the BBC differ in scope from those reported by Al Jazeera. Storm details come from Al Jazeera and the Guardian, with local authorities, the National Weather Service and New Jersey's governor cited. Manipur details come from Al Jazeera and local police, tribal groups and officials. Nigeria crash details come from the BBC and aviation minister Festus Keyamo. Leverkusen details come from the city of Leverkusen, DW, Reuters as cited, Al Jazeera and the Koelner Stadt-Anzeiger; the two deaths were identified by police, the missing count was revised by the fire service, and the cause had not been established. Putin's remarks on the Kh-101 missile and the Finnish airspace violations come from Russian state media as reported by the BBC, with Stubb's office and Stubb's press conference cited. Serbia's percentages are preliminary CRTA and Student List figures. Hasina details come from Al Jazeera and the Guardian, with statements by Hasina, her son Sajeeb Wazed (via Reuters), Bangladeshi officials and local media attributed to them; casualty figures from the 2024 crackdown are the UN's estimate. Cameroon and Nigeria attack details come from the BBC, Guardian, AFP and AP, with statements by Cameroon's communications minister, President Paul Biya, Tiakola's label, Nigerian residents and local officials attributed to them. Australia fire details come from the Guardian and Al Jazeera, citing the Bureau of Meteorology, state fire services and Powercor. WWA's 19-of-24 finding is from its annual report; Ukraine renewable figures are preliminary Rystad Energy data analysed for the Guardian, and IEA and Rystad analysts' comments are attributed to them.",
-        "Space and fusion coverage draws on NASA, Space.com, EPFL, ANS Nuclear Newswire, Physical Review Letters and Fusion Industry. NASA's Spacewalk 104 began at 7:06 a.m. EST on Dec 29 and was still under way at the time of this edition; spacewalk 103 details come from NASA's Dec 27 advisory and blog and Space.com. NASA's Artemis III rollout and Jan 6 tanking test are schedules that can change; the Moon Base contract value and 2029 delivery date are from NASA's Dec 21 release. ASIPP's 1.48×10²⁵ particles/m²/s result is reported by Fusion Industry from the institute's Dec 29 announcement and is a materials test device result, not energy gain; the duration at peak flux was not specified. H3AT's tritium recovery systems are based on a March 2026 UKAEA announcement and a published schedule of completion in 2028 and operation in 2030; they have not yet been demonstrated. Wendelstein 7-X's multipass microwave result comes from a 2017 pulse, the roughly 90% absorption figure came from a model, and the image shows a separate 2018 pulse. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions and projected thresholds, not measured results. JET's wave at about 115 kHz was measured in a specific deuterium-tritium discharge and does not establish power-plant heat loads; the photo is an archive view of the JET control room. Blue Star Fusion's coil delivery and machining details are a partner announcement from High-Field Technology, and all-magnet delivery, operation and power generation have not been demonstrated. Japan's ¥85.5 billion is an FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award. JWST Little Red Dot interpretations remain unresolved, and the AI-agent cosmology result applies to one of three contest categories with human steering.",
-        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA and SecurityWeek and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 14:15 CET on Dec 29 and showed 593 documented breaches, 407 companies and 123 institutions, with a risk breakdown of 69 very high, 278 high, 241 medium and 5 low. Kiosko y Más was dated Dec 29 at high risk; FundingBox joined the high-risk notices dated Dec 28; Amadeus, Omnia, Impress and Famicordon (Ivida) were dated Dec 29 at medium risk; Euskadiko Kirol Portuak was medium risk with data unconfirmed. Newskill, Alstom, Elestio, TDTprofesional, Fnac, Freshdesk, Mistral and FundingBox summaries follow brechas.es wording of emailed notices and cited sources; the registry says it has not found public notices from several of the companies on their websites. Mistral details come from SecurityWeek and brechas.es; Mistral confirmed the incident to AFP and did not disclose the number of affected customers. Vodafone details come from SecurityWeek's report of Associated Press reporting. Blackboard details come from SecurityWeek and Blackboard's updates, with the case listed by brechas.es on Dec 26 and scope marked \"Alcance por confirmar\". Rogers details come from SecurityWeek. Red Hat Ansible Galaxy details come from SecurityWeek's report of Lava Security and StepSecurity, and Red Hat had not responded to SecurityWeek's request for comment. CISA's KEV catalog showed 1,870 entries at its Dec 28 update (catalog version 2026.12.28), unchanged when checked on Dec 29; remediation deadlines apply to US federal agencies."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Yahoo Finance, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, Wired, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 18:15 CET on Dec 29, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and unverified videos are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Cuba details come from the BBC, Al Jazeera, the Guardian and CNBC, with statements by UN Secretary-General António Guterres, US ambassador Mike Waltz, UK ambassador Dame Sarah MacIntosh, French ambassador Jérôme Bonnafont, Russian ambassador Vassily Nebenzia, China's Fu Cong, Cuban President Miguel Diaz-Canel, Donald Trump, Putin (via Tass), Chuck Schumer, Hakeem Jeffries, Mark Warner and Mexico's President Claudia Sheinbaum attributed to those sources. The Security Council positions and the FAA airspace extension come from BBC's live coverage; the UK position and the Democrats' planned war powers resolution come from BBC and Guardian reports; the satellite imagery analysis and the drone expert's assessment are attributed to the BBC and the named experts. Hormuz details come from Al Jazeera, CNBC and The Hindu, with statements by India's shipping minister Sarbananda Sonowal and external affairs ministry, Nakilat, Iran's Revolutionary Guard Navy via Tasnim, US Central Command, Trump and Iran's foreign ministry attributed to them. The IMO vessel and sailor counts are as reported by The Hindu.",
+        "Market data are information only and not investment advice. The S&P 500, Nasdaq Composite and Dow Jones Industrial Average Dec 28 closes and Tuesday intraday moves are from CNBC's Dec 28–29 live coverage, last updated at 11:49 a.m. ET (17:49 CET). The 10-year Treasury yield of 5.058% at 11:49 a.m. ET and the 30-year and 2-year levels are from CNBC's live coverage and Treasury article, which was published at 4:23 a.m. ET on Dec 29. Oil prices and the Strategic Petroleum Reserve figure are from CNBC's oil article read at about 18:20 CET on Dec 29. Natural gas, Asian and European moves, Fed comments, the chip export law, the Canada auto tariff details and BTIG's Coinbase note come from the linked CNBC articles. November PCE inflation of 3.8% and the CME FedWatch probability of a January hike are as reported by CNBC.",
+        "AI coverage draws on CNBC, Alphabet's SEC filing, TechCrunch, Science, METR, Al Jazeera, Reuters, the BBC, GitHub and the independent Lean check page run by Michael Rubinstein at the University of Waterloo. The Gemini code-theft details come from Alphabet's Dec 29 SEC filing as reported by CNBC; Google said there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and the investigation is continuing with law enforcement. Anthropic's statement on deleting data from its Claude Desktop fraud-prevention test comes from its support notice and CNBC's report; the figures for accounts reached and dates are Anthropic's own. The House Energy and Commerce Committee hearing was announced by Representative Frank Pallone; attendance is as CNBC reported. The Lean check figures were read from the status page updated at 10:26 UTC on Dec 29; the proof has not been certified by mathematicians here, and the page notes that the remaining official-kernel checks could take two to three or more days. The Science medical-advice study is attributed to its authors, with the objections of Google and OpenAI as reported by the Guardian and cited by TechCrunch. The TechCrunch labour and vulnerability article is analysis of Challenger, MIT and Microsoft, Epoch AI, NVD and Bureau of Labor Statistics figures. TechCrunch's perplexity article is analysis of OpenAI's proposal and published figures; the 0.7 threshold is a projection by OpenAI's chief scientist, not an agreed policy. The FCA warning and research findings come from Al Jazeera's report of Reuters coverage; Megaspeed details come from BBC and CNBC reports of Singapore police and court statements, and the charges are allegations. Google's Gemini cryptography changes are attributed to Google DeepMind via TechCrunch; the METR assessment of Anthropic's internal agents is dated context from Dec 22 and is attributed to METR and the BBC.",
+        "Software coverage draws on InfoQ, GitHub's changelog, the Rust Blog and the linked primary posts. The Claude Desktop disk audit is one engineer's measurements on one macOS machine and session history, published by Giorgio Natili; the storage figures are not universal averages. The Confluence-to-Markdown RAG pipeline is described by its author Gabor Koos in InfoQ; it handles Confluence Cloud and does not index downloaded attachments through the Confluence ingestion path. Lightpanda's Web Platform Tests count and crawler benchmark are self-reported by Lightpanda and its partners, and InfoQ noted the benchmark is not a universal comparison; protocol and web-platform support remain incomplete. Grab's and Uber's engineering results are self-reported by their engineering teams. Bend 2's benchmark results are self-reported by its author, its compiler and code generators are not formally verified, and the core BendTT kernel is verified in Lean 4. HashiCorp details come from InfoQ's report of Aikido Security, SafeDep and StepSecurity analyses, HashiCorp's bulletin HCSEC-2026-64 and cited reporting. Node.js 27 Alpha figures come from the linked Node.js release notes and InfoQ. Levent Alpoge's Lean proof of the Riemann Hypothesis is a released formalisation that has not been independently reviewed here. Android CLI details come from Google's developer blog via InfoQ. GitHub's secret scanning and Rust release details come from the linked official changelogs and release notes. InfoQ's Java roundup is a link collection of items published by the projects it names.",
+        "Global coverage draws on the BBC, Al Jazeera, the Guardian, CNN, CRTA, the IOM, WWA, Rystad Energy, AP, Reuters and Nigerian aviation authorities. Gaza details come from Al Jazeera's report on the floods and the Guardian's Dec 29 report, with statements by the Winter Emergency Committee, its spokesman Hassan al-Najjar, Gaza's health ministry, WAFA, the Israeli military, UN humanitarian envoy Ramiz Alakbarov, Israel's Cogat and Acled attributed to them; the IOM and UN figures quoted from the BBC differ in scope from those reported by Al Jazeera. Storm details come from Al Jazeera, the Guardian and the BBC, with local authorities, the National Weather Service and New Jersey's governor cited. Finland's radar purchase and the missile interception come from Al Jazeera's report of AP and Reuters, with statements by defence minister Antti Hakkanen, President Alexander Stubb and Vladimir Putin attributed to them; Poland's drone statement is from Donald Tusk as reported by Al Jazeera. Manipur details come from Al Jazeera and local police, tribal groups and officials. Nigeria crash details come from the BBC and aviation minister Festus Keyamo. Leverkusen details come from the city of Leverkusen, DW, Reuters as cited, Al Jazeera and the Koelner Stadt-Anzeiger; the two deaths were identified by police, the missing count was revised by the fire service, and the cause had not been established. Serbia's percentages are preliminary CRTA and Student List figures. Hasina details come from Al Jazeera and the Guardian, with statements by Hasina, her son Sajeeb Wazed (via Reuters), Bangladeshi officials and local media attributed to them; casualty figures from the 2024 crackdown are the UN's estimate. Cameroon and Nigeria attack details come from the BBC, Guardian, AFP and AP, with statements by Cameroon's communications minister, President Paul Biya, Tiakola's label, Nigerian residents and local officials attributed to them. Australia fire details come from the Guardian and Al Jazeera, citing the Bureau of Meteorology, state fire services and Powercor. WWA's 19-of-24 finding is from its annual report; Ukraine renewable figures are preliminary Rystad Energy data analysed for the Guardian, and IEA and Rystad analysts' comments are attributed to them.",
+        "Space and fusion coverage draws on NASA, AFP, CBS News, Space.com, EPFL, ANS Nuclear Newswire, Physical Review Letters and Fusion Industry. NASA's Spacewalk 104 began at 7:06 a.m. EST on Dec 29; Mission Control's update that work on the spare pump module was complete about three hours into the spacewalk comes from AFP's report, and the ammonia tank reintegration and pump restart had not been confirmed at the time of this edition. Spacewalk 103 details come from NASA's Dec 27 advisory and blog and Space.com. NASA's Artemis III rollout and Jan 6 tanking test are schedules that can change; the Moon Base contract value and 2029 delivery date are from NASA's Dec 21 release. ASIPP's 1.48×10²⁵ particles/m²/s result is reported by Fusion Industry from the institute's Dec 29 announcement and is a materials test device result, not energy gain; the duration at peak flux was not specified. H3AT's tritium recovery systems are based on a March 2026 UKAEA announcement and a published schedule of completion in 2028 and operation in 2030; they have not yet been demonstrated. Wendelstein 7-X's multipass microwave result comes from a 2017 pulse, the roughly 90% absorption figure came from a model, and the image shows a separate 2018 pulse. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions and projected thresholds, not measured results. JET's wave at about 115 kHz was measured in a specific deuterium-tritium discharge and does not establish power-plant heat loads; the photo is an archive view of the JET control room. Blue Star Fusion's coil delivery and machining details are a partner announcement from High-Field Technology, and all-magnet delivery, operation and power generation have not been demonstrated. Japan's ¥85.5 billion is an FY2027 draft budget proposal approved by cabinet on Dec 25, not enacted spending or a project award. JWST Little Red Dot interpretations remain unresolved, and the AI-agent cosmology result applies to one of three contest categories with human steering.",
+        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, BleepingComputer, The Block, Huntress and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 18:15 CET on Dec 29 and still showed 593 documented breaches, 407 companies and 123 institutions, with a risk breakdown of 69 very high, 278 high, 241 medium and 5 low. Impress and Famicordon (Ivida) were dated Dec 29 at medium risk; Famicordon's entry is marked \"Alcance por confirmar\". Kiosko y Más was dated Dec 29 at high risk; FundingBox joined the high-risk notices dated Dec 28; Amadeus and Omnia were dated Dec 29 at medium risk. Newskill, Alstom, Elestio, TDTprofesional, Fnac, Freshdesk, Mistral and FundingBox summaries follow brechas.es wording of emailed notices and cited sources; the registry says it has not found public notices from several of the companies on their websites. Impress details come from its entry on brechas.es, which cites an email to clients; Famicordon's entry likewise cites an email to clients and says the company did not explain whether the incident is linked to the one reported by Sevibe Cells. Alphabet's Gemini disclosure comes from its SEC filing as reported by CNBC; Citrix, Phoenix Contact, HaloPSA and PaperCut details come from SecurityWeek and the linked company advisories; Coinbase details come from BleepingComputer, The Block and CNBC, with on-chain estimates attributed to Lookonchain and The Block and the amount not confirmed by Coinbase. Mistral details come from SecurityWeek and brechas.es; Vodafone details come from SecurityWeek's report of Associated Press reporting. Blackboard details come from SecurityWeek and Blackboard's updates, with the case listed by brechas.es on Dec 26 and scope marked \"Alcance por confirmar\". Rogers details come from SecurityWeek. Red Hat Ansible Galaxy details come from SecurityWeek's report of Lava Security and StepSecurity. CISA's KEV catalog showed 1,870 entries at its Dec 28 update (catalog version 2026.12.28), unchanged when checked on Dec 29; remediation deadlines apply to US federal agencies."
       ]
     }
   ]
