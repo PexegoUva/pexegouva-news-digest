@@ -7,7 +7,7 @@
     "subtitle": "December 30, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-30 · 14:15 CET"
+        "text": "Updated 2026-12-30 · 18:15 CET"
       }
     ]
   },
@@ -16,30 +16,26 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories shaping the morning of Wednesday, Dec 30, 2026, updated at 09:15 CET; open the source links for the original reporting.",
+      "subtitle": "Six stories shaping the evening of Wednesday, Dec 30, 2026, updated at 18:15 CET; open the source links for the original reporting.",
       "tile_layout": "direct",
       "tiles": [
         {
           "status": "live",
           "label": "Cuba strikes",
-          "title": "Trump says US talking to Cuba daily as UN and Pope urge restraint",
-          "text": "Trump said on Tuesday that Secretary of State Marco Rubio was holding 'extremely good talks' with Cuban officials 'on a daily basis, an hourly basis' and had been 'dispatched to deliver our terms', warning that US patience with the 'Cuban dictatorship is not unlimited'. Cuba's UN envoy, Ernesto Soberón Guzmán, said there had been no talks before or after Monday's strikes. At an emergency Security Council meeting, Secretary-General António Guterres called the strikes a violation of international law. On Wednesday Pope Leo urged Washington and Havana to open 'sincere and constructive dialogue' in his first public response to the attack; Switzerland said it was willing to mediate if asked.",
+          "title": "Cuba's Díaz-Canel vows defiance as UN experts and Germany question US strikes",
+          "text": "Cuban President Miguel Díaz-Canel said Cuba 'will not kneel before the empire' and called US claims of a drone threat 'completely ridiculous', telling Radio Rebelde that many of the drones shown by Washington were commercial models. UN human rights experts called the strikes 'an act of aggression against a sovereign state' and demanded an immediate end to the use of force, while Germany said it did not conclude the attack was in accordance with international law. Pope Leo urged 'sincere and constructive dialogue'. Trump earlier said Marco Rubio was holding 'extremely good talks' with Cuban officials, while Cuba's UN envoy said no talks had taken place.",
           "links": [
             {
-              "label": "BBC · Dec 30",
-              "href": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
-            },
-            {
-              "label": "Guardian · Pope · Dec 30",
-              "href": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack"
+              "label": "BBC · Cuba · Dec 30",
+              "href": "https://www.bbc.com/news/articles/c5y448l1mv9ko"
             },
             {
               "label": "Guardian · live · Dec 30",
               "href": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
             },
             {
-              "label": "Al Jazeera · live · Dec 30",
-              "href": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+              "label": "Al Jazeera · Dec 30",
+              "href": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
             }
           ],
           "image": {
@@ -52,8 +48,8 @@
         {
           "status": "live",
           "label": "Gemini breach",
-          "title": "Google says a hacker stole code from two Gemini 4 models",
-          "text": "Google said an intruder exploited a vulnerability involving an employee credential on Dec 24 and 25 to take copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. The company said it blocked access, found no signs of model tampering or insider involvement, and saw no unauthorised access to customer, user or training data. Alphabet reported the incident to the SEC, and Google said it was working with law enforcement to identify the attacker. SecurityWeek and The Hacker News noted that Google did not say how much code was taken or whether model weights were involved.",
+          "title": "Google says a hacker stole code from two Gemini 4 models as FBI investigates",
+          "text": "Google said an intruder exploited a vulnerability involving an employee credential on Dec 24 and 25 to take copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon in a standalone cloud testing environment. The company said it blocked access, found no signs of model tampering or insider involvement, and saw no unauthorised access to customer, user or training data. Alphabet reported the incident to the SEC, and Google said it was working with law enforcement to identify the attacker. The Financial Times reported on Dec 30 that the FBI is investigating, citing a person familiar with the matter; The Verge said Google did not comment on exactly what was taken and that speculation about model weights remains unconfirmed.",
           "links": [
             {
               "label": "BBC · Dec 30",
@@ -64,8 +60,8 @@
               "href": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
             },
             {
-              "label": "SecurityWeek · Dec 29",
-              "href": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+              "label": "The Verge · Dec 30",
+              "href": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
             }
           ],
           "image": {
@@ -100,8 +96,8 @@
         {
           "status": "live",
           "label": "Yemen & Hormuz",
-          "title": "Houthis claim attacks on Saudi energy sites and warn Red Sea ports",
-          "text": "Yemen's Houthis claimed four attacks on Saudi energy facilities and Abha International Airport late on Tuesday and warned that all Saudi Red Sea ports should be evacuated. The Saudi-led coalition said its jets destroyed Houthi missile and drone workshops in Yemen. Early on Wednesday, the UK Maritime Trade Operations agency said a tanker was struck by an unknown projectile at the Jazan refinery, with the crew reported safe. Al Jazeera's live blog later led on more tankers being hit as Iran said there were no talks with the US until its conditions on the Strait of Hormuz were met.",
+          "title": "Houthis claim attacks on Saudi energy sites as Iran reports five tankers ablaze",
+          "text": "Yemen's Houthis claimed four attacks on Saudi energy facilities and Abha International Airport late on Tuesday and warned that all Saudi Red Sea ports should be evacuated. The Saudi-led coalition said its jets destroyed Houthi missile and drone workshops in Yemen. Early on Wednesday, the UK Maritime Trade Operations agency said a tanker was struck by an unknown projectile at the Jazan refinery, with the crew reported safe. Al Jazeera's live blog later led on Iran's Revolutionary Guard saying five oil tankers had 'exploded and caught fire' in the Strait of Hormuz, and on Trump saying Iran was 'desperate to make a Deal' but 'holding out' over Democratic threats of retribution once the party takes Congress on Jan 3.",
           "links": [
             {
               "label": "Al Jazeera · Dec 30",
@@ -126,8 +122,8 @@
         {
           "status": "live",
           "label": "Ukraine ceasefire",
-          "title": "Russia and Ukraine trade deadly strikes hours before New Year truce",
-          "text": "Russian authorities said 10 people were killed and 27 injured in Lgov in the Kursk region by a Ukrainian drone strike, while Russia's overnight attack killed one person in Kyiv, injured several and cut power and water for thousands. President Volodymyr Zelensky said Russia launched more than 50 missiles and about 350 drones, mostly at energy, heating and water infrastructure, the Guardian reported. A 48-hour US-brokered ceasefire was due to start at 23:00 local time (21:00 GMT), and the two sides were expected to exchange 1,400 prisoners of war over two days.",
+          "title": "Russia and Ukraine trade deadly strikes as first phase of prisoner swap takes place",
+          "text": "Russian authorities said 15 people were killed and 40 injured in Lgov in the Kursk region by a Ukrainian drone strike, with a grocery store and a police station hit, while Russia's overnight attack killed one person in Kyiv, injured several and cut power and water for thousands. President Volodymyr Zelensky said Russia launched 55 missiles and nearly 350 drones, mostly at energy, heating and water infrastructure. The first phase of a 1,400-prisoner exchange took place on Wednesday, with another 1,000 prisoners of war due to be exchanged in January, Ukrainian authorities said. A 48-hour US-brokered ceasefire was due to start at 23:00 local time (21:00 GMT); Putin and Trump discussed a new round of talks in Abu Dhabi in January.",
           "links": [
             {
               "label": "BBC · Dec 30",
@@ -175,7 +171,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 30, 2026 at 14:15 CET.",
+      "strong": "Updated December 30, 2026 at 18:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -191,7 +187,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 14:15 CET on Dec 30. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and, where useful, a capture time.",
+          "text": "The five stories shaping the global picture at 18:15 CET on Dec 30. Claims by governments and parties to conflicts are attributed to the source that made them. Casualty totals and other figures carry their source and, where useful, a capture time.",
           "variant": "topic-note"
         },
         {
@@ -212,15 +208,15 @@
             },
             {
               "value": "1,400",
-              "label": "Prisoners of war Ukraine and Russia were due to exchange over Dec 30–31, 700 from each side, in the final part of their largest swap",
+              "label": "Prisoners of war Ukraine and Russia planned to exchange over Dec 30–31, 700 from each side; the first phase took place on Dec 30 and another 1,000 are due in January",
               "tone": "accent",
               "note": "[BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0113lwwo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
             },
             {
-              "value": "7",
-              "label": "Saudi Red Sea ports the Houthis warned should be evacuated, including Jeddah, Yanbu, Jazan and NEOM",
+              "value": "5",
+              "label": "Oil tankers Iran's Revolutionary Guard said had exploded and caught fire in the Strait of Hormuz, according to Al Jazeera's live blog headline on Dec 30; earlier updates cited two or six",
               "tone": "warn",
-              "note": "[Al Jazeera · Dec 30](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)"
+              "note": "[Al Jazeera · live · Dec 30](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages)"
             }
           ]
         },
@@ -236,8 +232,8 @@
               "kicker": {
                 "text": "Cuba strikes"
               },
-              "title": "Trump says US talking to Cuba daily as UN and Pope urge restraint",
-              "meta": "BBC · Guardian · CNBC · Al Jazeera · Dec 29–30",
+              "title": "Cuba's Díaz-Canel vows defiance as UN experts and Germany question US strike justification",
+              "meta": "BBC · Guardian · Al Jazeera · Dec 29–30",
               "blocks": [
                 {
                   "type": "image",
@@ -247,47 +243,47 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Trump said on Tuesday that Secretary of State Marco Rubio was holding 'extremely good talks' with Cuban officials 'on a daily basis, an hourly basis' and had been 'dispatched to deliver our terms', and warned that US patience with the 'Cuban dictatorship is not unlimited'. He did not name the officials or the terms. Cuba's permanent representative to the UN, Ernesto Soberón Guzmán, said there had been no talks with US officials before or after the strike, the Associated Press reported."
+                  "text": "Trump said on Tuesday that Secretary of State Marco Rubio was holding 'extremely good talks' with Cuban officials 'on a daily basis, an hourly basis' and had been 'dispatched to deliver our terms', warning that US patience with the 'Cuban dictatorship is not unlimited'. He did not name the officials or the terms. Cuba's UN envoy, Ernesto Soberón Guzmán, said there had been no talks with US officials before or after the strike, the Associated Press reported, and Cuba's foreign minister, Bruno Rodríguez, called the attack 'criminal aggression'."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The remarks came after Monday's emergency Security Council meeting on the US strikes in Havana. Secretary-General António Guterres said the attack violated the UN Charter's prohibition on the use of force and called it a 'dangerous escalation'. US ambassador Mike Waltz defended the action and claimed Cuba was building one-way attack drones and other weapons. Russia, China, France and the UK condemned the strikes or voiced reservations, and Colombia was the only other council member to defend them. The three-hour meeting ended without a resolution."
+                  "text": "In Havana on Wednesday, President Miguel Díaz-Canel told Radio Rebelde 'Surrender? Never' and said Cuba 'will not kneel before the empire'. He called US claims that the drones shown by Washington posed a threat 'completely ridiculous', saying many were commercial models, and said firefighters at the site found it was used to assemble kitchen appliances and household goods. Reuters reported that American Airlines jets flew over Cuban airspace to Jamaica on Wednesday, the first such flights by a US carrier since the strikes, after the FAA scaled back its ban; EASA advised European airlines to avoid Cuban airspace until Jan 4, and Spain's Air Europa suspended its Madrid-Havana flights."
                 },
                 {
                   "type": "paragraph",
-                  "text": "At the Vatican on Wednesday, Pope Leo called for 'sincere and constructive dialogue' between Washington and Havana, saying the welfare of the Cuban people 'must be at the centre of all considerations'. It was his first public response to the strike. Switzerland said it was willing to mediate if asked. Trump told the Shield of the Americas gathering at Mar-a-Lago that Cuba was producing 'very powerful' weapons and said some 'could have been' supplied by Iran, without offering evidence. Cuba's Miguel Díaz-Canel denied Havana had acquired or developed offensive weapons aimed at the US."
+                  "text": "The remarks came after Monday's emergency Security Council meeting on the US strikes. Secretary-General António Guterres said the attack violated the UN Charter's prohibition on the use of force and called it a 'dangerous escalation'; US ambassador Mike Waltz defended the action and said Cuba was building one-way attack drones and other weapons. Russia, China, France and the UK condemned the strikes or voiced reservations, and Colombia was the only other council member to defend them. The three-hour meeting ended without a resolution. On Wednesday a group of UN experts called the strikes 'an act of aggression against a sovereign state, in flagrant violation of the UN Charter' and demanded an immediate end to the use of force."
                 },
                 {
                   "type": "paragraph",
-                  "text": "France's Emmanuel Macron said the strikes violated international law. Germany said it lacked enough information to judge the action lawful, and UK Prime Minister Andy Burnham said Britain had not seen evidence to justify it and could not support it. The Guardian reported that at least six US aerial refuelling planes were flying near Cuba, according to Flightradar24, and that a Washington Post poll of 1,019 Americans found 58% opposed the strikes, 27% supported them and 15% were unsure. In Havana, Díaz-Canel told a crowd 'nobody here surrenders'."
+                  "text": "At the Vatican, Pope Leo called for 'sincere and constructive dialogue' between Washington and Havana, saying the welfare of the Cuban people 'must be at the centre of all considerations' in his first public response to the strike. Switzerland said it was willing to mediate if asked. Germany said on Wednesday that, based on the information presented so far, it did not conclude the strike was in accordance with international law; France's Emmanuel Macron said it violated international law, and UK Prime Minister Andy Burnham said Britain had not seen evidence to justify it. Protests took place outside US embassies in several cities, and Mexico's Claudia Sheinbaum said Cuba posed 'no risk' to the US."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Guterres told the Security Council the strikes violated international law** and urged all sides to step back; US ambassador Mike Waltz said Trump was 'damn right' to give the order",
                     "**Trump said Rubio was talking to Cuban officials daily and had been dispatched to deliver US terms**, while Cuba's UN envoy said no talks had taken place",
-                    "**Pope Leo urged Washington and Havana to hold 'sincere and constructive dialogue'** in his first public response to the strike; Switzerland offered to mediate if asked",
-                    "**France, Germany and the UK questioned the legality of the strikes**, and Trump offered no evidence for his claim that some weapons could have come from Iran"
+                    "**Díaz-Canel vowed Cuba 'will not kneel before the empire'** and called US claims of a drone threat 'completely ridiculous', saying many of the drones shown were commercial models",
+                    "**UN experts called the strikes 'an act of aggression against a sovereign state'**, and Germany and France said they did not see the attack as lawful under the information presented",
+                    "**Pope Leo urged 'sincere and constructive dialogue'** in his first public response; Washington's allies remain divided, and Air Europa suspended flights to Havana"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Dec 30",
-                      "href": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
-                    },
-                    {
-                      "label": "Guardian · Pope · Dec 30",
-                      "href": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack"
+                      "label": "BBC · Cuba · Dec 30",
+                      "href": "https://www.bbc.com/news/articles/c5y448l1mv9ko"
                     },
                     {
                       "label": "Guardian · live · Dec 30",
                       "href": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
                     },
                     {
-                      "label": "Al Jazeera · live · Dec 30",
-                      "href": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+                      "label": "Al Jazeera · Dec 30",
+                      "href": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
+                    },
+                    {
+                      "label": "BBC · talks · Dec 30",
+                      "href": "https://www.bbc.com/news/articles/cm4gg0p7ljnyo"
                     }
                   ]
                 }
@@ -304,8 +300,8 @@
               "kicker": {
                 "text": "Gemini breach"
               },
-              "title": "Google says hacker stole code from two Gemini 4 models",
-              "meta": "BBC · CNBC · SecurityWeek · Al Jazeera · Dec 29–30",
+              "title": "Google says hacker stole Gemini code as FBI reportedly joins investigation",
+              "meta": "BBC · CNBC · SecurityWeek · The Verge · Dec 29–30",
               "blocks": [
                 {
                   "type": "image",
@@ -323,7 +319,11 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "SecurityWeek noted that the disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. Google's blog said the company had seen 'a number of attempts' to access or distill its AI models and defended the layered controls of its Secure AI Framework. Al Jazeera reported that researchers, including former OpenAI board member Helen Toner and the University of Washington's Bill Howe, called for clarity on whether weights were stolen."
+                  "text": "SecurityWeek noted that the disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. Google's blog said the company had seen 'a number of attempts' to access or distill its AI models. The Financial Times reported on Dec 30, citing a person familiar with the matter, that the FBI is investigating the breach and that Google is working with the agency; The Verge, which reported the FT account, said Google did not respond to its request for comment on exactly what was taken and that speculation about model weights remains unconfirmed."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Al Jazeera reported that researchers, including former OpenAI board member Helen Toner and the University of Washington's Bill Howe, called for clarity on whether weights were stolen."
                 },
                 {
                   "type": "fact_chips",
@@ -331,7 +331,7 @@
                     "**Google said an attacker took code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon** through a cloud testing environment on Dec 24 and 25",
                     "**The attacker exploited a vulnerability involving an employee credential**, Google said, without explaining the flaw",
                     "**Google found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data**",
-                    "**SecurityWeek noted that Google did not say how much code was taken or whether model weights were involved**"
+                    "**The Financial Times reported that the FBI is investigating the breach**, and The Verge said Google did not comment on what was taken or whether model weights were involved"
                   ]
                 },
                 {
@@ -350,8 +350,8 @@
                       "href": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
                     },
                     {
-                      "label": "Al Jazeera · Dec 30",
-                      "href": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+                      "label": "The Verge · Dec 30",
+                      "href": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
                     }
                   ]
                 }
@@ -426,7 +426,7 @@
               "kicker": {
                 "text": "Yemen & Hormuz"
               },
-              "title": "Houthis claim strikes on Saudi energy sites and warn Red Sea ports",
+              "title": "Houthis claim strikes on Saudi energy sites and warn Red Sea ports as tankers hit",
               "meta": "Al Jazeera · CNBC · Dec 29–30",
               "blocks": [
                 {
@@ -445,7 +445,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "In the Strait of Hormuz, Iran's Revolutionary Guard said two oil tankers had 'exploded and caught fire' after smuggling oil through fake and unauthorised routes, Al Jazeera reported; the live blog headline said Tehran reported six tankers ablaze. CNBC reported that Brent settled 78 cents, or 0.87%, lower at $89.37 a barrel on Tuesday and WTI fell 96 cents, or 1.20%, to $78.93, despite fresh attacks on shipping in and near the strait. The US military said it destroyed an Iranian sea drone suspected of trying to lay mines on Monday."
+                  "text": "In the Strait of Hormuz, Iran's Islamic Revolutionary Guard Corps said five oil tankers had 'exploded and caught fire' after smuggling oil through fake and unauthorised routes, Al Jazeera reported on Dec 30; its live blog headline said Tehran reported five tankers ablaze, while earlier updates had cited two and six. Trump said Iran was 'desperate to make a Deal' but was 'holding out' because of Democratic threats of 'retribution' once the party takes control of Congress on Jan 3, Al Jazeera reported. CNBC reported that Brent settled 78 cents, or 0.87%, lower at $89.37 a barrel on Tuesday and WTI fell 96 cents, or 1.20%, to $78.93, despite fresh attacks on shipping in and near the strait. The US military said it destroyed an Iranian sea drone suspected of trying to lay mines on Monday."
                 },
                 {
                   "type": "paragraph",
@@ -456,7 +456,7 @@
                   "items": [
                     "**The Houthis claimed four attacks on Saudi energy facilities and Abha International Airport**, and called for the evacuation of all Saudi Red Sea ports",
                     "**UKMTO said a tanker was struck by an unknown projectile at the Jazan refinery early on Wednesday**, with the crew reported safe",
-                    "**Iran's Revolutionary Guard said two tankers exploded and caught fire in the Strait of Hormuz**; Al Jazeera's live blog headline said Tehran reported six tankers ablaze",
+                    "**Iran's Revolutionary Guard said five oil tankers exploded and caught fire in the Strait of Hormuz**, Al Jazeera reported; Trump said Iran was 'desperate to make a Deal' but 'holding out'",
                     "**Brent settled 0.87% lower at $89.37 and WTI fell 1.20% to $78.93 on Dec 29**, CNBC reported, despite the shipping attacks"
                   ]
                 },
@@ -492,7 +492,7 @@
               "kicker": {
                 "text": "Ukraine ceasefire"
               },
-              "title": "Russia and Ukraine trade deadly strikes hours before New Year ceasefire",
+              "title": "Russia and Ukraine trade deadly strikes as first phase of prisoner swap takes place",
               "meta": "BBC · Guardian · Dec 30",
               "blocks": [
                 {
@@ -503,27 +503,27 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Russia and Ukraine traded deadly strikes hours before a US-brokered 48-hour New Year ceasefire was due to begin at 23:00 local time (21:00 GMT) on Wednesday. Russian authorities said 10 people were killed and 27 injured in Lgov, a town in the Kursk border region, in a Ukrainian drone strike. President Volodymyr Zelensky said Russia launched more than 50 missiles and about 350 drones overnight, mainly at energy, heating and water infrastructure. The Guardian reported the preliminary death toll across Ukraine at eight, including one in the Kyiv region and two in Donetsk region."
+                  "text": "Russia and Ukraine traded deadly strikes hours before a US-brokered 48-hour New Year ceasefire was due to begin at 23:00 local time (21:00 GMT) on Wednesday. Russian authorities said 15 people were killed and 40 injured in Lgov, a town in the Kursk border region, in a Ukrainian drone strike; Kursk governor Aleksandr Khinshtein said a grocery store and a police station were hit and the victims included local civilians and two police officers. Ukrainian authorities did not comment. Two casualties were also reported in Russia's Bryansk region and one in Belgorod region. In Ukraine, the overnight attack killed one person in Kyiv and injured several more while knocking out power and water for thousands, the BBC reported."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The overnight attack killed one person in Kyiv and injured several more, the BBC reported, while knocking out power and water for thousands. In Kryvyi Rih, 223 miners were briefly trapped underground by a power cut after a strike; mayor Oleksandr Vilkul said all were later brought to the surface. Emergency power outages affected nine regions including Kyiv, according to Ukrenergo, where rolling blackouts have left many residents without electricity for up to 21 hours a day."
+                  "text": "President Volodymyr Zelensky said Russia launched 55 missiles and nearly 350 drones on Tuesday night, mainly at energy, heating and water infrastructure; the Guardian reported the preliminary death toll across Ukraine at eight, including one in the Kyiv region and two in Donetsk region. In Kryvyi Rih, 223 miners were briefly trapped underground by a power cut after a strike; mayor Oleksandr Vilkul said all were later brought to the surface. Emergency power outages affected nine regions including Kyiv, according to Ukrenergo, where rolling blackouts have left many residents without electricity for up to 21 hours a day."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Both sides were expected to exchange 1,400 prisoners of war over two days, 700 from each side, completing the largest swap since Russia's full-scale invasion in February 2022. Just over 3,400 prisoners have been exchanged in December, the Guardian reported. The truce runs until the end of New Year's Day, with a third 48-hour ceasefire planned for Orthodox Christmas on Jan 6 and 7. A Christmas truce a week earlier held without any major incidents, though both sides reported hundreds of small-scale violations, and it was preceded and followed by large-scale Russian strikes."
+                  "text": "The first phase of a prisoner swap took place on Wednesday; the two sides were due to exchange 1,400 prisoners of war over two days, 700 from each side, completing the largest swap since Russia's full-scale invasion in February 2022. A further 1,000 prisoners of war will be exchanged in January, Ukrainian authorities said. Just over 3,400 prisoners had been exchanged in December, the Guardian reported. The truce runs until the end of New Year's Day, with a third 48-hour ceasefire planned for Orthodox Christmas on Jan 6 and 7. A Christmas truce a week earlier held without any major incidents, though both sides reported hundreds of small-scale violations, and it was preceded and followed by large-scale Russian strikes."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Kyiv's water operator repeated advice for residents to store at least three days of water per person in case of prolonged outages. A survey by the Kyiv International Institute of Sociology found that 80% of Ukrainians did not believe the current negotiations would bring a lasting peace, up 9 percentage points since March 2026, the BBC reported."
+                  "text": "Kremlin aide Yury Ushakov said Putin and Trump held their eighth phone call of the year before the ceasefire and discussed a new round of negotiations in Abu Dhabi in January; Ushakov said Putin praised Trump's 'personal efforts' to resolve the conflict and US involvement in arranging the festive ceasefires. Key differences remain between Moscow's demands and what Kyiv is willing to give up. A survey by the Kyiv International Institute of Sociology found that 80% of Ukrainians did not believe the current negotiations would bring a lasting peace, up 9 percentage points since March 2026, the BBC reported. Kyiv's water operator repeated advice for residents to store at least three days of water per person in case of prolonged outages."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Russian authorities said 10 people were killed and 27 injured in Lgov, Kursk region**, in a Ukrainian drone strike on Dec 30",
-                    "**Zelensky said Russia launched more than 50 missiles and about 350 drones overnight**, mainly at energy, heating and water infrastructure",
-                    "**A 48-hour ceasefire was due to start at 23:00 local time (21:00 GMT)**, and Ukraine and Russia were due to swap 1,400 prisoners of war over Dec 30–31",
-                    "**The KIIS poll found 80% of Ukrainians did not expect the talks to bring a lasting peace**, up 9 percentage points since March"
+                    "**Russian authorities said 15 people were killed and 40 injured in Lgov, Kursk region**, in a Ukrainian drone strike on Dec 30",
+                    "**Zelensky said Russia launched 55 missiles and nearly 350 drones overnight**, mainly at energy, heating and water infrastructure",
+                    "**A 48-hour ceasefire was due to start at 23:00 local time (21:00 GMT)**, and the first phase of a 1,400-prisoner exchange took place on Dec 30, with 1,000 more due in January",
+                    "**Putin and Trump discussed a new round of talks in Abu Dhabi in January** in their eighth call of the year, and the KIIS poll found 80% of Ukrainians did not expect a lasting peace"
                   ]
                 },
                 {
@@ -563,7 +563,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels were captured between 13:45 and 14:10 CET on Dec 30 from CNBC's live coverage, Treasury report and oil report. US equity futures pointed slightly higher ahead of the Federal Reserve's December minutes, European stocks opened higher, Asian markets closed mixed, Treasury yields held above 5% and oil slipped. Figures are attributed to their sources with capture times. This is market information only and not investment advice.",
+          "text": "Market levels were captured between 17:45 and 18:10 CET on Dec 30 from CNBC's live coverage, Treasury report and oil report. US stocks fell for a third day, with the S&P 500, Nasdaq and Dow each down about 0.7% by 18:05 CET, as SpaceX shares slid after a New York Times report on AI model access and investors awaited the Federal Reserve's December minutes. European stocks opened higher, Asian markets closed mixed, Treasury yields edged higher and oil slipped ahead of the US EIA inventory update. Figures are attributed to their sources with capture times. Market information only, not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -571,26 +571,26 @@
           "aria_label": "Market levels",
           "items": [
             {
-              "value": "+0.1%",
-              "label": "S&P 500 futures at 14:09 CET (8:09 a.m. ET) on Dec 30; Nasdaq-100 futures led with a 0.5% rise and Dow futures were up 24 points, or 0.1%",
-              "tone": "up",
+              "value": "−0.7%",
+              "label": "S&P 500 at 18:05 CET (12:05 p.m. ET) on Dec 30; the Nasdaq Composite also fell 0.7% and the Dow Jones Industrial Average dropped 356 points, or 0.7%",
+              "tone": "down",
               "note": "[CNBC · live · Dec 30](https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html)"
             },
             {
-              "value": "5.0785%",
-              "label": "10-year Treasury yield in CNBC's Dec 30 Treasury report published at 08:49 CET, more than 1 basis point higher ahead of the Fed minutes; the 2-year was unchanged at 4.8703% and the 30-year was up 1 basis point at 5.4739%",
+              "value": "5.081%",
+              "label": "10-year Treasury yield in CNBC's Dec 30 Treasury report, updated during the afternoon CET; the 2-year was 4.868% and the 30-year 5.479%, ahead of the Fed minutes due at 20:00 CET",
               "tone": "warn",
               "note": "[CNBC · Treasury yields · Dec 30](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html)"
             },
             {
               "value": "$88.15",
-              "label": "Brent crude in the same 08:49 CET Treasury report, down 1.37%; WTI dipped 1.25% to $77.90 ahead of the US EIA inventory update",
+              "label": "Brent crude in CNBC's 08:49 CET report, down 1.37%; WTI dipped 1.25% to $77.90 ahead of the US EIA inventory update",
               "tone": "down",
               "note": "[CNBC · Treasury yields · Dec 30](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html) · [CNBC · oil · Dec 29](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html)"
             },
             {
               "value": "106.93",
-              "label": "Dollar index at CNBC's 14:09 CET update, up 0.1% and at its highest since March 3, 2025; it has risen more than 2% in December and nearly 9% in 2026",
+              "label": "Dollar index at CNBC's 14:09 CET update, up 0.1% after touching 106.937, its highest since March 3, 2025; it has risen more than 2% in December and nearly 9% in 2026",
               "tone": "accent",
               "note": "[CNBC · live · Dec 30](https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html)"
             }
@@ -609,26 +609,30 @@
               "kicker": {
                 "text": "Wall Street"
               },
-              "title": "Stock futures edge higher ahead of Fed minutes as dollar hits highest since March 2025",
+              "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes",
               "meta": "CNBC · Dec 30",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-                  "alt": "An inflatable Santa Claus is seen as traders work on the floor of the New York Stock Exchange at the opening bell in New York City.",
-                  "caption": "CNBC / AFP via Getty Images · Dec 30"
+                  "src": "https://image.cnbcfm.com/api/v1/image/108575508-1797867665981-gettyimages-2311042722-anotherday52817499_pzaxveeg.jpeg?v=1797867722&w=1920&h=1080",
+                  "alt": "Traders work on the floor of the New York Stock Exchange on Dec 21, 2026, in New York City.",
+                  "caption": "CNBC / Spencer Platt/Getty Images · Dec 30"
                 },
                 {
                   "type": "paragraph",
-                  "text": "US equity futures edged higher on Wednesday morning as investors waited for minutes from the Federal Reserve's December meeting. At 14:09 CET (8:09 a.m. ET), S&P 500 futures were up 0.1%, Nasdaq-100 futures had risen 0.5% and Dow futures were 24 points, or 0.1%, higher, CNBC reported. The three major US averages closed lower on Tuesday as technology stocks lagged and the 10-year Treasury yield surpassed 5.06%."
+                  "text": "US stocks fell on Wednesday as investors looked to the release of the Federal Reserve's December meeting minutes at 2 p.m. ET (20:00 CET). At 12:05 p.m. ET (18:05 CET), the S&P 500 and Nasdaq Composite had each fallen 0.7% and the Dow Jones Industrial Average was down 356 points, or 0.7%, CNBC reported. SpaceX shares slid about 3% after The New York Times reported that SpaceX and Tesla employees had been cut off from accessing Anthropic's AI models after Anthropic learned SpaceX engineers were covertly using them to train the Grok chatbot."
                 },
                 {
                   "type": "paragraph",
-                  "text": "In Europe, the Stoxx 600 was up 0.26% in early trade, Germany's DAX rose 0.34%, the UK's FTSE 100 added 0.31% and France's CAC 40 gained 0.19%, CNBC's live coverage showed. Asian markets closed mixed: South Korea's Kospi fell 1.16% to 5,117.8 while the Kosdaq rose 2.27% to 779.11; Japan's Nikkei 225 gained 0.50% to 61,060.46 and the Topix added 0.63% to 3,981.45; mainland China's CSI 300 added 0.98% to 3,950.52 and Australia's S&P/ASX 200 ended marginally lower at 9,075.8. Hong Kong's Hang Seng was up 0.95% in its last hour of trade, while India's Nifty 50 and Sensex were down 0.51% and 0.37%."
+                  "text": "Technology stocks took losses: Nvidia and Meta each fell nearly 2%, and Alphabet and Apple dropped more than 1%. Cybersecurity stocks rallied for a second day after Google disclosed the Gemini code theft; CrowdStrike rose almost 6%, Palo Alto Networks nearly 5% and Fortinet more than 5%, while the Global X Cybersecurity ETF gained more than 6% to a record. Gold slipped 18.46% year to date, heading for its worst year since 2013, and was down about 3% for the week. NRG Energy signed a long-term power purchase agreement with a cloud and AI hyperscaler for 1 gigawatt of new data centre load in Texas, and its shares rose 2.3%."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The dollar index reached 106.937, its highest level since March 3, 2025, and was last up 0.1% at 106.93. It has risen more than 2% this month, putting it on course for a fourth straight positive month, and nearly 9% in 2026, which would be its biggest annual gain since 2015. China's Foreign Exchange Trade System set the yuan's daily midpoint at 6.6998 against the dollar, the first time below 6.7 since 2022, with the onshore and offshore yuan trading around 6.664. South Korea's antitrust regulator blocked Naver's $11 billion bid for crypto exchange operator Dunamu, saying the deal posed a significant risk of restricting competition."
+                  "text": "In Europe, the Stoxx 600 was up 0.25% in early trade, Germany's DAX rose 0.37%, the UK's FTSE 100 added 0.31%, France's CAC 40 gained 0.26% and Italy's FTSE MIB added 0.23%, CNBC reported. Asian markets closed mixed: South Korea's Kospi fell 1.16% to 5,117.8 while the Kosdaq rose 2.27% to 779.11; Japan's Nikkei 225 gained 0.50% to 61,060.46 and the Topix added 0.63% to 3,981.45; mainland China's CSI 300 added 0.98% to 3,950.52 and Australia's S&P/ASX 200 ended marginally lower at 9,075.8. Hong Kong's Hang Seng was up 0.95% in its last hour of trade, while India's Nifty 50 and Sensex were down 0.51% and 0.37%."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The dollar index reached 106.937, its highest level since March 3, 2025, and was last up 0.1% at 106.93. It has risen more than 2% this month, putting it on course for a fourth straight positive month, and nearly 9% in 2026, which would be its biggest annual gain since 2015. China's Foreign Exchange Trade System set the yuan's daily midpoint at 6.6998 against the dollar, the first time below 6.7 since 2022, with the onshore and offshore yuan trading around 6.664. South Korea's antitrust regulator blocked Naver's $11 billion bid for crypto exchange operator Dunamu."
                 },
                 {
                   "type": "paragraph",
@@ -638,30 +642,30 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "S&P futures +0.1%",
-                      "tone": "up"
+                      "text": "S&P 500 −0.7%",
+                      "tone": "down"
                     },
                     {
-                      "text": "Nasdaq-100 +0.5%",
-                      "tone": "up"
+                      "text": "Nasdaq −0.7%",
+                      "tone": "down"
                     },
                     {
-                      "text": "Stoxx 600 +0.26%",
-                      "tone": "up"
+                      "text": "Dow −356 pts",
+                      "tone": "down"
                     },
                     {
-                      "text": "Dollar index 106.93",
-                      "tone": "warn"
+                      "text": "Cyber ETF +6%",
+                      "tone": "up"
                     }
                   ]
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**S&P 500 futures rose 0.1%, Nasdaq-100 futures gained 0.5% and Dow futures were up 24 points at 14:09 CET on Dec 30**, CNBC reported",
-                    "**The dollar index reached 106.937, its highest since March 3, 2025**, and was up nearly 9% in 2026, on track for its best year since 2015",
-                    "**European stocks opened higher, with the Stoxx 600 up 0.26%**, while Asian markets closed mixed and the Kospi fell 1.16% to 5,117.8",
-                    "**China set the yuan midpoint below 6.7 for the first time in four years** at 6.6998, and South Korea blocked Naver's $11 billion bid for Dunamu"
+                    "**The S&P 500 and Nasdaq each fell 0.7% and the Dow dropped 356 points at 18:05 CET on Dec 30**, CNBC reported, as investors awaited Fed minutes",
+                    "**SpaceX shares fell about 3% after the New York Times reported that SpaceX and Tesla staff lost access to Anthropic's models** over the covert training of Grok",
+                    "**Cybersecurity stocks rallied for a second day**, with the Global X Cybersecurity ETF up more than 6% after Google's Gemini breach disclosure",
+                    "**The dollar index reached 106.937, its highest since March 3, 2025**, and gold was down 18.46% this year, heading for its worst year since 2013"
                   ]
                 },
                 {
@@ -688,16 +692,22 @@
               "kicker": {
                 "text": "Treasury yields"
               },
-              "title": "Treasury yields edge higher ahead of Fed minutes as traders weigh a January hike",
+              "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
               "meta": "CNBC · Dec 30",
               "blocks": [
                 {
-                  "type": "paragraph",
-                  "text": "Treasury yields edged higher on Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 10-year Treasury note yield was more than 1 basis point higher at 5.0785%, the 2-year yield was unchanged at 4.8703% and the 30-year yield was up a basis point at 5.4739%, CNBC reported."
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+                  "alt": "A trader works on the floor of the New York Stock Exchange during morning trading on Dec 21, 2026.",
+                  "caption": "CNBC / Charly Triballeau/AFP via Getty Images · Dec 30"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The yields were reported in CNBC's Treasury article published at 08:49 CET on Dec 30, ahead of minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 10-year Treasury note yield was more than 1 basis point higher at 5.0785%, the 2-year yield was unchanged at 4.8703% and the 30-year yield was up a basis point at 5.4739%. The Fed's December minutes are due at 2 p.m. ET (20:00 CET)."
+                  "text": "Treasury yields edged higher on Wednesday as investors awaited minutes from the Federal Reserve's December meeting for clues on whether policymakers are set to raise rates again in January. The 10-year Treasury note yield was more than 1 basis point higher at 5.081%, the 2-year yield was less than 1 basis point higher at 4.868% and the 30-year yield was up almost 2 basis points at 5.479%, CNBC's Treasury report said in an update during the afternoon CET."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The moves followed Tuesday's session, when the 10-year and 30-year yields each closed 2 basis points higher and the 2-year rose almost 1 basis point. The Fed's December minutes, from the Dec 8-9 meeting when it unanimously raised its main rate by 25 basis points to 4%-4.25%, are due at 2 p.m. ET (20:00 CET). Investors see an 85% probability of a 25-basis-point hike at the Jan 26-27 meeting, according to CME FedWatch."
                 },
                 {
                   "type": "paragraph",
@@ -707,15 +717,15 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "10Y 5.0785%",
+                      "text": "10Y 5.081%",
                       "tone": "warn"
                     },
                     {
-                      "text": "30Y 5.4739%",
+                      "text": "30Y 5.479%",
                       "tone": "warn"
                     },
                     {
-                      "text": "2Y 4.8703%",
+                      "text": "2Y 4.868%",
                       "tone": "warn"
                     }
                   ]
@@ -723,8 +733,8 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The 10-year Treasury yield was 5.0785%, more than 1 basis point higher, and the 30-year yield was 5.4739%, up a basis point**, CNBC reported",
-                    "**The 2-year yield was unchanged at 4.8703%** ahead of the Fed minutes due later on Dec 30",
+                    "**The 10-year Treasury yield was 5.081%, more than 1 basis point higher, and the 30-year yield was 5.479%, up almost 2 basis points**, CNBC reported",
+                    "**The 2-year yield was 4.868%, less than 1 basis point higher**, ahead of the Fed minutes due at 20:00 CET",
                     "**CME FedWatch put an 85% probability on a 25-basis-point hike at the Jan 26-27 meeting**",
                     "**The average 30-year fixed mortgage rate fell to 7.30% in the week ended Dec 18**, down from a three-year high of 7.5% on Oct 9"
                   ]
@@ -759,10 +769,6 @@
                 {
                   "type": "paragraph",
                   "text": "Oil prices fell on Wednesday morning ahead of the US Energy Information Administration's weekly inventory update. West Texas Intermediate futures dipped 1.25% to $77.90 a barrel and Brent crude shed 1.37% to $88.15, CNBC reported at 08:49 CET. The previous EIA report showed US commercial crude stockpiles rose by 828,000 barrels to 423.3 million in the week ended Dec 18, against expectations of a fall."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Oil prices fell on Wednesday morning ahead of the US Energy Information Administration's weekly inventory update. West Texas Intermediate futures dipped 1.25% to $77.90 a barrel and Brent crude shed 1.37% to $88.15, CNBC reported in its Treasury article at 08:49 CET. The previous EIA report showed US commercial crude stockpiles rose by 828,000 barrels to 423.3 million in the week ended Dec 18, against expectations of a fall."
                 },
                 {
                   "type": "paragraph",
@@ -887,7 +893,7 @@
         },
         {
           "type": "paragraph",
-          "text": "AI policy, model releases, security, legal disputes and research from Dec 23–30, updated at 14:15 CET on Dec 30. Company claims, court filings, research findings and opinion are attributed to their authors and the outlets that reported them.",
+          "text": "AI policy, model releases, security, legal disputes and research from Dec 23–30, updated at 18:15 CET on Dec 30. Company claims, court filings, research findings and opinion are attributed to their authors and the outlets that reported them.",
           "variant": "topic-note"
         },
         {
@@ -922,7 +928,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "SecurityWeek noted that the disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. Al Jazeera spoke to researchers who said Google should clarify whether weights were stolen; Helen Toner, a former OpenAI board member, said on X that it would be 'very bad news' if it had happened to Google, while the University of Washington's Bill Howe said the code alone was probably less significant than the weights would be."
+                  "text": "SecurityWeek noted that the disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. The Financial Times reported on Dec 30, citing a person familiar with the matter, that the FBI is investigating the breach; The Verge said Google did not respond to its request for comment on exactly what was taken and that speculation that weights were stolen remains unconfirmed. Al Jazeera spoke to researchers who said Google should clarify whether weights were stolen; Helen Toner, a former OpenAI board member, said on X that it would be 'very bad news' if it had happened to Google, while the University of Washington's Bill Howe said the code alone was probably less significant than the weights would be."
                 },
                 {
                   "type": "fact_chips",
@@ -930,7 +936,7 @@
                     "**Alphabet said an attacker stole code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon** by breaking into a cloud testing environment on Dec 24 and 25",
                     "**The attacker exploited a vulnerability involving an employee credential**, Google said",
                     "**Google said there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data**",
-                    "**SecurityWeek noted that Google did not say how much code was taken or whether model weights were involved**"
+                    "**The Financial Times reported that the FBI is investigating**, and The Verge said Google did not comment on what was taken or whether model weights were involved"
                   ]
                 },
                 {
@@ -949,8 +955,83 @@
                       "href": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
                     },
                     {
-                      "label": "Al Jazeera · Dec 30",
-                      "href": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+                      "label": "The Verge · Dec 30",
+                      "href": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Grok training"
+              },
+              "title": "NYT: SpaceX secretly used Anthropic models to train Grok, prompting access cutoff",
+              "meta": "New York Times · Reuters · CNBC · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://media.zenfs.com/en/reuters.ca/f5ea8073702b84ce40c4c847a3e1ce4a.jpg_up.jpg",
+                  "alt": "The xAI Grok logo is seen in an illustration taken on Feb 16, 2025.",
+                  "caption": "Reuters / Dado Ruvic/Illustration · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The New York Times reported on Dec 30 that SpaceX engineers covertly used Anthropic's Claude models for more than a year to help train its Grok chatbot through distillation, feeding one model's answers into another. The report, citing current and former SpaceX employees and people familiar with the matter, said SpaceX shut down projects involving hundreds of workers after senior Anthropic leaders complained last month, and that SpaceX and Tesla staff were told access to Anthropic's models was 'disabled, effective immediately'."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tesla's access was restored a few days later, according to the report; SpaceX engineers who worked on training Grok remained cut off and Anthropic gained the right to audit how SpaceX uses its models. The Times said a project to collect step-by-step examples of Claude completing coding tasks stopped after 100,000 examples, short of a plan for one million. After an earlier cutoff in January, some SpaceX engineers used personal accounts and third-party services such as Blackbox AI, the report said."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Reuters and CNBC reported the Times account; CNBC said SpaceX shares fell about 3% in midday trading. Reuters noted that Anthropic agreed in May to use the full computing power of SpaceX's Colossus 1 facility in Memphis, which houses more than 220,000 Nvidia processors, and that filings said it could pay SpaceX up to $120.5 billion through 2029. Anthropic and SpaceX did not immediately respond to Reuters' requests for comment; the Times said SpaceX and Tesla did not respond to its requests and Anthropic declined to comment."
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Distillation",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "100,000 examples",
+                      "tone": "warn"
+                    },
+                    {
+                      "text": "SpaceX −3%",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The New York Times reported that SpaceX engineers used Anthropic's models to train Grok for more than a year**, a practice Anthropic's terms prohibit",
+                    "**SpaceX and Tesla staff lost access to Anthropic's models in November after senior Anthropic leaders complained**, according to the report",
+                    "**SpaceX shut projects involving hundreds of workers, and a project to collect step-by-step coding examples stopped at 100,000 of a planned one million**, the Times said",
+                    "**SpaceX shares fell about 3% at midday**, CNBC reported; Anthropic and SpaceX did not immediately respond to Reuters' requests for comment"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "New York Times · Dec 30",
+                      "href": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+                    },
+                    {
+                      "label": "Reuters via Yahoo Finance · Dec 30",
+                      "href": "https://ca.finance.yahoo.com/news/spacex-covertly-used-anthropic-ai-165400475.html"
+                    },
+                    {
+                      "label": "CNBC · live · Dec 30",
+                      "href": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
                     }
                   ]
                 }
@@ -1629,13 +1710,138 @@
         },
         {
           "type": "paragraph",
-          "text": "Platform changes, developer tooling, engineering practice and security from Dec 23–30, updated at 14:15 CET on Dec 30. Vendor benchmarks and claims are attributed to the projects that published them.",
+          "text": "Platform changes, developer tooling, engineering practice and security from Dec 23–30, updated at 18:15 CET on Dec 30. Vendor benchmarks and claims are attributed to the projects that published them.",
           "variant": "topic-note"
         },
         {
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Uber data lake"
+              },
+              "title": "Uber moves a 750-petabyte data lake to Google Cloud without halting production",
+              "meta": "InfoQ · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/uber-data-lake-migration/en/resources/1uber-1798646488646.jpg",
+                  "alt": "Diagram accompanying InfoQ's report on Uber's data lake migration.",
+                  "caption": "InfoQ / Uber · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Uber completed a three-year migration of its 750-petabyte, on-premises Hadoop-based data lake to Google Cloud Platform while keeping production workloads running, InfoQ reported, citing Uber's engineering blog. The company operated the data lake as a hybrid environment spanning on-premises and cloud infrastructure, with a design it called Cloudlake built around a unified namespace, federated Hive metastores, selective replication and single write authority for each dataset."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Uber engineers said the migration had to move each of seven on-premises zones before decommissioning it, stay within combined on-premises and cloud budgets, work within limited network bandwidth and keep workloads running with no downtime. To bridge HDFS and Google Cloud Storage, they used optimised Spark committers, Private Service Connect networking and a path translation service that rewrites HDFS paths to GCS locations."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "By the end, Uber had moved 750 petabytes of data and about 1.5 million CPU cores to the cloud, with roughly 99% of pipelines migrated without ownership changes. InfoQ also noted commenters who questioned the business case and pointed out that the remaining 1% of pipelines can be the hardest to move; the figures and account come from Uber's own engineering team."
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "750 PB moved",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "1.5m CPU cores",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "~99% unchanged",
+                      "tone": "up"
+                    }
+                  ]
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Uber completed a three-year migration of a 750-petabyte Hadoop data lake to Google Cloud** without halting production, InfoQ reported",
+                    "**Cloudlake used a unified namespace, federated Hive metastores, selective replication and single write authority** across on-premises and cloud systems",
+                    "**Uber used optimised Spark committers, Private Service Connect and a path translation service** to handle HDFS and GCS differences",
+                    "**About 99% of pipelines migrated without ownership changes**, according to Uber's engineering account; the business case drew questions from commenters"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 30",
+                      "href": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/"
+                    },
+                    {
+                      "label": "Uber · engineering blog",
+                      "href": "https://www.uber.com/us/en/blog/uber-data-lake/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Agoda filters"
+              },
+              "title": "Agoda encodes complex CRM filter state in URLs with RSQL",
+              "meta": "InfoQ · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/agoda-rsql-filter-state/en/resources/1agoda-filter-1796795821700.jpeg",
+                  "alt": "Agoda's advanced filter dialog shows users combining multiple conditions into groups.",
+                  "caption": "InfoQ / Agoda · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Agoda introduced RSQL-based URL state management in its internal Supply CRM so employees can share, bookmark and restore complex filtered views without storing individual filter configurations in a separate database, InfoQ reported. The CRM lets users combine conditions across dozens of fields, including nested AND and OR groups, which previously did not reliably survive copying a URL."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The team chose the URL as the source of truth over browser storage and database-backed saved views, then selected RSQL, a query language based on FIQL that uses semicolons for AND, commas for OR and parentheses for grouping. Applying filters serialises them into an RSQL expression in the URL; the frontend parses the expression into an abstract syntax tree to restore controls, while the backend independently parses it to build database conditions."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Searchable fields and operators are restricted through application-controlled mappings, the backend binds filter values as SQL parameters and runs queries against a read-only database instance, and recipients of a shared link still authenticate and see only records their tenant access allows. Agoda later reused the component for hotel properties, hotel chains and operational support tickets, and identified URL length as a trade-off for very large expressions."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Agoda stores complex CRM filter state in RSQL expressions in the URL**, letting staff share, bookmark and restore views without a separate database",
+                    "**RSQL uses semicolons for AND, commas for OR and parentheses for grouping**, and replaced custom syntax, JSON, OData and Elasticsearch Query DSL in the evaluation",
+                    "**The frontend parses RSQL into an AST while the backend independently parses it to generate SQL conditions**, with values bound as parameters",
+                    "**Agoda reused the filter pipeline on hotel properties, hotel chains and support tickets**, and flagged URL length as the main trade-off"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Dec 30",
+                      "href": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/"
+                    },
+                    {
+                      "label": "Agoda · engineering post",
+                      "href": "https://medium.com/agoda-engineering/how-rsql-in-the-address-bar-simplified-our-filter-state-management-2f0d4a5980e8"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "classes": [
                 "verified-card",
@@ -2410,7 +2616,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, trade, migration and climate stories from Dec 23–30, updated at 14:15 CET on Dec 30. Claims by governments and parties to conflicts are attributed to the source that made them.",
+          "text": "Diplomacy, conflict, trade, migration and climate stories from Dec 23–30, updated at 18:15 CET on Dec 30. Claims by governments and parties to conflicts are attributed to the source that made them.",
           "variant": "topic-note"
         },
         {
@@ -2418,16 +2624,16 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "10",
-              "label": "People killed and 27 injured in Lgov, in Russia's Kursk region, in a Ukrainian drone strike on Dec 30, according to regional governor Alexander Khinshtein",
+              "value": "15",
+              "label": "People killed and 40 injured in Lgov, in Russia's Kursk region, in a Ukrainian drone strike on Dec 30, according to regional governor Alexander Khinshtein",
               "tone": "warn",
               "note": "[BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0113lwwo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
             },
             {
-              "value": "1,400",
-              "label": "Prisoners of war due to be exchanged by Ukraine and Russia over Dec 30–31, 700 from each side, in the final part of the largest swap since 2022",
-              "tone": "accent",
-              "note": "[BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0113lwwo)"
+              "value": "34",
+              "label": "People found beheaded after being abducted from three churches in a remote village in Niassa province, Mozambique, on Dec 20, the Bishop of Lichinga told the BBC; more were seized and the toll may rise",
+              "tone": "down",
+              "note": "[BBC · Dec 30](https://www.bbc.com/news/articles/cm3vvwq30vx2o)"
             },
             {
               "value": "8",
@@ -2447,6 +2653,156 @@
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Mozambique attacks"
+              },
+              "title": "Bishop says 34 people found beheaded in Mozambique after church abductions",
+              "meta": "BBC · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
+                  "alt": "A wooden cross lies on its side inside a dark church in Mozambique.",
+                  "caption": "BBC / AFP via Getty Images · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A Catholic bishop has told the BBC that the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches at a remote village in northern Mozambique. The Bishop of Lichinga, Atanásio Amosse Canira, said more people had been seized and he feared the death toll would rise. He said the attack in Niassa province took place during prayers on Dec 20, with two people shot dead in one of the churches."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Archbishop-elect António Juliasse said attackers 'closed the doors and killed two people in front of the whole community' and took around 50 men, releasing the women. 'We found 34 of the men beheaded but we do not know what happened to the others,' he said. The violence, which saw three chapels burnt, forced more than 1,800 people to flee their homes."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mozambique's government condemned the violence and 'religious persecution', and its defence ministry said on Wednesday it would pursue the group responsible. The Islamic Council of Mozambique expressed condolences and said 'terrorism has no religion'. The US Bureau of African Affairs, South Africa, the Archbishop of Canterbury and others condemned the killings. Mozambique has fought an Islamist insurgency in Cabo Delgado since 2017 that has spilled into neighbouring provinces; the charity Aid to the Church in Need says the violence has claimed more than 6,600 lives and displaced more than 1.2 million people."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The Bishop of Lichinga told the BBC that 34 people were found beheaded** after being abducted from three churches in Niassa province on Dec 20",
+                    "**Two people were shot dead inside one church and around 50 men were taken**, Archbishop-elect António Juliasse said; more people remain unaccounted for",
+                    "**Three chapels were burnt and more than 1,800 people fled their homes**, the BBC reported; Mozambique's government condemned 'religious persecution'",
+                    "**Aid to the Church in Need says the northern Mozambique violence has killed more than 6,600 people and displaced more than 1.2 million since 2017**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Dec 30",
+                      "href": "https://www.bbc.com/news/articles/cm3vvwq30vx2o"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Sudan & Ethiopia"
+              },
+              "title": "Sudan's foreign minister accuses Ethiopia of letting rebel groups use its territory",
+              "meta": "Al Jazeera · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1920%2C1440",
+                  "alt": "Sudan's Foreign Minister Mohieldin Salem speaks at a press conference in Khartoum Bahri on Dec 27, 2026.",
+                  "caption": "Al Jazeera / Ebrahim Hamid/AFP · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sudan's foreign minister, Mohieddin Salem, told Al Jazeera on Wednesday that 'all evidence points to a treacherous act of aggression along our eastern border' and that Sudan had 'complete documentation proving the marches originated in Ethiopia'. Earlier this week he described the alleged aggression through the paramilitary Rapid Support Forces as a 'declaration of war'; Ethiopia's foreign ministry rejected accusations of involvement on Dec 26."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fighting broke out on Friday in Gallabat in Sudan's eastern state of Gadarif, forcing thousands from their homes; the Sudanese army and residents said the RSF launched a cross-border attack from Ethiopia. Salem said Sudan's military had 'neutralised' the group that attacked the border and called for pressure on the UN Security Council, which held a closed session on the clashes. He said the government had proposed an intra-Sudanese dialogue open to all except those bearing arms."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The UN says Sudan faces the world's largest humanitarian crisis, with 33.7 million people needing assistance and nearly 8.7 million internally displaced, according to the International Organization for Migration. The war between Sudan's army and the RSF has lasted more than three years."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Sudan's foreign minister told Al Jazeera that 'all evidence points to a treacherous act of aggression' along the eastern border with Ethiopia**",
+                    "**Salem said Sudan had 'complete documentation proving the marches originated in Ethiopia'**; Ethiopia rejected the accusations on Dec 26",
+                    "**Fighting broke out on Friday in Gallabat, Gadarif state, forcing thousands from their homes**, and the UN Security Council held a closed session",
+                    "**Sudan proposed an intra-Sudanese dialogue excluding armed groups**; the UN says 33.7 million people need aid and nearly 8.7 million are internally displaced"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 30",
+                      "href": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Türkiye & NATO"
+              },
+              "title": "Türkiye says its Russian-made S-400 missile systems have left the country",
+              "meta": "Al Jazeera · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20349684759235-1798117411.jpg?resize=1920%2C1440",
+                  "alt": "A truck carrying parts of an S-400 air defence system exits a Russian transport aircraft at Murted military airport outside Ankara in a 2019 file photo.",
+                  "caption": "Al Jazeera / Turkish Defence Ministry via AP · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Türkiye's defence ministry said on Wednesday that its Russian-made S-400 long-range air and missile defence systems had departed the country and that a letter on the matter had been sent to the US secretary of defence. Ankara is seeking to remove a key obstacle to a planned purchase of F-35 fighter jets from the United States."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Türkiye's 2019 acquisition of the S-400 systems triggered US sanctions on the NATO ally and led Washington to remove Ankara from the F-35 programme. The US Congress passed legislation barring F-35 sales to Türkiye while it held the S-400s, which Washington says pose a security risk to US-made aircraft. Secretary of State Marco Rubio must still certify to Congress that Türkiye no longer possesses the systems before a sale can proceed, and Russia's sign-off was required for any transfer."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "President Recep Tayyip Erdogan said in mid-December that Ankara had held talks with Indonesia over selling the S-400s after a G20 summit, but Indonesia's defence ministry said it was not planning to buy them. Turkish pilots left the F-35 training programme in 2019, and Türkiye has six completed jets in storage in the US."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Türkiye's defence ministry said the S-400 systems had left the country** and that a letter was sent to the US secretary of defence",
+                    "**The 2019 S-400 purchase triggered US sanctions and Türkiye's removal from the F-35 programme**",
+                    "**US legislation bars F-35 sales while Türkiye holds the S-400s**, and Marco Rubio must still certify that Ankara no longer possesses them",
+                    "**Erdogan said Ankara discussed selling the systems to Indonesia**, but Indonesia's defence ministry denied plans to buy them"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Dec 30",
+                      "href": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -2505,7 +2861,7 @@
               "kicker": {
                 "text": "Ukraine & Russia"
               },
-              "title": "Deadly strikes precede 48-hour New Year ceasefire and 1,400-prisoner swap",
+              "title": "Deadly strikes precede 48-hour New Year ceasefire as first prisoner-swap phase takes place",
               "meta": "BBC · Guardian · Dec 30",
               "blocks": [
                 {
@@ -2516,19 +2872,27 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Russian authorities said a Ukrainian drone strike killed 10 people and injured 27 in Lgov in the Kursk region on Wednesday, hours before a US-brokered New Year ceasefire was due to start at 23:00 local time (21:00 GMT). Russia's overnight attack on Ukraine killed one person in Kyiv, injured several more and knocked out power and water for thousands, the BBC reported."
+                  "text": "Russia and Ukraine traded deadly strikes hours before a US-brokered 48-hour New Year ceasefire was due to begin at 23:00 local time (21:00 GMT) on Wednesday. Russian authorities said 15 people were killed and 40 injured in Lgov, a town in the Kursk border region, in a Ukrainian drone strike; Kursk governor Aleksandr Khinshtein said a grocery store and a police station were hit and the victims included local civilians and two police officers. Ukrainian authorities did not comment. Two casualties were also reported in Russia's Bryansk region and one in Belgorod region. In Ukraine, the overnight attack killed one person in Kyiv and injured several more while knocking out power and water for thousands, the BBC reported."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Zelensky said Russia used more than 50 missiles and about 350 drones, mainly against energy, heating and water infrastructure. The Guardian reported a preliminary toll of eight dead across Ukraine. In Kryvyi Rih, 223 miners were briefly trapped underground by a power cut; all were brought to the surface. Ukraine and Russia were due to exchange 700 prisoners each over Dec 30 and 31, completing the largest swap since the 2022 invasion, with just over 3,400 exchanged in December."
+                  "text": "President Volodymyr Zelensky said Russia launched 55 missiles and nearly 350 drones on Tuesday night, mainly at energy, heating and water infrastructure; the Guardian reported the preliminary death toll across Ukraine at eight, including one in the Kyiv region and two in Donetsk region. In Kryvyi Rih, 223 miners were briefly trapped underground by a power cut after a strike; mayor Oleksandr Vilkul said all were later brought to the surface. Emergency power outages affected nine regions including Kyiv, according to Ukrenergo, where rolling blackouts have left many residents without electricity for up to 21 hours a day."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The first phase of a prisoner swap took place on Wednesday; the two sides were due to exchange 1,400 prisoners of war over two days, 700 from each side, completing the largest swap since Russia's full-scale invasion in February 2022. A further 1,000 prisoners of war will be exchanged in January, Ukrainian authorities said. Just over 3,400 prisoners had been exchanged in December, the Guardian reported. The truce runs until the end of New Year's Day, with a third 48-hour ceasefire planned for Orthodox Christmas on Jan 6 and 7. A Christmas truce a week earlier held without any major incidents, though both sides reported hundreds of small-scale violations, and it was preceded and followed by large-scale Russian strikes."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kremlin aide Yury Ushakov said Putin and Trump held their eighth phone call of the year before the ceasefire and discussed a new round of negotiations in Abu Dhabi in January; Ushakov said Putin praised Trump's 'personal efforts' to resolve the conflict and US involvement in arranging the festive ceasefires. Key differences remain between Moscow's demands and what Kyiv is willing to give up. A survey by the Kyiv International Institute of Sociology found that 80% of Ukrainians did not believe the current negotiations would bring a lasting peace, up 9 percentage points since March 2026, the BBC reported. Kyiv's water operator repeated advice for residents to store at least three days of water per person in case of prolonged outages."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Russian authorities reported 10 killed and 27 injured in Lgov, Kursk region**, in a Ukrainian drone strike on Dec 30",
-                    "**Zelensky said Russia launched more than 50 missiles and about 350 drones overnight**; the Guardian reported eight killed across Ukraine",
-                    "**The 48-hour truce was due to start at 21:00 GMT**, with a third ceasefire planned for Orthodox Christmas on Jan 6–7",
-                    "**The two sides were due to swap 1,400 prisoners, 700 each, over Dec 30–31**, with just over 3,400 exchanged in December"
+                    "**Russian authorities said 15 people were killed and 40 injured in Lgov, Kursk region**, in a Ukrainian drone strike on Dec 30",
+                    "**Zelensky said Russia launched 55 missiles and nearly 350 drones overnight**, mainly at energy, heating and water infrastructure",
+                    "**A 48-hour ceasefire was due to start at 23:00 local time (21:00 GMT)**, and the first phase of a 1,400-prisoner exchange took place on Dec 30, with 1,000 more due in January",
+                    "**Putin and Trump discussed a new round of talks in Abu Dhabi in January** in their eighth call of the year, and the KIIS poll found 80% of Ukrainians did not expect a lasting peace"
                   ]
                 },
                 {
@@ -2541,6 +2905,10 @@
                     {
                       "label": "Guardian · Dec 30",
                       "href": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+                    },
+                    {
+                      "label": "Al Jazeera · Dec 29",
+                      "href": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
                     }
                   ]
                 }
@@ -3006,7 +3374,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science, fusion research and fusion industry from Dec 23–30, updated at 14:15 CET on Dec 30. Agency and company claims are attributed to them; projected thresholds and company targets are predictions or plans, and dates are targets rather than confirmed results.",
+          "text": "Spaceflight, space science, fusion research and fusion industry from Dec 23–30, updated at 18:15 CET on Dec 30. Agency and company claims are attributed to them; projected thresholds and company targets are predictions or plans, and dates are targets rather than confirmed results.",
           "variant": "topic-note"
         },
         {
@@ -3488,7 +3856,7 @@
         },
         {
           "type": "paragraph",
-          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked against company notices, regulators and specialist reporting where available. Its dates are notice or publication dates, its risk levels are its own estimates, and it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents; one supplier failure can create many notices.",
+          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 18:15 CET on Dec 30 against company notices, regulators and specialist reporting where available. Its dates are notice or publication dates, its risk levels are its own estimates, and it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents; one supplier failure can create many notices.",
           "variant": "topic-note"
         },
         {
@@ -3496,8 +3864,8 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "606",
-              "label": "Documented breaches on brechas.es at its Dec 30 update, including 419 companies and 123 institutions; 69 were rated very high risk and 287 high, and 309 entries are dated 2026",
+              "value": "609",
+              "label": "Documented breaches on brechas.es at its Dec 30 update, including 422 companies and 123 institutions; 69 were rated very high risk, 287 high, 248 medium and 5 low, and 312 entries are dated 2026",
               "tone": "warn",
               "note": "[brechas.es · Dec 30](https://brechas.es/)"
             },
@@ -3508,8 +3876,8 @@
               "note": "[brechas.es · estadísticas](https://brechas.es/estadisticas/)"
             },
             {
-              "value": "1,874",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog on Dec 30, after four additions on Dec 29 and three on Dec 28",
+              "value": "1,882",
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog on Dec 30, after eight additions that day: four PaperCut NG/MF flaws, three Trellix HX Console flaws and one VMware vCenter flaw",
               "tone": "down",
               "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
             },
@@ -3533,23 +3901,23 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry reaches 606 entries with new notices dated Dec 30",
+              "title": "Spanish breach registry reaches 609 entries with new notices dated Dec 30",
               "meta": "brechas.es · Dec 30",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "brechas.es updated its registry on Dec 30 with 606 documented breaches: 419 companies and 123 institutions, including 309 entries dated 2026. Its own risk estimates break down as 69 very high, 287 high, 245 medium and 5 low. The registry says it cannot guarantee that these are all the cases that exist and that dates correspond to the notice or publication cited."
+                  "text": "brechas.es updated its registry on Dec 30 with 609 documented breaches: 422 companies and 123 institutions, including 312 entries dated 2026. Its own risk estimates break down as 69 very high, 287 high, 248 medium and 5 low. The registry says it cannot guarantee that these are all the cases that exist and that dates correspond to the notice or publication cited."
                 },
                 {
                   "type": "paragraph",
-                  "text": "New entries dated Dec 30 include Metricool, a Madrid social-media management tool that reported copying of customer and payment data, and Banco BiG, the Spanish branch of Portugal's Banco de Investimento Global, which reported an incident at a technology provider with scope still 'por confirmar'. Entries dated Dec 29 include Coral, Crédito y Caución, ICAV, Energía Viva, ICAM, Rúa Abogados, Intelier, Wonderbox, Agencia Tributaria, Kiosko y Más, Amadeus and Omnia. The AEPD's statistics page, published by brechas.es, reports 8,861 breach notifications from January to November 2026, 3.2 times all of 2025, with 1,771 in November, 12% more than October; 82% had a malicious origin and the approximate number of people informed in November was 43.1 million."
+                  "text": "New entries dated Dec 30 include Timón Hotel, a hotel management software company that reported access to part of its cloud infrastructure with scope still 'por confirmar'; Metricool, a Madrid social-media management tool that reported copying of customer and payment data; and Banco BiG, the Spanish branch of Portugal's Banco de Investimento Global, which reported an incident at a technology provider with scope still 'por confirmar'. Entries dated Dec 29 include Coral, Crédito y Caución, ICAV, Energía Viva, ICAM, Rúa Abogados, Intelier, Wonderbox, Agencia Tributaria, Kiosko y Más, Amadeus and Omnia. The AEPD's statistics page, published by brechas.es, reports 8,861 breach notifications from January to November 2026, 3.2 times all of 2025, with 1,771 in November, 12% more than October; 82% had a malicious origin and the approximate number of people informed in November was 43.1 million."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 606 documented breaches at its Dec 30 update: 419 companies and 123 institutions**, including 309 dated 2026",
-                    "**Its risk estimates were 69 very high, 287 high, 245 medium and 5 low**, and the registry says it cannot guarantee it lists every incident",
-                    "**New entries dated Dec 30 include Metricool and Banco BiG**; entries dated Dec 29 include Coral, Crédito y Caución, ICAV, Energía Viva, ICAM and others",
+                    "**brechas.es listed 609 documented breaches at its Dec 30 update: 422 companies and 123 institutions**, including 312 dated 2026",
+                    "**Its risk estimates were 69 very high, 287 high, 248 medium and 5 low**, and the registry says it cannot guarantee it lists every incident",
+                    "**New entries dated Dec 30 include Timón Hotel, Metricool and Banco BiG**; entries dated Dec 29 include Coral, Crédito y Caución, ICAV, Energía Viva, ICAM and others",
                     "**The AEPD received 8,861 breach notifications from January to November 2026**, 3.2 times all of 2025, according to brechas.es statistics"
                   ]
                 },
@@ -3652,6 +4020,50 @@
                 }
               ],
               "type": "card"
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Timón Hotel"
+              },
+              "title": "Timón Hotel reports access to part of its cloud infrastructure, scope unconfirmed",
+              "meta": "brechas.es · Dec 30",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Timón Hotel, a Palma-based company that makes hotel management software, emailed customers to warn that someone entered part of its cloud infrastructure on Dec 27, brechas.es reported. After investigating, it found a vulnerability that could also affect hotels running the software on their own servers if those servers are reachable from the internet."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "brechas.es marked the entry 'Alcance por confirmar' and rated it medium risk: the part of the email it saw did not say whether guest data were affected or how many hotels were involved, and did not give the date the email was sent, so the registry used Dec 30, the day it received it. It found no news report or notice on the company's website. The company said it was working to contain the access, investigate and reduce its consequences, and asked hotels hosting the software themselves to apply security measures quickly. The part of the email seen did not mention the AEPD; its contact address is info@timonhotel.com."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Timón Hotel emailed customers after someone entered part of its cloud infrastructure on Dec 27**, brechas.es reported",
+                    "**It found a vulnerability that may also affect hotels running the software on their own servers** if they are reachable from the internet",
+                    "**brechas.es marked the entry 'Alcance por confirmar' and rated it medium risk**; the email seen did not say whether guest data were affected or how many hotels were involved",
+                    "**The email seen did not mention the AEPD**; the company asked self-hosted hotels to apply security measures and is investigating"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Timón Hotel",
+                      "href": "https://brechas.es/brecha/timonhotel-2026-12-30/"
+                    },
+                    {
+                      "label": "brechas.es · home",
+                      "href": "https://brechas.es/"
+                    }
+                  ]
+                }
+              ]
             },
             {
               "classes": [
@@ -4273,7 +4685,11 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Google said the hacker's access has been blocked and it had found nothing to suggest the models were altered, no evidence of insider involvement and no indication that customer, user or training data was accessed. It said it had seen no indication that the perpetrator accessed its other models, including unreleased ones. Alphabet reported the incident to the SEC in an 8-K filing under material cybersecurity incidents, with no information on financial impact. Google's disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. The Hacker News reported that Google said it was working with law enforcement to identify the attacker."
+                  "text": "Google said the hacker's access has been blocked and it had found nothing to suggest the models were altered, no evidence of insider involvement and no indication that customer, user or training data was accessed. It said it had seen no indication that the perpetrator accessed its other models, including unreleased ones. Alphabet reported the incident to the SEC in an 8-K filing under material cybersecurity incidents, with no information on financial impact."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Google's disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack. The Financial Times reported on Dec 30, citing a person familiar with the matter, that the FBI is investigating; The Verge said Google did not respond to its request for comment on exactly what was taken and that speculation about model weights is unconfirmed. The Hacker News reported that Google said it was working with law enforcement to identify the attacker."
                 },
                 {
                   "type": "impact_row",
@@ -4294,7 +4710,7 @@
                     "**Google said an attacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon** after breaking into a standalone cloud testing environment on Dec 24 and 25",
                     "**The intruder exploited a 'vulnerability involving an employee credential'**, Google said, without explaining the flaw",
                     "**Google said it found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data**",
-                    "**The disclosure did not say how much code was taken, whether model weights were involved or who was behind the attack**"
+                    "**The Financial Times reported that the FBI is investigating**, and The Verge said Google did not comment on what was taken or whether model weights were involved"
                   ]
                 },
                 {
@@ -4313,8 +4729,8 @@
                       "href": "https://www.bbc.com/news/articles/cw3dd82971jgo"
                     },
                     {
-                      "label": "The Hacker News · Dec 29",
-                      "href": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+                      "label": "The Verge · Dec 30",
+                      "href": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
                     }
                   ]
                 }
@@ -4590,12 +5006,16 @@
               "kicker": {
                 "text": "CISA KEV"
               },
-              "title": "CISA adds GLPI, CAREL and Nu.Validator flaws to its exploited-vulnerabilities catalog",
-              "meta": "CISA · The Hacker News · Dec 29–30",
+              "title": "CISA adds eight flaws on Dec 30, taking its exploited-vulnerabilities catalog to 1,882",
+              "meta": "CISA · The Hacker News · SecurityWeek · Dec 28–30",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "The CISA Known Exploited Vulnerabilities catalog listed 1,874 entries when checked on Dec 30. On Tuesday, CISA added four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator, citing evidence of active exploitation, with a Jan 1, 2027 remediation deadline for US federal agencies. The additions were CVE-2020-15175 in GLPI, a files or directories accessible to external parties flaw scored 7.4; CVE-2026-52728 in the pluginsGLPI GenericObject plugin, an improper control of code generation flaw scored 8.9; CVE-2026-149358 in CAREL boss supervisors, a use of weak credentials flaw scored 9.3; and CVE-2026-161211 in Nu.Validator, an improper control of code generation flaw scored 9.8."
+                  "text": "The CISA Known Exploited Vulnerabilities catalog showed 1,882 entries when checked on Dec 30. That day CISA added eight vulnerabilities: four affecting PaperCut NG/MF, three affecting Trellix HX Console and one affecting Broadcom VMware vCenter. The PaperCut flaws are CVE-2026-160616, CVE-2026-94182, CVE-2026-160619 and CVE-2026-160618, with remediation deadlines of Jan 13 or Jan 2, 2027 for US federal agencies; the VMware vCenter flaw is CVE-2026-149566 and the Trellix flaws are CVE-2026-107105, CVE-2026-107101 and CVE-2026-13403, all with a Jan 2 deadline."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "On Tuesday, CISA added four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator, citing evidence of active exploitation, with a Jan 1, 2027 remediation deadline for US federal agencies. The additions were CVE-2020-15175 in GLPI, scored 7.4; CVE-2026-52728 in the pluginsGLPI GenericObject plugin, scored 8.9; CVE-2026-149358 in CAREL boss supervisors, scored 9.3; and CVE-2026-161211 in Nu.Validator, scored 9.8."
                 },
                 {
                   "type": "paragraph",
@@ -4608,10 +5028,10 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**CISA's KEV catalog listed 1,874 entries on Dec 30**, after adding four flaws on Dec 29 affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator",
+                    "**CISA's KEV catalog listed 1,882 entries on Dec 30**, after eight additions that day affecting PaperCut NG/MF, Trellix HX Console and VMware vCenter",
+                    "**CISA added four flaws on Dec 29 affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator**, with a Jan 1 deadline for US federal agencies",
                     "**The Nu.Validator flaw CVE-2026-161211 was used in the W3C breach of Dec 19–20**, which exposed credentials, internal databases, emails, confidential documents and source code",
-                    "**CAREL said it detected exploitation of CVE-2026-149358 in November 2026 as a zero-day**, and W3C discovered a secondary intrusion on Dec 26",
-                    "**The four Dec 29 additions have a Jan 1, 2027 remediation deadline for US federal agencies**; three Dec 28 additions are due Dec 31"
+                    "**W3C discovered a secondary intrusion on Dec 26** and expects to reopen some public tools in January 2027; Dec 28 additions are due Dec 31"
                   ]
                 },
                 {
@@ -4622,16 +5042,56 @@
                       "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
                     },
                     {
-                      "label": "CISA · alert · Dec 29",
-                      "href": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-                    },
-                    {
                       "label": "The Hacker News · Dec 30",
                       "href": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
                     },
                     {
                       "label": "W3C · incident notice",
                       "href": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "PaperCut zero-days"
+              },
+              "title": "PaperCut warns of AI-assisted zero-day attacks as CISA adds four flaws to KEV catalog",
+              "meta": "SecurityWeek · CISA · Dec 28–30",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "PaperCut warned on Dec 28 that it was aware of targeted exploitation of servers reachable from the internet and said it had developed fixes for the complex exploit chains in PaperCut NG/MF versions 26.0.8 and 25.0.15. CISA added four PaperCut flaws to its Known Exploited Vulnerabilities catalog on Dec 30, with Jan 2 or Jan 13, 2027 remediation deadlines for US federal agencies."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "SecurityWeek reported that Anthropic's security researchers investigated the malicious activity, used Claude to identify and reproduce potential exploits and reported the findings to PaperCut. The company said the attack chain involved multiple CVEs, that it had no information on the identity of the attackers and that fixes would not be backported to version 24 or earlier. It advised administrators to disconnect servers from the internet until patched, block inbound connections to web-accessible servers and check published indicators of compromise. It was the second AI-assisted attack targeting PaperCut in four months."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**PaperCut warned of targeted exploitation of internet-reachable PaperCut NG/MF servers** and said fixes were developed for versions 26.0.8 and 25.0.15",
+                    "**CISA added four PaperCut flaws to its KEV catalog on Dec 30**: CVE-2026-160616, CVE-2026-94182, CVE-2026-160619 and CVE-2026-160618",
+                    "**SecurityWeek reported that Anthropic researchers used Claude to identify and reproduce potential exploits** and reported them to PaperCut",
+                    "**PaperCut said fixes will not be backported to version 24 or earlier** and advised disconnecting exposed servers until patched"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Dec 28",
+                      "href": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+                    },
+                    {
+                      "label": "CISA · KEV catalog",
+                      "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
                     }
                   ]
                 }
@@ -4646,42 +5106,42 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "The midday picture on Dec 30 turns on three overlapping confrontations: the diplomatic fallout from US strikes on Cuba, a 48-hour ceasefire in Ukraine reached only after another night of deadly strikes, and attacks on shipping in the Red Sea and the Strait of Hormuz. Winter storms on both US coasts and flooding in Gaza add a humanitarian toll, while the theft of Gemini code, a backlash over Anthropic's Claude Desktop test and a Spanish breach registry now listing 606 cases keep questions about AI and data security close to the surface.",
+      "intro": "The evening picture on Dec 30 turns on three overlapping confrontations: the diplomatic fallout from US strikes on Cuba, a 48-hour ceasefire in Ukraine reached only after another night of deadly strikes and a first prisoner-swap phase, and attacks on shipping in the Red Sea and the Strait of Hormuz. A third day of US stock losses, driven by a New York Times report that SpaceX used Anthropic's models to train Grok, kept AI and market risk in the same frame as the FBI's reported investigation of the Gemini code theft. Winter storms on both US coasts, flooding in Gaza and a massacre of Christians in northern Mozambique add humanitarian tolls, while Spain's breach registry reached 609 cases and CISA's catalog of exploited flaws grew to 1,882.",
       "takeaways": [
         {
           "num": "1",
-          "title": "Cuba: Washington claims progress in talks as allies and the Pope press for restraint",
+          "title": "Cuba: Díaz-Canel vows defiance as UN experts and Germany challenge the US justification",
           "tag": "Cuba",
-          "text": "Trump said Marco Rubio was having 'extremely good talks' with Cuban officials 'on a daily basis, an hourly basis' after being sent to deliver US terms, and said US patience with the 'Cuban dictatorship is not unlimited'. Cuba's UN envoy, Ernesto Soberón Guzmán, said there had been no talks before or after Monday's strike. At the emergency Security Council meeting, Secretary-General António Guterres called the attack a violation of international law and a 'dangerous escalation', with Russia, China, France and the UK condemning it or raising objections. Pope Leo responded publicly for the first time on Wednesday, urging Washington and Havana to engage in 'sincere and constructive dialogue' and to put the welfare of Cubans at the centre of their decisions; Switzerland said it was ready to mediate if asked. [BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0p7ljnyo) · [Guardian · Pope · Dec 30](https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack) · [Guardian · live · Dec 30](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates) · [Al Jazeera · live · Dec 30](https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders)"
+          "text": "Trump said Marco Rubio was having 'extremely good talks' with Cuban officials 'on a daily basis, an hourly basis' after being sent to deliver US terms, and said US patience with the 'Cuban dictatorship is not unlimited'. Cuba's UN envoy, Ernesto Soberón Guzmán, said there had been no talks before or after Monday's strike. On Wednesday, President Miguel Díaz-Canel told Radio Rebelde 'Surrender? Never' and said Cuba 'will not kneel before the empire'; he called US claims of a drone threat 'completely ridiculous', saying many of the drones shown were commercial models. A group of UN experts called the strikes 'an act of aggression against a sovereign state' and demanded an immediate end to the use of force, and Germany said it did not conclude the attack was in accordance with international law. Pope Leo urged 'sincere and constructive dialogue' in his first public response, Switzerland offered to mediate if asked, and Air Europa suspended flights to Havana. [BBC · Cuba · Dec 30](https://www.bbc.com/news/articles/c5y448l1mv9ko) · [Guardian · live · Dec 30](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates) · [Al Jazeera · Dec 30](https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous)"
         },
         {
           "num": "2",
-          "title": "Ukraine: deadly strikes and a prisoner swap on the eve of a 48-hour truce",
+          "title": "Ukraine: deadly strikes, a first prisoner-swap phase and a 48-hour truce at 21:00 GMT",
           "tag": "Ukraine",
-          "text": "Russian authorities said a Ukrainian drone strike killed 10 people and injured 27 in Lgov in the Kursk region, while Russia's overnight attack on Ukraine killed one person in Kyiv, injured several and cut power and water for thousands. President Volodymyr Zelensky said Russia fired more than 50 missiles and about 350 drones, mainly at energy, heating and water infrastructure. The Guardian put the preliminary toll across Ukraine at eight dead; in Kryvyi Rih, 223 miners were briefly trapped underground after a power cut and all were brought to the surface. The US-brokered truce was due to start at 23:00 local time (21:00 GMT) and run through New Year's Day, with a 700-for-700 prisoner exchange over Dec 30 and 31 completing the largest swap since 2022. A survey by KIIS found 80% of Ukrainians did not expect the talks to bring a lasting peace. [BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0113lwwo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
+          "text": "Russian authorities said a Ukrainian drone strike killed 15 people and injured 40 in Lgov in the Kursk region, while Russia's overnight attack killed one person in Kyiv, injured several and cut power and water for thousands. President Volodymyr Zelensky said Russia launched 55 missiles and nearly 350 drones, mainly at energy, heating and water infrastructure. The first phase of a 1,400-prisoner exchange took place on Wednesday, with another 1,000 prisoners of war due in January, Ukrainian authorities said. The US-brokered truce is due to start at 23:00 local time (21:00 GMT) and run through New Year's Day, with a third ceasefire set for Orthodox Christmas on Jan 6-7. Putin and Trump held their eighth call of the year and discussed a new round of talks in Abu Dhabi in January, the Kremlin said; a KIIS survey found 80% of Ukrainians did not expect the talks to bring a lasting peace. [BBC · Dec 30](https://www.bbc.com/news/articles/cm4gg0113lwwo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
         },
         {
           "num": "3",
-          "title": "Red Sea and Hormuz: shipping warnings and tanker attacks keep oil routes exposed",
-          "tag": "Energy",
-          "text": "The Houthis claimed four attacks on Saudi energy facilities and Abha International Airport and told shipping to leave all Saudi Red Sea ports, naming seven including Jeddah, Yanbu, Jazan and NEOM. The Saudi-led coalition said its jets destroyed Houthi missile and drone workshops in Yemen. Early on Wednesday, UKMTO said a tanker was struck by an unknown projectile at the Jazan refinery, with the crew reported safe. Al Jazeera's live blog later led on more tankers being hit as Iran said it would not talk to the US until its conditions on the Strait of Hormuz were met. Brent settled 0.87% lower at $89.37 and WTI fell 1.20% to $78.93 on Tuesday despite the attacks; in CNBC's 08:49 CET report on Wednesday, Brent was at $88.15 and WTI at $77.90 ahead of US inventory data. [Al Jazeera · Dec 30](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports) · [Al Jazeera · live · Dec 30](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages) · [CNBC · oil · Dec 29](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html) · [CNBC · yields · Dec 30](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html)"
+          "title": "Energy and markets: tanker attacks, five ships ablaze and a third day of US stock losses",
+          "tag": "Energy & markets",
+          "text": "The Houthis claimed four attacks on Saudi energy facilities and Abha International Airport and told shipping to leave all Saudi Red Sea ports, naming seven including Jeddah, Yanbu, Jazan and NEOM. The Saudi-led coalition said its jets destroyed Houthi missile and drone workshops in Yemen. Early on Wednesday, UKMTO said a tanker was struck by an unknown projectile at the Jazan refinery, with the crew reported safe. Al Jazeera's live blog later led on Iran's Revolutionary Guard saying five oil tankers had 'exploded and caught fire' in the Strait of Hormuz, and on Trump saying Iran was 'desperate to make a Deal' but 'holding out'. Brent settled 0.87% lower at $89.37 and WTI fell 1.20% to $78.93 on Dec 29; at 08:49 CET on Dec 30, Brent was at $88.15 and WTI at $77.90 ahead of US inventory data. On Wall Street, the S&P 500 and Nasdaq each fell 0.7% and the Dow dropped 356 points at 18:05 CET, while the 10-year Treasury yield was 5.081%. [Al Jazeera · live · Dec 30](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages) · [CNBC · live · Dec 30](https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html) · [CNBC · Treasury · Dec 30](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html)"
         },
         {
           "num": "4",
-          "title": "AI and data security: Gemini theft, Claude backlash and 606 Spanish breach notices",
+          "title": "AI and data security: SpaceX's Grok training, the FBI and Gemini, and 609 Spanish breach notices",
           "tag": "AI & security",
-          "text": "Google is investigating how an attacker used an employee credential to take code from Gemini 4 Hydrogen and Carbon in a cloud testing environment on Dec 24 and 25, while saying it found no signs of model tampering or access to customer, user or training data. Anthropic is dealing with a trust backlash after ending a Claude Desktop device-data test that ran on fewer than 10% of personal accounts from Dec 15 to 27; it says it did not read chats, documents or typed text and is deleting the collected data. An independent Lean check reported at 04:00 UTC that a two-patch tree of OpenAI's claimed BSD proof passed all 18,108 module replays, while the published commit remained at 18,085 of 18,108. In Spain, brechas.es listed 606 documented breaches on Dec 30, including new notices from Metricool and Banco BiG, while Oscar Health disclosed three breaches affecting 8.1 million people and Red Hat investigated an Ansible Galaxy hack that exposed tokens in public logs. [BBC · Dec 30](https://www.bbc.com/news/articles/cw3dd82971jgo) · [CNBC · Claude · Dec 30](https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html) · [Independent check · Dec 30](https://mrubinst.github.io/openai-bsd-lean-check) · [brechas.es · Dec 30](https://brechas.es/) · [SecurityWeek · Dec 30](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)"
+          "text": "The New York Times reported that SpaceX engineers covertly used Anthropic's models to train Grok for more than a year; SpaceX and Tesla staff lost access in November after Anthropic complained, and SpaceX shares fell about 3% on Dec 30. The Financial Times reported that the FBI is investigating the theft of code from Gemini 4 Hydrogen and Carbon, which Google disclosed on Dec 29; Google says it found no sign of model tampering or access to customer or training data, while The Verge said what was taken and whether weights were involved remain unconfirmed. Anthropic is also dealing with a trust backlash over a Claude Desktop device-data test that ran on fewer than 10% of personal accounts from Dec 15 to 27. In Spain, brechas.es listed 609 documented breaches on Dec 30, including new notices from Timón Hotel, Metricool and Banco BiG; CISA's KEV catalog rose to 1,882 after eight Dec 30 additions, including four PaperCut flaws tied to AI-assisted attacks. [New York Times · Dec 30](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · [The Verge · Dec 30](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) · [brechas.es · Dec 30](https://brechas.es/) · [CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 30, 20:00 CET (2 p.m. ET):** The Federal Reserve releases minutes of its Dec 8-9 meeting, when it raised rates to 4%-4.25%. CME FedWatch put an 85% probability on another quarter-point hike at the Jan 26-27 meeting; the 10-year yield was 5.0785% in CNBC's 08:49 CET report.",
-          "**Dec 30, 21:00 GMT:** A US-brokered 48-hour New Year ceasefire in Ukraine is due to start after a night of deadly strikes. A 700-for-700 prisoner exchange is planned over Dec 30 and 31, with a third truce set for Orthodox Christmas on Jan 6-7.",
-          "**Dec 30-31:** Whether Washington and Havana hold formal talks as Trump claims; Cuba's UN envoy said none had taken place. Pope Leo's appeal and Switzerland's offer to mediate add pressure for a diplomatic track after the Security Council meeting ended without a resolution.",
-          "**Dec 31-Jan 1:** The National Weather Service expects peak West Coast storm impacts from late New Year's Eve through at least the evening of New Year's Day, with mountain snow lingering into Saturday. CISA's remediation deadline for US federal agencies for four flaws added Dec 29 falls on Jan 1.",
-          "**Dec 31:** Red Sea shipping after the Houthi evacuation warning and the Jazan refinery tanker strike; UKMTO said the crew were safe and no environmental impact was identified. brechas.es notices dated Dec 30 may also be updated as Metricool and Banco BiG release more detail.",
+          "**Dec 30, 20:00 CET (2 p.m. ET):** The Federal Reserve releases minutes of its Dec 8-9 meeting, when it raised rates to 4%-4.25%. CME FedWatch put an 85% probability on another quarter-point hike at the Jan 26-27 meeting; the 10-year yield was 5.081% in CNBC's updated Treasury report.",
+          "**Dec 30, 21:00 GMT:** A US-brokered 48-hour New Year ceasefire in Ukraine is due to start after a night of deadly strikes. The first phase of a 1,400-prisoner exchange took place on Dec 30, another 1,000 prisoners of war are expected in January, and Putin and Trump discussed Abu Dhabi talks in January.",
+          "**Dec 30-31:** Whether Washington and Havana hold formal talks as Trump claims; Cuba's UN envoy said none had taken place. Díaz-Canel's defiance, UN experts' demand to end the use of force and Germany's doubts keep pressure on the US justification after the Security Council meeting ended without a resolution. EASA advises airlines to avoid Cuban airspace until Jan 4.",
+          "**Dec 31-Jan 2:** CISA's remediation deadlines for US federal agencies: Dec 30 additions, including four PaperCut flaws, one VMware vCenter flaw and three Trellix flaws, fall on Jan 2 or Jan 13; the Dec 29 additions are due Jan 1. brechas.es notices dated Dec 30 may be updated as Timón Hotel, Metricool and Banco BiG release more detail.",
+          "**Dec 31-Jan 1:** The National Weather Service expects peak West Coast storm impacts from late New Year's Eve through at least the evening of New Year's Day, with mountain snow lingering into Saturday. Red Sea shipping remains exposed after the Houthi evacuation warning and the Jazan refinery tanker strike.",
           "**Jan 6-7 and Jan 16:** NASA's Artemis III short-stack tanking test is targeted for Jan 6 at 7 a.m. EST, with a news conference on Jan 7. Nigeria's presidential election is set for Jan 16, a three-way contest between Atiku Abubakar, President Bola Tinubu and Peter Obi."
         ]
       }
@@ -4690,14 +5150,14 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 14:15 CET on Dec 30, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Cuba details come from the BBC, the Guardian, CNBC and Al Jazeera, with statements by UN Secretary-General António Guterres, US ambassador Mike Waltz, Cuba's UN envoy Ernesto Soberón Guzmán, Cuban President Miguel Díaz-Canel, Donald Trump, Marco Rubio, Pope Leo, Emmanuel Macron, UK Prime Minister Andy Burnham and others attributed to those sources. The Security Council positions and the Pope's remarks come from the BBC and Guardian reports; the Washington Post poll figures and Flightradar24 aircraft count are as cited by the Guardian. The Gemini code-theft details come from Google's blog and Alphabet's SEC filing as reported by CNBC, BBC, SecurityWeek, Al Jazeera and The Hacker News; Google said there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and the investigation is continuing with law enforcement. Houthi attack claims are attributed to Houthi military spokesman Yahya Saree and Saudi coalition spokesman Turki al-Maliki as reported by Al Jazeera; the Jazan refinery tanker strike is from UKMTO. Iranian tanker and Hormuz statements are attributed to Iran via Al Jazeera's live coverage. Oil prices and settlement figures come from CNBC's Dec 29 oil article and Dec 30 Treasury article.",
-        "Market data are information only and not investment advice. US equity futures, European market levels and the dollar index were read from CNBC's live coverage updated at 8:09 a.m. ET (14:09 CET) on Dec 30; Asian index closes, the yuan midpoint and the Naver-Dunamu decision are from the same page. Treasury yields, mortgage figures and the 08:49 CET oil quotes are from CNBC's Treasury article published at 2:49 a.m. ET (08:49 CET) on Dec 30. Brent and WTI settlement figures and the Strategic Petroleum Reserve level are from CNBC's Dec 29 oil article. The Oracle-Broadcom financing details come from CNBC's report of The Information and from Oracle and Broadcom SEC filings; neither filing named the counterparty or chips, and the purchase total is as reported by The Information. Fed rate expectations and the January probability are as reported by CNBC and CME FedWatch.",
-        "AI coverage draws on CNBC, Alphabet's SEC filing and Google's blog, BBC, SecurityWeek, Al Jazeera, The Hacker News, TechCrunch, the New York Times, Science, Al Jazeera/Reuters, GitHub and the independent Lean check page run by Michael Rubinstein at the University of Waterloo. The Lean check figures were read from the status page updated at 04:00 UTC on Dec 30; the page keeps the published commit 0364b3e0 separate from the two-patch verification tree, and notes that reading and auditing the formal definitions remains a human task. The Science medical-advice study is attributed to its authors, with objections from Google and OpenAI as reported by the Guardian and cited by TechCrunch. TechCrunch's perplexity article is analysis of OpenAI's proposal and published figures; the 0.7 threshold is a projection by OpenAI's chief scientist, not an agreed policy. The Meta story is TechCrunch's report of New York Times reporting on a recording of Alexandr Wang's remarks; Wang's apology and response are as published on X and quoted by TechCrunch, and the Greenoaks response is as quoted there. TechCrunch's 2027 AI economics piece is an analysis based on interviews with investors and founders; forecasts attributed to those investors are predictions, not reported results. The FCA warning and research findings come from Al Jazeera's report of Reuters coverage. Megaspeed details come from BBC and CNBC reports of Singapore police and court statements, and the charges are allegations. The AI authorship story attributes the journal's decision to Jacaranda Journal and the allegations to the journal, Guardian Australia and AI-detection tool Pangram; Graves denies all allegations.",
-        "Software coverage draws on InfoQ, GitHub's changelog, the Rust Blog and the linked primary posts. The Parcel 3 speed and memory figures are the project's own announcement figures, and the community benchmark results are noted as potentially inconsistent on variable GitHub Actions hardware. Lightpanda's Web Platform Tests count and crawler benchmark are self-reported by Lightpanda and its partners; InfoQ noted that the benchmark is not a universal comparison and that protocol and web-platform support remain incomplete. The QCon AI New York summary is InfoQ's report of Peter Bell's talk. The Claude Desktop disk audit is one engineer's measurements on one macOS machine and session history, published by Giorgio Natili; the storage figures are not universal averages. The Confluence-to-Markdown RAG pipeline is described by its author Gabor Koos in InfoQ; it handles Confluence Cloud and does not index downloaded attachments through the Confluence ingestion path. Grab's and Uber's engineering results are self-reported by their engineering teams. InfoQ's Lean verification article covers Levent Alpöge's released formalisation, which has not been independently reviewed here. The Swift concurrency article is InfoQ's publication of Abhishek Gang Deb's design and companion project; the reported twelve passing scenario groups are the author's local results and were not independently rerun here. Bend 2 details and benchmark figures come from InfoQ's report of Victor Taelin's talk and self-reported benchmarks, with the caveats he and early testers raised. HashiCorp details come from InfoQ's report of Aikido Security and other analyses, HashiCorp's bulletin HCSEC-2026-64 and cited reporting. Node.js 27 Alpha figures come from the linked Node.js release notes and InfoQ. GitHub's secret scanning and Rust release details come from the linked official changelogs and release notes. InfoQ's Java roundup is a link collection of items published by the projects it names.",
-        "Global coverage draws on Al Jazeera, AFP, Reuters, the Guardian, the BBC, Xinhua, the Chinese Academy of Sciences and the sources linked on each card. Iran's warning to Seoul and the South Korean parliamentary vote figures come from Al Jazeera's report of Reuters; the Cheonghae unit details and budget are from the same report. Ukraine ceasefire details come from the BBC and Guardian, with statements by Volodymyr Zelenskyy, Alexander Khinshtein, Oleksandr Vilkul and Ukrainian authorities attributed to those outlets; the KIIS poll is as reported by the BBC. Germany's Leverkusen collapse details come from the BBC's report of police statements and dpa. The Nigeria concert rampage details come from the BBC, including police statements and earlier crowd incidents in Bauchi and Calabar. Spain migration figures come from Caminando Fronteras as reported by Al Jazeera/AFP and the IOM and Spanish Interior Ministry figures cited in that report. The El Hage arrest details come from the US Department of Justice statement as reported by Al Jazeera and Reuters; the charges are allegations. Nigeria election details come from Al Jazeera's report of AFP and Reuters. China runway details come from the Guardian's report, with AMTI's Gregory Poling and other analysts attributed. North Korea crypto figures come from South Korea's NIS as reported by Al Jazeera, AFP and Reuters; the Binance and Bybit figures and TRM's assessment are as cited. Finland missile details come from the Guardian's analysis, with Fabian Hoffmann, Kristi Raik, Pekka Toveri and Vladimir Frolov attributed. Argentina passport details come from Al Jazeera's report of Reuters.",
-        "Space and fusion coverage draws on NASA, Space.com, the Guardian, the BBC, the Chinese Academy of Sciences, Xinhua, PR Newswire, Colorado Politics, ANS Nuclear Newswire, EPFL and Physical Review Letters. Spacewalk 104 times, crew activities, ammonia quantity and spacewalk counts come from Space.com, NASA and the Guardian. Artemis III tanking test quantities and schedule come from NASA's Dec 22–23 advisory, rollout details from NASA and Space.com, and the mid-to-late 2027 launch window, mission duration and Parmitano's comments from the BBC; NASA's target dates are schedules that can change. The space telescope year summary comes from Space.com's Dec 30 article by Elizabeth Howell, which cites NASA and ESA data. ASIPP's 1.48×10²⁵ particles/m²/s result is reported by Fusion Industry from the institute's Dec 29 announcement and by CAS/Xinhua as 10²⁵; it is a materials-testing device result, not energy gain, and the duration at peak flux was not specified. NovaFusionX's first plasma is a company announcement; its 2027, 2029 and early-2030s targets are company plans and have not been independently verified. Xcimer and Platte River Power Authority's 400 MW plant is a study under a Dec 16 MOU, not a construction decision; the 2035 grid date, 2029 ground-breaking and 2031 engineering breakeven are company estimates, as reported by Colorado Politics and ANS Nuclear Newswire. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions and projected thresholds, not measured results. SpaceX's revenue, launch and Starship figures are as reported in Space.com's analysis, which also notes criticism over alleged throttling of Starlink and Starshield terminals in Ukraine.",
-        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, CNBC and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 14:15 CET on Dec 30 and showed 606 documented breaches, 419 companies and 123 institutions; its risk breakdown was 69 very high, 287 high, 245 medium and 5 low, with 309 entries dated 2026. The AEPD statistics page showed 8,861 notifications from January to November 2026, 1,771 in November, 82% malicious origin and about 43.1 million people informed in November. Spanish entries for Metricool, Banco BiG, Coral, Crédito y Caución, ICAV, Energía Viva, ICAM, Rúa Abogados, Intelier, Wonderbox, Agencia Tributaria, Kiosko y Más, Impress, Famicordon, Amadeus and Omnia follow brechas.es wording of notices; several companies had no public notice on their websites, and brechas.es says it has not found one. CISA's KEV catalog showed 1,874 entries when checked on Dec 30, including four added Dec 29 and three added Dec 28; remediation deadlines apply to US federal agencies. The W3C breach details and CAREL advisory details come from The Hacker News and W3C's notice. CNBC's Asian bank cyberattack figures, the Maybank case and the Singapore incidents come from CNBC's Dec 30 article. ezTaxReturn details come from SecurityWeek's report of Oregon and Wisconsin state listings; no company statement or customer letter had been located. Oscar Health details come from SecurityWeek's report of Oscar Management Corporation's notice; the Texas Attorney General figure and BreachTally total are as cited by SecurityWeek. Red Hat and Ansible Galaxy details come from SecurityWeek's report of Lava and StepSecurity analyses and the Ansible forum; Red Hat had not replied to SecurityWeek's request for comment at the time of publication. Apache Software Foundation details come from The Hacker News and the foundation's security notice."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 18:15 CET on Dec 30, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Cuba details come from the BBC, the Guardian, CNBC, Al Jazeera and Reuters as cited. Statements by UN Secretary-General António Guterres, US ambassador Mike Waltz, Cuba's UN envoy Ernesto Soberón Guzmán, Cuban President Miguel Díaz-Canel, Cuban Foreign Minister Bruno Rodríguez, Donald Trump, Marco Rubio, Pope Leo, Germany's government spokesperson, Emmanuel Macron, UK Prime Minister Andy Burnham, Mexico's Claudia Sheinbaum and the group of UN experts are attributed to the BBC, Guardian and Al Jazeera reports that carried them. Díaz-Canel's remarks come from his Radio Rebelde interview as reported by the BBC, Guardian and Al Jazeera; the claim that the targeted site assembled kitchen appliances is his, not an independently confirmed finding. The American Airlines overflight, FAA and EASA advisories and Air Europa suspension come from the Guardian live blog; the UN experts' statement was published there in full. The Gemini code-theft details come from Google's blog and Alphabet's SEC filing as reported by CNBC, BBC, SecurityWeek, Al Jazeera, The Verge and The Hacker News; Google said there were no signs of model tampering, insider involvement or unauthorised access to customer, user or training data. The FBI investigation is attributed to the Financial Times as reported by The Verge, which said Google did not comment on exactly what was taken and that claims about model weights remain unconfirmed. Houthi attack claims are attributed to Houthi military spokesman Yahya Saree and Saudi coalition spokesman Turki al-Maliki as reported by Al Jazeera; the Jazan refinery tanker strike is from UKMTO. Iranian tanker, Revolutionary Guard and Hormuz statements, including the five-tanker figure, are attributed to Al Jazeera's live coverage, which earlier cited different counts; Trump's remarks on Iran are from the same live blog. Oil prices and settlement figures come from CNBC's Dec 29 oil article and Dec 30 Treasury article.",
+        "Market data are information only and not investment advice. US equity, sector and commodity moves, including the 0.7% declines in the S&P 500 and Nasdaq, the 356-point Dow drop, the cybersecurity stock gains and SpaceX's 3% fall, were read from CNBC's live coverage at 12:05 p.m. ET (18:05 CET) on Dec 30; European market moves are from CNBC's report of early trading and the Asian closes, yuan midpoint and Naver-Dunamu decision are from the same live page. Treasury yields, mortgage figures and the 08:49 CET oil quotes are from CNBC's Treasury article published at 08:49 CET and updated during the afternoon CET on Dec 30, which put the 10-year yield at 5.081%, the 2-year at 4.868% and the 30-year at 5.479%. Brent and WTI settlement figures and the Strategic Petroleum Reserve level are from CNBC's Dec 29 oil article. The Oracle-Broadcom financing details come from CNBC's report of The Information and from Oracle and Broadcom SEC filings; neither filing named the counterparty or chips, and the purchase total is as reported by The Information. Fed rate expectations and the January probability are as reported by CNBC and CME FedWatch.",
+        "AI coverage draws on CNBC, Alphabet's SEC filing and Google's blog, BBC, SecurityWeek, Al Jazeera, The Hacker News, The Verge, the Financial Times as cited by The Verge, TechCrunch, the New York Times, Reuters, Bloomberg, Science, GitHub and the independent Lean check page run by Michael Rubinstein at the University of Waterloo. The SpaceX-Anthropic story is the New York Times' report based on current and former employees and people familiar with the matter, as reported by Reuters, Bloomberg and CNBC; SpaceX and Tesla did not respond to the Times and Anthropic declined to comment, according to the report, and Anthropic and SpaceX did not immediately respond to Reuters. The 100,000-example project, the November cutoff and Tesla's restored access are details from the Times report; SpaceX's share move is from CNBC and Reuters. The Claude Desktop test and Anthropic's notice are as reported by CNBC, The Hacker News and Anthropic's support notice. The Lean check figures were read from the status page updated at 04:00 UTC on Dec 30; the page keeps the published commit separate from the two-patch verification tree and notes that reading and auditing the formal definitions remains a human task. The Science medical-advice study is attributed to its authors, with objections from Google and OpenAI as reported by the Guardian and cited by TechCrunch. TechCrunch's perplexity article is analysis of OpenAI's proposal and published figures; the 0.7 threshold is a projection by OpenAI's chief scientist, not an agreed policy. The Meta story is TechCrunch's report of New York Times reporting on a recording of Alexandr Wang's remarks. TechCrunch's 2027 AI economics piece is analysis based on interviews; forecasts attributed to investors are predictions, not results. The FCA warning and research findings come from Al Jazeera's report of Reuters coverage. Megaspeed charges are allegations from Singapore prosecutors as reported by BBC and CNBC. The AI authorship story attributes the journal's decision to Jacaranda Journal and the allegations to the journal, Guardian Australia and Pangram; Graves denies all allegations.",
+        "Software coverage draws on InfoQ, GitHub's changelog, the Rust Blog and the linked primary posts. The Uber data lake figures (750 petabytes, 1.5 million CPU cores and roughly 99% of pipelines migrated without ownership changes) are from Uber's own engineering account as reported by InfoQ; commenters questioned the business case, and the architecture is described by Uber's engineers. Agoda's RSQL filter design is from Agoda's engineering post as reported by InfoQ; the alternative of server-side stored filters was suggested by a commenter and was not part of Agoda's design. The Parcel 3 speed and memory figures are the project's own announcement figures, and the community benchmark results are noted as potentially inconsistent on variable GitHub Actions hardware. Lightpanda's Web Platform Tests count and crawler benchmark are self-reported by Lightpanda and its partners; InfoQ noted that the benchmark is not a universal comparison and that protocol and web-platform support remain incomplete. The QCon AI New York summary is InfoQ's report of Peter Bell's talk. The Claude Desktop disk audit is one engineer's measurements on one macOS machine and session history, published by Giorgio Natili. The Confluence-to-Markdown RAG pipeline is described by its author Gabor Koos in InfoQ. Grab's and Uber's engineering results are self-reported by their engineering teams. InfoQ's Lean verification article covers Levent Alpöge's released formalisation, which has not been independently reviewed here. The Swift concurrency article is InfoQ's publication of Abhishek Gang Deb's design and companion project; the reported twelve passing scenario groups are the author's local results and were not independently rerun here. Bend 2 details and benchmark figures come from InfoQ's report of Victor Taelin's talk and self-reported benchmarks. HashiCorp details come from InfoQ's report of Aikido Security and HashiCorp's bulletin HCSEC-2026-64. Node.js 27 Alpha figures come from the linked release notes and InfoQ. GitHub's secret scanning and Rust release details come from the linked official changelogs and release notes.",
+        "Global coverage draws on Al Jazeera, AFP, Reuters, the Guardian, the BBC, Xinhua, the Chinese Academy of Sciences and the sources linked on each card. Iran's warning to Seoul and the South Korean parliamentary vote figures come from Al Jazeera's report of Reuters. Ukraine ceasefire details come from the BBC and Guardian, with statements by Volodymyr Zelenskyy, Aleksandr Khinshtein, Oleksandr Vilkul, Yury Ushakov and Ukrainian authorities attributed to those outlets; the 15 killed and 40 injured in Lgov are the updated Russian authorities' figures, the 55 missiles and nearly 350 drones are Zelensky's, the first prisoner-swap phase and the January 1,000-prisoner exchange are from the BBC's Dec 30 report, and the KIIS poll is as reported by the BBC. Mozambique details come from the BBC's report of Bishop Atanásio Amosse Canira, Archbishop-elect António Juliasse, Mozambican government statements and Aid to the Church in Need figures; the 34 beheaded is the bishop's account and other church leaders could not immediately confirm details. Sudan and Ethiopia details come from Al Jazeera's interview with Foreign Minister Mohieddin Salem and its background reporting; his accusations are attributed to him and Ethiopia rejected them. Türkiye's S-400 statement and the F-35 certification process come from Al Jazeera's report. Germany's Leverkusen collapse details come from the BBC's report of police statements and dpa. The Nigeria concert rampage details come from the BBC. Spain migration figures come from Caminando Fronteras as reported by Al Jazeera/AFP and the IOM and Spanish Interior Ministry figures cited in that report. The El Hage arrest details come from the US Department of Justice statement as reported by Al Jazeera and Reuters; the charges are allegations. Nigeria election details come from Al Jazeera's report of AFP and Reuters. China runway details come from the Guardian's report, with AMTI's Gregory Poling attributed. North Korea crypto figures come from South Korea's NIS as reported by Al Jazeera, AFP and Reuters. Finland missile details come from the Guardian's analysis. Argentina passport details come from Al Jazeera's report of Reuters.",
+        "Space and fusion coverage draws on NASA, Space.com, the Guardian, the BBC, the Chinese Academy of Sciences, Xinhua, PR Newswire, Colorado Politics, ANS Nuclear Newswire, EPFL and Physical Review Letters. Spacewalk 104 times, crew activities, ammonia quantity and spacewalk counts come from Space.com, NASA and the Guardian. Artemis III tanking test quantities and schedule come from NASA's Dec 22–23 advisory, rollout details from NASA and Space.com, and the mid-to-late 2027 launch window, mission duration and Parmitano's comments from the BBC; NASA's target dates are schedules that can change. The space telescope year summary comes from Space.com's Dec 30 article by Elizabeth Howell, which cites NASA and ESA data. ASIPP's 1.48×10²⁵ particles/m²/s result is reported by Fusion Industry from the institute's Dec 29 announcement and by CAS/Xinhua as 10²⁵; it is a materials-testing device result, not energy gain. NovaFusionX's first plasma is a company announcement; its 2027, 2029 and early-2030s targets are company plans and have not been independently verified. Xcimer and Platte River Power Authority's 400 MW plant is a study under a Dec 16 MOU, not a construction decision; the 2035 grid date, 2029 ground-breaking and 2031 engineering breakeven are company estimates. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions, not measured results. SpaceX's revenue, launch and Starship figures are as reported in Space.com's analysis, which also notes criticism over alleged throttling of Starlink and Starshield terminals in Ukraine.",
+        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, CNBC and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked \"Alcance por confirmar\" or \"Datos sin confirmar\" are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 18:15 CET on Dec 30 and showed 609 documented breaches, 422 companies and 123 institutions; its risk breakdown was 69 very high, 287 high, 248 medium and 5 low, with 312 entries dated 2026. The AEPD statistics page showed 8,861 notifications from January to November 2026, 1,771 in November, 82% malicious origin and about 43.1 million people informed in November. Spanish entries for Timón Hotel, Metricool, Banco BiG, Coral, Crédito y Caución, ICAV, Energía Viva, ICAM, Rúa Abogados, Intelier, Wonderbox, Agencia Tributaria, Kiosko y Más, Impress, Famicordon, Amadeus and Omnia follow brechas.es wording of notices; several companies had no public notice on their websites, and brechas.es says it has not found one. The Timón Hotel entry is marked \"Alcance por confirmar\" and its medium risk rating is brechas.es' estimate; the registry saw only the beginning of the email and did not know when it was sent. CISA's KEV catalog showed 1,882 entries when checked on Dec 30, including eight added that day affecting PaperCut NG/MF, Trellix HX Console and VMware vCenter; remediation deadlines apply to US federal agencies. PaperCut's warning, the Anthropic research account and patch details come from SecurityWeek's Dec 28 report. The W3C breach details and CAREL advisory details come from The Hacker News and W3C's notice. CNBC's Asian bank cyberattack figures, the Maybank case and the Singapore incidents come from CNBC's Dec 30 article. ezTaxReturn details come from SecurityWeek's report of Oregon and Wisconsin state listings; no company statement or customer letter had been located. Oscar Health details come from SecurityWeek's report of Oscar Management Corporation's notice; the Texas Attorney General figure and BreachTally total are as cited by SecurityWeek. Red Hat and Ansible Galaxy details come from SecurityWeek's report of Lava and StepSecurity analyses; Red Hat had not replied to SecurityWeek's request for comment at the time of publication. Apache Software Foundation details come from The Hacker News and the foundation's security notice."
       ]
     }
   ]
