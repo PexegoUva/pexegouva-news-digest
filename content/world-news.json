@@ -7,7 +7,7 @@
     "subtitle": "December 31, 2026",
     "meta": [
       {
-        "text": "Updated 2026-12-31 · 09:15 CET"
+        "text": "Updated 2026-12-31 · 14:15 CET"
       }
     ]
   },
@@ -16,9 +16,87 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories shaping the morning of Thursday, Dec 31, 2026, updated at 09:15 CET; open the source links for the original reporting.",
+      "subtitle": "Six stories shaping the afternoon of Thursday, Dec 31, 2026, updated at 14:15 CET; open the source links for the original reporting.",
       "tile_layout": "direct",
       "tiles": [
+        {
+          "status": "live",
+          "label": "Iran & Hormuz",
+          "title": "Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes",
+          "text": "Foreign Minister Abbas Araghchi said Iran's armed forces are 'locked and loaded' after US media reported that President Trump met his national security team on Wednesday to discuss resuming major combat operations. Officials said no final decision had been made. Oil jumped more than 6%, with Brent at $89.46 a barrel on Thursday morning, the BBC reported.",
+          "links": [
+            {
+              "label": "BBC · Iran · Dec 31",
+              "href": "https://www.bbc.com/news/articles/c6zjjnpp0nmko"
+            },
+            {
+              "label": "CNBC · oil · Dec 31",
+              "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            },
+            {
+              "label": "Guardian · Iran · Dec 31",
+              "href": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+            }
+          ],
+          "image": {
+            "type": "image",
+            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+            "alt": "Iranian Foreign Minister Abbas Araghchi speaks at the site of a US air strike on a school in Minab on the first day of the US-Israeli war with Iran, in Minab, southern Iran, 31 December 2026.",
+            "caption": "BBC · Dec 31"
+          }
+        },
+        {
+          "status": "live",
+          "label": "Kashmir avalanche",
+          "title": "Avalanche buries Kashmir village, with at least 65 reported killed as rescuers struggle to reach survivors",
+          "text": "A massive avalanche buried homes in Gund Gul Sheikh village in Gurez on Wednesday. Twenty-eight bodies had been recovered by early Thursday afternoon, with about 60 people missing, the Guardian and BBC reported; Al Jazeera later quoted an Indian federal minister putting the death toll at 65. Roads are blocked, communications are poor and helicopters cannot land.",
+          "links": [
+            {
+              "label": "BBC · Kashmir · Dec 31",
+              "href": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
+            },
+            {
+              "label": "Guardian · Kashmir · Dec 31",
+              "href": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+            },
+            {
+              "label": "Al Jazeera · live · Dec 31",
+              "href": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
+            }
+          ],
+          "image": {
+            "type": "image",
+            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+            "alt": "Indian police personnel stand guard on a snow-covered road following a heavy snowstorm in Tangmarg, north of Srinagar, Indian-administered Kashmir, on December 28, 2026.",
+            "caption": "BBC · Dec 31"
+          }
+        },
+        {
+          "status": "live",
+          "label": "Ukraine truce",
+          "title": "Russia and Ukraine swap 700 more prisoners as New Year ceasefire holds",
+          "text": "The second of three 48-hour ceasefires held through a peaceful night in Kyiv after deadly strikes from both sides. Another 700 prisoners of war were released on Thursday, completing a 1,400-person exchange, the largest so far, and another 500 were agreed for early January. Twenty-one people, including a four-year-old child, were killed in a Ukrainian drone strike on Lgov in Russia's Kursk region.",
+          "links": [
+            {
+              "label": "BBC · Ukraine · Dec 31",
+              "href": "https://www.bbc.com/news/articles/ckz66dxqwvqyo"
+            },
+            {
+              "label": "Guardian · Ukraine · Dec 30",
+              "href": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            },
+            {
+              "label": "Guardian · ceasefire ends · Dec 31",
+              "href": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+            }
+          ],
+          "image": {
+            "type": "image",
+            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+            "alt": "A destroyed building is pictured with emergency services and smoke all around as they work to contain the site of a Russian strike on 29 December.",
+            "caption": "BBC · Dec 30"
+          }
+        },
         {
           "status": "live",
           "label": "Cuba strikes",
@@ -46,58 +124,6 @@
           }
         },
         {
-          "status": "live",
-          "label": "Iran & Hormuz",
-          "title": "Seven tankers reported hit in Strait of Hormuz as Trump weighs new Iran strikes",
-          "text": "Iran's navy said a seventh tanker caught fire in the Strait of Hormuz within 24 hours as Trump met his national security team at Mar-a-Lago to weigh fresh strikes on Iran. US outlets reported no decision had been made. Yemen's Houthis said they attacked Saudi ports, Abha airport and a power station, and a tanker was struck near the Aramco refinery in Jazan; Saudi authorities did not immediately confirm the claims.",
-          "links": [
-            {
-              "label": "Al Jazeera · live · Dec 31",
-              "href": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
-            },
-            {
-              "label": "Guardian · Iran · Dec 31",
-              "href": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-            },
-            {
-              "label": "Guardian · Houthis · Dec 30",
-              "href": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
-            }
-          ],
-          "image": {
-            "type": "image",
-            "src": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9c2ca803ee6d26f4b7cd308fa0b70695",
-            "alt": "Close-up of Donald Trump's face with his eyes downcast.",
-            "caption": "Guardian · Dec 31"
-          }
-        },
-        {
-          "status": "live",
-          "label": "Ukraine truce",
-          "title": "New Year ceasefire holds after heavy strikes and prisoner exchange",
-          "text": "The second of three US-brokered 48-hour truces took effect at 23:00 on Wednesday (21:00 GMT) and was due to last through the evening of Jan 1. A peaceful night in Kyiv followed Russian attacks that Ukraine said used more than 50 missiles and about 350 drones; 18 people were killed in a Ukrainian drone strike on Lgov in Russia's Kursk region. Prisoner exchanges continued, with 1,400 planned over Dec 30–31 and another 500 agreed for early January.",
-          "links": [
-            {
-              "label": "BBC · Ukraine · Dec 31",
-              "href": "https://www.bbc.com/news/articles/ckz66dxqwvqyo"
-            },
-            {
-              "label": "Guardian · Ukraine · Dec 30",
-              "href": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-            },
-            {
-              "label": "DW · Ukraine · Dec 30",
-              "href": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708"
-            }
-          ],
-          "image": {
-            "type": "image",
-            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-            "alt": "A destroyed building is pictured with emergency services and smoke all around as they work to contain the site of a Russian strike on 29 December.",
-            "caption": "BBC · Dec 30"
-          }
-        },
-        {
           "status": "announced",
           "label": "China car ban",
           "title": "Trump signs law banning Chinese cars in the US until at least 2042",
@@ -121,32 +147,6 @@
             "src": "https://ichef.bbci.co.uk/news/1024/branded_news/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
             "alt": "Aerial view of BYD Seal 06 electric vehicles waiting to be loaded onto ships for export at Yantai Port on 23 July 2026.",
             "caption": "BBC · Dec 31"
-          }
-        },
-        {
-          "status": "live",
-          "label": "California storm",
-          "title": "Rose Parade postponed for first time over life-threatening California storm",
-          "text": "Pasadena organisers postponed the New Year's Day Rose Parade for the first time in its 137-year history because of heavy rain and wind gusts forecast up to 45mph; they hope to hold it on Saturday, Jan 2. The Rose Bowl game is still scheduled for Friday. The National Weather Service issued a rare high-risk warning for flash floods and debris flows across southern California.",
-          "links": [
-            {
-              "label": "BBC · Dec 30",
-              "href": "https://www.bbc.com/news/articles/cm2kkvd35dldo"
-            },
-            {
-              "label": "Guardian · Dec 31",
-              "href": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
-            },
-            {
-              "label": "DW · Dec 31",
-              "href": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754"
-            }
-          ],
-          "image": {
-            "type": "image",
-            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-            "alt": "A search and rescue team deploys on December 29, 2026 in Kentfield, California.",
-            "caption": "BBC · Dec 30"
           }
         },
         {
@@ -179,7 +179,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated December 31, 2026 at 09:15 CET.",
+      "strong": "Updated December 31, 2026 at 14:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -195,7 +195,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 09:15 CET on Dec 31. Claims by governments and parties to conflicts are attributed to them; facts are included only where a primary document or two independent outlets support them. Military strikes, shipping attacks and casualty counts that are still being verified are marked as claims where confirmation is pending.",
+          "text": "The five stories shaping the global picture at 14:15 CET on Dec 31. Claims by governments and parties to conflicts are attributed to them; facts are included only where a primary document or two independent outlets support them. Casualty counts that are still changing are marked as claims where confirmation is pending.",
           "variant": "topic-note"
         },
         {
@@ -203,28 +203,28 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "7",
-              "label": "Tankers Iran's navy said caught fire in the Strait of Hormuz within 24 hours, as Al Jazeera reported on Dec 31; earlier counts varied as the US weighed new strikes on Iran.",
-              "tone": "warn",
-              "note": "[Al Jazeera · live · Dec 31](https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines)"
+              "value": "65",
+              "label": "People reported killed when an avalanche buried Gund Gul Sheikh village in Gurez, according to an Indian federal minister cited by Al Jazeera; 28 bodies had been recovered and about 60 people were missing as of early Thursday afternoon, the BBC and Guardian reported, and officials said earlier the toll could reach around 60.",
+              "tone": "down",
+              "note": "[BBC · Dec 31](https://www.bbc.com/news/articles/cwlyy8dexke3o) · [Guardian · Dec 31](https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades) · [Al Jazeera · live · Dec 31](https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir)"
             },
             {
-              "value": "18",
-              "label": "People killed and 40 injured in Lgov, in Russia's Kursk region, in a Ukrainian drone strike on Dec 30, according to regional governor Alexander Khinshtein.",
-              "tone": "down",
-              "note": "[BBC · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
+              "value": "6%",
+              "label": "Oil prices jumped more than 6% after reports that President Trump weighed new strikes on Iran. Brent reached $89.46 a barrel and WTI $81.12 on Thursday morning, the BBC reported; CNBC had Brent at $89.31 and WTI at $80.88, both up 5.9%, at 11:30 CET.",
+              "tone": "warn",
+              "note": "[BBC · Iran · Dec 31](https://www.bbc.com/news/articles/c6zjjnpp0nmko) · [CNBC · oil · Dec 31](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)"
             },
             {
               "value": "1,400",
-              "label": "Prisoners of war Ukraine and Russia planned to exchange over Dec 30–31, 700 from each side; the first phase took place on Dec 30 and another 500 were agreed for early January, Ukrainian authorities said.",
+              "label": "Prisoners of war exchanged by Russia and Ukraine over Dec 30–31, 700 from each side. Another 700 were released on Thursday, completing the largest exchange so far, and 500 more were agreed for early January, Ukrainian authorities said.",
               "tone": "accent",
-              "note": "[BBC · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo) · [Guardian · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire)"
+              "note": "[BBC · Ukraine · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo)"
             },
             {
-              "value": "137",
-              "label": "Years since the Rose Parade began; organisers postponed the 2027 parade because of severe weather for the first time in its history, though it was cancelled during World War Two and the 2021 pandemic.",
-              "tone": "accent",
-              "note": "[BBC · Dec 30](https://www.bbc.com/news/articles/cm2kkvd35dldo) · [Guardian · Dec 31](https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm)"
+              "value": "21",
+              "label": "People killed, including a four-year-old child, and 40 injured in a Ukrainian drone strike on Lgov in Russia's Kursk region, the regional governor said. Ukraine's second 48-hour New Year ceasefire, which followed deadly strikes from both sides, is due to last until the evening of Jan 1.",
+              "tone": "down",
+              "note": "[BBC · Ukraine · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo)"
             }
           ]
         },
@@ -296,7 +296,6 @@
             },
             {
               "type": "card",
-              "rank": "02",
               "classes": [
                 "verified-card",
                 "top-story"
@@ -304,58 +303,59 @@
               "kicker": {
                 "text": "Iran & Hormuz"
               },
-              "title": "Seven tankers reported hit in Hormuz as Trump weighs new strikes and Houthis attack Saudi sites",
-              "meta": "Al Jazeera · Guardian · CNBC · Dec 30–31",
+              "title": "Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes",
+              "meta": "BBC · CNBC · Guardian · Dec 30–31",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9c2ca803ee6d26f4b7cd308fa0b70695",
-                  "alt": "Close-up of Donald Trump's face with his eyes downcast.",
-                  "caption": "Guardian · Dec 31"
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+                  "alt": "Iranian Foreign Minister Abbas Araghchi speaks at the site of a US air strike on a school in Minab on the first day of the US-Israeli war with Iran, in Minab, southern Iran, 31 December 2026.",
+                  "caption": "BBC · Dec 31"
                 },
                 {
                   "type": "paragraph",
-                  "text": "President Trump met his national security team at Mar-a-Lago on Wednesday to weigh whether to resume major combat operations against Iran, Al Jazeera reported, as Iran's navy said a seventh tanker had caught fire in the Strait of Hormuz within the past 24 hours. The New York Times, Axios and Reuters reported that no decision had been made; Axios quoted an unnamed US official saying Trump was weighing strikes to push Iran back to negotiations. The 10-month war has disrupted shipping through the strait and raised oil prices."
+                  "text": "Foreign Minister Abbas Araghchi said Iran was ready for any new attack, speaking at a news conference at a school in Minab where Iranian authorities and UN investigators say at least 156 people, including 120 children, were killed in a US missile strike on Feb 28. 'We have heard that there could be another round of strikes. Our powerful armed forces are locked and loaded to confront any new aggression,' he told reporters. He warned that any major US strikes would endanger the rest of the Middle East and undermine efforts to end the war through talks."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Yemen's Houthis said they attacked four sites in Saudi Arabia on Wednesday, including two ports, Abha airport and a power station in Riyadh. There was no immediate Saudi confirmation. The UK Maritime Trade Operations agency said a tanker was struck at 01:46 GMT on Wednesday at Aramco's Jazan refinery near the Yemen border; the crew was safe and no environmental impact had been identified. The Saudi-led coalition said a projectile fired by the Houthis landed in Jazan. Saudi authorities briefly issued an aerial threat warning for Riyadh near Majdoul Tower on Thursday morning."
+                  "text": "The New York Times and Axios reported that President Trump met his national security team at Mar-a-Lago on Wednesday evening, including Defence Secretary Pete Hegseth and Gen Dan Caine, to discuss options for resuming major combat operations amid stalled negotiations and Iranian attacks on shipping around the Strait of Hormuz. Officials said Trump had not made a final decision. Axios quoted an official saying the president was weighing strikes to push Iran back to the negotiating table, while the Times said his advisers were divided. The Times also said Israel had received updates indicating the US could attack and its military was on high alert."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Oil prices rose more than 4% on Thursday morning in Europe: Brent was $87.91 at 09:09 CET, up 4.26%, and WTI $79.95, up 4.70%, according to CNBC quotes. The Houthi campaign is a spillover from the Iran war, which began with US and Israeli strikes in February; the Houthis and Saudi Arabia resumed fighting in July after four years of relative calm. Democratic leaders in the US Congress said they would move to restrict military action when the new session begins next week."
+                  "text": "Oil prices jumped more than 6% on Thursday morning. Brent reached $89.46 a barrel and WTI $81.12, the BBC reported; CNBC had Brent up 5.9% at $89.31 and WTI up 5.9% at $80.88 by 5:30 a.m. ET (11:30 CET), citing the New York Times report. CNBC said Brent was on track for a 47% gain in 2026, its biggest annual rise since 2021, and WTI for a 41% gain, its largest in five years. Iran's foreign ministry spokesman said Monday that Tehran had sent a clear response through intermediaries to a message from Vice-President JD Vance and Treasury Secretary Scott Bessent proposing direct talks, but said it did not address Iran's demands, including lifting the US naval blockade and sanctions."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Iran's navy said a seventh tanker caught fire in the Strait of Hormuz within 24 hours**, Al Jazeera reported",
-                    "**Trump met his national security team at Mar-a-Lago to weigh new strikes on Iran**, US media reported; no decision had been made",
-                    "**The Houthis claimed attacks on two Saudi ports, Abha airport and a Riyadh power station**, and UKMTO reported a tanker struck at the Jazan refinery",
-                    "**Brent rose 4.26% to $87.91 and WTI 4.70% to $79.95 at 09:09 CET on Dec 31**, according to CNBC quotes"
+                    "**Araghchi said Iran's forces are 'locked and loaded' to confront any new aggression** and warned that a wider war would threaten the whole region",
+                    "**Trump met his national security team on Wednesday to weigh new strikes on Iran**, US media reported; officials said no final decision had been made",
+                    "**Brent rose to $89.46 and WTI to $81.12 on Thursday morning**, the BBC reported, as CNBC put both benchmarks up about 5.9%",
+                    "**Brent was headed for a 47% annual gain and WTI for a 41% gain in 2026**, CNBC reported, citing attacks on shipping in the Strait of Hormuz"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Al Jazeera · live · Dec 31",
-                      "href": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+                      "label": "BBC · Iran · Dec 31",
+                      "href": "https://www.bbc.com/news/articles/c6zjjnpp0nmko"
+                    },
+                    {
+                      "label": "CNBC · oil · Dec 31",
+                      "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
                     },
                     {
                       "label": "Guardian · Iran · Dec 31",
                       "href": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
                     },
                     {
-                      "label": "Guardian · Houthis · Dec 30",
-                      "href": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
-                    },
-                    {
-                      "label": "CNBC · markets · Dec 31",
-                      "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+                      "label": "Al Jazeera · live · Dec 31",
+                      "href": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "02"
             },
             {
               "type": "card",
@@ -367,7 +367,7 @@
               "kicker": {
                 "text": "Ukraine truce"
               },
-              "title": "New Year ceasefire holds in Ukraine after heavy strikes and a first prisoner-swap phase",
+              "title": "Russia and Ukraine swap 700 more prisoners as New Year ceasefire holds",
               "meta": "BBC · Guardian · DW · Dec 30–31",
               "blocks": [
                 {
@@ -378,23 +378,23 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The second of three US-brokered 48-hour ceasefires took effect at 23:00 local time on Wednesday (21:00 GMT) and is due to last until the evening of Jan 1. The BBC reported a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation. The first truce held over Dec 24–25; a third is planned for Orthodox Christmas on Jan 7."
+                  "text": "The second of three 48-hour ceasefires took effect at 23:00 local time on Wednesday (21:00 GMT) and is due to last until the evening of Jan 1. The BBC reported a peaceful night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline confrontation. A third two-day truce is planned for Orthodox Christmas on Jan 6–7."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The calm followed a large Russian attack that Ukraine's president, Volodymyr Zelenskyy, said involved more than 50 missiles and about 350 drones, most of them jet-powered, aimed at energy, heating and water infrastructure. One person was killed in Kyiv and thousands lost power and water. In Russia, the governor of Kursk region said a Ukrainian drone strike on Lgov killed 18 people, including a four-year-old child, and injured 40."
+                  "text": "The calm followed a large Russian attack that Ukraine's president, Volodymyr Zelenskyy, said involved more than 50 missiles and about 350 drones, most of them jet-powered, aimed at energy, heating and water infrastructure. One person was killed in Kyiv and thousands lost power and water. In Russia, the governor of Kursk region said a Ukrainian drone strike on Lgov killed 21 people, including a four-year-old child, and injured 40; Saturday was declared a day of mourning."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Prisoner exchanges continued around the truce. Ukraine and Russia planned to swap 1,400 prisoners over Dec 30–31, 700 from each side, with the first phase completed in Belarus on Dec 30 and another 500 agreed for early January. Putin and Trump spoke on Wednesday and discussed a possible new round of talks in Abu Dhabi, perhaps as early as January, the Guardian reported. The Kremlin said it was interested in a comprehensive settlement rather than short ceasefires."
+                  "text": "Another 700 prisoners of war were released on Thursday, completing a 1,400-person exchange over Dec 30–31, 700 from each side, the largest exchange so far. Another 500 have been agreed for early January. Putin and Trump spoke on Wednesday and discussed a possible new round of talks in Abu Dhabi as early as January, the BBC reported; Zelenskyy rejected Trump's suggestion that Putin wanted to end the war. The BBC cited a Kyiv International Institute of Sociology poll finding 80% of Ukrainians did not believe the current talks would bring a lasting peace."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The second 48-hour New Year ceasefire began at 21:00 GMT on Dec 30 and is due to end on the evening of Jan 1**; a third is planned for Jan 7",
-                    "**Ukraine said Russia used more than 50 missiles and about 350 drones before the truce**, mainly against energy and heating infrastructure",
-                    "**Russia said 18 people were killed in Lgov, Kursk region, in a Ukrainian drone strike on Dec 30**",
-                    "**A 1,400-prisoner exchange was planned over Dec 30–31, 700 from each side**, with another 500 agreed for early January"
+                    "**The second 48-hour New Year ceasefire began at 21:00 GMT on Dec 30 and is due to end on the evening of Jan 1**; a third is planned for Jan 6–7",
+                    "**Another 700 prisoners were released on Thursday, completing a 1,400-person exchange over two days**, the largest so far, with 500 more agreed for early January",
+                    "**Russia said 21 people, including a four-year-old child, were killed in Lgov, Kursk region, in a Ukrainian drone strike on Dec 30**",
+                    "**The BBC reported a peaceful night in Kyiv after a Russian attack that Ukraine said used more than 50 missiles and about 350 drones**"
                   ]
                 },
                 {
@@ -485,62 +485,62 @@
             },
             {
               "type": "card",
-              "rank": "05",
               "classes": [
                 "verified-card",
                 "top-story"
               ],
               "kicker": {
-                "text": "California storm"
+                "text": "Kashmir avalanche"
               },
-              "title": "Rose Parade postponed for the first time as life-threatening storm hits California",
-              "meta": "BBC · Guardian · DW · Dec 30–31",
+              "title": "Avalanche buries Kashmir village, with at least 65 reported killed as rescuers struggle to reach survivors",
+              "meta": "BBC · Guardian · Al Jazeera · Dec 31",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-                  "alt": "A search and rescue team deploys on December 29, 2026 in Kentfield, California.",
-                  "caption": "BBC · Dec 30"
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+                  "alt": "Indian police personnel stand guard on a snow-covered road following a heavy snowstorm in Tangmarg, north of Srinagar, Indian-administered Kashmir, on December 28, 2026.",
+                  "caption": "BBC · Dec 31"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The Pasadena Tournament of Roses postponed the New Year's Day Rose Parade because of forecast heavy rain and strong winds across southern California, the first weather-related postponement in the parade's 137-year history. Organisers said hosting the parade on Friday was 'not a safe or viable option'; they hope to hold it on Saturday, Jan 2, and planned a news conference on Thursday. The Rose Bowl college football game between Texas and Wake Forest was still scheduled for Friday evening."
+                  "text": "At least 65 people were killed after a massive avalanche buried homes in Gund Gul Sheikh village in the Gurez valley of Indian-administered Kashmir, an Indian federal minister said, according to Al Jazeera. The BBC and Guardian reported that 28 bodies had been recovered and about 60 people were still missing by early Thursday afternoon. Omar Abdullah, the region's chief minister, said the full scale was not yet known but early indications suggested the toll could reach around 60; deputy chief minister Surinder Choudhary said 28 had died and 60 remained missing. Prime Minister Narendra Modi expressed condolences and announced financial assistance for victims' families."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The National Weather Service gave the storm a rare 'high-risk' designation for flash flooding, debris flows and mudslides, and warned of gusts up to 45mph (72km/h) in Pasadena and 5 to 9 inches (13 to 23cm) of rain in most areas through Friday. Tornadoes, winds above 60mph and lightning were possible. California's Office of Emergency Services deployed more than 1,100 personnel and 30 search and rescue teams; Los Angeles cancelled its main New Year's Eve event and several ski resorts in northern California closed slopes amid blizzard warnings."
+                  "text": "The avalanche hit the remote village close to the Line of Control, where heavy snowfall had already cut off roads and communications for about a week. Reports of the disaster began to emerge on Wednesday afternoon, but it was unclear exactly when it struck. Rescuers faced blocked roads, poor communications and helicopters unable to land; some emergency teams reached survivors from nearby villages, while police teams tried to reach the village on foot and the Air Force helped evacuate people early on Thursday. Officials feared further avalanches, including from helicopter rotor wash."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The storm earlier caused evacuations, water rescues and the collapse of a beach pier. It is the second major US parade delayed by weather this year, after the Macy's Thanksgiving Day Parade was postponed in New York for the first time. Large parts of the state remained under weather alerts on New Year's Eve; forecasters expected the worst of the storm in Los Angeles and surrounding areas on Thursday and Friday."
+                  "text": "At least 25 other people had died in weather-related incidents across Jammu and Kashmir and Ladakh before Thursday's avalanche, including four Indian soldiers, the Guardian reported. More than 1,000 tourists stranded in Sonamarg were evacuated, and temperatures in Gulmarg and Pahalgam fell to -13C. The region had seen its worst winter storm in more than half a century, with more than 37cm of snow and rain in some areas, the most in 56 years, and more snow was forecast. Local lawmaker Nazir Ahmad Khan told NDTV: 'The entire village has come under an avalanche - there is no information if anyone is alive.'"
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The Rose Parade was postponed for the first time in its 137-year history because of weather**; it had been cancelled during World War Two and the 2021 pandemic",
-                    "**Organisers aim to hold the parade on Saturday, Jan 2**, while the Rose Bowl game remained scheduled for Friday",
-                    "**The National Weather Service issued a rare high-risk warning** for flash floods, debris flows and mudslides, with 5 to 9 inches of rain expected in many areas",
-                    "**More than 1,100 personnel and 30 search and rescue teams were deployed** across California, and Los Angeles cancelled its main New Year's Eve event"
+                    "**An Indian federal minister put the avalanche death toll at 65**, Al Jazeera reported; 28 bodies had been recovered and about 60 people were missing, the BBC and Guardian said",
+                    "**The avalanche buried Gund Gul Sheikh village in the Gurez valley** after heavy snowfall had cut the area off for about a week",
+                    "**Rescuers faced blocked roads, poor communications and helicopters unable to land**; more snow was forecast",
+                    "**At least 25 other people had died in weather-related incidents in Jammu and Kashmir and Ladakh** before Thursday's avalanche, the Guardian reported"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Rose Parade · Dec 30",
-                      "href": "https://www.bbc.com/news/articles/cm2kkvd35dldo"
+                      "label": "BBC · Kashmir · Dec 31",
+                      "href": "https://www.bbc.com/news/articles/cwlyy8dexke3o"
                     },
                     {
-                      "label": "Guardian · California · Dec 31",
-                      "href": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+                      "label": "Guardian · Kashmir · Dec 31",
+                      "href": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
                     },
                     {
-                      "label": "DW · California · Dec 31",
-                      "href": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754"
+                      "label": "Al Jazeera · live · Dec 31",
+                      "href": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
                     }
                   ]
                 }
-              ]
+              ],
+              "rank": "05"
             }
           ]
         }
@@ -559,7 +559,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels were captured between 09:09 and 09:20 CET on Dec 31 from CNBC quotes and reports. US stocks closed lower on Dec 30 for a third session after the Federal Reserve's December minutes pointed to further rate rises; S&P 500, Nasdaq-100 and Dow futures were lower early on Dec 31, Asian markets were mixed and oil jumped as Washington weighed new strikes on Iran. Figures are attributed to their sources with capture times. Market information only, not investment advice.",
+          "text": "Market levels were captured between 13:45 and 14:05 CET on Dec 31 from CNBC reports and quotes, with earlier BBC figures noted where they differ. US stocks closed lower on Dec 30 for a third session; futures fell on Dec 31 as oil jumped more than 6% on reports that Washington weighed new strikes on Iran. The 10-year Treasury yield rose above 5.1% and copper surged after Trump announced a 15% tariff on refined imports. Figures are attributed to their sources with capture times. Market information only, not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -568,27 +568,27 @@
           "items": [
             {
               "value": "−0.84%",
-              "label": "S&P 500 closed at 7,331.44 on Dec 30, down 61.96 points; the Nasdaq Composite fell 0.83% to 24,729.82 and the Dow Jones Industrial Average fell 0.98% to 49,962.51. Early on Dec 31, S&P 500 futures were down 0.36%, Nasdaq-100 futures 0.4% and Dow futures 196 points, or 0.39%.",
+              "label": "S&P 500 closed at 7,331.44 on Dec 30, down 61.96 points; the Nasdaq Composite fell 0.83% to 24,729.82 and the Dow Jones Industrial Average fell 0.98% to 49,962.51. At 14:05 CET on Dec 31, S&P 500 futures were down 0.4%, Nasdaq-100 futures 0.5% and Dow futures 236 points, or 0.5%. The S&P 500 and Nasdaq were still up 7.1% and 6.4% for 2026, and the Dow nearly 4%.",
               "tone": "down",
-              "note": "[CNBC · stocks · Dec 30](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html) · [CNBC · S&P 500 quote](https://www.cnbc.com/quotes/.SPX)"
+              "note": "[CNBC · stocks · Dec 31](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html) · [CNBC · S&P 500 quote](https://www.cnbc.com/quotes/.SPX)"
             },
             {
-              "value": "5.14%",
-              "label": "US 10-year Treasury yield at 09:19 CET on Dec 31, up 8.4 basis points; the 2-year yield was 4.894% and the 30-year 5.558% at 09:19–09:20 CET. The Fed's December minutes showed almost all officials expected further hikes, with some open to 50-basis-point moves.",
+              "value": "5.139%",
+              "label": "US 10-year Treasury yield early on Dec 31, up 8 basis points, on track for its first annual close above 5.1% since 2000 and first above 5% since 2001, LSEG data cited by CNBC showed. The 2-year yield was 4.814%, up 5 basis points, and the 30-year 5.555%, up 8. Thin holiday trading can amplify moves.",
               "tone": "warn",
-              "note": "[CNBC · US10Y quote](https://www.cnbc.com/quotes/US10Y) · [CNBC · Fed minutes · Dec 30](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)"
+              "note": "[CNBC · Treasury yields · Dec 31](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html) · [CNBC · US10Y quote](https://www.cnbc.com/quotes/US10Y)"
             },
             {
-              "value": "$87.91",
-              "label": "Brent crude for March at 09:09 CET on Dec 31, up $3.59 or 4.26%; WTI was $79.95, up 4.70%, as the US reportedly weighed new strikes on Iran and Houthis attacked Saudi sites. Brent started 2026 below $60 and peaked around $120 in April, CNBC's year review said.",
+              "value": "$89.31",
+              "label": "Front-month Brent crude at 11:30 CET on Dec 31, up 5.9%, with WTI up 5.9% at $80.88, after The New York Times reported Trump was considering major new strikes on Iran. The BBC later reported Brent at $89.46 and WTI at $81.12 on Thursday morning. CNBC said Brent was headed for a 47% annual gain and WTI for 41%.",
               "tone": "up",
-              "note": "[CNBC · Brent quote](https://www.cnbc.com/quotes/@LCO.1) · [CNBC · WTI quote](https://www.cnbc.com/quotes/@CL.1) · [CNBC · 2026 markets review · Dec 29](https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html)"
+              "note": "[CNBC · oil · Dec 31](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) · [BBC · Iran · Dec 31](https://www.bbc.com/news/articles/c6zjjnpp0nmko) · [CNBC · Brent quote](https://www.cnbc.com/quotes/@LCO.1)"
             },
             {
-              "value": "49.5",
-              "label": "China's official manufacturing PMI in December, up from 49.4 in November and a third month below the 50 threshold between expansion and contraction; the non-manufacturing PMI rose to 50 from 49.7. Large manufacturers were at 50.8 while medium and small firms contracted at 48.1 and 47.",
-              "tone": "down",
-              "note": "[CNBC · China PMI · Dec 31](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)"
+              "value": "15%",
+              "label": "US tariff on refined copper imports announced by President Trump, effective Jan 1, 2027 and doubling to 30% from Jan 1, 2028. US copper futures rose 11.32% overnight to $6.097 a pound and were about 8.2% higher at 13:45 CET; LME three-month copper was up about 2.6% at $12,321.50 a tonne after earlier gaining as much as 9%. The US relied on imports for an estimated 57% of refined copper consumption in 2025, the USGS said.",
+              "tone": "warn",
+              "note": "[CNBC · copper · Dec 31](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)"
             }
           ]
         },
@@ -626,11 +626,11 @@
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "10Y yield 5.14%",
+                      "text": "10Y yield 5.139%",
                       "tone": "up"
                     },
                     {
-                      "text": "2Y yield 4.894%",
+                      "text": "2Y yield 4.814%",
                       "tone": "up"
                     },
                     {
@@ -679,8 +679,8 @@
               "kicker": {
                 "text": "Wall Street"
               },
-              "title": "Stocks fall for a third day as S&P 500 flashes a death cross; futures slip into 2026",
-              "meta": "CNBC · Yahoo Finance · Dec 30–31",
+              "title": "Stocks fall for a third day as S&P 500 flashes a death cross; futures slip as oil jumps",
+              "meta": "CNBC · Dec 31",
               "blocks": [
                 {
                   "type": "image",
@@ -694,11 +694,11 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The S&P 500 formed a 'death cross' a day earlier, when its 50-day moving average fell below its 200-day average. LPL Financial's Adam Turnquist said near-term action after such crosses has been choppy, though the index averaged a 6.6% gain over the next 12 months since 1950. Despite the week's losses, the S&P 500 was up 7.1% and the Nasdaq 6.4% in 2026; the Dow was up nearly 4% but remained 8.7% below its record."
+                  "text": "The S&P 500 formed a 'death cross' a day earlier, when its 50-day moving average fell below its 200-day average. LPL Financial's Adam Turnquist said near-term action after such crosses has been choppy, though the index averaged a 6.6% gain over the next 12 months since 1950. Despite the week's losses, the S&P 500 was up 7.1% and the Nasdaq 6.4% in 2026; the Dow was up nearly 4%."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Early on Dec 31, S&P 500 futures were down 0.36%, Nasdaq-100 futures 0.4% and Dow futures 196 points, or 0.39%. Asian markets were mixed: China's CSI 300 rose 0.89%, Hong Kong's Hang Seng gained 0.22% and Australia's ASX 200 added 0.9%, while Japan and South Korea were closed. The US market was due to trade on Thursday and close on Friday for New Year's Day."
+                  "text": "At 14:05 CET on Dec 31, S&P 500 futures were down 0.4%, Nasdaq-100 futures 0.5% and Dow futures 236 points, or 0.5%, as oil jumped more than 6% on reports of possible new US strikes on Iran. Asian markets ended 2026 mixed: Japan's Nikkei rose more than 21% for the year and South Korea's Kospi nearly 23%, while Hong Kong's Hang Seng fell more than 11% and the CSI 300 nearly 14%; India's Nifty 50 was down about 4%, set to break a 10-year winning streak. US markets close on Friday for New Year's Day."
                 },
                 {
                   "type": "impact_row",
@@ -722,19 +722,19 @@
                   "items": [
                     "**The S&P 500 closed at 7,331.44, down 0.84%, and the Nasdaq at 24,729.82, down 0.83%**; the Dow fell 0.98% to 49,962.51",
                     "**The S&P 500 formed a death cross on Dec 29**, with its 50-day average below its 200-day average",
-                    "**S&P 500 futures were down 0.36% early on Dec 31**, while oil rose more than 4%"
+                    "**At 14:05 CET on Dec 31, S&P 500 futures were down 0.4% and Nasdaq-100 futures 0.5%**, while oil jumped more than 6%"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "CNBC · stocks · Dec 30",
+                      "label": "CNBC · stocks · Dec 31",
                       "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
                     },
                     {
-                      "label": "Yahoo Finance · stocks · Dec 30",
-                      "href": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+                      "label": "CNBC · Treasury yields · Dec 31",
+                      "href": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
                     },
                     {
                       "label": "CNBC · S&P 500 quote",
@@ -755,10 +755,76 @@
                 "compact-card"
               ],
               "kicker": {
+                "text": "Copper tariffs"
+              },
+              "title": "Copper prices jump as Trump imposes 15% tariff on refined imports",
+              "meta": "CNBC · Dec 31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+                  "alt": "Stacks of thin copper sheets bound with black straps at a metals facility, with rocky hills behind them.",
+                  "caption": "CNBC · Dec 31"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "President Trump announced a 15% US tariff on refined copper imports such as cathodes and wire rods, effective Jan 1, 2027 and rising to 30% from Jan 1, 2028. The White House said reliance on imports had left the country vulnerable to disruption in a critical commodity, and the Commerce Department would propose additional inclusions for copper derivatives in coming weeks. Analysts said expanding US mining, smelting and refining capacity enough to meet most domestic demand would likely take years."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "US copper futures rose 11.32% overnight to $6.097 a pound and were about 8.2% higher at 13:45 CET, CNBC reported. LME three-month copper gained as much as 9% before trading around 2.6% higher at $12,321.50 a tonne. Freeport-McMoRan rose 13.1% in extended trading, Teck Resources 5.8%, BHP 3.5% and Rio Tinto 1.46%, while Glencore and Antofagasta rose in Europe. The US relied on imports for an estimated 57% of refined copper consumption in 2025, according to the US Geological Survey, with Chile the largest source followed by Canada, Peru and Mexico."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ewa Manthey of ING said the tariff could widen the gap between US and London prices as traders move more metal into US warehouses. 'Ultimately, the tariffs won't create more copper. They will redistribute existing supply, potentially leaving the US well stocked while other regions face tighter availability and higher prices,' she told CNBC."
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Copper futures +11.3% overnight",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "LME copper $12,321.50",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "Tariff 15% → 30% in 2028",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Trump set a 15% tariff on refined copper imports from Jan 1, 2027**, doubling to 30% from Jan 1, 2028",
+                    "**US copper futures rose 11.32% overnight to $6.097 a pound** and were about 8.2% higher at 13:45 CET",
+                    "**The US imported an estimated 57% of its refined copper consumption in 2025**, according to the USGS"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · copper · Dec 31",
+                      "href": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
                 "text": "Oil & geopolitics"
               },
-              "title": "Oil jumps more than 4% as Washington weighs new Iran strikes and Houthis hit Saudi sites",
-              "meta": "CNBC · Al Jazeera · Guardian · Dec 31",
+              "title": "Oil jumps 6% as Trump reportedly weighs major new strikes on Iran",
+              "meta": "CNBC · BBC · Guardian · Dec 31",
               "blocks": [
                 {
                   "type": "image",
@@ -768,25 +834,25 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Brent crude for March was $87.91 at 09:09 CET on Dec 31, up $3.59 or 4.26%, and WTI was $79.95, up 4.70%, according to CNBC quotes. CNBC's live markets coverage attributed the rise to reports that the US was weighing fresh strikes on Iran and to continued Houthi attacks on Saudi Arabia."
+                  "text": "Front-month Brent crude rose 5.9% to $89.31 a barrel and WTI gained 5.9% to $80.88 by 5:30 a.m. ET (11:30 CET) on Dec 31, CNBC reported, after The New York Times said President Trump was considering a fresh wave of major strikes on Iran. The BBC later reported Brent at $89.46 and WTI at $81.12 on Thursday morning. Trump had not made a final decision, the Times reported, and the White House, Iranian government and Pentagon did not immediately comment to CNBC."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Oil prices have swung widely this year. Brent started 2026 below $60 a barrel, peaked around $120 in April after US and Israeli strikes on Iran on Feb 28, and never exceeded that level again, CNBC's year-end review said. Refined products rose even more: by September the Brent 3-2-1 crack spread was more than 230% above its February level, according to the European Commission, as refinery capacity remained tight."
+                  "text": "CNBC said Brent was on track for a 47% gain in 2026, its biggest annual rise since 2021, and WTI for a 41% gain, its largest in five years. Brent started 2026 below $60, peaked around $120 in April after US and Israeli strikes on Iran on Feb 28, and had cooled since, but attacks on ships in the Strait of Hormuz kept supply constrained. Araghchi posted on Telegram that Iran was not a land that could be brought to its knees by threats or coerced into submission."
                 },
                 {
                   "type": "impact_row",
                   "items": [
                     {
-                      "text": "Brent $87.91 +4.26%",
+                      "text": "Brent $89.31 +5.9%",
                       "tone": "up"
                     },
                     {
-                      "text": "WTI $79.95 +4.70%",
+                      "text": "WTI $80.88 +5.9%",
                       "tone": "up"
                     },
                     {
-                      "text": "Brent 2026 peak ~$120",
+                      "text": "Brent 2026 gain 47%",
                       "tone": "warn"
                     }
                   ]
@@ -794,21 +860,25 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Brent was $87.91, up 4.26%, and WTI $79.95, up 4.70%, at 09:09 CET on Dec 31**, according to CNBC quotes",
-                    "**CNBC said traders were weighing reported US plans for new strikes on Iran and Houthi attacks on Saudi sites**",
-                    "**Brent began 2026 below $60 and peaked around $120 in April**, CNBC's review of the year said"
+                    "**Brent rose 5.9% to $89.31 and WTI 5.9% to $80.88 by 11:30 CET on Dec 31**, CNBC reported; the BBC later put Brent at $89.46 and WTI at $81.12",
+                    "**The rally followed a New York Times report that Trump was weighing major new strikes on Iran**; officials said no final decision had been made",
+                    "**CNBC said Brent was headed for a 47% annual gain, its biggest since 2021, and WTI for 41%**, its largest in five years"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "CNBC · markets · Dec 31",
-                      "href": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+                      "label": "CNBC · oil · Dec 31",
+                      "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
                     },
                     {
-                      "label": "CNBC · 2026 markets review · Dec 29",
-                      "href": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+                      "label": "BBC · Iran · Dec 31",
+                      "href": "https://www.bbc.com/news/articles/c6zjjnpp0nmko"
+                    },
+                    {
+                      "label": "Guardian · Iran · Dec 31",
+                      "href": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
                     },
                     {
                       "label": "CNBC · Brent quote",
@@ -1020,7 +1090,7 @@
         },
         {
           "type": "paragraph",
-          "text": "AI policy, model security, company disputes and market claims from Dec 24–31, updated at 09:15 CET on Dec 31. Company statements and forecasts are labelled as such; the predictions in the 2027 outlooks are not reported as results.",
+          "text": "AI policy, model security, company disputes and market claims from Dec 24–31, updated at 14:15 CET on Dec 31. Company statements and forecasts are labelled as such; the predictions in the 2027 outlooks are not reported as results.",
           "variant": "topic-note"
         },
         {
@@ -1084,6 +1154,98 @@
                     {
                       "label": "The Hacker News · Gemini · Dec 29",
                       "href": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Claude privacy"
+              },
+              "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+              "meta": "CNBC · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+                  "alt": "The Claude logo displayed on a screen surrounded by computer circuit boards lit in purple and red.",
+                  "caption": "CNBC · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anthropic ended a previously undisclosed fraud-prevention test in its Claude Desktop app after outside developers found that it collected device data from some users. The test ran from Dec 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts and gathered details such as whether a device's disk was encrypted or used a VPN. Anthropic said it did not read chats, documents or anything users typed, though it acknowledged the code could have accessed more data than the company collected. It said it was deleting data from the test except where legally required to keep it."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The company also said it had ended a similar test on its iOS and Android apps and would remove the code in a future update. CNBC reported that it was the second time in six months that Anthropic removed data-collection code after an outside researcher uncovered it; in July it removed code from Claude Code after a researcher found it was monitoring users in China. Some users said they had canceled subscriptions or might switch providers. Anthropic said it would be more transparent about future tests."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Anthropic ended a Claude Desktop fraud-prevention test that ran Dec 15–27 on fewer than 10% of accounts**",
+                    "**The test collected device data such as disk encryption and VPN use**, and Anthropic said it did not read chats, documents or typed content",
+                    "**Anthropic said it was deleting the collected data except where legally required to keep it** and had ended a similar mobile test"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Claude privacy · Dec 30",
+                      "href": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+                    },
+                    {
+                      "label": "Anthropic · notice",
+                      "href": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Anthropic intrusion"
+              },
+              "title": "Anthropic says it thwarted hacking attempts around the time of the Gemini breach",
+              "meta": "SecurityWeek · Reuters · Dec 30–31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Anthropic chief executive Dario Amodei confirmed that the company thwarted cyberattacks around the same time that Google suffered a breach involving stolen Gemini model code, Reuters reported. Anthropic found no evidence of data theft or compromise of its AI models, but a connection between the attacks has not been established. Amodei said Anthropic planned to bolster its security in January and called for more cybersecurity investment across the AI industry."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The disclosure came as SecurityWeek's Dec 31 roundup also reported that two TU Wien students earned a $100,000 bug bounty from SpaceX for chaining two vulnerabilities to gain root access to a Starlink terminal, and that ZeroTier disclosed unauthorized access to internal systems and some billing information through a now-patched zero-day in its Legacy Central platform. Google security researchers also found a backdoor in Debian's Anacron job scheduler package affecting Debian testing and unstable and Ubuntu 26.10, with patches released."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Anthropic said it thwarted hacking attempts around the time of the Google Gemini breach**, Reuters reported; it found no evidence of data theft",
+                    "**Amodei said the company planned to strengthen its security in January** and called for more industry investment",
+                    "**Two TU Wien students earned $100,000 from SpaceX for hacking a Starlink terminal**, and ZeroTier disclosed a breach via a now-patched zero-day"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · roundup · Dec 31",
+                      "href": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+                    },
+                    {
+                      "label": "Reuters · Anthropic · Dec 30",
+                      "href": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
                     }
                   ]
                 }
@@ -1450,7 +1612,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Platform releases, developer tooling, engineering practice and security from Dec 24–31, updated at 09:15 CET on Dec 31. Vendor benchmarks and company claims are labelled as such; this edition includes dated context where no newer primary release was available.",
+          "text": "Platform releases, developer tooling, engineering practice and security from Dec 24–31, updated at 14:15 CET on Dec 31. Vendor benchmarks and company claims are labelled as such; this edition includes dated context where no newer primary release was available.",
           "variant": "topic-note"
         },
         {
@@ -1727,6 +1889,153 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "TestMu Embody"
+              },
+              "title": "TestMu AI launches Embody sandbox giving agents access to real devices and desktops",
+              "meta": "InfoQ · Dec 31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg",
+                  "alt": "Abstract orange, purple and blue waves of light trails with small bright dots.",
+                  "caption": "InfoQ · Dec 31"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "TestMu AI introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to six machine types through a single Model Context Protocol connection: Linux desktops, macOS virtual machines, real iPhones, real Android devices, iOS simulators and Android emulators. Agents can lease a machine, inspect its screen through screenshots, perform actions, execute commands, install applications and release the environment when finished. The service is designed to work with existing agent frameworks including Claude Code, Codex and Cursor."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Each leased environment is isolated, wiped before reuse and restricted to internet access rather than internal corporate networks; authentication uses browser-based OAuth and usage is billed by machine time. InfoQ noted that access to a device does not by itself guarantee adequate testing, since agents still need meaningful test objectives, reliable assertions and representative test data. BrowserStack and Sauce Labs offer similar MCP connections to real-device and browser testing services."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**TestMu Embody offers six machine types through one hosted MCP server**, including real iOS and Android devices and macOS and Linux desktops",
+                    "**Agents lease isolated environments, inspect screens, run commands and release machines when done**; leases are wiped before reuse",
+                    "**The service works with Claude Code, Codex and Cursor** and bills according to machine time"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · TestMu Embody · Dec 31",
+                      "href": "https://www.infoq.com/news/2026/12/testmu-ai-embody/"
+                    },
+                    {
+                      "label": "TestMu AI · Embody",
+                      "href": "https://www.testmuai.com/embody/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Parcel 3"
+              },
+              "title": "Parcel 3 alpha rewrites the bundler in Rust with native plugins and reported 100x cold-build gains",
+              "meta": "InfoQ · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg",
+                  "alt": "Flat illustration of people working around a large monitor with code, a gear, a rocket, a phone and a globe on a teal background.",
+                  "caption": "InfoQ · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Parcel team released the first alpha of Parcel 3 on Nov 4, a ground-up rewrite of the zero-configuration bundler in Rust that the project reports is up to 100x faster than Parcel 2 at cold builds. It ships as a self-contained native binary with no Node.js dependency, supports native plugins written in Rust, Go, Swift or C, and was followed by alpha 3 on Nov 18 with built-in static site features. The install footprint drops from roughly 120 MB to under 30 MB, the project said."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Figures from the announcement compared cold development builds using React Spectrum: a 340-page documentation site built in 810 ms against 87.59 seconds on Parcel 2, peak memory on the docs build fell from 13.9 GB to 2.1 GB, and a Storybook of about 100 entries dropped from 16.62 seconds to 572 ms. These are project-reported figures. A community build-tools benchmark dated Dec 23 showed Parcel 3.0.0-alpha.5 with the lowest uncached production build time and lowest peak dev memory on the react-5k workload, though its HMR trailed Rspack and Rsbuild."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Parcel 3 is a ground-up Rust rewrite that ships as a native binary without Node.js**, with native plugin SDKs for Rust, Go and Swift",
+                    "**The project reports up to 100x faster cold builds and a footprint under 30 MB**, down from about 120 MB in Parcel 2",
+                    "**Project benchmarks put the docs build at 810 ms against 87.59 seconds on Parcel 2**; these are vendor-reported measurements"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Parcel 3 · Dec 30",
+                      "href": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/"
+                    },
+                    {
+                      "label": "Parcel · v3 alpha",
+                      "href": "https://v3.parceljs.org/blog/v3-alpha/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Uber data lake"
+              },
+              "title": "Uber migrates 750-petabyte data lake to Google Cloud without halting production",
+              "meta": "InfoQ · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg",
+                  "alt": "Three people look at a tablet and screens overlaid with data visualisations and charts.",
+                  "caption": "InfoQ · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Uber completed a three-year migration of its 750-petabyte on-premises Hadoop-based data lake to Google Cloud Platform without interrupting production, the company reported. Uber developed a hybrid architecture called Cloudlake so on-premises and cloud environments could operate as one logical data lake, with two coexisting installations each authoritative for part of the namespace. The design included a unified namespace, federated metadata through two Apache Hive Metastores, selective replication and single write authority for each dataset."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "By the end of the migration Uber had moved 750 petabytes of data and 1.5 million CPU cores to the cloud, with about 99% of pipelines migrated without requiring changes to their ownership. Engineers used optimized Spark committers to preserve write-commit semantics and a path translation service to convert existing HDFS paths to Google Cloud Storage locations. Commenters on X questioned the business case and noted that the remaining 1% of pipelines can be the hardest to move."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Uber moved 750 petabytes of data and 1.5 million CPU cores to Google Cloud over three years** without halting production",
+                    "**About 99% of pipelines migrated without changes to their ownership**, the company said",
+                    "**Cloudlake used a unified namespace, federated Hive Metastores, selective replication and single write authority**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · Uber migration · Dec 30",
+                      "href": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/"
+                    },
+                    {
+                      "label": "Uber · data lake blog",
+                      "href": "https://www.uber.com/us/en/blog/uber-data-lake/"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1745,7 +2054,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, trade, migration and climate reporting from Dec 24–31, updated at 09:15 CET on Dec 31. Claims by governments and armed groups are attributed to them. Figures from rights groups, local officials and state media are identified as such.",
+          "text": "Diplomacy, conflict, trade, migration and climate reporting from Dec 24–31, updated at 14:15 CET on Dec 31. Claims by governments and armed groups are attributed to them. Figures from rights groups, local officials and state media are identified as such.",
           "variant": "topic-note"
         },
         {
@@ -1771,10 +2080,10 @@
               "note": "[Guardian · Dec 31](https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order)"
             },
             {
-              "value": "25",
-              "label": "People killed in a week of the heaviest snowfall in decades in India-administered Kashmir, including 21 in avalanches and four when a boulder hit a car, local officials said on Dec 30.",
+              "value": "65",
+              "label": "People reported killed when an avalanche buried Gund Gul Sheikh village in Gurez, according to an Indian federal minister cited by Al Jazeera; 28 bodies had been recovered and about 60 people were missing by early Thursday afternoon, the BBC and Guardian reported.",
               "tone": "down",
-              "note": "[Al Jazeera · Dec 31](https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir)"
+              "note": "[BBC · Dec 31](https://www.bbc.com/news/articles/cwlyy8dexke3o) · [Guardian · Dec 31](https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades) · [Al Jazeera · live · Dec 31](https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir)"
             }
           ]
         },
@@ -1981,43 +2290,39 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Kashmir snowfall"
+                "text": "Nigeria concert"
               },
-              "title": "Heaviest snowfall in decades kills at least 25 in Kashmir",
-              "meta": "Al Jazeera · Dec 31",
+              "title": "Singer surrenders after Lagos concert no-show sparks deadly rampage",
+              "meta": "BBC · Dec 31",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T132640Z_1215870435_RC28GPA521RN_RTRMADP_3_INDIA-KASHMIR-SNOWFALL-1798701259.jpg?resize=1920%2C1440",
-                  "alt": "A man feeds pigeons on the banks of the Jhelum river after snowfall in Srinagar, Indian-administered Kashmir, December 27, 2026.",
-                  "caption": "Al Jazeera · Dec 31"
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+                  "alt": "Poster advertising a concert by Nigerian artist Seyi Vibez in Lagos, showing a close-up of him with braided hair and the words Tuesday Dec 29th and TBS Tafawa Balewa Square.",
+                  "caption": "BBC · Dec 31"
                 },
                 {
                   "type": "paragraph",
-                  "text": "At least 25 people died in a week of the heaviest snowfall in decades in India-administered Kashmir, local officials said on Wednesday. Avalanches killed at least 21 people, including four Indian army personnel, and four more died when a boulder hit their car. More than 1,000 stranded tourists and residents were rescued from the Sonamarg mountain resort and taken to Srinagar; the air force continued helicopter rescue and relief flights."
+                  "text": "Nigerian singer Seyi Vibez surrendered to police after he failed to appear at a Lagos concert, leading frustrated fans to go on a rampage that left three people dead and five seriously injured, police said. The open-air show at Tafawa Balewa Square was advertised to run from 21:30 to 04:00; by 03:30 disappointed concert-goers turned violent, accusing organisers of defrauding them. Police said the organiser had been arrested."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Sonamarg had about 396cm (13 feet) of snow, Chief Minister Omar Abdullah said, as back-to-back western disturbances brought avalanches to the Himalayan region. Flights resumed on Monday after a three-day suspension. In Himachal Pradesh temperatures fell below minus 15C in some hill areas, and the weather office expected the cold wave to persist for four days. Pakistan also launched rescue operations after heavy snow in Gilgit-Baltistan."
+                  "text": "Seyi Vibez, whose real name is Balogun Afolabi, had been declared wanted before he presented himself on Wednesday evening. He apologised to fans and said he was 'heartbroken', blaming organisers for not providing necessary infrastructure; he said his team arrived at the venue at 23:00 but screens and a green room were still not properly set up by 02:30. Police said investigations continued. The deaths followed other deadly crowd incidents in Nigeria during the festive season, including at least 21 killed in a crowd crush in Bauchi on Dec 27 and 19 in two crushes in Calabar a day earlier."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**At least 25 people died in a week of heavy snowfall in India-administered Kashmir**, including 21 in avalanches",
-                    "**More than 1,000 stranded people were rescued from Sonamarg**, where about 396cm of snow fell",
-                    "**Four Indian army personnel were among those killed in avalanches**; neighbouring Pakistan reported snow deaths in Gilgit-Baltistan"
+                    "**Seyi Vibez surrendered to police after a Lagos concert no-show led to a rampage that killed three people and injured five**, police said",
+                    "**The singer apologised and blamed organisers for missing production essentials**; police arrested the organiser and continued investigating",
+                    "**At least 21 people died in a crowd crush in Bauchi on Dec 27 and 19 in two crushes in Calabar a day earlier**, the BBC reported"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Al Jazeera · Kashmir · Dec 31",
-                      "href": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
-                    },
-                    {
-                      "label": "Guardian · Kashmir snow · Dec 28",
-                      "href": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+                      "label": "BBC · Nigeria · Dec 31",
+                      "href": "https://www.bbc.com/news/articles/cm0rrzk28w1ko"
                     }
                   ]
                 }
@@ -2167,8 +2472,8 @@
               "kicker": {
                 "text": "Epstein report"
               },
-              "title": "New Mexico report condemns failures to investigate Epstein abuse at Zorro Ranch",
-              "meta": "Guardian · Al Jazeera · Dec 30–31",
+              "title": "New Mexico report says UK woman was trafficked to Epstein's Zorro Ranch",
+              "meta": "BBC · Guardian · Al Jazeera · Dec 30–31",
               "blocks": [
                 {
                   "type": "image",
@@ -2178,26 +2483,31 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The New Mexico Survivors' Truth Commission published a 322-page final report on Wednesday that concluded Jeffrey Epstein sexually abused and trafficked women and girls at Zorro Ranch near Stanley over several decades, crimes it said were never investigated or prosecuted in the state. The report, based on hundreds of thousands of documents and interviews with witnesses and survivors, criticised law enforcement for failing to follow up on reports and said Epstein used wealth, celebrity contacts and political donations to shield himself."
+                  "text": "The New Mexico Survivors' Truth Commission published a 332-page final report on Wednesday that concluded Jeffrey Epstein sexually abused and trafficked women and girls at Zorro Ranch near Stanley over several decades, crimes it said were never adequately investigated or prosecuted in the state. The report, prepared for the New Mexico House of Representatives and based on testimony and documents, criticised law enforcement for deferring to federal prosecutors in New York and said the ranch was never searched during Epstein's lifetime."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The commission found that Epstein donated to influential cultural and educational institutions and contributed to the campaigns of New Mexico politicians, who visited his home and private jets. Workers interviewed said they saw young women coming and going but did not believe they were underage or in trouble. The report also addressed former Governor Bill Richardson, who died in 2023; his wife Barbara told the commission she did not believe allegations that Epstein victim Virginia Roberts Giuffre was trafficked to him, and the commission said a 2021 polygraph did not indicate deception. Giuffre died in 2025; her brother Sky Roberts urged New Mexico to keep the commission working and other states to create their own."
+                  "text": "In an 'other allegations' section, an unidentified mother said her daughter was trafficked from the UK by Epstein and recognised the ranch 'where she was abused' when prompted with photographs. The report did not identify the woman or establish when the abuse occurred, and the commission stressed that references to individuals did not constitute findings of wrongdoing. It also said former prince Andrew Mountbatten-Windsor was alleged to have stayed at the ranch for about three days, possibly in 2000 or 2001; he has always denied wrongdoing in connection with Epstein. Former Governor Bill Richardson, who died in 2023, was also named; his wife Barbara told the commission she did not believe trafficking allegations and the commission said a 2021 polygraph did not indicate deception."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The New Mexico Survivors' Truth Commission's 322-page final report said Epstein abused and trafficked women and girls at Zorro Ranch for decades**",
-                    "**It criticised law enforcement for failing to investigate reports** and said Epstein used wealth, celebrity and political ties to avoid scrutiny",
-                    "**Former Governor Bill Richardson was named in the report**; his wife denied trafficking allegations, and the commission said his 2021 polygraph did not indicate deception"
+                    "**The New Mexico Survivors' Truth Commission's 332-page final report said Epstein abused and trafficked women and girls at Zorro Ranch for decades**",
+                    "**An unidentified mother told the commission her daughter was trafficked from the UK by Epstein** and recognised the ranch; the report did not identify her or date the abuse",
+                    "**The report criticised law enforcement for failing to investigate reports** and said the ranch was never searched during Epstein's lifetime",
+                    "**Former prince Andrew Mountbatten-Windsor was alleged to have stayed at the ranch**, which he has always denied wrongdoing over; the commission said references were not findings of wrongdoing"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
+                      "label": "BBC · Epstein ranch · Dec 31",
+                      "href": "https://www.bbc.com/news/articles/c39ww88kpjpro"
+                    },
+                    {
                       "label": "Guardian · Epstein report · Dec 31",
-                      "href": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+                      "href": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
                     },
                     {
                       "label": "Al Jazeera · Epstein report · Dec 31",
@@ -2387,6 +2697,64 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "California storm"
+              },
+              "title": "Rose Parade postponed for the first time as life-threatening storm hits California",
+              "meta": "BBC · Guardian · DW · Dec 30–31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+                  "alt": "A search and rescue team deploys on December 29, 2026 in Kentfield, California.",
+                  "caption": "BBC · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Pasadena Tournament of Roses postponed the New Year's Day Rose Parade because of forecast heavy rain and strong winds across southern California, the first weather-related postponement in the parade's 137-year history. Organisers said hosting the parade on Friday was 'not a safe or viable option'; they hope to hold it on Saturday, Jan 2, and planned a news conference on Thursday. The Rose Bowl college football game between Texas and Wake Forest was still scheduled for Friday evening."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The National Weather Service gave the storm a rare 'high-risk' designation for flash flooding, debris flows and mudslides, and warned of gusts up to 45mph (72km/h) in Pasadena and 5 to 9 inches (13 to 23cm) of rain in most areas through Friday. Tornadoes, winds above 60mph and lightning were possible. California's Office of Emergency Services deployed more than 1,100 personnel and 30 search and rescue teams; Los Angeles cancelled its main New Year's Eve event and several ski resorts in northern California closed slopes amid blizzard warnings."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The storm earlier caused evacuations, water rescues and the collapse of a beach pier. It is the second major US parade delayed by weather this year, after the Macy's Thanksgiving Day Parade was postponed in New York for the first time. Large parts of the state remained under weather alerts on New Year's Eve; forecasters expected the worst of the storm in Los Angeles and surrounding areas on Thursday and Friday."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The Rose Parade was postponed for the first time in its 137-year history because of weather**; it had been cancelled during World War Two and the 2021 pandemic",
+                    "**Organisers aim to hold the parade on Saturday, Jan 2**, while the Rose Bowl game remained scheduled for Friday",
+                    "**The National Weather Service issued a rare high-risk warning** for flash floods, debris flows and mudslides, with 5 to 9 inches of rain expected in many areas",
+                    "**More than 1,100 personnel and 30 search and rescue teams were deployed** across California, and Los Angeles cancelled its main New Year's Eve event"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Rose Parade · Dec 30",
+                      "href": "https://www.bbc.com/news/articles/cm2kkvd35dldo"
+                    },
+                    {
+                      "label": "Guardian · California · Dec 31",
+                      "href": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+                    },
+                    {
+                      "label": "DW · California · Dec 31",
+                      "href": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -2405,7 +2773,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science, fusion research and fusion industry from Dec 23–31, updated at 09:15 CET on Dec 31. Agency and company statements are attributed to them. The ITER and SPARC heating thresholds are model predictions, not measured results, and no new verified fusion announcement appeared in the 24 hours to this edition; the fusion entries are dated context from the past week.",
+          "text": "Spaceflight, space science, fusion research and fusion industry from Dec 23–31, updated at 14:15 CET on Dec 31. Agency and company statements are attributed to them. The ITER and SPARC heating thresholds are model predictions, not measured results, and no new verified fusion result appeared in the 24 hours to this edition; the fusion entries are dated context from the past week.",
           "variant": "topic-note"
         },
         {
@@ -2491,6 +2859,51 @@
                     {
                       "label": "Space.com · rollout · Dec 28",
                       "href": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "ISS spacewalk"
+              },
+              "title": "Astronauts finish ISS cooling system fix on third of three spacewalks",
+              "meta": "Space.com · Dec 29",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://cdn.mos.cms.futurecdn.net/MNpAQGSiX5TmmZ2F8iL46K-1920-80.jpg",
+                  "alt": "Two astronauts in white bulky spacesuits work outside a space station during a spacewalk.",
+                  "caption": "Space.com · Dec 29"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk restored the International Space Station's cooling system to full use on Tuesday, Dec 29, in the third of three spacewalks devoted to the repair. They connected four fluid lines that route ammonia from a replacement pump through Cooling Loop B, after Mission Control filled the pump with about 15 pounds of ammonia and engineers waited for pressures to reach the right level. 'It looks like it has been successful,' Mission Control told the crew."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The pump had shut down unexpectedly on Dec 21 after more than 21 years in service. The first spacewalk on Dec 24 disconnected the failed module but ran into a stuck clamp on a fluid line; on Dec 26 the astronauts freed the line and swapped in a spare pump that had been at the station since 2009. Tuesday's spacewalk began at 7:06 a.m. EST (1208 GMT) and ended at 1:33 p.m. EST (1833 GMT), lasting 6 hours 27 minutes. It was the 104th US spacewalk at the station and the 289th since 1998, Space.com reported."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Menon and Kutryk restored Cooling Loop B to full use on Dec 29** after connecting four ammonia fluid lines to the replacement pump",
+                    "**The failed pump shut down on Dec 21 after more than 21 years in service**; a spare that had been at the station since 2009 replaced it",
+                    "**The spacewalk lasted 6 hours 27 minutes** and was the 289th conducted for the space station since 1998"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Space.com · ISS spacewalk · Dec 29",
+                      "href": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today"
                     }
                   ]
                 }
@@ -2801,7 +3214,7 @@
         },
         {
           "type": "paragraph",
-          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 09:15 CET on Dec 31. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
+          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 14:15 CET on Dec 31. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
           "variant": "topic-note"
         },
         {
@@ -2809,10 +3222,10 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "625",
-              "label": "Documented breaches on brechas.es at its Dec 31 update, including 434 companies and 124 institutions; 70 rated very high risk, 291 high, 258 medium and 6 low, and 328 entries dated 2026. The registry says it cannot guarantee it lists every incident.",
+              "value": "631",
+              "label": "Documented breaches on brechas.es at its Dec 31 update, including 439 companies and 125 institutions; 70 rated very high risk, 295 high, 260 medium and 6 low, and 334 entries dated 2026. The registry says it cannot guarantee it lists every incident.",
               "tone": "warn",
-              "note": "[brechas.es · Dec 31](https://brechas.es/) · [Statistics](https://brechas.es/estadisticas/)"
+              "note": "[brechas.es · registry](https://brechas.es/)"
             },
             {
               "value": "8,861",
@@ -2822,9 +3235,9 @@
             },
             {
               "value": "1,882",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog when checked on Dec 31, with latest additions dated Dec 30; its Dec 29 additions included four flaws in GLPI, CAREL and Nu.Validator, one of which was used in the W3C breach.",
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog when checked on Dec 31, with the latest additions dated Dec 30: four flaws in PaperCut NG/MF, three in Trellix HX Console and one in Broadcom VMware vCenter. The Dec 29 additions included flaws in GLPI, CAREL and Nu.Validator.",
               "tone": "warn",
-              "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [The Hacker News · Dec 30](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)"
+              "note": "[CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)"
             },
             {
               "value": "$10bn+",
@@ -2847,12 +3260,12 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry rises to 625 entries with new entries dated Dec 30–31",
+              "title": "Spanish breach registry rises to 631 entries with new entries dated Dec 30–31",
               "meta": "brechas.es · Dec 31",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "brechas.es listed 625 documented breaches on Dec 31, including 434 companies and 124 institutions. Its risk estimates were 70 very high, 291 high, 258 medium and 6 low, and 328 entries were dated 2026. New entries in the Dec 31 update included the RFEF football federation, the Gameria online shop, hotel technology provider Hotelinking, the Platanomelón and Suomalainen breaches through Yotpo, Milanuncios, Olin, Edelvives, Abanca, Valladolid city council, Funko, Appian, Aire Networks and Linktree."
+                  "text": "brechas.es listed 631 documented breaches on Dec 31, including 439 companies and 125 institutions. Its risk estimates were 70 very high, 295 high, 260 medium and 6 low, and 334 entries were dated 2026. New entries dated Dec 30–31 included the Microfusa music shop, Villarreal CF, the Bixoto online shop, Properstar, Odeon Multicines, Castelldans town council, the RFEF football federation, Gameria, Hotelinking, Platanomelón, Milanuncios, Olin, Edelvives, Abanca, Valladolid city council, Funko, Appian, Aire Networks and Linktree."
                 },
                 {
                   "type": "paragraph",
@@ -2861,9 +3274,9 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 625 documented breaches on Dec 31**, including 434 companies and 124 institutions",
-                    "**Its risk estimates were 70 very high, 291 high, 258 medium and 6 low**, with 328 entries dated 2026",
-                    "**New entries in the update included RFEF, Gameria, Hotelinking, Platanomelón, Milanuncios, Olin and Edelvives**"
+                    "**brechas.es listed 631 documented breaches on Dec 31**, including 439 companies and 125 institutions",
+                    "**Its risk estimates were 70 very high, 295 high, 260 medium and 6 low**, with 334 entries dated 2026",
+                    "**New entries dated Dec 30–31 included Microfusa, Villarreal CF, Bixoto, Properstar, Odeon Multicines and Castelldans**, alongside RFEF, Gameria, Hotelinking and others"
                   ]
                 },
                 {
@@ -2880,6 +3293,250 @@
                     {
                       "label": "brechas.es · RSS",
                       "href": "https://brechas.es/rss.xml"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Microfusa"
+              },
+              "title": "Microfusa says vulnerability allowed access to systems with client data",
+              "meta": "brechas.es · Dec 31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Microfusa, a Barcelona music and sound shop and school, told customers by email on Dec 31 that an unauthorised access to some systems occurred on Dec 9 through a vulnerability published the day before. Its IT provider informed the company on Dec 14. Microfusa said it had found no evidence that personal data was taken but could not rule it out, and did not say how many people were affected. brechas.es found no news reports or website notice about the incident."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The registry said the data potentially affected included name, ID number, postal address, email, phone and, in some cases, billing and bank details such as IBAN; Microfusa ruled out card data based on its technical information. Security updates were installed on Dec 11 and malware was removed. Microfusa notified the Spanish data protection agency AEPD, strengthened monitoring and asked its provider to preserve evidence. The registry rated the incident high risk, its own estimate, and noted 22 days passed between the incident and the notice."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Microfusa reported an unauthorised access on Dec 9 through a recently published vulnerability**, detected on Dec 14 and disclosed to customers on Dec 31",
+                    "**The registry said names, ID numbers, contact details and in some cases IBANs could be affected**, while the company ruled out card data",
+                    "**Brechas.es rated the incident high risk** and said Microfusa notified the AEPD"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Microfusa · Dec 31",
+                      "href": "https://brechas.es/brecha/microfusa-2026-12-31/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Villarreal CF"
+              },
+              "title": "Villarreal CF says attacker downloaded subscriber data from refund platform",
+              "meta": "brechas.es · Dec 31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Villarreal CF told season-ticket holders by email of an attack on the platform it uses to manage refunds for transferring season tickets for 2025/26. According to brechas.es, someone exploited a flaw on Dec 27 and 28 to enter and download personal data, and unauthorised emails about the postponement of the match against Levante were also sent from the platform. The club blocked access on Dec 29 and said it was still investigating; it could not confirm whether the data had been used for scams and did not say how many people were affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The registry said the data potentially exposed included full name, phone, email, season-ticket number, access identifier and PIN, full IBAN and refund request information. Villarreal changed the PINs of affected subscribers and administrator passwords and suspended email sends. brechas.es noted that the copy of the notice it saw was cut off and it did not know whether the club had notified the AEPD. The registry rated the incident high risk."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Villarreal CF said an intruder exploited a flaw on Dec 27–28 to download personal data from its season-ticket refund platform**",
+                    "**Potentially exposed data included contact details, season-ticket numbers, access PINs and full IBANs**, brechas.es said",
+                    "**The club changed affected PINs and administrator passwords and suspended emails**; brechas.es rated the incident high risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Villarreal CF · Dec 31",
+                      "href": "https://brechas.es/brecha/villarreal-2026-12-31/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Bixoto"
+              },
+              "title": "Bixoto says payment-service access exposed customer purchase data",
+              "meta": "brechas.es · Dec 31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bixoto, a Barcelona online shop, told customers that on Dec 29 someone accessed purchase information without authorisation through the payment service it uses, which it did not name. The investigation was still open and the email did not say how many people were affected, according to brechas.es. The registry said it did not know when the email was sent and used Dec 31, the day it received the notice, as the date; it found no news reports or website notice."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Possible exposed data included name, phone, email, shipping address, purchase amount and transaction references, and in some cases the card brand, last four digits and expiry date. Bixoto ruled out the full card number and security code. The company blocked identified access, fixed the flaw, changed the payment service credentials and notified the AEPD. brechas.es rated the incident medium risk."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Bixoto said an unauthorised access on Dec 29 exposed purchase information through its payment service**, whose name it did not disclose",
+                    "**Potentially affected data included contact and purchase details and, in some cases, card brand, last four digits and expiry**, but not the full card number or CVV",
+                    "**Bixoto said it changed payment service credentials and notified the AEPD**; brechas.es rated the incident medium risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Bixoto · Dec 31",
+                      "href": "https://brechas.es/brecha/bixoto-2026-12-31/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Properstar"
+              },
+              "title": "Properstar reports two unauthorised accesses to user data in a month",
+              "meta": "brechas.es · Dec 30",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Properstar, a Swiss property portal with a Spanish version, told users that someone entered some of its systems without authorisation. The company detected the intrusions twice, on Nov 27 and Dec 21, according to brechas.es, and sent the email on Dec 30 according to Cyberattaque.org. The notice said data could have been accessed but did not say whether it was copied, how many people were affected or which countries they were in."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The data potentially involved full name, email, phone, property enquiries and, for users who had created one, a password stored as an irreversible hash. Properstar said it blocked the access and fixed flaws it found, was strengthening access controls and unusual-activity detection and, according to Cyberattaque.org, now requires a one-time code sent by email to sign in. brechas.es rated the incident high risk and noted 33 days passed between detection and the notice."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Properstar detected two unauthorised accesses to its systems on Nov 27 and Dec 21**, brechas.es said",
+                    "**Potentially exposed data included contact details and hashed passwords**, and the notice did not say whether data was copied or how many users were affected",
+                    "**Properstar said it blocked access, fixed flaws and strengthened controls**; brechas.es rated the incident high risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Properstar · Dec 30",
+                      "href": "https://brechas.es/brecha/properstar-2026-12-30/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Castelldans"
+              },
+              "title": "Castelldans town council reports security incident and week-long outage",
+              "meta": "brechas.es · Dec 31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Castelldans town council in Lleida said on its website on Dec 30 that it had suffered a security incident and had been out of operation for a week, according to brechas.es. After reviewing the incident, the council said it had not confirmed that data was extracted but asked residents to take extra precautions. It did not explain what happened or when, and the registry said it had found no news reports about the case."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "brechas.es marked the entry 'Alcance por confirmar' and said the council did not say what data was held on the affected systems. The council said it never contacts residents outside its official channels and did not say whether it had notified the Catalan data protection authority. The registry rated the incident medium risk."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Castelldans town council reported a security incident on Dec 30 and said it had been out of operation for a week**",
+                    "**The council said it had not confirmed whether data was extracted**; brechas.es marked the entry 'Alcance por confirmar'",
+                    "**The notice did not say whether it had notified the Catalan data protection authority**; brechas.es rated the incident medium risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Castelldans · Dec 31",
+                      "href": "https://brechas.es/brecha/castelldans-2026-12-30/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Oscar Health"
+              },
+              "title": "Oscar Health says three breaches affected 8.1 million people",
+              "meta": "SecurityWeek · Dec 30",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.securityweek.com/wp-content/uploads/2025/07/data-breach-healthcare-medical.jpg",
+                  "alt": "Illustration of a data breach with icons of a padlock, a hacker, an email and documents around the words DATA BREACH.",
+                  "caption": "SecurityWeek · Dec 30"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Health insurer Oscar Health disclosed three separate data breaches affecting the personal and health insurance information of more than 8.1 million people. A notice posted by Oscar Management Corporation said the vast majority of affected members were involved in only one of the incidents, and the insurer did not say whether the events were related. Oscar determined on Nov 23 that an employee account had been accessed without authorisation and used to copy member information between Nov 22 and 23; it resecured the account immediately."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "On Nov 24 Oscar discovered that healthcare provider accounts had been fraudulently registered to its provider portal and used to obtain member eligibility information and in some cases file fake insurance claims, which were reversed. Around Dec 12 it found that compromised credentials of providers, brokers and members had been used to log in and in some cases download member information; the credentials came from outside Oscar, and passwords for affected accounts were reset. The data involved names, addresses, contact details, dates of birth, Social Security numbers, diagnosis and clinical information, enrollment details and claims data. Oscar began notifying potentially affected people on Dec 23 and notified law enforcement and regulators."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Oscar Health disclosed three separate breaches affecting more than 8.1 million people**",
+                    "**Information involved included contact details, dates of birth, Social Security numbers, clinical information and claims details**",
+                    "**Oscar began notifying potentially affected people on Dec 23** and offered free identity monitoring"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · Oscar Health · Dec 30",
+                      "href": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+                    },
+                    {
+                      "label": "Oscar · data security notice",
+                      "href": "https://www.hioscar.com/datasecuritynotice"
                     }
                   ]
                 }
@@ -3736,10 +4393,49 @@
                 "compact-card"
               ],
               "kicker": {
+                "text": "SecurityWeek"
+              },
+              "title": "Anthropic foils attacks; Eclipse Adoptium and Cass disclose incidents",
+              "meta": "SecurityWeek · Dec 31",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "SecurityWeek's Dec 31 roundup reported that Eclipse Adoptium said two apparently compromised bot accounts exposed infrastructure credentials and a signing key for Eclipse Temurin Marketplace listings; the key was separate from the one used to sign JDK binaries and no binary tampering was found. Payment processor Cass Information Systems disclosed a breach involving its TouchPoint church management software, saying hackers may have stolen information on some church members and donors and initiated unauthorised payments that were later voided."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The roundup also reported that Orlando Health in Florida took several IT systems offline on Dec 20 after a cyberattack involving the AI-enabled hacking tool Artex, and had not confirmed whether patient data was compromised. Google said it had begun adding safeguards to its Gemini Carbon and Neon models to prevent them from being used to break widely deployed cryptographic algorithms, while continuing to support defensive security work. The US Department of War released a summary of its 2026 cyber strategy calling for closer integration of cyber capabilities into military operations and more use of AI in defence."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**SecurityWeek reported an Eclipse Adoptium credential and marketplace signing-key exposure** with no evidence of binary tampering",
+                    "**Cass Information Systems disclosed a breach in its TouchPoint church software**, and Orlando Health took systems offline after an Artex-linked attack",
+                    "**Google added cryptanalysis safeguards to Gemini Carbon and Neon** to prevent misuse against widely deployed cryptography"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "SecurityWeek · In Other News · Dec 31",
+                      "href": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
                 "text": "CISA KEV"
               },
-              "title": "CISA adds four exploited flaws, including Nu.Validator bug behind W3C breach",
-              "meta": "CISA · The Hacker News · Dec 29–30",
+              "title": "CISA adds eight exploited flaws, including PaperCut, Trellix and vCenter bugs",
+              "meta": "CISA · SecurityWeek · Dec 29–31",
               "blocks": [
                 {
                   "type": "image",
@@ -3753,14 +4449,14 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The other additions were CVE-2020-15175, CVE-2026-52728 and CVE-2026-149358. CAREL said it detected active exploitation of its flaw in November as a zero-day. CISA's catalog showed 1,882 entries when checked on Dec 31, with the latest additions dated Dec 30; the four Dec 29 additions had a remediation deadline of Jan 1 for US federal agencies, while the Dec 30 additions are due Jan 2 or Jan 13. The catalog is a prioritisation list, not a list of every exploited flaw."
+                  "text": "CISA also added eight vulnerabilities to the KEV catalog on Dec 30: four in PaperCut NG/MF, three in Trellix HX Console and one in Broadcom VMware vCenter. The PaperCut flaws included CVE-2026-160619, a deserialization issue; CVE-2026-160618, a path control flaw; CVE-2026-160616, an access-control weakness in an external API; and CVE-2026-94182, weak authentication in Release Station XML-RPC. The Trellix HX Console flaws were CVE-2026-107101, CVE-2026-13403 and CVE-2026-107105, which can be chained; VMware vCenter CVE-2026-149566 is an OS command injection flaw in the sendmail workflow. The Dec 30 additions have remediation deadlines of Jan 2 or Jan 13 for US federal agencies. The catalog is a prioritisation list, not a list of every exploited flaw."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**CISA added four exploited flaws on Dec 29**, affecting Teclib GLPI, its genericobject plugin, CAREL boss supervisors and Nu.Validator",
-                    "**The Nu.Validator flaw was used in the W3C breach on Dec 19–20**, which exposed credentials, databases and source code",
-                    "**CISA's KEV catalog listed 1,882 entries on Dec 31**, with latest additions dated Dec 30"
+                    "**CISA added eight exploited flaws on Dec 30**, including four in PaperCut NG/MF, three in Trellix HX Console and one in VMware vCenter",
+                    "**The Dec 29 additions covered Teclib GLPI, its genericobject plugin, CAREL boss supervisors and Nu.Validator**, whose flaw was used in the W3C breach on Dec 19–20",
+                    "**CISA's KEV catalog listed 1,882 entries on Dec 31**, with latest additions dated Dec 30 and remediation deadlines of Jan 2 or Jan 13"
                   ]
                 },
                 {
@@ -3773,6 +4469,10 @@
                     {
                       "label": "The Hacker News · CISA additions · Dec 30",
                       "href": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+                    },
+                    {
+                      "label": "SecurityWeek · CISA alert · Dec 30",
+                      "href": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
                     }
                   ]
                 }
@@ -3787,43 +4487,43 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "The morning picture on Dec 31 turns on three overlapping conflicts: the US strike on Cuba and its diplomatic and human-rights fallout, the 10-month war with Iran as tankers burn in the Strait of Hormuz and Washington weighs new strikes, and a New Year ceasefire in Ukraine that is holding after another round of heavy attacks. Trade policy hardened as Trump signed a law banning Chinese cars until at least 2042, while oil jumped more than 4% and US stocks headed into the final trading day of 2026 after a third straight loss. On the security side, France warned of AI-powered attacks, the FBI reportedly joined the Gemini code-theft inquiry, and Spain's breach registry reached 625 cases. A storm postponed the Rose Parade for the first time in 137 years, and a bus crash in Turkey and a drone strike on a hotel in Sudan added to the day's toll.",
+      "intro": "On the afternoon of Dec 31, Iran said its forces were 'locked and loaded' after US media reported that President Trump weighed major new strikes, pushing oil up more than 6%, while an avalanche buried a Kashmir village and left an unknown number trapped under snow. In Ukraine, the second New Year ceasefire held as another 700 prisoners were released, completing a 1,400-person exchange. Trade policy tightened with Trump's ban on Chinese cars and a 15% tariff on refined copper, which sent copper futures sharply higher and helped push the 10-year Treasury yield above 5.1%. Anthropic faced a privacy backlash over a hidden Claude Desktop data-collection test, Spain's breach registry rose to 631 entries, Oscar Health disclosed breaches affecting 8.1 million people, and astronauts finished repairing the International Space Station's cooling system.",
       "takeaways": [
         {
           "num": "1",
-          "title": "Cuba: defiance, a departing advisory and a detained opposition leader",
-          "tag": "Cuba",
-          "text": "Díaz-Canel's Radio Rebelde interview kept Havana defiant after Monday's strike, while the US embassy advised Americans to consider leaving and some US airlines suspended flights. UN experts and Germany questioned the legality of the strike; the US defended it as a response to a drone programme. The UN Committee on Enforced Disappearances approved urgent action for opposition leader Manuel Cuesta Morua, whose allies say he was seized from his home after the attack; Cuba was asked to respond by Jan 13. Trump said Rubio was holding 'extremely good talks' with Cuban officials, but Cuba's UN envoy said no talks had taken place. [BBC · Cuba · Dec 30](https://www.bbc.com/news/articles/c5y448l1mv9ko) · [Guardian · Cuba · Dec 31](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike) · [Al Jazeera · Dec 31](https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention)"
+          "title": "Iran and oil: 'locked and loaded' after reports of a new US strike plan",
+          "tag": "Iran & oil",
+          "text": "Foreign Minister Abbas Araghchi said Iran's armed forces were ready for any new aggression, speaking at a memorial in Minab, and warned that a wider war would threaten the whole region. The New York Times and Axios reported that Trump met his national security team on Wednesday to weigh resuming major combat operations; officials said no final decision had been made. Oil jumped more than 6%, with Brent at $89.31 to $89.46 and WTI at $80.88 to $81.12 depending on the reading and capture time. CNBC said Brent was headed for a 47% annual gain and WTI for 41% as attacks on shipping in the Strait of Hormuz kept supply constrained. [BBC · Iran · Dec 31](https://www.bbc.com/news/articles/c6zjjnpp0nmko) · [Guardian · Iran · Dec 31](https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports) · [CNBC · oil · Dec 31](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)"
         },
         {
           "num": "2",
-          "title": "Iran and oil: seven tankers, a tense strait and a decision at Mar-a-Lago",
-          "tag": "Iran & oil",
-          "text": "Iran's navy reported a seventh tanker fire in the Strait of Hormuz in 24 hours as Trump met his national security team to weigh new strikes; US media said no decision had been made. Houthis claimed attacks on two Saudi ports, Abha airport and a Riyadh power station, and UKMTO reported a tanker struck near the Jazan refinery. Oil rose more than 4% early on Dec 31, with Brent at $87.91 and WTI at $79.95. The attacks threaten Saudi Vision 2030 projects and keep energy markets on edge. [Al Jazeera · live · Dec 31](https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines) · [Guardian · Iran · Dec 31](https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports) · [CNBC · markets · Dec 31](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html)"
+          "title": "Kashmir's buried village and Ukraine's prisoner swap",
+          "tag": "Disasters & ceasefire",
+          "text": "An Indian federal minister put the death toll from the Gurez avalanche at 65, Al Jazeera reported, while the BBC and Guardian said 28 bodies had been recovered and about 60 people were missing by early Thursday afternoon. Rescuers faced blocked roads, poor communications and helicopters unable to land, and more snow was forecast. In Ukraine, the second of three 48-hour ceasefires held through a peaceful night in Kyiv; another 700 prisoners were released on Thursday, completing a 1,400-person exchange, and 500 more were agreed for early January. Russia said a Ukrainian drone strike on Lgov killed 21 people, including a four-year-old child. [BBC · Kashmir · Dec 31](https://www.bbc.com/news/articles/cwlyy8dexke3o) · [Guardian · Kashmir · Dec 31](https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades) · [BBC · Ukraine · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo)"
         },
         {
           "num": "3",
-          "title": "Ukraine's truce holds as trade policy hardens around China",
-          "tag": "Ukraine & trade",
-          "text": "The second 48-hour ceasefire held through a quiet night in Kyiv after Russian strikes that Ukraine said used more than 50 missiles and about 350 drones; 18 people were killed in Lgov in a Ukrainian drone strike. Prisoner exchanges continued, with 1,400 planned over Dec 30–31 and another 500 agreed for January. On the same day, Trump signed the Connected Vehicle Security Act banning Chinese cars until at least 2042, imposed a 15% copper tariff from Jan 1 and drew a rebuke from Beijing; China's manufacturing PMI stayed below 50 for a third month. [BBC · Ukraine · Dec 31](https://www.bbc.com/news/articles/ckz66dxqwvqyo) · [Guardian · Ukraine · Dec 30](https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire) · [BBC · China cars · Dec 31](https://www.bbc.com/news/articles/cr622xg3x9z9o) · [CNBC · China PMI · Dec 31](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)"
+          "title": "Copper tariffs, a 15% duty and a 5.1% Treasury yield",
+          "tag": "Markets & trade",
+          "text": "Trump signed the Connected Vehicle Security Act banning Chinese cars and related technology in the US until at least 2042, and announced a 15% tariff on refined copper imports from Jan 1 that doubles to 30% in 2028. US copper futures rose 11.32% overnight to $6.097 a pound and were about 8.2% higher at 13:45 CET; LME copper traded around $12,321.50 a tonne. The 10-year Treasury yield rose 8 basis points to 5.139%, on track for its first annual close above 5.1% since 2000, while S&P 500 futures were down 0.4% at 14:05 CET. The S&P 500 and Nasdaq were still up 7.1% and 6.4% for 2026. [CNBC · copper · Dec 31](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html) · [CNBC · Treasury yields · Dec 31](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html) · [CNBC · stocks · Dec 31](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html) · [BBC · China cars · Dec 31](https://www.bbc.com/news/articles/cr622xg3x9z9o)"
         },
         {
           "num": "4",
-          "title": "Markets, AI and security: Fed minutes, a Gemini probe and 625 Spanish breaches",
-          "tag": "Markets & security",
-          "text": "The Fed's December minutes showed almost all officials expected further rate hikes, with some open to 50 basis points, and the S&P 500 fell 0.84% to 7,331.44 for a third straight loss. The FBI is reportedly investigating the Gemini code theft, which Alphabet reported to the SEC as material; Meta's AI chief apologised for leaked remarks about human intelligence. France's prime minister warned of AI-powered cyberattacks after parliamentary sites were hacked, Woolworths put its cyberattack losses at A$1bn, and brechas.es reached 625 entries, including new notices for RFEF, Gameria, Olin and Edelvives. [CNBC · Fed minutes · Dec 30](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) · [The Verge · Gemini · Dec 30](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) · [DW · France · Dec 31](https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519) · [brechas.es · Dec 31](https://brechas.es/)"
+          "title": "Claude's privacy test, 631 Spanish breaches and an ISS repair",
+          "tag": "AI, security & space",
+          "text": "Anthropic ended an undisclosed Claude Desktop fraud-prevention test that collected device data from fewer than 10% of accounts between Dec 15 and 27, prompting some users to question its safety pitch. Anthropic also confirmed it thwarted hacking attempts around the time of Google's Gemini breach, Reuters reported. Spain's brechas.es listed 631 documented breaches, including new notices for Microfusa, Villarreal CF, Bixoto, Properstar and Castelldans, while Oscar Health disclosed three breaches affecting 8.1 million people. On the space station, Anil Menon and Joshua Kutryk restored the cooling system to full use on the third of three spacewalks. [CNBC · Claude · Dec 30](https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html) · [SecurityWeek · roundup · Dec 31](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/) · [brechas.es · Dec 31](https://brechas.es/) · [Space.com · ISS · Dec 29](https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Dec 31–Jan 1:** Whether France's National Assembly and election-information sites return to service, and what Paris prosecutors and ANSSI find after the defacement and earlier AI-powered attacks described by Prime Minister Sébastien Lecornu.",
-          "**Dec 31–Jan 1:** Ukraine's second New Year ceasefire is due to expire at 23:00 local time on Jan 1. Prisoner exchanges continue, with 500 more agreed for early January, and Trump and Putin discussed possible Abu Dhabi talks as early as January.",
-          "**Dec 31–Jan 2:** Rose Parade organisers hold a news conference on Thursday to give the postponed parade's new date, with Saturday, Jan 2 as the target. The National Weather Service's high-risk flood warning runs through Friday, the Rose Bowl game remained scheduled for Friday, and US markets close on Friday for New Year's Day.",
-          "**Jan 1:** Trump's 15% tariff on refined copper imports takes effect, doubling to 30% a year later. California's youth social media law takes effect and Google is expected to appeal; China's response to the US car ban continues.",
-          "**Jan 5–7:** HaloPSA trial instances are due back online on Jan 5 after the Halo2Shell disclosure. NASA targets the Artemis III SLS short-stack tanking test for Jan 6 at 7 a.m. EST, with a news conference planned for Jan 7. brechas.es and the AEPD may update the Dec 30 notices.",
-          "**Jan 13 and Jan 26–27:** Cuba faces a Jan 13 deadline to respond to the UN Committee on Enforced Disappearances' urgent-action request on Manuel Cuesta Morua. The Federal Reserve meets on Jan 26–27, with CME FedWatch putting an 85% probability on another quarter-point hike."
+          "**Dec 31–Jan 1:** Whether Trump orders new strikes on Iran after his national security team met on Wednesday, and how Tehran responds. Oil markets and shipping through the Strait of Hormuz will be watching; Araghchi said any major US attack would threaten the whole region.",
+          "**Dec 31–Jan 2:** Rescue teams in Gurez work through blocked roads and deep snow as the avalanche toll changes; Al Jazeera reported 65 killed while the BBC and Guardian had 28 bodies recovered and about 60 missing. More snow was forecast. Ukraine's second 48-hour ceasefire is due to expire on the evening of Jan 1; a third is planned for Jan 6–7, with 500 more prisoners agreed for early January.",
+          "**Jan 1:** Trump's 15% tariff on refined copper imports takes effect and is set to double to 30% on Jan 1, 2028. California's youth social media law takes effect, and Google was expected to appeal. US markets close for New Year's Day, and Pasadena organisers hope to hold the postponed Rose Parade on Saturday, Jan 2, as the California storm warning continues.",
+          "**Jan 5–7:** NASA targets Jan 6 at 7 a.m. EST for the Artemis III SLS short-stack tanking test at Launch Pad 39B, with a news conference planned for Jan 7. HaloPSA trial instances were due back online on Jan 5 after the Halo2Shell disclosure.",
+          "**Jan 13:** Cuba faces a deadline to respond to the UN Committee on Enforced Disappearances' urgent-action request on opposition leader Manuel Cuesta Morua. Spain's brechas.es registry and companies affected by the Dec 30–31 notices may publish further details.",
+          "**Jan 26–27:** The Federal Reserve meets, with CME FedWatch having put an 85% probability on another quarter-point hike, as CNBC reported on Dec 30. Putin and Trump discussed possible new talks on Ukraine in Abu Dhabi as early as January."
         ]
       }
     },
@@ -3831,14 +4531,14 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 09:15 CET on Dec 31, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Cuba details come from the BBC, the Guardian, Al Jazeera, UN News and the sources cited on the card. Statements by Miguel Díaz-Canel, the US embassy in Havana, UN Secretary-General António Guterres, Germany's government spokesperson, the 10 UN experts and Donald Trump are attributed to the BBC, Guardian and Al Jazeera reports that carried them. Díaz-Canel's remarks come from his Radio Rebelde interview; his claim that part of the targeted site assembled kitchen appliances could not be verified. The UN Committee on Enforced Disappearances action is attributed to the Council for the Democratic Transition in Cuba and Cubalex as reported by Al Jazeera. Iran and Hormuz details come from Al Jazeera's live coverage and the Guardian's reports of US media including the New York Times, Axios and Reuters; tanker and attack claims by Iran's navy and the Houthis are attributed to them, and the Jazan refinery strike is from UKMTO. Ukraine details come from the BBC, Guardian and DW; casualty and missile figures are attributed to Ukrainian and Russian officials, and the prisoner-exchange schedule is from the BBC, Guardian and DW. China car-ban and copper-tariff details come from the BBC, Guardian and CNBC; Mao Ning's response is attributed to China's foreign ministry. US storm and Rose Parade details come from the BBC, Guardian and DW, citing the National Weather Service, Pasadena Tournament of Roses and California officials.",
-        "Market data are information only and not investment advice. US index levels and changes were read from CNBC quote pages and CNBC's live coverage: the S&P 500 closed at 7,331.44 on Dec 30, down 0.84%, the Nasdaq Composite at 24,729.82, down 0.83%, and the Dow at 49,962.51, down 0.98%. Futures and Asian moves are from CNBC's Dec 30 live page published before the Dec 31 session. Treasury yields were read from CNBC's US10Y, US2Y and US30Y quote pages at 09:19–09:20 CET on Dec 31; the 10-year was 5.14%, the 2-year 4.894% and the 30-year 5.558%. Brent and WTI quotes were read at 09:09 CET on Dec 31. Fed minutes details come from CNBC and Yahoo Finance; CME FedWatch odds are as reported by CNBC. Bitcoin, crypto theft, prediction-market and perpetuals details come from Yahoo Finance and CNBC; Chainalysis, DefiLlama and TRM Labs figures are attributed to those firms. Restaurant bankruptcy figures come from BankruptcyData and RestaurantData Research Center as reported by CNBC.",
-        "AI coverage draws on The Verge, CNBC, SecurityWeek, The Hacker News, BBC, Guardian, Yahoo Finance, Al Jazeera and the linked company disclosures. The Gemini breach details come from Google's blog and Alphabet's SEC Form 8-K as reported by The Verge, CNBC, SecurityWeek and The Hacker News; Google said it saw no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and did not say whether model weights were taken. The FBI investigation is attributed to the Financial Times as reported by The Verge. Alexandr Wang's remarks and apology are from the New York Times recording as reported by the BBC and Guardian, with Meta's and the event host's statements attributed to them. The Musk-Anthropic dispute is from the New York Times report as summarised by Yahoo Finance and Musk's posts on X; Musk did not explicitly deny the reported use. Anthropic's commitments and revenue figures come from its IPO prospectus as reported by Yahoo Finance and International Business Times. Snap settlement terms are from the BBC and CNBC; the California law ruling is from the Guardian and CNBC. The Nvidia neoclouds article is The Verge's analysis based on PitchBook data and interviews. Al Jazeera's 2027 outlook collects forecasts from Goldman Sachs, Bank of America, William Blair, Stanford HAI, IBM, Jefferies and Gartner; all are predictions, not results. Pixel Camera Coach details are from The Verge and Google's statement to Android Authority.",
-        "Software coverage draws on InfoQ, the linked release notes and Symantec research as reported by InfoQ. Nuxt 4.7 details and performance claims are the project's reported results. Mooncrack details are Symantec's observations from one honeypot and one IP, as reported by InfoQ; the mitigations are Symantec's recommendations. The cryptography transition is reported by The Hacker News from NIST's revised schedule and the joint statement by the NSA, CISA, NIST, ODNI and ONCD; the agencies did not name the AI labs or findings and did not document an attack on a deployed system. AWS Aurora Database Cluster Groups and Cloudflare Infire details are the companies' announcements as reported by InfoQ; Infire's performance goals are Cloudflare's stated aims. The InfoQ architecture report is editorial analysis of trends, not a measured adoption survey.",
-        "Global coverage draws on the BBC, Guardian, Al Jazeera, CNBC, Bloomberg via Yahoo Finance and the sources linked on each card. Turkey bus-crash figures are from Interior Minister Mustafa Ciftci and Erzurum governor Aydin Barus as reported by the BBC, Guardian and Al Jazeera. Sudan details are from Al Jazeera and the BBC; the attribution of the drone to the RSF comes from Sudanese military sources and the RSF had not commented. Mozambique details are from the BBC's interviews with Bishop Atanásio Amosse Canira and Archbishop-elect António Juliasse; other church leaders could not immediately confirm details. Niger details are from the Guardian, citing Nigerian officials, Human Rights Watch, Observatoire Kisal and Daily Trust. Kashmir figures are from local officials as reported by Al Jazeera. Liberia details are from the BBC. Greece details are from the Guardian. Somalia details are from Al Jazeera, citing the executive order, Somalia's central bank and Hiiraan Online. Epstein report details are from the Guardian and Al Jazeera, citing the New Mexico Survivors' Truth Commission's final report. China climate figures are from Bloomberg via Yahoo Finance, citing China's UN transparency report and the Ministry of Emergency Management. Taiwan details are from CNBC's report of the Pentagon's 2026 China Military Power Report. B'Tselem and Wafa figures are attributed to those organisations as reported by Al Jazeera. UNESCO details are from Al Jazeera, including UNESCO's statement and Christopher Hegadorn's remarks.",
-        "Space and fusion coverage draws on NASA, Space.com, the Guardian, the Chinese Academy of Sciences, Xinhua, PR Newswire, ANS Nuclear Newswire, EPFL and Physical Review Letters. Artemis III tanking-test steps and crew come from NASA's Dec 30 explainer and its Dec 23 rollout advisory; NASA's dates are targets that can change. The space telescope year summary comes from Space.com's Dec 30 article by Elizabeth Howell, citing NASA and ESA data. Guardian search-for-life details come from Chris Lintott's interview and Breakthrough Listen's description. ASIPP's SWORD figure is reported by CAS/Xinhua as 10²⁵ particles per square metre per second and by Fusion Industry as 1.48×10²⁵; it is a materials-testing result, not energy gain. NovaFusionX's first plasma is a company announcement and its 2027, 2029 and early-2030s targets are company plans that have not been independently verified. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions, not measured results. Curiosity's sol count, selfie details and ascent milestone come from NASA's Dec 23 release.",
-        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record, CNBC, BBC, Guardian, DW and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 09:15 CET on Dec 31 and showed 625 documented breaches, 434 companies and 124 institutions; its risk breakdown was 70 very high, 291 high, 258 medium and 6 low, with 328 entries dated 2026. The AEPD statistics page showed 8,861 notifications from January to November 2026, 1,771 in November, 82% malicious origin and about 43.1 million people informed in November. Spanish entries for RFEF, Gameria, Platanomelón, Edelvives, Olin, Abanca, Milanuncios, Funko, Appian, Aire Networks, Hotelinking, Valladolid and Linktree follow brechas.es wording of notices; several companies had no public notice on their websites and brechas.es says it has not found one. CISA's KEV catalog showed 1,882 entries when checked on Dec 31, with latest additions dated Dec 30; the four Dec 29 additions, remediation deadlines and W3C breach details come from CISA and The Hacker News. Woolworths and David Jones details come from the BBC and Guardian. France's cyberattack warning and National Assembly details come from DW. Zoho, HaloPSA, Citrix NetScaler, RPG Stealer, P7 iPhone malware and CISA additions come from The Hacker News. Crypto theft figures on the card and stat grid come from CNBC's report of Chainalysis, DefiLlama and TRM Labs data."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters, AP, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg, Financial Times, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, NASA, Space.com, Fusion Industry, ANS Nuclear Newswire, World Nuclear News and others linked on each card. This edition was compiled at 14:15 CET on Dec 31, 2026. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Cuba details come from the BBC, the Guardian, Al Jazeera, UN News and the sources cited on the card. Statements by Miguel Díaz-Canel, the US embassy in Havana, UN Secretary-General António Guterres, Germany's government spokesperson, the 10 UN experts and Donald Trump are attributed to the BBC, Guardian and Al Jazeera reports that carried them. Iran and Hormuz details come from the BBC, Guardian, Al Jazeera and CNBC; Araghchi's remarks are attributed to the BBC and Guardian, the US strike-plan reports to the New York Times and Axios as summarised by the BBC, Guardian and CNBC, and the tanker claims to Iran's navy. Kashmir avalanche details come from the BBC, Guardian and Al Jazeera; the 65 death toll is attributed to an Indian federal minister as reported by Al Jazeera, and the 28 recovered and about 60 missing figures to the BBC and Guardian. Ukraine details come from the BBC, Guardian and DW; casualty and missile figures are attributed to Ukrainian and Russian officials, and the prisoner-exchange schedule to the BBC. China car-ban and copper-tariff details come from the BBC, Guardian and CNBC; Mao Ning's response is attributed to China's foreign ministry. US storm and Rose Parade details come from the BBC, Guardian and DW, citing the National Weather Service, Pasadena Tournament of Roses and California officials.",
+        "Market data are information only and not investment advice. US index levels and changes were read from CNBC: the S&P 500 closed at 7,331.44 on Dec 30, down 0.84%, the Nasdaq Composite at 24,729.82, down 0.83%, and the Dow at 49,962.51, down 0.98%. Futures figures were captured at 14:05 CET on Dec 31. Treasury yields, the copper tariff, copper futures and LME prices come from CNBC's Dec 31 reports, with futures and metals prices captured at 13:45 CET and earlier overnight. Brent and WTI quotes were captured at 11:30 CET from CNBC and compared with the BBC's Thursday morning figures. Fed minutes and CME FedWatch odds come from CNBC's Dec 30 reports. Crypto theft and restaurant bankruptcy figures come from CNBC and its cited data providers.",
+        "AI coverage draws on CNBC, SecurityWeek, Reuters, The Verge, The Hacker News, BBC, Guardian, Yahoo Finance, Al Jazeera and the linked company disclosures. The Claude Desktop test details come from CNBC and Anthropic's notice; Anthropic said it did not read chats, documents or typed content. The Anthropic hacking-attempts report is attributed to Reuters as summarised by SecurityWeek. The Gemini breach details come from Google's blog and Alphabet's SEC Form 8-K as reported by CNBC, SecurityWeek and The Verge; Google said it saw no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and did not say whether model weights were taken. Alexandr Wang's remarks and apology are from the New York Times recording as reported by the BBC and Guardian. Snap settlement terms are from the BBC and CNBC; the California law ruling is from the Guardian and CNBC. The Nvidia neoclouds article is The Verge's analysis based on PitchBook data and interviews. Al Jazeera's 2027 outlook collects forecasts from investment banks and researchers; all are predictions, not results.",
+        "Software coverage draws on InfoQ, the linked release notes and company announcements. Nuxt 4.7 details and performance claims are the project's reported results. Mooncrack details are Symantec's observations from one honeypot and one IP, as reported by InfoQ; the mitigations are Symantec's recommendations. The cryptography transition is reported by The Hacker News from NIST's revised schedule and the joint statement by the NSA, CISA, NIST, ODNI and ONCD; the agencies did not name the AI labs or findings and did not document an attack on a deployed system. AWS Aurora Database Cluster Groups and Cloudflare Infire details are the companies' announcements as reported by InfoQ. TestMu Embody details come from InfoQ and TestMu AI's announcement. Parcel 3 performance and size figures are the project's reported results, and the community benchmark is cited as such. Uber's 750-petabyte migration and 99% figure are the company's reported results, with critical comment noted. The InfoQ architecture report is editorial analysis of trends, not a measured adoption survey.",
+        "Global coverage draws on the BBC, Guardian, Al Jazeera, CNBC, Bloomberg via Yahoo Finance and the sources linked on each card. Turkey bus-crash figures are from Interior Minister Mustafa Ciftci and Erzurum governor Aydin Barus as reported by the BBC, Guardian and Al Jazeera. Sudan details are from Al Jazeera and the BBC; the attribution of the drone to the RSF comes from Sudanese military sources and the RSF had not commented. Mozambique details are from the BBC's interviews with Bishop Atanásio Amosse Canira and Archbishop-elect António Juliasse. Niger details are from the Guardian, citing Nigerian officials, Human Rights Watch, Observatoire Kisal and Daily Trust. Kashmir figures are from local officials as reported by the BBC, Guardian and Al Jazeera. Liberia and Nigeria details are from the BBC. Greece details are from the Guardian. Somalia details are from Al Jazeera, citing the executive order, Somalia's central bank and Hiiraan Online. Epstein report details are from the BBC, Guardian and Al Jazeera, citing the New Mexico Survivors' Truth Commission's final report; references to individuals in the report are not findings of wrongdoing. China climate figures are from Bloomberg via Yahoo Finance, citing China's UN transparency report and the Ministry of Emergency Management. Taiwan details are from CNBC's report of the Pentagon's 2026 China Military Power Report. B'Tselem and Wafa figures are attributed to those organisations as reported by Al Jazeera. UNESCO details are from Al Jazeera, including UNESCO's statement and Christopher Hegadorn's remarks.",
+        "Space and fusion coverage draws on NASA, Space.com, the Guardian, the Chinese Academy of Sciences, Xinhua, PR Newswire, ANS Nuclear Newswire, EPFL and Physical Review Letters. ISS spacewalk details, crew careers and EVA counts come from Space.com's Dec 29 report, citing NASA. Artemis III tanking-test steps and crew come from NASA's Dec 22 rollout advisory and Dec 30 explainer; NASA's dates are targets that can change. The space telescope year summary comes from Space.com's Dec 30 article by Elizabeth Howell, citing NASA and ESA data. Guardian search-for-life details come from Chris Lintott's interview and Breakthrough Listen's description. ASIPP's SWORD figure is reported by CAS/Xinhua as 10²⁵ particles per square metre per second and by Fusion Industry as 1.48×10²⁵; it is a materials-testing result, not energy gain. NovaFusionX's first plasma is a company announcement and its 2027, 2029 and early-2030s targets are company plans that have not been independently verified. EPFL's 43 MW ITER and 26 MW SPARC heating thresholds are model predictions, not measured results. Curiosity's sol count, selfie details and ascent milestone come from NASA's Dec 23 release.",
+        "Cybersecurity coverage is led by brechas.es and checked against company notices, AEPD figures and specialist reporting from CISA, SecurityWeek, The Hacker News, The Record, CNBC, BBC, Guardian, DW and the sources linked on each card. brechas.es dates are notice or publication dates and its risk levels are its own estimates; entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. brechas.es was checked at 14:15 CET on Dec 31 and showed 631 documented breaches, 439 companies and 125 institutions; its risk breakdown was 70 very high, 295 high, 260 medium and 6 low, with 334 entries dated 2026. The AEPD statistics page showed 8,861 notifications from January to November 2026, 1,771 in November, 82% malicious origin and about 43.1 million people informed in November. Spanish entries for Microfusa, Villarreal CF, Bixoto, Properstar, Castelldans, RFEF, Gameria, Platanomelón, Edelvives, Olin, Abanca, Milanuncios, Funko, Appian, Aire Networks, Hotelinking, Valladolid and Linktree follow brechas.es wording of notices; several companies had no public notice on their websites and brechas.es says it has not found one. CISA's KEV catalog showed 1,882 entries when checked on Dec 31, with additions dated Dec 29 and Dec 30; remediation deadlines and affected products come from CISA and SecurityWeek. Oscar Health details come from SecurityWeek and Oscar's data security notice. Woolworths and David Jones details come from the BBC and Guardian. France's cyberattack warning and National Assembly details come from DW. Zoho, HaloPSA, Citrix NetScaler, RPG Stealer, P7 iPhone malware and earlier CISA additions come from The Hacker News. Crypto theft figures on the card and stat grid come from CNBC's report of Chainalysis, DefiLlama and TRM Labs data."
       ]
     }
   ]
