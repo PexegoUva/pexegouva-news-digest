@@ -7,7 +7,7 @@
     "subtitle": "January 1, 2027",
     "meta": [
       {
-        "text": "Updated 2027-01-01 · 14:15 CET"
+        "text": "Updated 2027-01-01 · 18:15 CET"
       }
     ]
   },
@@ -16,21 +16,21 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories shaping New Year's Day, Friday, Jan 1, 2027, updated at 14:15 CET.",
+      "subtitle": "Six stories shaping New Year's Day, Friday, Jan 1, 2027, updated at 18:15 CET.",
       "tile_layout": "direct",
       "tiles": [
         {
-          "status": "live",
+          "status": "scheduled",
           "label": "Iran & Hormuz",
-          "title": "Iranian naval forces report four tankers hit by mines around Hormuz as Tehran prepares six-nation talks",
-          "text": "Iranian naval forces said four oil tankers exploded after hitting mines around the Strait of Hormuz, three east of the strait and one north of Oman's Ghanam Island. Al Jazeera attributed the account to Iran's navy and did not cite independent confirmation. Foreign Ministry spokesman Esmaeil Baghaei said the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran this week for regional security talks; he did not give a date. Trump said there was 'nothing imminent' planned against Iran, while Foreign Minister Abbas Araghchi said Iranian forces were 'locked and loaded'.",
+          "title": "Tehran to host six-nation talks on Sunday as Iran reports four tankers hit near Hormuz",
+          "text": "Iranian naval forces said four oil tankers exploded after hitting mines around the Strait of Hormuz, three east of the strait and one north of Oman's Ghanam Island. Al Jazeera attributed the account to Iran's navy and did not cite independent confirmation. Foreign Ministry spokesman Esmaeil Baghaei said the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran; Iran's state broadcaster IRIB said the meeting was scheduled for Sunday. Trump said there was 'nothing imminent' planned against Iran, while Foreign Minister Abbas Araghchi said Iranian forces were 'locked and loaded'.",
           "links": [
             {
               "label": "Al Jazeera · live blog · Jan 1",
               "href": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
             },
             {
-              "label": "Al Jazeera · six-nation talks · Jan 1",
+              "label": "Al Jazeera · Tehran talks · Jan 1",
               "href": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
             },
             {
@@ -47,16 +47,16 @@
         {
           "status": "live",
           "label": "Kashmir avalanche",
-          "title": "Kashmir avalanche death toll passes 40 as rescuers open route to buried village",
-          "text": "Local officials said more than 40 people were killed and dozens were still missing after an avalanche buried homes in GG Sheikh village in Gurez, Indian-administered Kashmir. A federal minister had earlier put the toll at 65 feared dead. The army said it had opened a route to the village and more than 100 people had been evacuated, but heavy snow and poor weather kept helicopters from landing. Chief Minister Omar Abdullah visited Bandipora on Friday afternoon, and residents protested outside the district headquarters over alleged official lapses.",
+          "title": "Kashmir avalanche death toll passes 40 as rescuers reach buried village",
+          "text": "Local officials said more than 40 people were killed and dozens were still missing after an avalanche buried homes in GG Sheikh village in Gurez, Indian-administered Kashmir. Federal minister Jitendra Singh said at least 65 people had been killed, and Reuters reported that 41 bodies had been recovered by Friday and 13 people were believed trapped. The army said it had opened a route to the village, and the air force evacuated 81 people by helicopter on Friday morning, while poor weather kept other helicopters from landing. Chief Minister Omar Abdullah visited Bandipora, and residents protested outside the district headquarters over alleged official lapses.",
           "links": [
             {
               "label": "BBC · Kashmir · Jan 1",
               "href": "https://www.bbc.com/news/articles/cw0778394981o"
             },
             {
-              "label": "Guardian · Kashmir · Dec 31",
-              "href": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+              "label": "Guardian · Kashmir rescue · Jan 1",
+              "href": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
             },
             {
               "label": "Al Jazeera · Kashmir · Dec 31",
@@ -72,12 +72,16 @@
         {
           "status": "live",
           "label": "Gaza strikes",
-          "title": "Israeli strikes kill at least 13 Palestinians in Gaza, rescuers say",
-          "text": "Gaza's Civil Defence service said seven people, including two children, were killed by Israeli shelling on a home in Gaza City, and two others, including a woman, died in a drone strike in Deir al-Balah. Al Jazeera later reported the toll had risen to 15, including three killed in a drone strike on a vehicle in Nuseirat and a man shot in Jabalia. The Israeli military said it carried out two strikes against 'terrorists' without giving details.",
+          "title": "Israeli strikes kill at least 18 Palestinians in Gaza, medics say",
+          "text": "Israeli air strikes and artillery killed at least 18 Palestinians in Gaza on New Year's Day, medical sources and witnesses told the BBC and the Guardian. Seven members of one family, including two children aged five and 14 and a 37-year-old woman, were killed in shelling on a home in Gaza City minutes after 2027 began. Al Jazeera reported 17 deaths. The Israeli military said it struck 'terrorists' in al-Tuffah, Jabalia and Zawayda without giving details. In the West Bank, settlers rioted as forces dismantled the Tel Talpiot outpost near Nablus.",
           "links": [
             {
               "label": "BBC · Gaza · Jan 1",
               "href": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+            },
+            {
+              "label": "Guardian · Gaza · Jan 1",
+              "href": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
             },
             {
               "label": "Al Jazeera · Gaza · Jan 1",
@@ -119,19 +123,19 @@
           "status": "live",
           "label": "Cuba fallout",
           "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave",
-          "text": "Cuba's 95-year-old former president Raúl Castro said his country would 'overcome all obstacles' in his first comments since Monday's US strike on a Havana naval yard. Speaking to reporters on Thursday night, Trump said he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table. Trump also told NBC News the US was working to get stranded Americans home. Iran denied sending military aid to Cuba, and US officials told CBS News a CIA assessment found Cuban-made drones could not reach the US mainland.",
+          "text": "Cuba's 95-year-old former president Raúl Castro said his country would 'overcome all obstacles' in his first comments since Monday's US strike on a Havana naval yard. Speaking to reporters on Thursday night, Trump said he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table. A declassified US intelligence assessment released on Friday said Cuba relies heavily on China to develop military drone systems. Iran denied sending military aid to Cuba, and US officials told CBS News a CIA assessment found Cuban-made drones could not reach the US mainland.",
           "links": [
             {
               "label": "BBC · Cuba · Jan 1",
               "href": "https://www.bbc.com/news/articles/c6d99l5721g3o"
             },
             {
-              "label": "Guardian · stranded Americans · Dec 31",
-              "href": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
-            },
-            {
               "label": "CNN · CIA assessment · Dec 30",
               "href": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump"
+            },
+            {
+              "label": "CNBC · Cuba drones · Jan 1",
+              "href": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
             }
           ],
           "image": {
@@ -169,7 +173,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated January 1, 2027 at 14:15 CET.",
+      "strong": "Updated January 1, 2027 at 18:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -185,7 +189,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 14:15 CET on Jan 1. Claims by governments, officials and parties to conflicts are attributed to them. Facts are included where a primary document or independent outlets support them. Casualty counts and intelligence claims that are disputed or still changing are marked as claims where confirmation is pending.",
+          "text": "The five stories shaping the global picture at 18:15 CET on Jan 1. Claims by governments, officials and parties to conflicts are attributed to them. Facts are included where a primary document or independent outlets support them. Casualty counts and intelligence claims that are disputed or still changing are marked as claims where confirmation is pending.",
           "variant": "topic-note"
         },
         {
@@ -199,12 +203,12 @@
             },
             {
               "value": "40+",
-              "label": "People killed in the avalanche that buried GG Sheikh village in Gurez, Indian-administered Kashmir, local officials said on Jan 1. Dozens were still missing, more than 100 people had been evacuated and a federal minister had earlier put the toll at 65 feared dead. ([BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o))",
+              "label": "People killed in the avalanche that buried GG Sheikh village in Gurez, Indian-administered Kashmir, local officials said on Jan 1. A federal minister, Jitendra Singh, said at least 65 people had been killed; Reuters reported 41 bodies recovered by Friday and 13 people believed trapped, while more than 100 people had been evacuated. ([BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o) · [Guardian · Kashmir rescue · Jan 1](https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir))",
               "tone": "down"
             },
             {
-              "value": "13",
-              "label": "Palestinians killed in Israeli attacks in Gaza on Jan 1, according to rescuers cited by the BBC. Al Jazeera later reported the toll had risen to 15, including seven people from one family killed in Gaza City before midnight. ([BBC · Gaza · Jan 1](https://www.bbc.com/news/articles/cmzxx0gyj8k0o) · [Al Jazeera · Gaza · Jan 1](https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children))",
+              "value": "18",
+              "label": "Palestinians killed in Israeli attacks in Gaza on Jan 1, medical sources and witnesses told the BBC and the Guardian. Al Jazeera reported 17 deaths, including seven members of one family killed in Gaza City minutes after midnight. ([BBC · Gaza · Jan 1](https://www.bbc.com/news/articles/cmzxx0gyj8k0o) · [Guardian · Gaza · Jan 1](https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank))",
               "tone": "down"
             },
             {
@@ -227,7 +231,7 @@
                 "text": "Iran & Hormuz"
               },
               "rank": "01",
-              "title": "Iranian naval forces report four tankers hit by mines near Hormuz as Tehran prepares six-nation talks",
+              "title": "Tehran to host six-nation talks on Sunday as Iran reports four tankers hit near Hormuz",
               "meta": "Al Jazeera · BBC · CNBC · Jan 1",
               "blocks": [
                 {
@@ -246,7 +250,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Iran's Foreign Ministry spokesman Esmaeil Baghaei said the foreign ministers of Turkiye, Pakistan, Egypt, Saudi Arabia and Qatar are expected to travel to Tehran this week for talks on regional security and trust. He did not specify a date. Al Jazeera's Sinem Koseoglu reported from Tehran that Iran wants to break the deadlock and set up a regional security mechanism. Qatar's emir spoke by phone with Trump on Thursday about de-escalation and freedom of navigation. CNBC reported that analysts expect a prolonged standoff: Iran wants an end to the US naval blockade and sanctions relief, while Washington wants Iran to give up its nuclear programme and its claim over the Strait of Hormuz."
+                  "text": "Iran's Foreign Ministry spokesman Esmaeil Baghaei said the foreign ministers of Turkiye, Pakistan, Egypt, Saudi Arabia and Qatar are expected to travel to Tehran. He did not give a date, but Iran's state broadcaster IRIB said the meeting was scheduled for Sunday. Baghaei said the focus would be regional security and strategies for strengthening trust and cooperation, and he said lasting security was possible only with regional participation and without what he called the destructive intervention of foreign actors. Al Jazeera's Sinem Koseoglu reported from Tehran that Iran wants to break the deadlock and set up a regional security mechanism. Qatar's emir spoke by phone with Trump on Thursday about de-escalation and freedom of navigation. CNBC reported that analysts expect a prolonged standoff: Iran wants an end to the US naval blockade and sanctions relief, while Washington wants Iran to give up its nuclear programme and its claim over the Strait of Hormuz."
                 },
                 {
                   "type": "fact_chips",
@@ -254,7 +258,7 @@
                     "**Iranian naval forces said four tankers exploded after hitting mines around Hormuz**, three east of the strait and one north of Oman's Ghanam Island",
                     "**Trump said there was 'nothing imminent' planned against Iran** and accused Tehran of 'misbehaving'",
                     "**Araghchi said Iran's forces were 'locked and loaded'** and warned of an 'immediate and unlimited' response to any aggression",
-                    "**Foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran** this week, Iran's Foreign Ministry said"
+                    "**Foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran on Sunday**, Iran's state broadcaster IRIB said"
                   ]
                 },
                 {
@@ -265,7 +269,7 @@
                       "href": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
                     },
                     {
-                      "label": "Al Jazeera · six-nation talks · Jan 1",
+                      "label": "Al Jazeera · Tehran talks · Jan 1",
                       "href": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
                     },
                     {
@@ -290,7 +294,7 @@
                 "text": "Kashmir avalanche"
               },
               "rank": "02",
-              "title": "Kashmir avalanche death toll passes 40 as rescuers open route to buried village",
+              "title": "Kashmir avalanche death toll passes 40 as rescuers reach buried village",
               "meta": "BBC · Guardian · Al Jazeera · Dec 31–Jan 1",
               "blocks": [
                 {
@@ -301,22 +305,22 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Local officials said more than 40 people had been killed and dozens were still missing on Jan 1, a day after rescuers reached GG Sheikh village in the Gurez valley of Indian-administered Kashmir. The avalanche buried homes in the remote village. A federal minister, Jitendra Singh, had earlier put the number at 65 feared dead, saying bad weather was impeding the recovery of bodies. Officials said the toll was expected to rise."
+                  "text": "Local officials said more than 40 people had been killed and dozens were still missing on Jan 1, a day after rescuers reached GG Sheikh village in the Gurez valley of Indian-administered Kashmir. The avalanche buried homes in the remote village. Federal minister Jitendra Singh said on Thursday that at least 65 people had been killed. Reuters reported that 41 bodies had been recovered by Friday and that 13 people were still believed to be trapped under the snow. Officials said the toll was expected to rise."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The army said it had opened a route to the village, which lies close to the Line of Control, and had evacuated more than 100 people. More than two dozen people were still missing. Heavy snowfall and blocked roads slowed the search, and poor weather prevented helicopters from landing. Police tried to move injured people to a helipad in Usangam for flights to a hospital in Bandipora."
+                  "text": "The army said it had opened a route to the village, which lies close to the Line of Control. The Indian Air Force evacuated 81 people from Gurez by helicopter on Friday morning, and seven injured people, including a child, were airlifted from GG Sheikh village to Srinagar, an army official told Reuters. Heavy snowfall and blocked roads slowed the search, and poor weather prevented other helicopters from landing."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Chief Minister Omar Abdullah reached Bandipora on Friday afternoon and met families of those killed and injured. He said the priority was to rescue as many people as possible, but that the weather had not been favourable. Residents gathered outside the district headquarters to protest, alleging official lapses; the government had not commented. Some people from neighbouring villages told the BBC the avalanche hit on Dec 27, though regional authorities have not confirmed the date. At least 23 people, including four Indian soldiers, died in earlier weather-related incidents across Jammu and Kashmir and Ladakh, and more than 1,000 tourists were evacuated from Sonamarg."
+                  "text": "Chief Minister Omar Abdullah reached Bandipora on Friday afternoon and met families of those killed and injured. He said the priority was to rescue as many people as possible, but that the weather had not been favourable. Residents gathered outside the district headquarters to protest, alleging official lapses; the government had not commented. Some people from neighbouring villages told the BBC the avalanche hit on Dec 27, though regional authorities have not confirmed the date. Police also said a separate avalanche in Abdulahan village, about 10 kilometres away in Gurez, killed at least 13 people. At least 23 people, including four Indian soldiers, died in earlier weather-related incidents across Jammu and Kashmir and Ladakh, and more than 1,000 tourists were evacuated from Sonamarg."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
                     "**More than 40 people were killed and dozens were missing**, local officials said on Jan 1",
-                    "**A federal minister had earlier put the toll at 65 feared dead** while bad weather slowed recovery",
-                    "**The army opened a route to GG Sheikh village and more than 100 people were evacuated**",
+                    "**Federal minister Jitendra Singh said at least 65 people had been killed**; Reuters reported 41 bodies recovered by Friday and 13 people believed trapped",
+                    "**The army opened a route to GG Sheikh village and the air force evacuated 81 people by helicopter Friday morning**",
                     "**Residents in Bandipora protested over alleged official lapses**; the government had not commented"
                   ]
                 },
@@ -326,6 +330,10 @@
                     {
                       "label": "BBC · Kashmir · Jan 1",
                       "href": "https://www.bbc.com/news/articles/cw0778394981o"
+                    },
+                    {
+                      "label": "Guardian · Kashmir rescue · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
                     },
                     {
                       "label": "Guardian · Kashmir · Dec 31",
@@ -348,8 +356,8 @@
               "kicker": {
                 "text": "Gaza strikes"
               },
-              "title": "Israeli strikes kill at least 13 Palestinians in Gaza, rescuers say",
-              "meta": "BBC · Al Jazeera · Jan 1",
+              "title": "Israeli strikes kill at least 18 Palestinians in Gaza, medics say",
+              "meta": "BBC · Guardian · Al Jazeera · Jan 1",
               "blocks": [
                 {
                   "type": "image",
@@ -359,22 +367,22 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Israeli attacks killed at least 13 Palestinians in Gaza on New Year's Day, rescuers said. The Civil Defence service, which operates under the Hamas-led government, said seven people, including two children, were killed by Israeli shelling on a home in Gaza City, and two others, including a woman, died in an Israeli drone strike in Deir al-Balah. The Israeli military said it carried out two strikes against 'terrorists' but did not give details."
+                  "text": "Israeli air strikes and artillery killed at least 18 Palestinians in Gaza on New Year's Day, medical sources and witnesses told the BBC and the Guardian. Seven members of one family were killed in shelling on a home in Gaza City minutes after midnight, relatives and witnesses said. Officials at al-Shifa Hospital said the victims included two children aged five and 14 and a 37-year-old woman. The Israeli military said it carried out strikes against 'terrorists' in al-Tuffah, Jabalia and Zawayda without giving details."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Al Jazeera later reported that the toll had risen to 15. It said three people were killed in a drone strike on a vehicle in the southern part of the Nuseirat refugee camp, a Palestinian was shot dead in Jabalia, and the son of the mayor of Deir al-Balah was killed in a drone strike on another vehicle. Al Jazeera said seven people from the same family, including two children, were killed in artillery shelling in the Tuffah neighbourhood of Gaza City shortly before midnight. Al-Shifa Hospital said the children killed there were aged four and 15."
+                  "text": "Al Jazeera reported at least 17 deaths. It said two people were killed in Deir al-Balah, three died when a vehicle belonging to the Coastal Municipalities Water Utility was struck in the al-Sawarah area west of al-Zawayda, a Palestinian was killed near Anwar Aziz Square in Jabalia refugee camp, and another died when a vehicle was hit in an attack targeting the son of Deir al-Balah's mayor. The BBC reported that two Palestinians were killed in an attack in Deir al-Balah."
                 },
                 {
                   "type": "paragraph",
-                  "text": "There have been near-daily Israeli attacks since Prime Minister Gadi Eisenkot took office in December vowing to end Hamas rule. Gaza's health ministry said on Tuesday that more than 75,000 Palestinians, mostly civilians, had been killed since the war began after the October 7, 2023 Hamas attack on Israel. Al Jazeera reported that 1,866 Palestinians had been killed since the October 2025 ceasefire took effect. The US plan has largely stalled for 14 months, with Hamas's disarmament a key sticking point."
+                  "text": "There have been near-daily Israeli attacks since Prime Minister Gadi Eisenkot took office in December vowing to end Hamas rule. Gaza's health ministry said more than 75,000 Palestinians, mostly civilians, had been killed since the war began after the October 7, 2023 Hamas attack on Israel. The BBC said more than 1,800 Palestinians had been killed since the October 2025 ceasefire came into force. In the occupied West Bank, hundreds of Israeli settlers rioted on Friday after security forces moved to dismantle the unauthorised Tel Talpiot outpost near Nablus, the Guardian reported."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**At least 13 Palestinians were killed in Israeli attacks on Jan 1**, rescuers said; Al Jazeera later put the toll at 15",
-                    "**Seven people from one family, including two children, were killed in Gaza City** shortly before midnight, Al Jazeera reported",
-                    "**The Israeli military said it struck 'terrorists' in two areas** without giving further details",
+                    "**At least 18 Palestinians were killed in Israeli attacks on Jan 1**, medics and witnesses said; Al Jazeera reported 17",
+                    "**Seven members of one family, including two children aged five and 14, were killed in Gaza City** minutes after midnight",
+                    "**The Israeli military said it struck 'terrorists' in al-Tuffah, Jabalia and Zawayda** without giving further details",
                     "**Gaza's health ministry says more than 75,000 people have been killed** since the war began"
                   ]
                 },
@@ -384,6 +392,10 @@
                     {
                       "label": "BBC · Gaza · Jan 1",
                       "href": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+                    },
+                    {
+                      "label": "Guardian · Gaza · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
                     },
                     {
                       "label": "Al Jazeera · Gaza · Jan 1",
@@ -467,7 +479,7 @@
                 "text": "Cuba fallout"
               },
               "rank": "05",
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as US says Cuba relies on China for drones",
               "meta": "BBC · Guardian · CNN · Dec 30–Jan 1",
               "blocks": [
                 {
@@ -489,12 +501,16 @@
                   "text": "Two US officials told CBS News, the BBC's US partner, that a CIA assessment found Cuban-made drones could not reach the US mainland. The CIA said it had compiled numerous intelligence products for Congress on Cuba's drone capabilities and criticised leaks of intelligence assessments. Iran denied sending military aid to Cuba after Trump suggested Tehran may have provided Havana with 'new technology'. Foreign Ministry spokesman Esmaeil Baqaei called the claim 'absolutely a lie'. Cuban President Miguel Díaz-Canel called for 'respectful, serious and responsible dialogue' and denied that Cuba had sought offensive weapons."
                 },
                 {
+                  "type": "paragraph",
+                  "text": "On Friday, a declassified US intelligence assessment said Cuba relies heavily on China to develop military drone systems, with Russia and other partners supplying specialised components, training and technical support. A memo signed by CIA Director John Ratcliffe and national intelligence director Jay Clayton was sent to lawmakers. Lázaro Hernández, director of the Granma military-industrial complex hit on Monday, confirmed the authenticity of drone photos released by the US and said the drones were intended strictly for defensive purposes."
+                },
+                {
                   "type": "fact_chips",
                   "items": [
                     "**Raúl Castro said Cuba would 'overcome all obstacles'** in his first comments since Monday's US strike",
                     "**Trump said he expected the Castro family 'would be leaving' Cuba** and that 'all options' remained on the table",
                     "**US officials told CBS News a CIA assessment found Cuban-made drones could not reach the US mainland**, and the CIA criticised leaks",
-                    "**Iran denied sending military aid to Cuba**, calling the claim 'absolutely a lie'; Díaz-Canel called for dialogue"
+                    "**A declassified US assessment said Cuba relies heavily on China for military drone systems**; Cuba said its drones were for defence"
                   ]
                 },
                 {
@@ -513,8 +529,8 @@
                       "href": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump"
                     },
                     {
-                      "label": "Guardian · Communist Control Act · Jan 1",
-                      "href": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+                      "label": "CNBC · Cuba drones · Jan 1",
+                      "href": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
                     }
                   ]
                 }
@@ -537,7 +553,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels are from the final 2026 session on Dec 31. US markets are closed on Jan 1, and this edition does not report Jan 1 closing prices. Closing figures came from CNBC's market report updated at 19:28 ET on Dec 31 (01:28 CET on Jan 1), with additional commodity, bond and policy details from CNBC and other linked sources as noted. Figures are attributed to their sources. Market information only, not investment advice.",
+          "text": "Market levels are from the final 2026 session on Dec 31, compiled at 18:15 CET on Jan 1. US markets are closed on Jan 1, and this edition does not report Jan 1 closing prices. Closing figures came from CNBC's market report updated at 19:28 ET on Dec 31 (01:28 CET on Jan 1), with additional commodity, bond and policy details from CNBC and other linked sources as noted. Figures are attributed to their sources. Market information only, not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -1174,13 +1190,67 @@
         },
         {
           "type": "paragraph",
-          "text": "AI coverage at 14:15 CET on Jan 1. Company claims and benchmark results are attributed to the companies that published them and are not treated as independent findings. New York's RAISE Act took effect on Jan 1, and Anthropic confirmed it had shared Claude chat titles with a fraud-prevention vendor. Coverage of the Gemini intrusion and Anthropic's security response is separated from speculation about what was taken. Older items from the last seven days are marked as context.",
+          "text": "AI coverage at 18:15 CET on Jan 1. Company claims and benchmark results are attributed to the companies that published them and are not treated as independent findings. China published an 81-article draft AI law on New Year's Eve, and Anthropic said it 'unintentionally' sent Claude chat titles and limited mobile location data to a fraud-prevention vendor. New York's RAISE Act took effect on Jan 1. Coverage of the Gemini intrusion and Anthropic's security response is separated from speculation about what was taken. Older items from the last seven days are marked as context.",
           "variant": "topic-note"
         },
         {
           "type": "cards",
           "layout": "two",
           "items": [
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "China AI law"
+              },
+              "title": "China proposes 81-article AI law giving Beijing power to shut down runaway models",
+              "meta": "Guardian · The Verge · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "Visitors walk past an 'AI Zone' floor sign at a technology expo exhibition hall in China.",
+                  "caption": "Guardian · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "China published an 81-article draft AI law on New Year's Eve that would give Beijing powers to interrupt or shut down AI systems that escape control or cause casualties, the Guardian reported. The draft aims to 'ensure that AI is people-centred, is a force for good and benefits humanity' and would apply to all AI systems provided or used in China."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The draft covers extreme risks including models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. It allows state oversight through site inspections, technical testing, orders for reports and public explanations. It relies on companies' self-assessment of whether their safeguards are effective and sets fines for companies and staff, but does not require independent experts to test new models before release. The Guardian noted it stops short of the mandatory pre-deployment testing and independent evaluation called for by a 22-country initiative and by Anthropic chief executive Dario Amodei."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Guardian said the law appears likely to pass in 2027, with a second reading possible as early as April and a final reading two to four months later. Dean Ball, a former Trump administration AI adviser now at OpenAI, said China's move created a chance to 'coordinate across borders'. The Verge reported that the draft would also let China take countermeasures against other countries' 'discriminatory' AI restrictions."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**China's draft AI law has 81 articles** and would apply to all AI systems provided or used in the country",
+                    "**It covers extreme risks including loss of human control, biological and nuclear weapons and autonomous cyberattacks**",
+                    "**Officials could interrupt systems and cut off users during major safety incidents**, while companies would self-assess safeguards",
+                    "**The Guardian said the law appears likely to pass in 2027**, with a second reading possible as early as April"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · China AI law · Jan 1",
+                      "href": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+                    },
+                    {
+                      "label": "The Verge · China AI rules · Jan 1",
+                      "href": "https://www.theverge.com/ai-artificial-intelligence/1063977/china-drafts-rules-to-address-extreme-risks-posed-by-ai"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "card",
               "classes": [
@@ -1240,8 +1310,8 @@
               "kicker": {
                 "text": "Anthropic privacy"
               },
-              "title": "Anthropic says it shared Claude chat titles with fraud vendor Sift for two and a half years",
-              "meta": "The Hacker News · Jan 1",
+              "title": "Anthropic says it 'unintentionally' sent Claude chat titles and location data to Sift for more than two years",
+              "meta": "The Hacker News · The Verge · Jan 1",
               "blocks": [
                 {
                   "type": "image",
@@ -1271,7 +1341,7 @@
                     "**Anthropic said it unintentionally sent chat, project and artifact titles to Sift for more than two years**",
                     "**Some page addresses and, in limited cases, mobile location data were also shared**, Anthropic said",
                     "**The company said full conversations were not shared** and that Sift does not train models on the title data",
-                    "**Anthropic's CTO apologised** and said the company would publish privacy principles and audit its data collection"
+                    "**Anthropic's CTO Rahul Patil said the company found 'some mistakes'** and would publish privacy principles and audit its data collection"
                   ]
                 },
                 {
@@ -1280,6 +1350,10 @@
                     {
                       "label": "The Hacker News · Anthropic and Sift · Jan 1",
                       "href": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+                    },
+                    {
+                      "label": "The Verge · Anthropic and Sift · Jan 1",
+                      "href": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
                     },
                     {
                       "label": "Anthropic · support notice",
@@ -1593,7 +1667,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Developer tooling, platform and security news at 14:15 CET on Jan 1. Company reports and project claims are attributed to them. ProjectDiscovery's disclosure that its own AI agents pushed malicious code into Nuclei templates is the leading new item; older items from the last seven days are marked as context where they still matter.",
+          "text": "Developer tooling, platform and security news at 18:15 CET on Jan 1. Company reports and project claims are attributed to them. ProjectDiscovery's disclosure that its own AI agents pushed malicious code into Nuclei templates leads the section, followed by InfoQ reports on agent trajectory formats, device sandboxes and AI-assisted engineering practice. Older items from the last seven days are marked as context where they still matter.",
           "variant": "topic-note"
         },
         {
@@ -1703,6 +1777,156 @@
                     {
                       "label": "JFrog · research report",
                       "href": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "ATIF v2.0"
+              },
+              "title": "Google and Harbor release ATIF v2.0 to record AI agent runs across harnesses",
+              "meta": "InfoQ · Dec 31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg",
+                  "alt": "InfoQ header graphic for ATIF v2.0, the Agent Trajectory Interchange Format.",
+                  "caption": "InfoQ · Dec 31"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Google and the Harbor project co-authored version 2.0 of the Agent Trajectory Interchange Format (ATIF), an open specification for recording AI agent runs, InfoQ reported. Google chose to extend ATIF rather than open-source a format it had built internally. The release, published Dec 18, adds append-only event streaming, normalised tool calls and linked subagent and retry histories, while alignment with OpenTelemetry remains in progress."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "ATIF v1 stored a run as one JSON document of completed turns. In v2.0, a harness appends one JSON line per event while the agent works, and a deterministic consolidation pass folds those events into ordered steps. Each tool call sits in a single Action record with output, timing and error status, and an optional canonical overlay maps equivalent tools such as Bash and exec_command to shell_command. Subagents, retries, rewinds and forks become sibling trajectories linked by parent IDs, and large outputs can be reduced to an inline preview with full content stored by hash."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Support is still catching up. Of 40 agents Harbor listed as producing ATIF at the end of December, only Claude Code, Codex CLI and Antigravity CLI had native logs converted directly to v2.0. Harbor's transition plan calls for writing both versions where adapters exist and defaulting to v2.0 from April 1, 2027. Google is using ATIF v2.0 in alpha releases of Agents CLI 2.0 and Agent Command Center, and NVIDIA says it is aligning its NeMo Relay format with ATIF."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**ATIF v2.0 is an open format for recording AI agent prompts, replies, tool calls and tool results**",
+                    "**It adds append-only event streaming, normalised tool calls and linked subagent histories**",
+                    "**Only Claude Code, Codex CLI and Antigravity CLI had native logs converted directly to v2.0 at the end of December**",
+                    "**Harbor plans to default to v2.0 from April 1, 2027**, and alignment with OpenTelemetry is still being worked out"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · ATIF v2.0 · Dec 31",
+                      "href": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "TestMu Embody"
+              },
+              "title": "TestMu AI launches Embody sandbox giving agents real devices and desktops over MCP",
+              "meta": "InfoQ · Dec 31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg",
+                  "alt": "InfoQ header graphic for TestMu AI's Embody sandbox.",
+                  "caption": "InfoQ · Dec 31"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "TestMu AI introduced Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, and macOS and Linux desktops through a single Model Context Protocol connection, InfoQ reported. Agents can lease machines, interact with their screens, execute commands, install applications and release the environment when they finish."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Embody offers six machine types through one hosted MCP server: Linux desktops, macOS virtual machines, real iPhones, real Android devices, iOS simulators and Android emulators. InfoQ reported that it works with existing agent frameworks including Claude Code, Codex and Cursor, and uses a lifecycle in which an agent requests a machine with lease_create, inspects the screen with look, acts with act, waits with wait_for and releases the session with lease_release."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Each session runs in an isolated environment that is wiped on release, and authentication uses browser-based OAuth. Machines have internet access rather than internal corporate networks, and usage is billed by machine time. Real devices come from a shared pool, so availability can depend on demand. InfoQ noted that access to a device does not by itself guarantee adequate testing; agents still need clear objectives, assertions, representative data and acceptance criteria. BrowserStack and Sauce Labs offer competing MCP connections to device and browser infrastructure."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Embody gives agents access to real iOS and Android devices, simulators, emulators and macOS or Linux desktops**",
+                    "**It connects through one hosted MCP server** and works with Claude Code, Codex and Cursor",
+                    "**Sessions are isolated, wiped on release and billed by machine time**; real devices are drawn from a shared pool",
+                    "**InfoQ noted that device access does not guarantee good testing**; agents still need clear objectives and assertions"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · TestMu Embody · Dec 31",
+                      "href": "https://www.infoq.com/news/2026/12/testmu-ai-embody/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "analysis-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AI engineering"
+              },
+              "title": "Software engineers shift focus to delivery systems as AI agents write more code",
+              "meta": "InfoQ · Dec 31",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://res.infoq.com/news/2026/12/AI-work-software-engineer/en/headerimage/header-1798453493619.jpg",
+                  "alt": "InfoQ header graphic for a report on how AI changes software engineering work.",
+                  "caption": "InfoQ · Dec 31"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Software engineers remain responsible for the code they ship even as AI agents take on more implementation work, Emilie Schario said in a keynote at the Compass AI & Tech Summit, InfoQ reported. She argued that the best engineer in the room acts as a force multiplier: they create clarity, reduce risk, unblock others and make good judgment reusable. With code generation now abundant, she said teams need to design a delivery system that reliably turns intent into outcomes, and she described an approach of building an idea and letting the team decide whether to merge the pull request."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Schario divided feature work between human judgment and agent execution. Engineers decide the API contract, service boundaries, acceptance criteria and risk trade-offs; agents handle test updates, documentation, branching and implementation. She proposed tiered review: low-risk changes auto-approved after deterministic checks, medium-risk changes reviewed by AI plus a targeted human check, and high-risk changes requiring specialist approval. She also told InfoQ that teams should start with their last shipped change, measure time spent waiting for review, testing and release, turn acceptance criteria into tests, and track changes through production and rollback."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "InfoQ reported that Schario said ownership stays with engineers because they are the ones paged when something breaks. Agents need a job that can be described and a result that can be checked. In her example of adding retries to a background job, the engineer decides which failures are safe to retry and what should happen if the job runs twice, while the agent can implement the change, update the docs and write tests for both cases. If retrying could send a customer the same email twice, she said that decision should go back to the engineer."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Emilie Schario said engineers remain owners of the software they ship with AI**",
+                    "**She proposed auto-approving low-risk changes after deterministic checks**, with AI plus targeted human review for medium risk and specialist review for high risk",
+                    "**Human judgment covers API contracts, service boundaries, acceptance criteria and risk decisions**; agents handle implementation, tests, docs and branching",
+                    "**Agents need a describable job and a checkable result**, and engineers should track changes through production and rollback"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "InfoQ · AI and software engineers · Dec 31",
+                      "href": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/"
                     }
                   ]
                 }
@@ -1995,7 +2219,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, climate and other global-shaping stories at 14:15 CET on Jan 1. Government and militant claims are attributed to the sources reporting them. The Ukraine analysis is based on AFP's review of Institute for the Study of War data up to Dec 30. The New Year roundup covers celebrations through Jan 1, and the storm items cover warnings in effect on New Year's Day.",
+          "text": "Diplomacy, conflict, climate and other global-shaping stories at 18:15 CET on Jan 1. Government, militant and company claims are attributed to the sources reporting them. The Ukraine analysis uses AFP's review of Institute for the Study of War data up to Dec 30. The New Year roundup covers celebrations through Jan 1, and storm items cover warnings in effect on New Year's Day, including a tornado warning for Los Angeles County and new ice warnings after Storm Eric.",
           "variant": "topic-note"
         },
         {
@@ -2013,8 +2237,8 @@
               "tone": "warn"
             },
             {
-              "value": "23",
-              "label": "Pakistani soldiers killed alongside 45 fighters in clashes in Balochistan and Khyber Pakhtunkhwa, the military said on Dec 31. Eighteen soldiers died when fighters using armed quadcopters attacked a post near Noshki, in Balochistan. Pakistan's president condemned the attack and alleged foreign sponsorship. ([Al Jazeera · Pakistan · Dec 31](https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces))",
+              "value": "6",
+              "label": "Civilians killed during Ukraine's 48-hour New Year ceasefire, Ukraine's army said on Jan 1, with 15 injured and more than 5,000 violations recorded. Russia's defence ministry accused Kyiv of breaches, and the US European Command said no long-range strikes were recorded before the truce was due to end at 21:01 GMT. ([Guardian · Ukraine · Jan 1](https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine) · [Al Jazeera · Ukraine · Jan 1](https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia))",
               "tone": "down"
             },
             {
@@ -2037,13 +2261,13 @@
               "kicker": {
                 "text": "Ukraine war"
               },
-              "title": "Russia and Ukraine swap 700 prisoners as New Year ceasefire largely holds despite violations",
-              "meta": "BBC · Guardian · ISW data · Jan 1",
+              "title": "Russia violated New Year ceasefire killing six, Ukraine says as truce nears end",
+              "meta": "Guardian · BBC · Al Jazeera · Jan 1",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://i.guim.co.uk/img/media/f4e54bfe3a0436ed25d79eece732cb3c2e345c97/0_0_6925_4617/master/6925.jpg?width=1200&dpr=1&s=none&crop=none",
-                  "alt": "Ukrainian soldiers fire at Russian strike drones in the Dnipropetrovsk region, Ukraine.",
+                  "src": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "Volodymyr Zelenskyy stands in front of ornate, softly lit columns, addressing the nation.",
                   "caption": "Guardian · Jan 1"
                 },
                 {
@@ -2052,24 +2276,32 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "A 48-hour New Year ceasefire took effect at 23:00 on Wednesday (21:00 GMT) and was due to last until the evening of Jan 1. It appeared to be largely holding despite claims of violations from both sides. The mayor of Kharkiv said a drone attack killed a 16-year-old boy and injured two other people; Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the truce began. Russia accused Kyiv of hundreds of violations along the front line but said that overall the intensity of fire had decreased. Ukraine's General Staff said Russia had carried out no missile strikes, used no aerial bombs and launched no massive drone attacks since the start of the day, while adding that violations were still being recorded."
+                  "text": "Ukraine's army said on Jan 1 that Russia had violated the 48-hour New Year ceasefire 5,276 times, with drone strikes and shelling, killing six people and injuring 15. A local official said a child died after Russian drones struck a car in the Kharkiv region. Russia's defence ministry accused Kyiv in turn of 420 ceasefire breaches, a figure it later put at 4,007, Al Jazeera reported. The US European Command confirmed activity on the contact line but said no long-range strikes were recorded, with things remaining quiet in Kyiv and other major Ukrainian cities. The truce was due to end at 21:01 GMT on Friday (23:01 in Kyiv)."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Another 700 prisoners of war were released on Thursday after American-led negotiations, completing the largest exchange so far. Before the truce, Russia's Kursk regional governor said a Ukrainian drone strike on the town of Lgov killed 23 people, including a four-year-old child, and injured 40. A large-scale Russian attack overnight into Wednesday killed one person in Kyiv and knocked out power and water for thousands. Putin and Trump discussed a possible new round of negotiations in Abu Dhabi in January. Zelensky rejected Trump's suggestion that Putin wanted to end the war, and a Kyiv International Institute of Sociology survey found 80% of Ukrainians did not believe the current talks would lead to a lasting peace, up 9% since March 2026."
+                  "text": "In his New Year's address, Zelenskyy praised Ukraine's resolve and said its homemade ballistic missile, tested in 2026, would go into mass production this year. He complained of 'treachery and injustice' after the slowing of the Starlink satellite network used by Ukraine's military. He also welcomed the return of prisoners: Moscow and Kyiv swapped 350 service personnel each on Thursday, part of an exchange that brought the total to 1,400 this week. In 2026, 3,738 Ukrainians returned from Russian captivity, he said. The Institute for the Study of War said Russian forces had made only marginal gains over 2026 at the cost of nearly half a million casualties. A third two-day ceasefire is planned around Orthodox Christmas in January."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
                     "**Russia gained less than 70 sq km in Ukraine in 2026**, its smallest annual advance since 2022, per AFP's analysis of ISW data",
-                    "**A 48-hour New Year ceasefire largely held despite violations from both sides**; Kharkiv's mayor said a drone attack killed a 16-year-old boy",
-                    "**Another 700 prisoners of war were released on Thursday** in total, the largest exchange so far",
-                    "**80% of Ukrainians do not believe the current negotiations will lead to a lasting peace**, according to a December survey"
+                    "**Ukraine said Russia violated the ceasefire 5,276 times, killing six people and injuring 15**; Moscow accused Kyiv of breaches",
+                    "**Another 700 prisoners of war were released on Thursday**, bringing this week's exchanges to 1,400; 3,738 Ukrainians returned in 2026",
+                    "**A third two-day ceasefire is planned around Orthodox Christmas in January**, after the New Year truce ended Friday evening"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
+                    {
+                      "label": "Guardian · Ukraine · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+                    },
+                    {
+                      "label": "Al Jazeera · Ukraine · Jan 1",
+                      "href": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+                    },
                     {
                       "label": "BBC · Ukraine · Jan 1",
                       "href": "https://www.bbc.com/news/articles/ckz66dxqwvqyo"
@@ -2077,10 +2309,6 @@
                     {
                       "label": "Guardian · Ukraine briefing · Jan 1",
                       "href": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
-                    },
-                    {
-                      "label": "Guardian · Ukraine · Dec 31",
-                      "href": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
                     }
                   ]
                 }
@@ -2095,8 +2323,8 @@
               "kicker": {
                 "text": "California storm"
               },
-              "title": "Tornado hits Los Angeles area as storm forces first Rose Parade postponement",
-              "meta": "BBC · Guardian · Dec 31–Jan 1",
+              "title": "Storm threatens second tornado near Los Angeles as Rose Parade is postponed",
+              "meta": "BBC · Guardian · AP · Jan 1",
               "blocks": [
                 {
                   "type": "image",
@@ -2106,22 +2334,22 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "The National Weather Service confirmed that a tornado hit Altadena, about 15 miles northeast of Los Angeles, on Thursday at speeds of at least 75 mph. It was rated F0, the lowest on the tornado scale, but such tornadoes are unusual in the Los Angeles metropolitan area. Forecasters said the worst of a powerful storm was still to come overnight and into New Year's Day."
+                  "text": "The National Weather Service issued a tornado warning for Los Angeles County on Friday, a day after confirming that a tornado hit Altadena, about 15 miles northeast of Los Angeles, at speeds of at least 75 mph. It was rated F0, the lowest on the tornado scale, but such tornadoes are unusual in the Los Angeles metropolitan area."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The weather service in Los Angeles forecast up to 8 inches of rain on coasts and valleys and up to 16 inches in foothills and mountains between Wednesday and Saturday. Three-day rainfall totals had already reached 10.44 to 12.56 inches in mountainous areas of Ventura, Los Angeles and San Luis Obispo counties. The Weather Prediction Center raised its flash flood warning to the highest level for parts of Los Angeles and surrounding areas."
+                  "text": "The weather service said heavy rain would continue through Friday evening and estimated up to 10 inches could fall in areas including Hollywood and Santa Monica, with up to 16 inches forecast for foothills and mountains between Wednesday and Saturday. A flood watch remained in effect for parts of southern California through Friday evening. Evacuation orders were in place in several neighbourhoods north of Los Angeles, including Topanga and Malibu, and mandatory evacuation orders covered more than 200 vulnerable properties, the mayor said. Flash floods, thunderstorms and severe weather threatened an area stretching about 140 miles south to San Diego."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Pasadena postponed the Rose Parade, watched by millions on New Year's Day, for the first time in its 137-year history. Organisers said it would be held on Jan 2; the Rose Bowl football game between Texas and Wake Forest was still scheduled for Friday. More than 35,000 customers were without power across California on Thursday morning, a section of the pier at Avila Beach collapsed, and the state deployed more than 1,100 personnel and 30 search and rescue teams. Several cities cancelled New Year's Eve events."
+                  "text": "Pasadena postponed the Rose Parade, watched by millions on New Year's Day, for the first time in its 137-year history; organisers said it would be held on Jan 2, while the Rose Bowl football game between Texas and Wake Forest was still scheduled for Friday. More than 35,000 customers were without power across California on Thursday morning, a section of the pier at Avila Beach collapsed, and the state deployed more than 1,100 personnel and 30 search and rescue teams. Mudslides swept down a slope in Ventura County that burned in 2024, inundating roads and properties; about a dozen homes were evacuated and no one was hurt, fire officials said."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**A tornado hit Altadena at speeds of at least 75 mph**, the National Weather Service confirmed",
-                    "**The Rose Parade was postponed for the first time in 137 years** and organisers said it would be held on Jan 2",
-                    "**Up to 8 inches of rain were forecast for coasts and valleys**, and up to 16 inches in foothills and mountains",
+                    "**The National Weather Service issued a tornado warning for Los Angeles County on Friday**, after an F0 tornado hit Altadena at 75 mph on Thursday",
+                    "**Up to 10 inches of rain were forecast for areas including Hollywood and Santa Monica**, and up to 16 inches in foothills and mountains",
+                    "**The Rose Parade was postponed for the first time in 137 years** to Jan 2; the Rose Bowl game was still scheduled for Friday",
                     "**More than 35,000 customers lost power**, and part of the Avila Beach pier collapsed into the Pacific"
                   ]
                 },
@@ -2131,6 +2359,10 @@
                     {
                       "label": "BBC · California storm · Jan 1",
                       "href": "https://www.bbc.com/news/articles/cw622g1xkmn2o"
+                    },
+                    {
+                      "label": "Guardian · California storm · Jan 1",
+                      "href": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
                     },
                     {
                       "label": "BBC · Rose Parade · Jan 1",
@@ -2153,42 +2385,292 @@
               "kicker": {
                 "text": "Storm Eric"
               },
-              "title": "Storm Eric brings snow, ice and wind warnings across the UK on New Year's Day",
+              "title": "Storm Eric brings 74mph winds to Channel Islands and new ice warnings across UK",
               "meta": "BBC · Jan 1",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
-                  "alt": "A woman in a coat and hat walks a dog through falling snow in a park.",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/3b49/live/79b977e0-05ee-11f2-a858-81abf425c28e.jpg",
+                  "alt": "A red and yellow RNLI lifeguard sign is seen at St Ouen's beach in Jersey as rough seas are seen in the distance.",
                   "caption": "BBC · Jan 1"
                 },
                 {
                   "type": "paragraph",
-                  "text": "Storm Eric brought snow, ice and strong winds to parts of the UK on New Year's Day. The Met Office issued fresh yellow warnings for ice across the UK from Friday afternoon into Saturday morning, and a separate yellow warning for snow covered east and southern England, the East and West Midlands and Wales until 15:00 GMT. It said Little Rissington in the Cotswolds had seen the most snowfall so far, at 16cm, with significant snow also in south Wales, Herefordshire and Oxfordshire."
+                  "text": "Storm Eric brought snow, ice and strong winds to parts of the UK on New Year's Day. Winds reached 74mph in Jersey, 62mph in Guernsey, 60mph in Cornwall and 55mph in Devon. The Met Office issued a yellow warning for ice across most of Devon and eastern Cornwall from 17:00 Friday until 11:00 GMT on Saturday, and said wintry showers and icy surfaces were likely to cause some disruption. Jersey Met issued an orange warning for wind in the Channel Islands shipping area after an earlier red warning was lifted."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The new ice warnings were due to start at 16:00 for northern and central Scotland, at 17:00 for parts of the east coast of England, Wales, north-west and south-west England and the West Midlands, and at 18:00 for Northern Ireland. All were due to end at 11:00 GMT on Saturday. Racing at Cheltenham's New Year's Day meeting was abandoned because of heavy rain. The UK Health Security Agency warned of health risks for vulnerable people, with amber and yellow cold health alerts in England until Jan 4."
+                  "text": "Guernsey Airport remained closed until 14:00 GMT because wind conditions were forecast to exceed safe operating limits for aircraft, Guernsey Ports said. Several flights were cancelled at Jersey Airport and others were rescheduled. In Devon, the coastguard called off an 'extensive search' for a swimmer spotted about 200 metres out to sea near Paignton Pier. The New Year's Day Dip and Sip at Bude Sea Pool in Cornwall was among the cancelled events, and the National Trust's Godolphin site closed because of a dangerous tree on its visitor route."
                 },
                 {
                   "type": "paragraph",
-                  "text": "The RAC asked drivers to consider whether their journeys were necessary, especially in rural areas where roads might not have been gritted. Traffic Wales said the A465 from Herefordshire to Llandarcy was covered in heavy snow, and traffic on the A483 between Sugarloaf and Builth Wells was also affected. The cold start followed energy bill rises of 26% for millions of households in England, Scotland and Wales after Ofgem's new price cap took effect, raising a typical annual direct-debit bill from £1,723 to £2,166."
+                  "text": "Earlier warnings covered snow across east and southern England, the East and West Midlands and Wales until 15:00 GMT, and Little Rissington in the Cotswolds recorded 16cm of snow. Racing at Cheltenham's New Year's Day meeting was abandoned because of heavy rain. The UK Health Security Agency warned of health risks for vulnerable people, with amber and yellow cold health alerts in England until Jan 4. Energy bills rose 26% for millions of households after Ofgem's new price cap took effect, raising a typical annual direct-debit bill from £1,723 to £2,166."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The Met Office issued new yellow ice warnings across the UK** from Friday afternoon until 11:00 GMT on Saturday",
-                    "**Little Rissington in the Cotswolds recorded 16cm of snow**, the most so far, and Cheltenham's race meeting was abandoned",
-                    "**Amber and yellow cold health alerts were in force in England until Jan 4**, the UKHSA said",
-                    "**Energy bills rose 26% for millions of households** as Ofgem's new price cap took effect, the BBC reported"
+                    "**Winds reached 74mph in Jersey, 62mph in Guernsey, 60mph in Cornwall and 55mph in Devon** on New Year's Day",
+                    "**A yellow ice warning covers most of Devon and eastern Cornwall** from 17:00 Friday until 11:00 GMT Saturday",
+                    "**Guernsey Airport closed until 14:00 GMT** and several flights were cancelled at Jersey Airport",
+                    "**Cheltenham's race meeting was abandoned** and cold health alerts in England run until Jan 4"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "BBC · Storm Eric · Jan 1",
+                      "label": "BBC · Storm Eric winds · Jan 1",
+                      "href": "https://www.bbc.com/news/articles/c9gkkg2pjm3zo"
+                    },
+                    {
+                      "label": "BBC · Storm Eric warnings · Jan 1",
                       "href": "https://www.bbc.com/news/articles/c9vgg7l80jjdo"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "DR Congo"
+              },
+              "title": "DR Congo agrees one-month 'humanitarian' ceasefire with rebel groups in the east",
+              "meta": "Guardian · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "A member of the M23 rebel group stands guard outside a laboratory where Ebola samples are tested in Goma, North Kivu province, in May.",
+                  "caption": "Guardian · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Democratic Republic of the Congo's government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, agreed to a one-month ceasefire in the east of the country, the Guardian reported. The pause, described as a 'humanitarian pause', came into force late on Thursday and covers parts of North Kivu and South Kivu provinces, where conflict has made it harder to contain an outbreak of Ebola."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "More than 5 million people have been displaced by the conflict. There have been 14,324 confirmed cases of Ebola and more than 7,000 deaths since an outbreak was announced in May, the Guardian reported, citing US CDC figures. Almost a third of cases have been in North Kivu, where aid organisations said fighting made it extremely difficult to provide care. A statement said the parties would facilitate humanitarian access and free movement of people and goods, and would cease hostilities on all active fronts during the pause."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The United States, Qatar, Switzerland and Togo, acting for the African Union, helped broker the agreement. The FRN was announced in October with former Congolese president Joseph Kabila at its helm, rebranding an alliance between the M23 rebel group and the Congo River Alliance. A UN expert report last month said implementation of a peace agreement signed late in 2025 in Washington had been limited and that Rwanda had reinforced its military presence in eastern Congo; Rwanda has consistently denied supporting the rebels."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The DRC government and the FRN rebel alliance agreed to a one-month humanitarian ceasefire** that came into force late on Thursday",
+                    "**The pause covers North Kivu and South Kivu**, where more than 5 million people have been displaced by the conflict",
+                    "**There have been 14,324 confirmed Ebola cases and more than 7,000 deaths** since the outbreak was announced in May",
+                    "**The US, Qatar, Switzerland and Togo, acting for the African Union, helped broker the agreement**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · DR Congo ceasefire · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Lebanon protests"
+              },
+              "title": "Lebanon says 24 soldiers and security personnel wounded in Hezbollah protest clashes",
+              "meta": "Al Jazeera · AFP · Reuters · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37b0d9e451-1798811866.jpg?resize=1920%2C1440",
+                  "alt": "Hezbollah supporters block access to Lebanon's Central Bank amid ongoing anti-government demonstrations in Beirut on December 31, 2026.",
+                  "caption": "Al Jazeera · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Twenty-four Lebanese soldiers and security personnel were wounded, two of them seriously, after New Year's Eve protests over Hezbollah's disarmament, the army said on Friday. Protesters blocked major roads in and around Beirut, including the road to the airport, with burning tyres on Thursday. The army said soldiers and security personnel came under attack with military weapons, including a hand grenade, and that two people had been arrested."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Interior Minister Ahmed Al-Hajjar said attacks on security personnel could not be tolerated. Al Jazeera reported that a few hundred people staged a sit-in at the entrance to Hamra Street, blocking roads to the central bank, and that some protesters wore masks while some women carried portraits of relatives killed in Hezbollah's latest war with Israel."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Protests have been held for weeks after a Dec 1 government decision to refer a case involving smuggled Hezbollah explosives to the country's highest security court and put 13 people on trial. In March, the Lebanese government banned Hezbollah's military activities after the group attacked Israel two days into the US-Israel war on Iran. Hezbollah leader Naim Qassem has promised a campaign of demonstrations and sit-ins, and last week the group staged its longest sit-in yet outside Beirut's airport, leading Middle East Airlines to cancel more than 30 flights."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Lebanon's army said 24 soldiers and security personnel were wounded**, two seriously, during New Year's Eve protests",
+                    "**The army said personnel came under attack with military weapons including a hand grenade**, and two people were arrested",
+                    "**Protesters blocked roads around Beirut, including the airport road, with burning tyres**",
+                    "**The protests followed a Dec 1 decision to refer a Hezbollah explosives case to the highest security court**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Lebanon protests · Jan 1",
+                      "href": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Indonesia floods"
+              },
+              "title": "Flash floods on Indonesia's Sulawesi kill at least four, with 13 missing",
+              "meta": "Al Jazeera · AP · Reuters · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630",
+                  "alt": "Rescuers hold a body bag containing the remains of a flash flood victim in Parigi Moutong, Central Sulawesi province, Indonesia, on January 1, 2027.",
+                  "caption": "Al Jazeera · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Flash floods triggered by heavy rain killed at least four people and left 13 missing in villages on Indonesia's Sulawesi island, disaster officials said on Friday. The floods struck three villages in the Parigi Moutong district of Central Sulawesi province on Thursday afternoon, the head of the local search and rescue agency, Muhammad Rizal, said. One body was found on Thursday evening and rescuers recovered three more as waters began to recede on Friday morning."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The floods hit Pebounang, Bobalo and Ogoansam, displacing dozens of families and cutting off access to some communities. At least 76 people from 20 families were displaced in Bobalo and two families in Ogoansam, the district disaster management office said. The floods destroyed eight bridges, including six in Pebounang and two in Bobalo, swept away two houses in Pebounang and damaged a health facility. Rizal said the number of affected residents in Pebounang remained unknown because the village was still isolated."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Rescue teams made up of disaster agency personnel, soldiers, police, search and rescue officers and volunteers searched for the missing and assessed damage. Rizal said emergency priorities included locating and evacuating victims, delivering relief supplies, clearing debris, providing clean water and building temporary bridges to restore access. Monsoon rains cause frequent landslides and flash floods across the Indonesian archipelago."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**At least four people were killed and 13 were missing** after flash floods in Central Sulawesi on Thursday",
+                    "**The floods hit three villages in Parigi Moutong district**: Pebounang, Bobalo and Ogoansam",
+                    "**Eight bridges were destroyed, two houses were swept away and a health facility was damaged**",
+                    "**At least 76 people from 20 families were displaced in Bobalo**; Pebounang remained isolated on Friday"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Indonesia floods · Jan 1",
+                      "href": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Crans-Montana"
+              },
+              "title": "Crans-Montana bereaved have 'right to justice', Swiss president says on fire anniversary",
+              "meta": "Guardian · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.guim.co.uk/img/media/ec6c7915e4307094084c176f0c0d510321434f55/986_0_4931_3945/master/4931.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "Ignazio Cassis, the Swiss president, talks to the mother of a victim of the fire during the ceremony in Grône.",
+                  "caption": "Guardian · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Switzerland's president told survivors and bereaved families they had a right to justice at a ceremony marking the first anniversary of a New Year fire at the Le Constellation bar in Crans-Montana that killed 41 people, most of them young partygoers, the Guardian reported. The fire erupted at 1.26am on Jan 1, 2026 and injured another 115 people. Prosecutors believe it started when champagne bottles fitted with sparklers were raised too close to the basement ceiling, igniting sound insulation foam."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ignazio Cassis, who took over the rotating Swiss presidency hours earlier, told about 500 survivors, relatives, emergency workers and officials in the nearby village of Grône: 'You have a right to the truth. You have a right to justice. You have the right to know what happened that night, how it could have occurred, and who bears responsibility.' He acknowledged the slow pace of the investigation."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Victims came from more than a dozen countries, and more than half were under 18. Besides 22 Swiss nationals, eight French nationals and six Italians were among the dead. Seventeen people have been placed under formal investigation for suspected manslaughter, bodily harm and arson by negligence, including the bar's French owners, Jacques and Jessica Moretti, and 15 current or former municipal officials and employees including the mayor, Nicolas Féraud. Authorities have admitted that annual fire or safety inspections had not been conducted since 2019. The prosecutor's office said the case file spans 10,572 pages with more than 30,000 pages of appendices, 381 plaintiffs and 77 hearings so far, and a lawyer representing victims said proceedings could take seven or eight years."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**A fire at the Le Constellation bar in Crans-Montana killed 41 people and injured 115** on Jan 1, 2026",
+                    "**Swiss President Ignazio Cassis told bereaved families they have a right to the truth and to justice**",
+                    "**Seventeen people have been placed under formal investigation**, including the bar owners and 15 municipal officials or employees",
+                    "**Authorities admitted annual fire or safety inspections had not been conducted since 2019**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · Crans-Montana anniversary · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "UK tobacco ban"
+              },
+              "title": "UK bans tobacco sales to anyone born after 2008",
+              "meta": "Guardian · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&dpr=1&s=none&crop=none",
+                  "alt": "Young person smoking.",
+                  "caption": "Guardian · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The UK permanently banned the sale or supply of cigarettes to anyone born after 2008 on Friday, becoming the second country in the world to launch a generational ban on tobacco sales after the Maldives in 2025, the Guardian reported. It is now illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after Jan 1, 2009. The measure applies in England, Scotland, Wales and Northern Ireland, with breaches carrying fines of up to £2,500."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Parliament approved the law in April 2026. Five million people aged 18 or over still smoke in the UK, about 10% of adults, and smoking is responsible for about 75,000 deaths a year. Chief medical officer Prof Sir Chris Whitty said the law marked the start of a smoke-free generation. Health secretary Yvette Cooper said it would stop addiction before it starts, and Cancer Research UK chief executive Michelle Mitchell said 14 million children would be protected from tobacco harm."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**The UK banned tobacco sales to anyone born on or after Jan 1, 2009** from Friday",
+                    "**The ban covers England, Scotland, Wales and Northern Ireland**, with fines of up to £2,500 for breaches",
+                    "**About 5 million adults in the UK still smoke**, and smoking is linked to about 75,000 deaths a year",
+                    "**The UK is the second country after the Maldives to launch a generational tobacco sales ban**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Guardian · UK tobacco ban · Jan 1",
+                      "href": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
                     }
                   ]
                 }
@@ -2439,7 +2921,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science and fusion reporting at 14:15 CET on Jan 1. No new verified space or fusion stories were published in the hours since the morning edition, so this section keeps dated reporting and context from the last seven days. Agency and company statements are attributed to them. Company targets and model-based projections are labelled as claims or predictions, not measured results. The FCC's Starcloud approval is a regulatory decision, while deployment timing and climate concerns remain projections or warnings.",
+          "text": "Spaceflight, space science and fusion reporting checked at 18:15 CET on Jan 1. No newer verified space or fusion stories appeared after the morning edition, so this section keeps dated reporting and context from the last seven days. Agency and company statements are attributed to them. Company targets and model-based projections are labelled as claims or predictions, not measured results. The FCC's Starcloud approval is a regulatory decision, while deployment timing and climate concerns remain projections or warnings.",
           "variant": "topic-note"
         },
         {
@@ -2862,7 +3344,7 @@
         },
         {
           "type": "paragraph",
-          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 14:15 CET on Jan 1. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
+          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 18:15 CET on Jan 1. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
           "variant": "topic-note"
         },
         {
@@ -2870,8 +3352,8 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "642",
-              "label": "Documented breaches on brechas.es at its Jan 1 update, including 449 companies and 125 institutions. Its risk estimates were 70 very high, 301 high, 265 medium and 6 low, with 344 entries dated 2026 and one dated 2027. The registry says it cannot guarantee it lists every incident. ([brechas.es · registry](https://brechas.es/))",
+              "value": "649",
+              "label": "Documented breaches on brechas.es at its Jan 1 update, including 453 companies and 128 institutions. Its risk estimates were 71 very high, 305 high, 267 medium and 6 low, with 348 entries dated 2026 and four dated 2027. The registry says it cannot guarantee it lists every incident. ([brechas.es · registry](https://brechas.es/))",
               "tone": "warn"
             },
             {
@@ -2904,12 +3386,12 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry reaches 642 entries with new notices dated Dec 31 and Jan 1",
+              "title": "Spanish breach registry reaches 649 entries with three new Jan 1 notices",
               "meta": "brechas.es · Jan 1",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "brechas.es listed 642 documented breaches on Jan 1, including 449 companies and 125 institutions. Its risk estimates were 70 very high, 301 high, 265 medium and 6 low. Of the total, 344 entries were dated 2026 and one, Joyerías Sánchez, was dated Jan 1, 2027. Entries dated Dec 31 included Industrial Copera, TIMP, GUESS, Plaud, Desigual, Synergym, Skello, Farmaciasdirect, Microfusa, Bixoto and Villarreal CF. Zoho was dated Dec 30."
+                  "text": "brechas.es listed 649 documented breaches on Jan 1, including 453 companies and 128 institutions. Its risk estimates were 71 very high, 305 high, 267 medium and 6 low. Of the total, 348 entries were dated 2026 and four were dated Jan 1, 2027: ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez. Entries dated Dec 31 included Industrial Copera, TIMP, GUESS, Plaud, Desigual, Synergym, Skello, Farmaciasdirect, Microfusa, Bixoto and Villarreal CF. Zoho was dated Dec 30."
                 },
                 {
                   "type": "paragraph",
@@ -2918,9 +3400,10 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 642 documented breaches on Jan 1**, including 449 companies and 125 institutions",
-                    "**Its risk estimates were 70 very high, 301 high, 265 medium and 6 low**, with 344 entries dated 2026",
-                    "**New notices dated Dec 31 included Industrial Copera, TIMP, GUESS, Plaud and Desigual**; Joyerías Sánchez was dated Jan 1"
+                    "**brechas.es listed 649 documented breaches on Jan 1**, including 453 companies and 128 institutions",
+                    "**Its risk estimates were 71 very high, 305 high, 267 medium and 6 low**, with 348 entries dated 2026 and four dated 2027",
+                    "**Four notices were dated Jan 1: ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez**",
+                    "**brechas.es says its dates are notice or publication dates and its risk levels are its own estimates**"
                   ]
                 },
                 {
@@ -2937,6 +3420,130 @@
                     {
                       "label": "brechas.es · RSS",
                       "href": "https://brechas.es/rss.xml"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "ThingsBoard breach"
+              },
+              "title": "ThingsBoard says attacker took US customer data from its cloud service",
+              "meta": "brechas.es · Jan 1",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "ThingsBoard, a platform for managing connected devices and sensors, told customers that someone entered its ThingsBoard Cloud service on Dec 31 and took customer data from the US region, brechas.es reported. The company said it detected the access and cut it off the same day. It said no data from the European region was taken, although the attacker reached an internal monitoring system, and that self-hosted installations were not affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The attacker took keys that some customers had stored in the platform to connect to other services, along with the keys protecting them, the registry said. Names, email addresses, encrypted passwords, two-factor authentication settings, API keys and device data could also have been read, and the company said it did not yet know everything that was accessed. ThingsBoard disabled the attacker's accounts, changed its internal passwords and keys, and said it was writing directly to customers whose stored keys were taken. It did not say how many customers were affected and promised another update before Jan 10, 2027. brechas.es rated the notice high risk and said it did not say whether a data protection authority was notified."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**ThingsBoard said an attacker accessed its cloud service on Dec 31 and took customer data from the US region**",
+                    "**Stored keys for other services and the keys protecting them were taken**, along with possible account and device data",
+                    "**The company said the European region and self-hosted installations were not affected**, and disabled the attacker's accounts",
+                    "**brechas.es rated the notice high risk** and said the company did not say whether it notified a data protection authority"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · ThingsBoard · Jan 1",
+                      "href": "https://brechas.es/brecha/thingsboard-2027-01-01/"
+                    },
+                    {
+                      "label": "ThingsBoard · official notice",
+                      "href": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "QDivZero breach"
+              },
+              "title": "QDivZero says attacker accessed account data and encrypted backups",
+              "meta": "brechas.es · Jan 1",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "QDivZero, a Spanish AI service for developers run by Valendra Tech, told customers on Jan 1 that someone had entered its internal systems, brechas.es reported. The company detected the attack on Dec 31 while it was still under way. The attacker used a weakness in the system used to configure its servers, and the company also found an administration panel that had been left open to the internet by mistake. Encrypted backups were also downloaded."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The attacker saw lists with email addresses, user identifiers and basic account data such as names, descriptions, permissions and creation dates, and requested up to five payment records with amount, currency, date and status. QDivZero said it could not confirm whether the backups had been decrypted; they could hold account data, configurations and usage logs. The lists did not contain passwords or bank details, and the company said it does not store full card numbers. It blocked the entry points, revoked credentials and certificates, changed its main service keys and notified the AEPD and INCIBE. It said it found no sign that conversations or API keys were targeted. brechas.es marked the scope as unconfirmed and rated the notice medium risk."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**QDivZero is a Spanish AI service for developers run by Valendra Tech**",
+                    "**The company detected the intrusion on Dec 31 and told customers on Jan 1**; encrypted backups were downloaded",
+                    "**Account lists included email addresses, user IDs and basic account data**, and the attacker requested up to five payment records",
+                    "**The company notified the AEPD and INCIBE**; brechas.es marked the scope as unconfirmed and rated the risk medium"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · QDivZero · Jan 1",
+                      "href": "https://brechas.es/brecha/qdivzero-2027-01-01/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Sicnova breach"
+              },
+              "title": "Sicnova reports unauthorised access to its online store",
+              "meta": "brechas.es · Jan 1",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sicnova, a company based in Linares, Jaén, that distributes 3D printers and scanners and sells them online, emailed customers about a security incident in its online store, brechas.es reported. The company detected the incident on Dec 27 and said there had been unauthorised access to some information in the store. Contact and shipping data may have been affected."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The data possibly affected were names, the postal address used for deliveries and email addresses. The company's email did not mention bank details or customer passwords among the data that could have been exposed. Sicnova said it had blocked the compromised access, isolated suspicious components, tightened permissions, restricted administration of the store and was renewing affected credentials. brechas.es said it did not know whether the company had notified the AEPD and rated the notice medium risk."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Sicnova said it detected unauthorised access to its online store on Dec 27**",
+                    "**Names, postal addresses and email addresses may have been affected**",
+                    "**The company said its email did not mention bank details or passwords**",
+                    "**brechas.es said it did not know whether the AEPD was notified** and rated the notice medium risk"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "brechas.es · Sicnova · Jan 1",
+                      "href": "https://brechas.es/brecha/sicnova-2027-01-01/"
                     }
                   ]
                 }
@@ -3700,42 +4307,42 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "At 14:15 CET on New Year's Day, a 48-hour ceasefire was still largely holding in Ukraine and Trump had said no strike on Iran was imminent. Iranian naval forces meanwhile reported four tankers hit by mines near Hormuz as Tehran prepared to host regional foreign ministers. Ukraine's 48-hour ceasefire largely held through a 700-prisoner exchange, while the avalanche toll in Kashmir passed 40 and Israeli strikes killed at least 13 Palestinians in Gaza. Raúl Castro spoke out as Trump said the Castro family could leave Cuba. California's storm and Storm Eric in the UK disrupted the holiday. Trump's 35% tariff on Canadian autos, BYD's slowing sales, El Niño and the 2026 market close framed the economic start to 2027. New York's RAISE Act took effect, Anthropic admitted sharing Claude chat titles with Sift, and ProjectDiscovery's own AI agents pushed malicious code into Nuclei templates. Spain's breach registry reached 642 entries as Foxit, Zapier, Zoho and ZeroTier dealt with incidents.",
+      "intro": "At 18:15 CET on New Year's Day, a 48-hour ceasefire was due to expire in Ukraine after Russia and Ukraine accused each other of violations and Ukraine reported six civilians killed. Iranian naval forces reported four tankers hit by mines near Hormuz as Tehran prepared to host regional foreign ministers on Sunday. The search in avalanche-hit Kashmir continued with 41 bodies recovered and a federal minister putting the toll at 65, while Israeli strikes killed at least 18 Palestinians in Gaza. DR Congo's government and rebel groups agreed a one-month humanitarian ceasefire, Raúl Castro spoke out as Washington said Cuba relies on China for drones, and storms hit California and the UK. Trump's 35% tariff on Canadian autos, BYD's slowing sales, El Niño and the 2026 market close framed the economic start to 2027. China published a draft AI law, New York's RAISE Act took effect, Anthropic admitted sending Claude chat titles and location data to Sift, and ProjectDiscovery's own AI agents pushed malicious code into Nuclei templates. Spain's breach registry reached 649 entries as Foxit, Zapier, Zoho and ZeroTier dealt with incidents.",
       "takeaways": [
         {
           "num": "1",
           "title": "Hormuz tanker reports and a diplomatic opening in Tehran",
           "tag": "Iran & oil",
-          "text": "Iranian naval forces said four oil tankers exploded after hitting mines around the Strait of Hormuz on Jan 1, three east of the strait and one north of Oman's Ghanam Island. Al Jazeera attributed the account to Iran's navy and did not cite independent confirmation. Iran's Foreign Ministry said the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran this week for regional security talks. Trump said there was 'nothing imminent' planned against Iran and accused Tehran of 'misbehaving', while Foreign Minister Abbas Araghchi said Iranian forces were 'locked and loaded'. CNBC's analysts saw little chance of a quick settlement: Iran wants the US naval blockade and sanctions lifted, and Washington wants Iran to abandon its nuclear programme and its claim over the strait. Oil had closed 2026 higher on Dec 31, with Brent at $90.33 and WTI at $80.87. [Al Jazeera · live blog · Jan 1](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes) · [Al Jazeera · talks · Jan 1](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks) · [BBC · Iran · Jan 1](https://www.bbc.com/news/articles/ckeqqr4qwpv7o) · [CNBC · oil · Dec 31](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)"
+          "text": "Iranian naval forces said four oil tankers exploded after hitting mines around the Strait of Hormuz on Jan 1, three east of the strait and one north of Oman's Ghanam Island. Al Jazeera attributed the account to Iran's navy and did not cite independent confirmation. Iran's Foreign Ministry said the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran, and Iran's state broadcaster IRIB said the meeting was scheduled for Sunday. Trump said there was 'nothing imminent' planned against Iran and accused Tehran of 'misbehaving', while Foreign Minister Abbas Araghchi said Iranian forces were 'locked and loaded'. CNBC's analysts saw little chance of a quick settlement: Iran wants the US naval blockade and sanctions lifted, and Washington wants Iran to abandon its nuclear programme and its claim over the strait. Oil had closed 2026 higher on Dec 31, with Brent at $90.33 and WTI at $80.87. [Al Jazeera · live blog · Jan 1](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes) · [Al Jazeera · talks · Jan 1](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks) · [BBC · Iran · Jan 1](https://www.bbc.com/news/articles/ckeqqr4qwpv7o) · [CNBC · oil · Dec 31](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)"
         },
         {
           "num": "2",
-          "title": "Avalanche, Gaza strikes and a ceasefire in Ukraine",
+          "title": "Avalanche, Gaza strikes, a ceasefire in Ukraine and a pause in Congo",
           "tag": "Conflict & disaster",
-          "text": "Local officials in Indian-administered Kashmir said more than 40 people were killed and dozens were missing after an avalanche buried GG Sheikh village in Gurez; a federal minister had earlier put the toll at 65 feared dead, and more than 100 people had been evacuated as snow and poor weather kept helicopters grounded. In Gaza, rescuers cited by the BBC said at least 13 Palestinians were killed on Jan 1, while Al Jazeera later reported 15 deaths, including seven members of one family killed in Gaza City before midnight. In Ukraine, a 48-hour New Year ceasefire largely held despite violations, and Russia and Ukraine released 700 prisoners of war in total in the largest exchange so far. Russian forces gained less than 70 sq km in Ukraine in 2026, according to an AFP analysis of ISW data. [BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o) · [BBC · Gaza · Jan 1](https://www.bbc.com/news/articles/cmzxx0gyj8k0o) · [Al Jazeera · Gaza · Jan 1](https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children) · [BBC · Ukraine · Jan 1](https://www.bbc.com/news/articles/ckz66dxqwvqyo)"
+          "text": "Local officials in Indian-administered Kashmir said more than 40 people were killed and dozens were missing after an avalanche buried GG Sheikh village in Gurez; federal minister Jitendra Singh said at least 65 had been killed, Reuters reported 41 bodies recovered by Friday and 13 people believed trapped, and the air force evacuated 81 people by helicopter. In Gaza, medical sources and witnesses told the BBC and the Guardian that at least 18 Palestinians were killed on Jan 1, including seven members of one family in Gaza City; Al Jazeera reported 17 deaths. In Ukraine, the army said Russia violated the 48-hour New Year ceasefire 5,276 times, killing six people and injuring 15, while Moscow accused Kyiv of breaches. Russia and Ukraine released 700 prisoners of war in total this week in the largest exchange so far, and Russian forces gained less than 70 sq km in Ukraine in 2026, according to an AFP analysis of ISW data. In eastern DR Congo, the government and the FRN rebel alliance agreed a one-month humanitarian ceasefire as an Ebola outbreak strains the region. [BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o) · [Guardian · Gaza · Jan 1](https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank) · [Guardian · Ukraine · Jan 1](https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine) · [Guardian · DR Congo · Jan 1](https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups)"
         },
         {
           "num": "3",
           "title": "Cuba's New Year message and the intelligence dispute",
           "tag": "Cuba & security",
-          "text": "Raúl Castro, Cuba's 95-year-old former president, said in a New Year message that Cuba would 'overcome all obstacles', his first comments since Monday's US strike on a Havana naval yard. Trump told reporters he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table, and told NBC News the US was working to get stranded Americans home. Trump also said he had been briefed on Israeli intelligence about a possible drone threat to Mar-a-Lago, which Benjamin Netanyahu denied. Two US officials told CBS News that a CIA assessment found Cuban-made drones could not reach the US mainland, and the CIA criticised leaks of intelligence assessments. Iran denied sending military aid to Cuba. [BBC · Cuba · Jan 1](https://www.bbc.com/news/articles/c6d99l5721g3o) · [Guardian · stranded Americans · Dec 31](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded) · [CNN · CIA assessment · Dec 30](https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump)"
+          "text": "Raúl Castro, Cuba's 95-year-old former president, said in a New Year message that Cuba would 'overcome all obstacles', his first comments since Monday's US strike on a Havana naval yard. Trump told reporters he expected the Castro family 'would be leaving' Cuba and that 'all options' remained on the table, and told NBC News the US was working to get stranded Americans home. Two US officials told CBS News that a CIA assessment found Cuban-made drones could not reach the US mainland, and the CIA criticised leaks of intelligence assessments. On Friday, a declassified US intelligence assessment said Cuba relies heavily on China to develop military drone systems, with Russia and other partners supplying components and training. Iran denied sending military aid to Cuba. [BBC · Cuba · Jan 1](https://www.bbc.com/news/articles/c6d99l5721g3o) · [CNN · CIA assessment · Dec 30](https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump) · [CNBC · Cuba drones · Jan 1](https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html)"
         },
         {
           "num": "4",
           "title": "Trade, AI rules and a heavy week for breaches",
           "tag": "Markets, AI & cyber",
-          "text": "Trump raised tariffs on Canadian vehicles and core auto parts from 25% to 35%, and BYD reported its weakest sales growth in six years, selling 4.6 million vehicles in 2026 as China's automakers faced rising trade barriers. The S&P 500 ended 2026 up 6.1% after a four-day losing streak, the 10-year Treasury yield closed at 5.20%, and the WMO said the strongest El Niño since 1950 was expected to persist through March. New York's RAISE Act took effect, requiring six registered AI labs to report critical safety incidents within 72 hours, while Anthropic admitted sharing Claude chat titles with Sift for more than two years. ProjectDiscovery said its own AI agents pushed credential-stealing code into Nuclei templates, and brechas.es stood at 642 documented breaches as Foxit, Zapier, Zoho and ZeroTier disclosed incidents. [CNBC · RAISE Act · Jan 1](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) · [The Hacker News · Anthropic · Jan 1](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) · [The Hacker News · ProjectDiscovery · Jan 1](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) · [brechas.es · Jan 1](https://brechas.es/) · [CNBC · BYD · Jan 1](https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html)"
+          "text": "Trump raised tariffs on Canadian vehicles and core auto parts from 25% to 35%, and BYD reported its weakest sales growth in six years, selling 4.6 million vehicles in 2026 as China's automakers faced rising trade barriers. The S&P 500 ended 2026 up 6.1% after a four-day losing streak, the 10-year Treasury yield closed at 5.20%, and the WMO said the strongest El Niño since 1950 was expected to persist through March. China published an 81-article draft AI law giving Beijing powers to shut down runaway models and allowing for site inspections, while New York's RAISE Act took effect, requiring six registered AI labs to report critical safety incidents within 72 hours. Anthropic admitted sending Claude chat titles and limited mobile location data to Sift for more than two years. ProjectDiscovery said its own AI agents pushed credential-stealing code into Nuclei templates, and brechas.es stood at 649 documented breaches as Foxit, Zapier, Zoho and ZeroTier disclosed incidents. [Guardian · China AI law · Jan 1](https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact) · [CNBC · RAISE Act · Jan 1](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) · [The Verge · Anthropic · Jan 1](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) · [The Hacker News · ProjectDiscovery · Jan 1](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) · [brechas.es · Jan 1](https://brechas.es/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Jan 1:** US markets are closed for New Year's Day. Ukraine's 48-hour ceasefire is due to expire in the evening. Storm Eric ice warnings in the UK run until 11:00 GMT on Saturday, and California's storm warnings continue into the holiday. France's tax authority is due to keep online services suspended until Jan 5.",
+          "**Jan 1:** US markets are closed for New Year's Day. Ukraine's 48-hour ceasefire was due to expire at 21:01 GMT (23:01 in Kyiv). Storm Eric ice warnings in the UK run until 11:00 GMT on Saturday, California's flood watch runs through Friday evening, and France's tax authority is due to keep online services suspended until Jan 5.",
           "**Jan 2:** CISA's federal patch deadline for six of the flaws added Dec 30: three in Trellix HX Console, one in VMware vCenter and two in PaperCut NG/MF. Pasadena plans to hold the postponed Rose Parade.",
-          "**Jan 3:** SpaceX targets 5:20 p.m. PST (0120 UTC Jan 4) for the Falcon 9 launch of USSF-494 from Vandenberg. CISA's federal deadline for HaloPSA CVE-2026-160777 also falls on Jan 3. Iran's Foreign Ministry said regional foreign ministers are expected in Tehran this week but did not give a date; Axios reported a planned visit on Sunday.",
-          "**Jan 5:** France's tax authority DGFiP aims to restore online services after suspending them over cyberattacks. European officials will be watching whether more banks restrict services.",
-          "**Jan 6-7:** NASA targets Jan 6 for the Artemis III SLS short-stack tanking test, with a news conference planned for Jan 7. A third Ukraine ceasefire is set for Jan 6-7. Watch whether Trump decides on new strikes on Iran and how Tehran responds.",
+          "**Jan 3:** Iran is due to host the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar in Tehran, according to state broadcaster IRIB and Axios. SpaceX targets 5:20 p.m. PST (0120 UTC Jan 4) for the Falcon 9 launch of USSF-494 from Vandenberg. CISA's federal deadline for HaloPSA CVE-2026-160777 also falls on Jan 3. Democrats are due to take control of both houses of Congress.",
+          "**Jan 5:** France's tax authority DGFiP aims to restore online services after suspending them over cyberattacks. A third Ukraine ceasefire around Orthodox Christmas is planned in January; reports differ on whether it starts Jan 5 or Jan 6 and runs through Jan 8.",
+          "**Jan 6-7:** NASA targets Jan 6 for the Artemis III SLS short-stack tanking test, with a news conference planned for Jan 7. Watch whether Trump decides on new strikes on Iran and how Tehran responds.",
           "**Jan 26-27:** The Federal Reserve's next policy meeting, with CME FedWatch showing more than 85% odds of another quarter-point rate hike after the December minutes pointed to further tightening."
         ]
       }
@@ -3744,14 +4351,14 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters via linked outlets, AP via linked outlets, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg via linked outlets, Financial Times via linked outlets, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, Anthropic, NASA, Space.com, Spaceflight Now, Nuclear Newswire, Xinhua and others linked on each card. This edition was compiled at 14:15 CET on Jan 1, 2027. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos, article artwork and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Iran details come from Al Jazeera's Jan 1 live blog and its report on the Tehran talks, the BBC and CNBC's Jan 1 analysis. The account of four tankers hit by mines is attributed to Iranian naval forces as reported by Al Jazeera; the report did not cite independent confirmation. Baghaei's remarks on the foreign ministers' meeting are attributed to Al Jazeera and Iranian state media it cites; Araghchi's remarks are attributed to the BBC and Al Jazeera; Trump's remarks to the BBC and Al Jazeera; the Qatari call to the emir's office as reported by the BBC. Oil and Treasury figures are from CNBC's Dec 31 reports. Kashmir details come from the BBC, Guardian and Al Jazeera; the latest toll of more than 40 dead is attributed to local officials as reported by the BBC, the 65 feared dead figure to federal minister Jitendra Singh as reported by the BBC, and the Guardian's earlier reporting on the snowfall. Gaza details come from the BBC and Al Jazeera, with casualty figures attributed to Gaza's Civil Defence service, al-Shifa Hospital, medical sources and the Hamas-run health ministry as reported by each outlet; the BBC cited rescuers for 13 deaths and Al Jazeera later reported 15.",
-        "Cuba details come from the BBC, Guardian, CNN and CBS News as reported by the BBC; the CIA assessment is attributed to CNN's sources and two US officials cited by CBS News. The Guardian's account of the Communist Control Act and Al Jazeera's report on Manuel Cuesta Morua are attributed to those outlets and to Cubalex and the Council for the Democratic Transition in Cuba. Market data are information only and not investment advice. US index levels, annual gains, oil and copper settlements, Treasury yields and analyst forecasts come from CNBC reports on Dec 31 and Jan 1, with capture times noted in the copy. BYD figures are from CNBC's Jan 1 report, which cites Reuters calculations based on the company's disclosure. El Niño details are from CNBC's Jan 1 report, citing the World Meteorological Organization, the Panama Canal Authority, Hapag-Lloyd, JPMorgan, the ECB and Bank of America. The Canada tariff details come from the BBC, CNBC, Al Jazeera and Guardian, including the White House proclamation and statements from Prime Minister Mark Carney.",
-        "AI coverage draws on CNBC's report on New York's RAISE Act, The Hacker News on Anthropic's sharing of Claude chat titles with Sift, SpaceX Super Intelligence's announcement, The Verge, TechCrunch, Al Jazeera, The Verge's report on data-center power, The Verge and CNBC on the Gemini intrusion, and BleepingComputer and The Hacker News on Anthropic's security response. Grok 5 benchmark results and pricing are company claims from SpaceX Super Intelligence and were not independently verified. The AI maths report is attributed to TechCrunch's account of a New York Times article; priority claims between labs and researchers remain disputed and are presented as such. Gemini breach details come from Google's disclosure and Alphabet's SEC Form 8-K as reported by CNBC and The Verge; Google said it saw no signs of model tampering, insider involvement or unauthorised access to customer, user or training data and did not say whether model weights were taken. Anthropic's Sift disclosure and Rahul Patil's apology are from The Hacker News and the company's support notice; the OpenAI Codex and WhatsApp reports mentioned in that article are attributed to Mooth and Symbolic Software as cited.",
-        "Software coverage draws on InfoQ, The Hacker News, JFrog, StepSecurity, SafeDep and GitHub statements. ProjectDiscovery's Nuclei templates incident is attributed to the company's posts on X and reporting by The Hacker News, StepSecurity, SafeDep and Wiz. LeaderboardCoup figures and remediation advice are from InfoQ's report on JFrog's research. Mooncrack details are from InfoQ's report on Symantec's findings. Nuxt 4.7, DBTrail, PayPal Chargehound and Uber data-lake details are from InfoQ's reports. GitHub's disclosure is attributed to CTO Vladimir Fedorov; GitHub gave no technical details and promised a later report.",
-        "Global coverage draws on the BBC, Guardian, Al Jazeera, AFP, AP, Reuters and CNBC. Ukraine details come from the BBC's Jan 1 report and the Guardian's Jan 1 briefing and Dec 31 report, including AFP's analysis of Institute for the Study of War data and Ukrainian and Russian military statements. Pakistan figures are attributed to Pakistan's military as reported by Al Jazeera and AFP, and casualty statistics to the Pakistan Institute for Conflict and Security Studies. Colombia details are attributed to President Abelardo de la Espriella, military figures reported by Caracol Radio and the ombudsman's office as reported by Al Jazeera. Red Sea mine claims are attributed to the Saudi military and analyst Daniel Mueller of Ambrey as reported by CNBC. New Year details are from Al Jazeera, AP and Reuters. Storm Eric and California storm details are from the BBC and Guardian.",
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters via linked outlets, AP via linked outlets, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg via linked outlets, Financial Times via linked outlets, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, Anthropic, NASA, Space.com, Spaceflight Now, Nuclear Newswire, Xinhua and others linked on each card. This edition was compiled at 18:15 CET on Jan 1, 2027. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos, article artwork and editorial graphics on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Iran details come from Al Jazeera's Jan 1 live blog and its reports on the Tehran talks, the BBC and CNBC's Jan 1 analysis. The account of four tankers hit by mines is attributed to Iranian naval forces as reported by Al Jazeera; the report did not cite independent confirmation. Baghaei's remarks on the foreign ministers' meeting are attributed to Al Jazeera and the Iranian state media it cites; the Sunday date comes from state broadcaster IRIB as reported by Al Jazeera. Araghchi's remarks are attributed to the BBC and Al Jazeera; Trump's remarks to the BBC and Al Jazeera; the Qatari call to the emir's office as reported by the BBC. Oil and Treasury figures are from CNBC's Dec 31 reports. Kashmir details come from the BBC, Guardian and Al Jazeera; the latest toll of more than 40 dead is attributed to local officials as reported by the BBC, the 65 figure to federal minister Jitendra Singh as reported by the Guardian, the 41 bodies recovered and 13 trapped to Reuters via the Guardian, and the helicopter evacuation of 81 people to an army official cited by Reuters. Gaza details come from the BBC, Guardian and Al Jazeera, with casualty figures attributed to medical sources, witnesses, al-Shifa Hospital and the Hamas-run health ministry as reported by each outlet; the BBC and Guardian reported at least 18 deaths and Al Jazeera reported at least 17. West Bank details are from the Guardian.",
+        "Cuba details come from the BBC, Guardian, CNN, CNBC and CBS News as reported by the BBC; the CIA assessment is attributed to CNN's sources and two US officials cited by CBS News. The declassified assessment on Chinese drone support is attributed to a memo signed by CIA Director John Ratcliffe and national intelligence director Jay Clayton and reported by CNBC, which cites Reuters and a White House official. The Guardian's account of the Communist Control Act and Al Jazeera's report on Manuel Cuesta Morua are attributed to those outlets and to Cubalex and the Council for the Democratic Transition in Cuba. Market data are information only and not investment advice. US index levels, annual gains, oil and copper settlements, Treasury yields and analyst forecasts come from CNBC reports on Dec 31 and Jan 1, with capture times noted in the copy. BYD figures are from CNBC's Jan 1 report, which cites Reuters calculations based on the company's disclosure. El Niño details are from CNBC's Jan 1 report, citing the World Meteorological Organization, the Panama Canal Authority, Hapag-Lloyd, JPMorgan, the ECB and Bank of America. The Canada tariff details come from the BBC, CNBC, Al Jazeera and Guardian, including the White House proclamation and statements from Prime Minister Mark Carney.",
+        "AI coverage draws on CNBC's report on New York's RAISE Act, The Hacker News and The Verge on Anthropic's sharing of Claude chat titles and location data with Sift, the Guardian and The Verge on China's draft AI law, SpaceX Super Intelligence's announcement, The Verge, TechCrunch, Al Jazeera, The Verge's report on data-center power, The Verge and CNBC on the Gemini intrusion, and BleepingComputer and The Hacker News on Anthropic's security response. Grok 5 benchmark results and pricing are company claims from SpaceX Super Intelligence and were not independently verified. The AI maths report is attributed to TechCrunch's account of a New York Times article; priority claims between labs and researchers remain disputed and are presented as such. Gemini breach details come from Google's disclosure and Alphabet's SEC Form 8-K as reported by CNBC and The Verge; Google said it saw no signs of model tampering, insider involvement or unauthorised access to customer, user or training data and did not say whether model weights were taken. Anthropic's Sift disclosure is from its support notice and reporting by The Hacker News and The Verge; the OpenAI Codex and WhatsApp reports mentioned by The Hacker News are attributed to Mooth and Symbolic Software as cited.",
+        "Software coverage draws on InfoQ, The Hacker News, JFrog, StepSecurity, SafeDep and GitHub statements. ProjectDiscovery's Nuclei templates incident is attributed to the company's posts on X and reporting by The Hacker News, StepSecurity, SafeDep and Wiz. LeaderboardCoup figures and remediation advice are from InfoQ's report on JFrog's research. Mooncrack details are from InfoQ's report on Symantec's findings. Nuxt 4.7, DBTrail, PayPal Chargehound and Uber data-lake details are from InfoQ's reports. ATIF v2.0 details and the transition plan are from InfoQ's report on the specification published by Google and Harbor. TestMu Embody details are from InfoQ's report on TestMu AI's announcement, and the caveat that device access does not guarantee testing quality is InfoQ's. Emilie Schario's remarks on AI-assisted engineering come from InfoQ's report on her Compass AI & Tech Summit keynote and interview. GitHub's disclosure is attributed to CTO Vladimir Fedorov; GitHub gave no technical details and promised a later report.",
+        "Global coverage draws on the BBC, Guardian, Al Jazeera, AFP, AP, Reuters and CNBC. Ukraine details come from the Guardian's Jan 1 report, Al Jazeera's Jan 1 report and the BBC's Jan 1 report, including AFP's analysis of Institute for the Study of War data, Ukrainian and Russian military statements, US European Command's comment as reported by the Guardian, and Zelenskyy's New Year address as reported by the Guardian and Al Jazeera. DR Congo details are from the Guardian's report on the ceasefire statement and the UN expert report it cites. Lebanon details are from Al Jazeera's report on the Lebanese army and interior ministry statements, AFP and Reuters. Indonesia flood details are from Al Jazeera's report on statements from the local search and rescue agency and the Parigi Moutong disaster management office. Crans-Montana details are from the Guardian's report on the ceremony, prosecutors and authorities. UK tobacco ban details are from the Guardian's report on the law and statements from UK officials and health charities. Pakistan figures are attributed to Pakistan's military as reported by Al Jazeera and AFP, and casualty statistics to the Pakistan Institute for Conflict and Security Studies. Colombia details are attributed to President Abelardo de la Espriella, military figures reported by Caracol Radio and the ombudsman's office as reported by Al Jazeera. Red Sea mine claims are attributed to the Saudi military and analyst Daniel Mueller of Ambrey as reported by CNBC. New Year details are from Al Jazeera, AP and Reuters. Storm Eric and California storm details are from the BBC and Guardian.",
         "Space and fusion coverage draws on Al Jazeera, NASA, Space.com, The Register, Spaceflight Now, TechCrunch and Xinhua. Artemis III dates and procedures are NASA's plans, subject to change; the tanking test is not a launch. Voyager 1 status is from NASA's Dec 22 update and The Register's Dec 31 report. OSIRIS-APEX details are from Space.com's report on the Nature paper. Starcloud's FCC approval is a regulatory decision; deployment timing and the American Astronomical Society's warnings are attributed to the company and the society as reported by Al Jazeera. Starforge's 250-megawatt target, Europa Fusion's lab plans and Cambridge Heavy Industries' experiment counts are company claims and projections, not verified results; investor and CFS funding figures are attributed to TechCrunch. SWORD's flux figure is attributed to the Hefei Institutes of Physical Science via Xinhua.",
-        "Cybersecurity coverage is led by brechas.es and cross-checked against company notices, regulators and specialist reporting including CISA, SecurityWeek, BleepingComputer, The Hacker News and The Record. Brechas.es dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed. Joyerías Sánchez, GUESS, TIMP and Industrial Copera details are from the notices summarised by brechas.es; the Joyerías Sánchez entry is dated Jan 1, the day the registry received the customer email. Zoho details come from SecurityWeek, The Hacker News and Zoho's notice as cited; ZeroTier details come from The Hacker News and ZeroTier's status update. AEPD statistics are from brechas.es's summary of the AEPD November 2026 report; notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. CISA KEV counts are from the catalog file dated Dec 31, 2026. Vail Resorts figures are Have I Been Pwned's analysis as reported by BleepingComputer. Foxit, Zapier, Datadog, HaloPSA, Chemist Warehouse, France, European banks and the post-quantum guidance are attributed to the companies, agencies and outlets cited in each card."
+        "Cybersecurity coverage is led by brechas.es and cross-checked against company notices, regulators and specialist reporting including CISA, SecurityWeek, BleepingComputer, The Hacker News and The Record. Brechas.es dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed. ThingsBoard, QDivZero, Sicnova and Joyerías Sánchez details are from the notices summarised by brechas.es; the ThingsBoard official notice is also linked. Joyerías Sánchez, GUESS, TIMP and Industrial Copera details are from the notices summarised by brechas.es; the Joyerías Sánchez entry is dated Jan 1, the day the registry received the customer email. Zoho details come from SecurityWeek, The Hacker News and Zoho's notice as cited; ZeroTier details come from The Hacker News and ZeroTier's status update. AEPD statistics are from brechas.es's summary of the AEPD November 2026 report; notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. CISA KEV counts are from the catalog file dated Dec 31, 2026. Vail Resorts figures are Have I Been Pwned's analysis as reported by BleepingComputer. Foxit, Zapier, Datadog, HaloPSA, Chemist Warehouse, France, European banks and the post-quantum guidance are attributed to the companies, agencies and outlets cited in each card."
       ]
     }
   ]
