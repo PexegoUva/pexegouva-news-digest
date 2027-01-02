@@ -7,7 +7,7 @@
     "subtitle": "January 2, 2027",
     "meta": [
       {
-        "text": "Updated 2027-01-02 · 14:15 CET"
+        "text": "Updated 2027-01-02 · 18:15 CET"
       }
     ]
   },
@@ -16,39 +16,72 @@
       "type": "summary",
       "id": "world-summary",
       "title": "World News TL;DR",
-      "subtitle": "Six stories shaping the start of 2027, Saturday, Jan 2, 2027, updated at 14:15 CET.",
+      "subtitle": "Six stories shaping the evening of Saturday, Jan 2, 2027, updated at 18:15 CET.",
       "tile_layout": "direct",
       "tiles": [
         {
           "status": "live",
           "label": "Iran strikes",
-          "title": "Iran counts 97 dead and fires back across the Gulf after US and Israeli strikes",
-          "text": "Iran's health ministry said 97 people were killed and 389 injured in US and Israeli strikes late on Jan 1 and early on Jan 2. Israel confirmed it targeted Supreme Leader Mojtaba Khamenei in Mashhad; his status was unknown. Israel said it was conducting an extensive strike on the Natanz enrichment site, and the IAEA said Isfahan was hit with no rise in off-site radiation. Iran fired missiles and drones at Israel and US bases across the Gulf. Kuwait said three Egyptian nationals were killed; Dubai's media office said an Indian national died and 12 people were hurt by interception debris. Trump scheduled a news conference for 09:00 EST (14:00 GMT).",
+          "title": "Trump vows strikes until 'total victory' as Iran raises its toll to 161 and fires across the Gulf",
+          "text": "Iran's emergency services said at least 161 people were killed and 765 wounded in US and Israeli strikes across 28 provinces, up from the health ministry's earlier count of 97 dead and 389 injured. Trump told a Mar-a-Lago news conference that operations would continue until 'all military objectives are completed' and 'total victory'. Israel's prime minister said the campaign was 'only the beginning'. Iran's Revolutionary Guards claimed attacks on US bases and, through the Fars news agency, on a US destroyer in the Gulf; there was no US confirmation. Cyprus said two projectiles were intercepted over the RAF Akrotiri area and a third fell into the sea.",
           "links": [
             {
               "label": "BBC · Iran strikes live · Jan 2",
               "href": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
             },
             {
-              "label": "Al Jazeera · Gulf attacks · Jan 2",
-              "href": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+              "label": "BBC · What we know · Jan 2",
+              "href": "https://www.bbc.com/news/articles/ck9ddqxx042do"
             },
             {
-              "label": "Al Jazeera · what we know · Jan 2",
-              "href": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+              "label": "Al Jazeera · Trump news conference · Jan 2",
+              "href": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference"
+            },
+            {
+              "label": "Al Jazeera · Iraq attacks · Jan 2",
+              "href": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
             }
           ],
           "image": {
-            "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3068/live/bac274b0-0690-11f2-8018-9be350f8c68e.jpg",
-            "alt": "Emergency personnel work through rubble in a residential area during a search and rescue operation after US and Israeli strikes in Mashhad, Iran.",
-            "caption": "BBC · Jan 2"
+            "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b392e3d2408-1798909501.jpg?resize=1920%2C1440",
+            "alt": "US President Donald Trump speaks alongside Secretary of State Marco Rubio during a news conference at Mar-a-Lago on Jan 2, 2027.",
+            "caption": "Al Jazeera / AFP · Jan 2"
+          }
+        },
+        {
+          "status": "live",
+          "label": "Iraq & Gulf",
+          "title": "Iraq counts 42 dead and US embassies are hit as Iran's retaliation spreads across the Gulf",
+          "text": "Iraq's military said attacks across 10 provinces killed at least 42 people and wounded 165, citing the Health Ministry. US embassies in Riyadh, Baghdad, Doha and Bahrain were targeted. Saudi Arabia said two drones hit its embassy in Riyadh, and its civil defence said debris from intercepted missiles killed 12 people and wounded 13 near Riyadh. Qatar condemned a drone attack on the Awsaj Academy, a school for students with learning difficulties, and said a drone damaged a logistics facility. Al Jazeera's roundup of official figures put Kuwait's toll at three dead and six injured and the UAE's at one dead and 13 injured.",
+          "links": [
+            {
+              "label": "Al Jazeera · Iraq attacks · Jan 2",
+              "href": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
+            },
+            {
+              "label": "Al Jazeera · US embassies · Jan 2",
+              "href": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+            },
+            {
+              "label": "Al Jazeera · Qatar school · Jan 2",
+              "href": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha"
+            },
+            {
+              "label": "BBC · What we know · Jan 2",
+              "href": "https://www.bbc.com/news/articles/ck9ddqxx042do"
+            }
+          ],
+          "image": {
+            "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T121939Z_1617214905_RC2CKPA6SIVA_RTRMADP_3_IRAN-CRISIS-IRAQ-1-1798902840.jpg?resize=1920%2C1440",
+            "alt": "People mourn a person killed in a strike in Karbala, Iraq, on Jan 2, 2027.",
+            "caption": "Al Jazeera / Alaa al-Marjani via Reuters · Jan 2"
           }
         },
         {
           "status": "live",
           "label": "Kashmir avalanches",
           "title": "Kashmir avalanches kill at least 72 people with 10 still missing",
-          "text": "Police in Indian-administered Kashmir said at least 72 people died after multiple avalanches in the remote Gurez valley, and 10 remained missing. At least 47 died in Gund Gul Sheikh village and 13 in Abdulahan. Blocked roads, heavy snow and a communications outage delayed news of the first avalanche for days. About 120 people were evacuated on Friday. Rescuers had to cross snow up to four metres deep, and poor weather stopped helicopters from landing. Another snowfall was forecast.",
+          "text": "Police in Indian-administered Kashmir said at least 72 people died after multiple avalanches in the remote Gurez valley, and 10 remained missing. At least 47 died in Gund Gul Sheikh village and 13 in Abdulahan. Blocked roads, heavy snow and a communications outage delayed news of the first avalanche for days. About 120 people were evacuated on Friday. Rescuers had to cross snow up to four metres deep, and poor weather stopped helicopters from landing. Another snowfall was forecast. Villagers in the Gurez valley told the BBC they dug for survivors themselves for days because roads were blocked and mobile networks were down.",
           "links": [
             {
               "label": "BBC · Kashmir avalanches · Jan 1",
@@ -59,8 +92,8 @@
               "href": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
             },
             {
-              "label": "Al Jazeera · Kashmir · Jan 1",
-              "href": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+              "label": "BBC · Villagers dug for survivors · Jan 2",
+              "href": "https://www.bbc.com/news/articles/cmx22q790zl6o"
             }
           ],
           "image": {
@@ -116,47 +149,22 @@
           }
         },
         {
-          "status": "live",
-          "label": "Ukraine truce",
-          "title": "Ukraine reports six civilians killed during New Year ceasefire as truce expires",
-          "text": "Ukraine's military said six civilians were killed and 15 wounded in Russian attacks during the 48-hour New Year ceasefire, which ended on Friday evening. Each side accused the other of thousands of violations. Ukraine reported more than 4,600 drone attacks and 990 cases of shelling; Moscow accused Kyiv of more than 4,000 violations. No major air strikes were reported, and air raid sirens sounded in Kyiv minutes after the truce expired. A third US-brokered truce is due to begin on Jan 6 for Orthodox Christmas.",
-          "links": [
-            {
-              "label": "BBC · Ukraine ceasefire · Jan 1",
-              "href": "https://www.bbc.com/news/articles/ckq6692g1yg4o"
-            },
-            {
-              "label": "Guardian · Ukraine · Jan 1",
-              "href": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
-            },
-            {
-              "label": "Al Jazeera · Ukraine · Jan 1",
-              "href": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
-            }
-          ],
-          "image": {
-            "src": "https://ichef.bbci.co.uk/news/1024/branded_news/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
-            "alt": "Members of Ukraine's Armed Forces near the frontline town of Orikhiv on New Year's Eve.",
-            "caption": "BBC · Jan 1"
-          }
-        },
-        {
           "status": "scheduled",
           "label": "Oil markets",
-          "title": "Analysts warn Brent could top $100 as QatarEnergy halts port operations",
-          "text": "Oil futures were closed when US and Israeli forces struck Iran. West Texas Intermediate jumped nearly 8% in weekend trading on brokerage IG's platform, Reuters reported, after Brent settled at $90.33 and WTI at $80.87 on Dec 31. Andy Lipow of Lipow Oil Associates told CNBC that crude would trade $5 a barrel higher on the news and that Brent would reach $100 very quickly if energy infrastructure were damaged. QatarEnergy suspended port operations and ordered vessels to leave Ras Laffan and Mesaieed. Exchange-traded futures reopen on Sunday evening New York time; US stock and bond markets reopen on Monday, Jan 4.",
+          "title": "Oil heads back towards $100 as Iran threatens Gulf shipping and a tanker is hit off Oman",
+          "text": "Oil futures were closed for the weekend after Brent settled at $90.33 and WTI at $80.87 on Dec 31. WTI traded nearly 8% higher on brokerage IG's platform on Saturday, Reuters reported. Iran said it would attack any ship in the Gulf; Qatar suspended oil and gas loadings and Oman told vessels to leave. UKMTO said two unidentified projectiles hit a tanker 44 nautical miles northwest of Mina Al Fahal at 1000 GMT, with smoke in the crew accommodation and all crew safe. Analysts cited by Reuters and CNBC said Brent could reach $100 or higher when markets reopen. Exchange-traded futures reopen on Sunday evening New York time; US stock and bond markets reopen on Monday, Jan 4.",
           "links": [
-            {
-              "label": "CNBC · oil outlook · Jan 2",
-              "href": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
-            },
             {
               "label": "Reuters via Yahoo · oil · Jan 2",
               "href": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
             },
             {
-              "label": "CNBC · oil 2026 close · Dec 31",
-              "href": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+              "label": "CNBC · oil outlook · Jan 2",
+              "href": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+            },
+            {
+              "label": "Xinhua · tanker hit off Oman · Jan 2",
+              "href": "https://english.news.cn/20270102/38c5b42ed3a940e780c00e7a4853c739/c.html"
             }
           ],
           "image": {
@@ -169,7 +177,7 @@
     },
     {
       "type": "update_banner",
-      "strong": "Updated January 2, 2027 at 14:15 CET.",
+      "strong": "Updated January 2, 2027 at 18:15 CET.",
       "text": "Refreshes three times a day at 09:15, 14:15 and 18:15 CET · covers the previous 24 hours with verified context from the last 7 days · select a source to read the full report."
     },
     {
@@ -185,7 +193,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The five stories shaping the global picture at 14:15 CET on Jan 2. Statements by governments, officials and parties to conflicts are attributed to them. Facts appear where a primary document or independent outlets support them. Casualty counts, intelligence claims and leadership reports that are disputed or still changing are marked as claims where confirmation is pending.",
+          "text": "The five stories shaping the global picture at 18:15 CET on Jan 2. Statements by governments, officials and parties to conflicts are attributed to them. Facts appear where a primary document or independent outlets support them. Casualty counts, intelligence claims and leadership reports that are disputed or still changing are marked as claims where confirmation is pending.",
           "variant": "topic-note"
         },
         {
@@ -193,23 +201,23 @@
           "aria_label": "Global snapshot",
           "items": [
             {
-              "value": "97",
-              "label": "People killed in US and Israeli strikes across Iran, with 389 injured and 215 in hospital, Iran's health ministry said on Jan 2. Israel said it was striking the Natanz enrichment site and confirmed it targeted Supreme Leader Mojtaba Khamenei in Mashhad; his status was unknown. ([BBC · Iran live · Jan 2](https://www.bbc.com/news/live/cm9wwgg2vnk9t))",
+              "value": "161",
+              "label": "People killed in US and Israeli strikes across Iran, with 765 wounded, the head of Iran's emergency services said on Jan 2; the health ministry had earlier reported 97 dead and 389 injured. ([Al Jazeera · Trump news conference · Jan 2](https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference) · [BBC · What we know · Jan 2](https://www.bbc.com/news/articles/ck9ddqxx042do))",
               "tone": "down"
             },
             {
-              "value": "3",
-              "label": "Egyptian nationals killed in Kuwait by Iranian strikes and falling debris, with three others wounded, Kuwait's armed forces said. Kuwait said it intercepted a number of Iranian ballistic missiles and drones after civilian facilities and residential areas were targeted. ([BBC · Kuwait · Jan 2](https://www.bbc.com/news/live/cm9wwgg2vnk9t) · [Al Jazeera · Gulf attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes))",
+              "value": "42",
+              "label": "People killed and 165 wounded in attacks across 10 Iraqi provinces, Iraq's military said, citing the Health Ministry. The attacks hit Baghdad, Karbala and other areas, including Popular Mobilisation Forces sites. ([Al Jazeera · Iraq attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes))",
               "tone": "down"
             },
             {
-              "value": "1",
-              "label": "Indian national killed and 12 people wounded when debris from an air defence interception fell on a building in Dubai's Nad Al Sheba area, Dubai's media office said, as the UAE reported missile threats. ([Al Jazeera · Gulf attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes) · [CNBC · flights · Jan 2](https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html))",
+              "value": "12",
+              "label": "People killed and 13 wounded by debris from the interception of two Iranian ballistic missiles launched towards Riyadh, Saudi Civil Defence said. Saudi Arabia's defence ministry said it intercepted five ballistic missiles fired towards Al Kharj. ([Al Jazeera · US embassies · Jan 2](https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks))",
               "tone": "down"
             },
             {
-              "value": "$100",
-              "label": "Level Brent could reach 'very quickly' if energy infrastructure is damaged, Lipow Oil Associates president Andy Lipow told CNBC on Jan 2. Brent settled at $90.33 on Dec 31; exchange-traded futures reopen on Sunday evening New York time. ([CNBC · oil outlook · Jan 2](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html))",
+              "value": "~8%",
+              "label": "Rise in WTI futures in weekend trading on brokerage IG's platform after the strikes, Reuters reported. Brent settled at $90.33 on Dec 31; analysts said crude could head towards $100 or higher when exchange-traded markets reopen. ([Reuters via Yahoo Finance · oil · Jan 2](https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html) · [CNBC · oil · Jan 2](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html))",
               "tone": "up"
             }
           ]
@@ -226,43 +234,43 @@
               "kicker": {
                 "text": "Iran strikes"
               },
-              "title": "US and Israel strike Iran's leaders and nuclear sites as Iran fires back across the Gulf",
-              "meta": "BBC · Al Jazeera · CNBC · AP · Jan 2",
+              "title": "Trump vows to fight until 'total victory' as Iran raises its toll to 161 and strikes back across the Gulf",
+              "meta": "BBC · Al Jazeera · DW · CNBC · Jan 2",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3068/live/bac274b0-0690-11f2-8018-9be350f8c68e.jpg",
-                  "alt": "Emergency personnel work through rubble in a residential area during a search and rescue operation after US and Israeli strikes in Mashhad, Iran.",
-                  "caption": "BBC · Jan 2"
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b392e3d2408-1798909501.jpg?resize=1920%2C1440",
+                  "alt": "US President Donald Trump speaks alongside Secretary of State Marco Rubio during a news conference at Mar-a-Lago on Jan 2, 2027.",
+                  "caption": "Al Jazeera / AFP · Jan 2"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The US and Israel launched a new wave of strikes on Iran late on Friday and early on Saturday, reopening the war that began on Feb 28, 2026. Explosions were reported in Tehran, Mashhad, Isfahan, Bandar Abbas, Karaj, Qom and Hamedan, among other cities. Israel's military named the operation True Alliance and said the opening attacks targeted commanders, missile launch sites and air defences in central and western Iran. US Central Command said a GBU-43 Massive Ordnance Air Blast bomb, known as the 'Mother of All Bombs', was dropped on an Iranian island it said the Revolutionary Guards used to threaten regional neighbours and commercial shipping in the Strait of Hormuz."
+                  "text": "US and Israeli forces began a new wave of strikes on Iran at about 23:00 GMT on Friday, reopening the war that started on Feb 28, 2026. General Dan Caine, chairman of the US Joint Chiefs of Staff, said the first two waves hit more than 1,000 targets with almost 1,000 munitions, including B-1 bomber strikes at about 02:30 local time in Tehran and simultaneous Tomahawk launches. Israel's military said more than 200 aircraft took part. US Defense Secretary Pete Hegseth said a GBU-43 Massive Ordnance Air Blast bomb, known as the 'Mother of All Bombs', was dropped on Farsi Island in the first hour."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Iran's health ministry said 97 people had been killed and 389 injured across the country, with 215 still in hospital. Iran's Atomic Energy Organization said Fordow was attacked and that there was no risk of radiation contamination. The IAEA said Iran had reported Isfahan hit by aerial and missile attacks, with no rise in off-site radiation levels. Israel said it was conducting an extensive strike on the Natanz enrichment site, and two bridges on a road linking Tabriz and Urmia were destroyed, according to the semi-official ISNA news agency. Iran's Red Crescent said more than 27 provinces had been targeted, including residential areas."
+                  "text": "At a news conference at Mar-a-Lago, Trump said the campaign would continue until 'all military objectives are completed' and 'total victory', which he defined as Iran never having a nuclear weapon. Hegseth listed four objectives: degrading Iran's nuclear, chemical and biological weapons programmes, degrading the Revolutionary Guards' military capability and infrastructure, accelerating its economic isolation, and protecting US personnel and interests. Trump gave no timeline, and BBC reporters said the administration had not spelled out a clear endgame. CIA Director John Ratcliffe said intelligence showed Iran was pursuing nuclear, chemical and biological weapons and missiles that could reach about 4,000 km; Iran denied the chemical-weapons allegations."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Iran confirmed that Saeed Jalili, a senior adviser to the supreme leader and former chief nuclear negotiator, was killed with his son, Sajjad; Fars news agency said Ali Bagheri Kani, deputy for international affairs on the Supreme National Security Council, was also killed. An Israeli military spokesperson said Israel had targeted Supreme Leader Mojtaba Khamenei in Mashhad, and a government spokesperson said Israel could not yet confirm his death. Trump told The New York Times there was a '50-50, maybe 70-30' chance that Khamenei and IRGC chief Ahmad Vahidi had been killed. Khamenei's status remained unknown. President Masoud Pezeshkian said Iran's response would be 'crushing' and that the attacks would not force Iran to surrender."
+                  "text": "The head of Iran's emergency services said at least 161 people had been killed and 765 wounded across 28 provinces, raising the health ministry's earlier toll of 97 dead and 389 injured. Iranian media said Saeed Jalili, a senior adviser to the supreme leader and former nuclear negotiator, was killed with his son; Ali Bagheri Kani, deputy secretary of the Supreme National Security Council, and Ahmad Abdollahzadeh, a deputy intelligence chief on the armed forces general staff, were also reported killed. Israel said it targeted Supreme Leader Mojtaba Khamenei in Mashhad, and Iran's foreign minister, Abbas Araghchi, told CNN he was alive and had 'not been eliminated'. Israel also struck the Natanz enrichment site; the IAEA said Iran reported Fordo and Isfahan hit, with no rise in off-site radiation."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Iran's Revolutionary Guards said they had targeted US bases and a radar site in four Gulf countries and claimed to have destroyed Israel's Defence Ministry and the Palmachim and Haifa bases. Air defences and alerts operated in the UAE, Saudi Arabia, Qatar, Bahrain, Kuwait, Jordan and Oman. Kuwait's army said three Egyptian nationals were killed and three people wounded by debris. Dubai's media office said an Indian national was killed and 12 people were wounded in Nad Al Sheba; Abu Dhabi reported one injury in Sweihan. Jordan said it intercepted seven missiles, and Saudi Arabia reported intercepting missiles fired towards al-Kharj. US embassies in Doha and Riyadh reported drone attacks with material damage and no injuries, while Iraq said the US embassy in Baghdad was targeted. Iraq's Popular Mobilisation Forces said 10 fighters were killed."
+                  "text": "Iran's joint military command promised a 'crushing and decisive response'. The Revolutionary Guards said they hit US bases in Kuwait, Saudi Arabia, Qatar and the UAE and claimed to have damaged Israeli military targets, while the IRGC-affiliated Fars news agency said a US destroyer, the USS Paul Hamilton, was struck in the Gulf; there was no US confirmation. US embassies in Saudi Arabia, Bahrain, Qatar and Iraq were hit by drones, with damage and no casualties, and Iraq said the Baghdad embassy came under five drone attacks. Iraq's military said 42 people were killed and 165 wounded across 10 provinces. Saudi Civil Defence said debris from two intercepted missiles killed 12 people and wounded 13 near Riyadh. Kuwait reported three deaths and six injuries, the UAE one death and 13 injuries, and Qatar condemned a drone strike on a Doha school."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Trump said he would hold a news conference at Mar-a-Lago at 09:00 EST (14:00 GMT, 15:00 CET) and warned that Iran's energy sector, infrastructure and economy would be 'simultaneously obliterated' if it attacked regional energy sites. Israel's Prime Minister Gadi Eisenkot said diplomacy had been exhausted and that the aim was to degrade Iran's nuclear and military capabilities over the long term, warning that the coming days would be challenging. QatarEnergy suspended port operations and ordered all vessels, including oil and gas carriers, to leave Ras Laffan and Mesaieed. The Revolutionary Guards said oil tankers would be barred from Gulf and Gulf of Oman terminals from 1330 GMT. UK Prime Minister Andy Burnham urged Trump to consider alternatives, European Commission President Ursula von der Leyen called the escalation a threat to peace and stability, and Democrats, who take control of Congress on Jan 3, pledged a congressional push against the strikes."
+                  "text": "Israel's prime minister, Gadi Eisenkot, said the campaign was 'only at the opening' and could bring 'many more developments'. In Cyprus, two projectiles were intercepted over the RAF Akrotiri area and a third fell into the sea, according to Cypriot government spokesman Konstantinos Letymbiotis; Britain said a siren sounded but the threat did not materialise. QatarEnergy suspended port operations, Qatar halted oil and gas loadings and Oman told vessels to leave, while the Revolutionary Guards said tankers would be barred from Gulf and Gulf of Oman terminals from 1330 GMT. UKMTO reported a tanker hit by two projectiles 44 nautical miles northwest of Mina Al Fahal at 1000 GMT; all crew were safe. WTI traded nearly 8% higher on IG's weekend platform, and analysts told Reuters and CNBC that Brent could move towards $100 or more."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Iran's health ministry said 97 people were killed and 389 injured** in US and Israeli strikes across the country",
-                    "**Israel said it targeted Supreme Leader Mojtaba Khamenei in Mashhad**; his status was unknown, and Trump put the chance he was killed at '50-50, maybe 70-30'",
-                    "**Israel struck the Natanz enrichment site, Fordow and Isfahan were targeted**, and the IAEA reported no rise in off-site radiation",
-                    "**Iran fired on Israel and US bases across the Gulf**; Kuwait said three Egyptian nationals were killed and Dubai said one Indian national died",
-                    "**QatarEnergy suspended port operations**, and the Revolutionary Guards said tankers would be barred from Gulf and Gulf of Oman terminals from 1330 GMT"
+                    "**Iran's emergency services said at least 161 people were killed and 765 wounded**, up from the health ministry's earlier count of 97 dead and 389 injured",
+                    "**Trump said strikes would continue until 'all military objectives were completed' and 'total victory'**, without giving a timeline",
+                    "**Israel targeted Supreme Leader Mojtaba Khamenei in Mashhad**; Iran's foreign minister said he was alive, and Trump earlier put the chance he was killed at '50-50, maybe 70-30'",
+                    "**Iraq said 42 people were killed and 165 wounded**, while Saudi Civil Defence said debris from intercepted missiles killed 12 and wounded 13 near Riyadh",
+                    "**UKMTO reported a tanker struck by two projectiles off Oman** and Qatar and Oman paused loadings; WTI traded nearly 8% higher on IG's weekend platform"
                   ]
                 },
                 {
@@ -273,25 +281,92 @@
                       "href": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
                     },
                     {
-                      "label": "BBC · what we know · Jan 2",
+                      "label": "BBC · What we know · Jan 2",
                       "href": "https://www.bbc.com/news/articles/ck9ddqxx042do"
                     },
                     {
-                      "label": "Al Jazeera · Gulf attacks · Jan 2",
-                      "href": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+                      "label": "Al Jazeera · Trump news conference · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference"
                     },
                     {
-                      "label": "Al Jazeera · what we know · Jan 2",
-                      "href": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+                      "label": "Al Jazeera · Iraq attacks · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
                     },
                     {
-                      "label": "AP · Iran strikes · Jan 2",
-                      "href": "https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876"
+                      "label": "DW · Iran live · Jan 2",
+                      "href": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504"
                     }
                   ]
                 }
               ],
               "rank": "01"
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "top-story"
+              ],
+              "kicker": {
+                "text": "Iraq & Gulf"
+              },
+              "title": "Attacks across Iraq kill at least 42 as US embassies are hit and Iran's retaliation reaches Gulf states",
+              "meta": "Al Jazeera · BBC · CNBC · Jan 2",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T121939Z_1617214905_RC2CKPA6SIVA_RTRMADP_3_IRAN-CRISIS-IRAQ-1-1798902840.jpg?resize=1920%2C1440",
+                  "alt": "People mourn a person killed in a strike in Karbala, Iraq, on Jan 2, 2027.",
+                  "caption": "Al Jazeera / Alaa al-Marjani via Reuters · Jan 2"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Iraq's military said attacks across 10 provinces killed at least 42 people and wounded 165, citing the Health Ministry, with civilians and security personnel among the casualties. Several strikes targeted the Popular Mobilisation Forces, a coalition of mainly Shia armed groups that is part of Iraq's security forces. Al Jazeera Arabic reported that US and Israeli strikes hit Karbala, where Al-Furat television cameraman Mohammed Majid Habib was killed and other journalists were wounded. Iraq closed its airspace for 24 hours and said the US embassy in Baghdad's Green Zone was hit by drones."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The US embassies in Saudi Arabia, Bahrain, Qatar and Iraq were targeted. Saudi Arabia's defence ministry said two drones struck the US embassy in Riyadh, causing a limited fire and minor damage with no casualties; its civil defence said debris from intercepting two missiles aimed at Riyadh killed 12 people and wounded 13. Qatar's interior ministry said a drone hit the US embassy in Doha, causing material damage and no injuries. Qatar also condemned a separate drone attack on the Awsaj Academy, a school for students with learning difficulties, and said a drone damaged a facility in the Wadi Aba Saleel logistics area. US press secretary Mike Waltz said no Americans had been killed."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Gulf air defences and alerts continued through the day. Al Jazeera's roundup of official figures put Kuwait's toll at three deaths and six injuries and the UAE's at one death and 13 injuries. Jordan said it intercepted seven missiles, and Saudi Arabia reported intercepting five ballistic missiles fired towards Al Kharj. Flights in the region were cancelled or rerouted, and Iraq's airspace closure added to disruptions across the Gulf."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Iraq's military said 42 people were killed and 165 wounded** in attacks across 10 provinces, including strikes on Popular Mobilisation Forces sites",
+                    "**Al-Furat television cameraman Mohammed Majid Habib was killed in Karbala**, the Iraqi Journalists Syndicate said",
+                    "**US embassies in Riyadh, Baghdad, Doha and Bahrain were targeted**; Saudi Arabia said two drones hit its embassy in Riyadh, with minor damage and no casualties",
+                    "**Saudi Civil Defence said debris from intercepted missiles killed 12 people and wounded 13 near Riyadh**; Qatar condemned a drone attack on the Awsaj Academy school in Doha"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Iraq attacks · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
+                    },
+                    {
+                      "label": "Al Jazeera · US embassies · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+                    },
+                    {
+                      "label": "Al Jazeera · Qatar school · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha"
+                    },
+                    {
+                      "label": "BBC · What we know · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/ck9ddqxx042do"
+                    },
+                    {
+                      "label": "CNBC · Middle East flights · Jan 2",
+                      "href": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+                    }
+                  ]
+                }
+              ],
+              "rank": "02"
             },
             {
               "type": "card",
@@ -317,7 +392,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Rescue teams from the army, air force, police and National Disaster Response Force worked through deep snow, with rescuers crossing areas up to four metres deep. The army said it had opened a route to Gund Gul Sheikh, but search operations were halted for the day on Friday. More than 1,000 tourists stranded in Sonamarg were evacuated, and temperatures in Gulmarg and Pahalgam fell to -13C. Chief Minister Omar Abdullah, who visited Bandipora, said it was 'perhaps the heaviest snowfall since 1990'. Neighbouring villagers told the BBC the avalanche hit on Dec 27. Residents protested outside the Bandipora district headquarters on Friday, alleging official lapses; the government had not commented. More snow was forecast."
+                  "text": "Rescue teams from the army, air force, police and National Disaster Response Force worked through deep snow, with rescuers crossing areas up to four metres deep. The army said it had opened a route to Gund Gul Sheikh, but search operations were halted for the day on Friday. More than 1,000 tourists stranded in Sonamarg were evacuated, and temperatures in Gulmarg and Pahalgam fell to -13C. Chief Minister Omar Abdullah, who visited Bandipora, said it was 'perhaps the heaviest snowfall since 1990'. Neighbouring villagers told the BBC the avalanche hit on Dec 27. Residents protested outside the Bandipora district headquarters on Friday, alleging official lapses; the government had not commented. More snow was forecast. Villagers in the Gurez valley told the BBC they had dug for survivors themselves for days, with roads blocked and mobile networks down."
                 },
                 {
                   "type": "fact_chips",
@@ -350,7 +425,7 @@
                   ]
                 }
               ],
-              "rank": "02"
+              "rank": "03"
             },
             {
               "type": "card",
@@ -401,7 +476,7 @@
                   ]
                 }
               ],
-              "rank": "03"
+              "rank": "04"
             },
             {
               "type": "card",
@@ -456,61 +531,6 @@
                   ]
                 }
               ],
-              "rank": "04"
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "top-story"
-              ],
-              "kicker": {
-                "text": "Ukraine truce"
-              },
-              "title": "Ukraine reports six civilians killed during New Year ceasefire as truce ends",
-              "meta": "BBC · Guardian · Al Jazeera · Jan 1",
-              "blocks": [
-                {
-                  "type": "image",
-                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
-                  "alt": "Members of Ukraine's Armed Forces near the frontline town of Orikhiv on New Year's Eve.",
-                  "caption": "BBC · Jan 1"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Six civilians were killed and 15 wounded in Russian attacks during the 48-hour New Year ceasefire, Ukraine's military said. Each side accused the other of violating the truce thousands of times, though no major air strikes were reported. Ukraine said Russian forces mounted more than 4,600 drone attacks and 990 cases of shelling; Moscow accused Kyiv of more than 4,000 violations. Both sides said they had observed the truce. The ceasefire began at 21:00 GMT on Wednesday and ended on Friday. Air raid sirens sounded in Kyiv minutes after it expired. The mayor of Kharkiv said a 16-year-old boy was killed and two other people injured in a drone attack."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The truce was the second of three US-brokered two-day pauses agreed for the festive period. A third is due to begin on Jan 6 to mark Orthodox Christmas. Halfway through, Ukrainian military officials had reported three deaths and 11 injuries, but Kyiv had two nights without sirens and some people celebrated New Year's Eve on the streets. Electricity had been restored to many homes after widespread cuts, though scheduled limits remained. The Institute for the Study of War said Russia had failed to seize Donetsk and Luhansk oblasts in 2026 and the front line ended largely static. President Volodymyr Zelensky called Ukraine a 'wounded lioness' that was 'biting back' in his New Year address, and praised the release of 700 prisoners of war on Thursday, completing the largest exchange of the war. Putin and Trump discussed a new round of talks in Abu Dhabi in January, but Russia rejected extending the ceasefires."
-                },
-                {
-                  "type": "fact_chips",
-                  "items": [
-                    "**Ukraine's military said six civilians were killed and 15 wounded** during the 48-hour New Year ceasefire",
-                    "**Ukraine reported more than 4,600 drone attacks and 990 cases of shelling**; Moscow accused Kyiv of more than 4,000 violations",
-                    "**The truce ended on Friday evening and air raid sirens sounded in Kyiv minutes later**; a third ceasefire is due on Jan 6",
-                    "**Russia and Ukraine exchanged another 700 prisoners of war on Thursday**, completing the largest swap of the war"
-                  ]
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "BBC · Ukraine ceasefire · Jan 1",
-                      "href": "https://www.bbc.com/news/articles/ckq6692g1yg4o"
-                    },
-                    {
-                      "label": "Guardian · Ukraine ceasefire · Jan 1",
-                      "href": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
-                    },
-                    {
-                      "label": "Al Jazeera · Ukraine ceasefire · Jan 1",
-                      "href": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
-                    }
-                  ]
-                }
-              ],
               "rank": "05"
             }
           ]
@@ -530,7 +550,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Market levels are from the final 2026 session on Dec 31 unless stated otherwise, compiled at 14:15 CET on Jan 2. US stock and bond markets were closed on Jan 1 and reopen on Monday, Jan 4. Exchange-traded oil futures were also closed and reopen on Sunday evening New York time; the IG weekend quote is a broker market and not an exchange settlement. Figures are attributed to their sources. Market information only, not investment advice.",
+          "text": "Market levels are from the final 2026 session on Dec 31 unless stated otherwise, compiled at 18:15 CET on Jan 2. US stock and bond markets were closed on Jan 1 and reopen on Monday, Jan 4. Exchange-traded oil futures also reopen on Sunday evening New York time; the IG weekend quote is a broker market, not an exchange settlement. Figures are attributed to their sources. Market information only, not investment advice.",
           "variant": "topic-note"
         },
         {
@@ -551,7 +571,7 @@
             },
             {
               "value": "~8%",
-              "label": "Jump in WTI futures in weekend trading on brokerage IG's platform after US and Israeli strikes on Iran, Reuters reported on Jan 2. Analysts cited by Reuters said Brent could move towards $100 or higher when markets reopen. Iran's Revolutionary Guards said they would bar tankers from oil terminals in the Gulf and Gulf of Oman from 1330 GMT on Saturday. ([Reuters via Yahoo Finance · oil · Jan 2](https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html))"
+              "label": "Jump in WTI futures in weekend trading on brokerage IG's platform after the strikes, Reuters reported on Jan 2. Iran said it would attack any ship in the Gulf, Qatar suspended oil and gas loadings and Oman told vessels to leave; UKMTO reported a tanker hit by two projectiles off Oman at 1000 GMT, with all crew safe. ([Reuters via Yahoo Finance · oil · Jan 2](https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html) · [Xinhua · tanker · Jan 2](https://english.news.cn/20270102/38c5b42ed3a940e780c00e7a4853c739/c.html))"
             }
           ]
         },
@@ -568,8 +588,8 @@
               "kicker": {
                 "text": "Oil markets"
               },
-              "title": "Brent could top $100, analysts say, as QatarEnergy halts port operations after Iran strikes",
-              "meta": "Reuters · CNBC · Jan 2",
+              "title": "Oil heads back towards $100 as Iran threatens Gulf shipping and a tanker is hit off Oman",
+              "meta": "Reuters · CNBC · Xinhua · Jan 2",
               "blocks": [
                 {
                   "type": "image",
@@ -583,15 +603,19 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "On Dec 31, the final trading day of 2026, Brent rose 7.1% to settle at $90.33 a barrel and WTI gained 5.9% to $80.87. Brent gained about 48% in 2026 and US crude 41%, their biggest annual gains since 2021. June Goh of Sparta Commodities said the strike on Iran 'broke the state of no peace, no war' and that the scale of escalation would determine how much oil can rise when markets open on Monday. Iran's Revolutionary Guards said they would prohibit tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5pm Tehran time (1330 GMT) on Saturday, warning that any terminal defying the order would be a legitimate target."
+                  "text": "On Dec 31, the final trading day of 2026, Brent rose 7.1% to settle at $90.33 a barrel and WTI gained 5.9% to $80.87. Brent gained about 48% in 2026 and US crude 41%, their biggest annual gains since 2021. In a Reuters update on Saturday, Iran said it would attack any ship in the Gulf, threatening a months-old arrangement under which most tankers sailed out under US protection. Qatar suspended oil and gas loadings and Oman, a major loading hub for crude from Saudi Arabia, the UAE, Iraq and Kuwait, told vessels to leave."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Andy Lipow, president of Lipow Oil Associates, told CNBC on Saturday that crude would trade $5 a barrel higher on the news and that Brent would reach $100 a barrel 'very quickly' if energy infrastructure were damaged. Saul Kavonic, head of energy research at MST Marquee, said oil could return towards $130 and LNG towards $50 per mmbtu in coming weeks, warning that the campaign risked becoming a protracted, escalatory situation enveloping the region's energy infrastructure and export routes. The UAE, Saudi Arabia, Kuwait, Bahrain and Qatar were all targeted in Iran's counterattacks, though it was not clear whether energy infrastructure had been hit."
+                  "text": "The Revolutionary Guards said tankers would be prohibited from docking at oil terminals in the Gulf and the Gulf of Oman from 1330 GMT, warning that any terminal defying the order would be a legitimate target. QatarEnergy said all port operations had been suspended and told all vessels, including oil and gas carriers, to clear Ras Laffan and Mesaieed. UKMTO said two unidentified projectiles struck a tanker 44 nautical miles northwest of Mina Al Fahal at 1000 GMT, causing smoke in the crew accommodation; all crew were safe and the extent of damage was not yet known."
                 },
                 {
                   "type": "paragraph",
-                  "text": "QatarEnergy said all its port operations had been suspended. 'In light of the direct threat to regional ports, all vessels, including oil and gas carriers, have been instructed to immediately clear QatarEnergy's Ras Laffan and Mesaieed Industrial City ports,' the company said. The Revolutionary Guards were quoted by Iran's Mehr News Agency as saying that any oil pier defying the tanker ban would be a legitimate target and that further attacks on civilian infrastructure would bring a response directed at infrastructure."
+                  "text": "Saul Kavonic, head of energy research at MST Marquee, told CNBC that oil could return towards $130 and LNG towards $50 per mmbtu in coming weeks, warning that the campaign risked becoming protracted and enveloping the region's energy infrastructure and export routes. Kpler's Muyu Xu said global inventories had not recovered and the supply chain remained 'fragile, inefficient and costly'. June Goh of Sparta Commodities said the strike broke the 'no peace, no war' state markets had priced in."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The International Energy Agency said 2026 saw the biggest energy disruption on record, with cumulative Gulf supply losses of 2.8 billion barrels of oil and 60 billion cubic metres of gas, Reuters reported. Gulf supplies had returned to near pre-war levels before the strikes, but inventories had not recovered. BBC business editor Simon Jack said the escalation was certain to push international energy prices higher when markets reopen on Sunday evening, with an effect on the UK."
                 },
                 {
                   "type": "impact_row",
@@ -607,16 +631,20 @@
                     {
                       "text": "WTI weekend +~8%",
                       "tone": "up"
+                    },
+                    {
+                      "text": "Tanker hit off Oman",
+                      "tone": "warn"
                     }
                   ]
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**WTI jumped nearly 8% in weekend trading on IG's platform** after US and Israeli strikes on Iran, Reuters reported",
-                    "**Brent settled at $90.33 and WTI at $80.87 on Dec 31**, their biggest annual gains since 2021",
-                    "**Lipow told CNBC Brent would reach $100 very quickly if energy infrastructure is damaged**, and MST Marquee said oil could return towards $130",
-                    "**QatarEnergy suspended all port operations** and told vessels to leave Ras Laffan and Mesaieed; the Revolutionary Guards banned tankers from Gulf terminals from 1330 GMT"
+                    "**WTI jumped nearly 8% in weekend trading on IG's platform** after the strikes, Reuters reported",
+                    "**Iran said it would attack any ship in the Gulf**; Qatar suspended oil and gas loadings and Oman told vessels to leave",
+                    "**UKMTO said two projectiles hit a tanker off Oman** at 1000 GMT, with smoke in the crew accommodation and all crew safe",
+                    "**Brent settled at $90.33 and WTI at $80.87 on Dec 31**, their biggest annual gains since 2021; analysts told Reuters and CNBC Brent could reach $100"
                   ]
                 },
                 {
@@ -629,6 +657,14 @@
                     {
                       "label": "CNBC · oil outlook · Jan 2",
                       "href": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+                    },
+                    {
+                      "label": "Xinhua · tanker hit off Oman · Jan 2",
+                      "href": "https://english.news.cn/20270102/38c5b42ed3a940e780c00e7a4853c739/c.html"
+                    },
+                    {
+                      "label": "BBC · Iran live · Jan 2",
+                      "href": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
                     },
                     {
                       "label": "CNBC · oil 2026 close · Dec 31",
@@ -1158,6 +1194,142 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "UK heating oil"
+              },
+              "title": "Heating oil prices in Northern Ireland jump after strikes on Iran",
+              "meta": "BBC · Jan 2",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/ec6a/live/f9d59610-b02c-11f1-a8a9-13be82d23441.jpg",
+                  "alt": "A gloved hand holds a home heating oil pump over a domestic oil tank.",
+                  "caption": "BBC / Getty Images · Jan 2"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Home heating oil prices in Northern Ireland rose after the US and Israel launched a new round of attacks on Iran. The NI Consumer Council said the average price was just under £275 for 300 litres on New Year's Eve, and on Saturday some suppliers were quoting around £330. About two thirds of Northern Ireland households use heating oil, a much higher share than elsewhere in the UK."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Prices peaked at about £385 for 300 litres in March 2026 at the start of the conflict, then drifted lower from the end of October as fighting eased. A Competition and Markets Authority investigation found the earlier spike largely reflected global wholesale prices and did not recommend price controls. The BBC's economics editor said UK energy bills had already risen 26% from Jan 1 and that a previously expected modest fall in April now looked unlikely. Fresh Consumer Council data is due next week."
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "300L ~£330",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "New Year's Eve ~£275",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "March peak ~£385",
+                      "tone": "warn"
+                    }
+                  ]
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Some Northern Ireland suppliers quoted around £330 for 300 litres on Saturday**, up from just under £275 on New Year's Eve",
+                    "**About two thirds of Northern Ireland households use home heating oil**, compared with a much smaller share elsewhere in the UK",
+                    "**Prices peaked at about £385 for 300 litres in March 2026**, at the start of the conflict with Iran"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Heating oil prices · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/cmqll2xvedgno"
+                    },
+                    {
+                      "label": "BBC · Iran live · Jan 2",
+                      "href": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+                    },
+                    {
+                      "label": "BBC · Middle East conflict and recession risk · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/cmwyywkxe011o"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Tesla deliveries"
+              },
+              "title": "Tesla reports 511,037 fourth-quarter deliveries and 1.84 million for 2026",
+              "meta": "CNBC · Jan 2",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://image.cnbcfm.com/api/v1/image/108443111-1792610989038-gettyimages-2301356779-_75a0697_jkfniduk.jpeg?v=1792611009&w=1920&h=1080",
+                  "alt": "A view of a Tesla dealership in Santa Clarita, California, on Oct 21, 2026.",
+                  "caption": "CNBC / Justin Sullivan via Getty Images · Jan 2"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tesla reported 511,037 vehicle deliveries for the fourth quarter of 2026, beating analysts' expectations of about 480,300 compiled by StreetAccount and bringing its full-year total to 1,835,718, up from 1.64 million in 2025. Fourth-quarter production was 506,455 and full-year production 1,830,990. The company also deployed 20.7 GWh of energy storage in the quarter and 56.7 GWh in 2026."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Deliveries rose from 418,227 a year earlier and 486,532 in the third quarter. Tesla's stock fell about 13% in 2026, its first annual decline since 2022, while the Nasdaq gained 5.4%. The company plans to discuss year-end results on Jan 21. Deliveries are Tesla's closest approximation of sales but are not precisely defined in its shareholder communications."
+                },
+                {
+                  "type": "impact_row",
+                  "items": [
+                    {
+                      "text": "Q4 deliveries 511,037",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "2026 deliveries 1.84m",
+                      "tone": "up"
+                    },
+                    {
+                      "text": "2026 stock -13%",
+                      "tone": "down"
+                    }
+                  ]
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Tesla delivered 511,037 vehicles in the fourth quarter**, beating analysts' average estimate of about 480,300",
+                    "**Full-year deliveries rose to 1,835,718 from 1.64 million in 2025**, with production of 1,830,990",
+                    "**Tesla's stock fell about 13% in 2026**, its first annual decline since 2022"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "CNBC · Tesla deliveries · Jan 2",
+                      "href": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+                    },
+                    {
+                      "label": "Tesla · Q4 2026 production and deliveries",
+                      "href": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1176,7 +1348,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Model releases, policy, agents and AI business news checked at 14:15 CET on Jan 2. Company claims and benchmark results are attributed to the companies that published them. Regulatory dates come from the laws and agencies named in each card. Opinion and dated context are marked where they are used.",
+          "text": "Model releases, policy, agents and AI business news checked at 18:15 CET on Jan 2. Company claims and benchmark results are attributed to the companies that published them. Regulatory dates come from the laws and agencies named in each card. Opinion and dated context are marked where they are used.",
           "variant": "topic-note"
         },
         {
@@ -1577,6 +1749,60 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Arcee models"
+              },
+              "title": "Arcee releases Neo-Flash-Base and Neo-Lite-Base, two sparse open-weight models",
+              "meta": "Arcee · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&w=1200&h=630&q=80&auto=format",
+                  "alt": "Artwork for Arcee's release of the Neo-Flash-Base and Neo-Lite-Base models.",
+                  "caption": "Arcee · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Arcee AI released Neo-Flash-Base and Neo-Lite-Base on Jan 1, the first two models in its second pre-training generation, with the training recipe published alongside them. Neo-Lite-Base has 206 billion total parameters and 4.07 billion active per token, trained on 65 trillion tokens, which Arcee says is the largest publicly reported token budget for an open-weight language model."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Neo-Flash-Base is a looped transformer with 426 billion total parameters and 7.04 billion active parameters per pass. Arcee trained it in about 19 days on 18 trillion tokens across 2,016 Nvidia GB300 GPUs, looping the middle 24 layers three times to double effective depth from 48 to 96 layers. It was pre-trained at 64K context and extended to 512K during mid-training. The benchmark comparisons in Arcee's post are the company's own and have not been independently replicated."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Arcee released Neo-Flash-Base and Neo-Lite-Base on Jan 1** as the first models of its second pre-training generation",
+                    "**Neo-Lite-Base has 206 billion total parameters and 4.07 billion active per token**, trained on 65 trillion tokens",
+                    "**Neo-Flash-Base has 426 billion total parameters and 7.04 billion active per pass**, trained in about 19 days on 18 trillion tokens",
+                    "**Arcee looped the middle 24 layers three times**, doubling effective depth from 48 to 96 layers; its benchmark results are company figures"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Arcee · Neo-Flash-Base and Neo-Lite-Base · Jan 1",
+                      "href": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+                    },
+                    {
+                      "label": "Hugging Face · Neo-Flash-Base",
+                      "href": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+                    },
+                    {
+                      "label": "Hugging Face · Neo-Lite-Base",
+                      "href": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1595,7 +1821,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Platform changes, developer tooling, engineering practice and software supply-chain security checked at 14:15 CET on Jan 2. Release details and benchmark claims come from the vendors and repositories named in each card. Security incidents are attributed to the companies, researchers and outlets that reported them.",
+          "text": "Platform changes, developer tooling, engineering practice and software supply-chain security checked at 18:15 CET on Jan 2. Release details and benchmark claims come from the vendors and repositories named in each card. Security incidents are attributed to the companies, researchers and outlets that reported them.",
           "variant": "topic-note"
         },
         {
@@ -2139,6 +2365,50 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Qwen Code"
+              },
+              "title": "Qwen Code 0.36.1 lets one Worker serve several independent workspaces",
+              "meta": "GitHub · Jan 2",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Qwen Code released v0.36.1 on Jan 2, adding support for one external Worker process to serve several independent workspaces, each with its own lease, token, mount, process ledger, hooks, MCP connections and terminals. The release notes list 90 pull requests and no known breaking changes."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Web Shell can now create skills, edit supporting files and refresh recorded GitHub sources without leaving the page. Managed workspaces can be reordered by drag or Move up/Move down, and Managed drafts preserve worktree isolation and first-turn approval, plan and attachment choices. The Artifacts panel now queries the selected Managed workspace and reports when Managed artifacts are unavailable. The release also adds a manual worker:preflight diagnostic command."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Qwen Code v0.36.1 was released on Jan 2** with 90 pull requests and no known breaking changes",
+                    "**One external Worker process can serve several independent workspaces**, each with its own lease, token, MCP connections and terminals",
+                    "**Web Shell can create skills and edit supporting files inline**, and refresh recorded GitHub sources",
+                    "**Managed workspaces can be reordered**, and Managed drafts preserve worktree isolation and plan and attachment choices"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "GitHub · Qwen Code v0.36.1 · Jan 2",
+                      "href": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1"
+                    },
+                    {
+                      "label": "GitHub · Full changelog v0.36.0 to v0.36.1",
+                      "href": "https://github.com/QwenLM/qwen-code/compare/v0.36.0...v0.36.1"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -2157,7 +2427,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Diplomacy, conflict, trade, climate and displacement stories checked at 14:15 CET on Jan 2. Government and military statements are attributed to the officials or forces that made them. Weather figures come from the national agencies and outlets named in each card, and casualty figures from the health authorities and rescuers cited.",
+          "text": "Diplomacy, conflict, trade, climate and displacement stories checked at 18:15 CET on Jan 2. Government and military statements are attributed to the officials or forces that made them. Weather figures come from the national agencies and outlets named in each card, and casualty figures from the health authorities and rescuers cited.",
           "variant": "topic-note"
         },
         {
@@ -2165,23 +2435,24 @@
           "aria_label": "Global snapshot",
           "items": [
             {
+              "value": "42",
+              "label": "People killed and 165 wounded in attacks across 10 Iraqi provinces, Iraq's military said, citing the Health Ministry. Strikes hit Baghdad, Karbala and Popular Mobilisation Forces sites, and Iraq closed its airspace for 24 hours. ([Al Jazeera · Iraq attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes))",
+              "tone": "down"
+            },
+            {
+              "value": "12",
+              "label": "People killed and 13 wounded by debris from the interception of two Iranian ballistic missiles launched towards Riyadh, Saudi Civil Defence said. Saudi Arabia's defence ministry said it intercepted five missiles fired towards Al Kharj. ([Al Jazeera · US embassies · Jan 2](https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks))",
+              "tone": "down"
+            },
+            {
               "value": "550,000",
               "label": "Households in France without electricity on Friday evening after Storm Eric, according to Prime Minister Sébastien Lecornu and grid operator Enedis. Three people were injured, two seriously. ([Al Jazeera · Storm Eric · Jan 2](https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power))",
-              "tone": "warn"
+              "tone": "down"
             },
             {
               "value": "44.2C",
               "label": "Temperature recorded at Perth's metro weather station at 1:21pm local time on Saturday, the city's hottest day of the summer so far. Midland reached 44.7C. ([Guardian · Perth heatwave · Jan 2](https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia))",
               "tone": "warn"
-            },
-            {
-              "value": "3",
-              "label": "Egyptian nationals killed in Kuwait by Iranian strikes and falling debris, with three others wounded, Kuwait's armed forces said. The army said it intercepted a number of Iranian ballistic missiles and drones and that civilian facilities and residential areas were targeted. ([BBC · Kuwait · Jan 2](https://www.bbc.com/news/live/cm9wwgg2vnk9t) · [Al Jazeera · Gulf attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes))",
-              "tone": "down"
-            },
-            {
-              "value": "25,636",
-              "label": "People who reached the UK across the English Channel in 2026, 38% fewer than the 41,472 in 2025 and the lowest annual total since 2020, UK Home Office figures showed. ([Al Jazeera · UK crossings · Jan 1](https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026))"
             }
           ]
         },
@@ -2196,10 +2467,10 @@
                 "compact-card"
               ],
               "kicker": {
-                "text": "Gulf retaliation"
+                "text": "Gulf attacks"
               },
               "title": "Iran's retaliation hits Gulf states and US embassies as air defences fire across the region",
-              "meta": "Al Jazeera · BBC · CNBC · Jan 2",
+              "meta": "Al Jazeera · BBC · CNBC · DW · Jan 2",
               "blocks": [
                 {
                   "type": "image",
@@ -2209,43 +2480,47 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Sirens and alerts sounded across the Gulf on Saturday after Iran's Revolutionary Guards said they had targeted US bases and a radar site in four Gulf countries in response to US and Israeli strikes. The IRGC also claimed to have destroyed Israel's Defence Ministry and the Palmachim and Haifa bases. In the UAE, authorities said air defence systems were responding to missile threats. Dubai's media office said an Indian national was killed and 12 people wounded when debris from an interception fell on a building in Nad Al Sheba; Abu Dhabi's media office said one person was injured in Sweihan."
+                  "text": "Sirens and alerts sounded across the Gulf on Saturday after Iran's Revolutionary Guards said they had launched a fourth wave of retaliatory attacks on US and Israeli military installations. The IRGC said it targeted US bases in Kuwait, Saudi Arabia, Qatar and the UAE and claimed to have destroyed Israel's Defence Ministry and the Palmachim and Haifa bases; there was no independent confirmation of the damage claims."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Saudi Arabia's defence ministry said forces intercepted and destroyed five ballistic missiles fired from Iran towards al-Kharj, and explosions were later heard in Riyadh. The ministry said the US embassy in Riyadh was targeted by two drones launched from Iran, causing a limited fire and minor damage with no injuries. Qatar said it was intercepting hostile air attacks; its interior ministry reported a drone strike on the US embassy in Doha and another on a building in Education City, both causing damage and no injuries, and said a facility in the Wadi Aba Saleel logistics area was hit. Explosions were heard in Bahrain and sirens sounded in Kuwait, where the army said three Egyptian nationals were killed and three wounded. Jordan said it shot down seven ballistic missiles; Omani state TV reported debris falling on several sites."
+                  "text": "Saudi Arabia's defence ministry said forces intercepted five ballistic missiles fired towards Al Kharj and that two drones struck the US embassy in Riyadh, causing a limited fire and minor damage. Saudi Civil Defence said debris from two intercepted missiles killed 12 people and wounded 13 near Riyadh. Qatar's interior ministry reported a drone hit on the US embassy in Doha, and Qatar condemned a drone attack on the Awsaj Academy and damage at a logistics facility in Wadi Aba Saleel."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Iraq said the US embassy in Baghdad was targeted and closed its airspace for 24 hours. Its Popular Mobilisation Forces said 10 fighters were killed and 10 wounded in attacks on positions and civilian areas, including a husseiniya in Karbala and a compound in Baghdad's Green Zone. The US raised its travel advisory for the UAE to 'Level 4 - Do Not Travel', citing terrorism and armed conflict, and issued similar warnings for Qatar, Bahrain, Saudi Arabia, Jordan and Oman. QatarEnergy suspended port operations and told all vessels to leave Ras Laffan and Mesaieed, while the IRGC said tankers would be barred from Gulf and Gulf of Oman oil terminals from 1330 GMT. Qatar's foreign ministry condemned the Iranian attacks as a 'flagrant violation' of sovereignty."
+                  "text": "Iraq said attacks across 10 provinces killed 42 people and wounded 165, and that the US embassy in Baghdad's Green Zone was hit by five drone attacks. Al Jazeera's roundup of official figures put Kuwait's toll at three dead and six injured and the UAE's at one dead and 13 injured. Jordan said it intercepted seven missiles. In Cyprus, two projectiles were intercepted over the RAF Akrotiri area and a third fell into the sea, Cypriot government spokesman Konstantinos Letymbiotis said; the UK Ministry of Defence said a siren sounded but the threat did not materialise. US press secretary Mike Waltz said there had been zero US casualties."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Iran's Revolutionary Guards said it targeted US bases and a radar site in four Gulf countries**, and claimed to have hit Israel's Defence Ministry and the Palmachim and Haifa bases",
-                    "**Kuwait said three Egyptian nationals were killed**, and Dubai's media office said one Indian national died and 12 people were wounded",
-                    "**US embassies in Doha and Riyadh reported drone attacks with material damage and no injuries**, and Iraq said its US embassy was targeted",
-                    "**Jordan said it intercepted seven missiles and Saudi Arabia reported intercepting missiles towards al-Kharj**; QatarEnergy suspended port operations"
+                    "**Iran's Revolutionary Guards said it targeted US bases in Kuwait, Saudi Arabia, Qatar and the UAE** and claimed to have hit Israel's Defence Ministry and two bases",
+                    "**Saudi Arabia said two drones struck the US embassy in Riyadh**, with minor damage, and its civil defence said debris from intercepted missiles killed 12 people and wounded 13 near the city",
+                    "**US embassies in Doha, Baghdad and Bahrain were also targeted**; Qatar condemned a drone attack on the Awsaj Academy school in Doha",
+                    "**Cyprus said two projectiles were intercepted over the RAF Akrotiri area** and a third fell into the sea; the UK said a siren sounded but the threat did not materialise"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "Al Jazeera · Gulf attacks · Jan 2",
-                      "href": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+                      "label": "Al Jazeera · US embassies · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+                    },
+                    {
+                      "label": "Al Jazeera · Qatar school · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha"
+                    },
+                    {
+                      "label": "Al Jazeera · Iraq attacks · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
                     },
                     {
                       "label": "BBC · Iran live · Jan 2",
                       "href": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
                     },
                     {
-                      "label": "Al Jazeera · what we know · Jan 2",
-                      "href": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
-                    },
-                    {
-                      "label": "CNBC · flights · Jan 2",
-                      "href": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+                      "label": "DW · Iran live · Jan 2",
+                      "href": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504"
                     }
                   ]
                 }
@@ -2261,7 +2536,7 @@
                 "text": "Middle East flights"
               },
               "title": "Flights across the Middle East are disrupted as carriers suspend and reroute services",
-              "meta": "CNBC · Al Jazeera · Jan 2",
+              "meta": "CNBC · Al Jazeera · BBC · Jan 2",
               "blocks": [
                 {
                   "type": "image",
@@ -2276,6 +2551,10 @@
                 {
                   "type": "paragraph",
                   "text": "Saudia, Saudi Arabia's national carrier, suspended flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 08:00 GMT on Sunday, Jan 3. Qatar Airways reported delays at Doha's Hamad International Airport and cancelled flights to all destinations in Iraq, Kuwait, Bahrain, Damascus, Amman and Beirut, along with nine flights linking Doha with London Heathrow, Manchester, Paris, São Paulo and Dallas/Fort Worth between Saturday and Monday. Royal Jordanian cancelled all Saturday flights to Syria and Iraq and changed its schedule because of airspace closures. Iraq's Civil Aviation Authority closed Iraqi airspace for 24 hours. Air France halted flights to and from Dubai, Tel Aviv and Beirut, and Etihad Airways said some services were cancelled."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In the UK, the Foreign Office warned against all but essential travel to Israel, Jordan, Palestine, Kuwait, Qatar, Bahrain, the UAE and Lebanon. At least 20 flights between the UK and the Middle East were cancelled on Saturday, and British Airways cancelled services to several regional destinations until next week, the BBC reported. British embassy staff in Tehran had been temporarily withdrawn as a precaution, the Foreign Office said."
                 },
                 {
                   "type": "fact_chips",
@@ -2296,6 +2575,196 @@
                     {
                       "label": "Al Jazeera · Gulf attacks and flights · Jan 2",
                       "href": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+                    },
+                    {
+                      "label": "BBC · UK flights disrupted · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/cw77715y23r2o"
+                    },
+                    {
+                      "label": "BBC · Burnham urges alternative · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/cv4gg681zw37o"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "World reaction"
+              },
+              "title": "China, Russia and the EU call for restraint as European leaders urge a return to talks",
+              "meta": "Al Jazeera · DW · BBC · Guardian · Jan 2",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b392db985-1798909369.jpg?resize=1920%2C1440",
+                  "alt": "A demonstrator holds a sign reading 'Stop the war on Iran' outside Downing Street in London on Jan 2, 2027.",
+                  "caption": "Al Jazeera / Getty Images · Jan 2"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "China's foreign ministry said it opposed and condemned the renewed US-Israeli strikes and called for an immediate cessation of military operations. Russia's foreign ministry condemned what it called an unprovoked act of aggression and urged all parties to stop fighting before the conflict spreads. European Commission President Ursula von der Leyen and European Council President Antonio Costa called on all parties to exercise maximum restraint, break the spiral of violence and return to talks on Iran's nuclear and ballistic programmes."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "France's president, Emmanuel Macron, said the US and Israeli operations must stop as soon as possible and urged Iran not to escalate; France scheduled a defence council for Sunday. Germany's chancellor, Friedrich Merz, told Israeli prime minister Gadi Eisenkot that he wanted fighting to end and diplomacy to resume. Italy's prime minister, Giorgia Meloni, proposed an emergency EU leaders' video call. Turkey's foreign minister, Hakan Fidan, told Iran's foreign minister, Abbas Araghchi, that Ankara was ready to help restart diplomacy."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pakistan, which mediated in the war, said it regretted the renewed hostilities and condemned Iran's attacks on Bahrain, Saudi Arabia, Kuwait, Jordan, Qatar and the UAE. Lebanon's president, Joseph Aoun, warned against dragging Lebanon into a new confrontation, and Oman's foreign minister, Badr Albusaidi, said there were no military solutions. India's prime minister, Narendra Modi, Canada's prime minister, Mark Carney, and Australia's prime minister, Antony Albanese, urged restraint and talks. The UN human rights chief, Volker Turk, said the escalation would again hit civilians hardest."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**China said it opposed and condemned the strikes** and called for an immediate cessation of military operations",
+                    "**Russia called the attacks an unprovoked act of aggression**, while the EU urged maximum restraint and a return to diplomacy",
+                    "**France, Germany and Italy pressed for talks**, and Turkey's foreign minister told Iran that Ankara was ready to help restart diplomacy",
+                    "**Pakistan condemned Iran's attacks on Gulf states**, and the UN human rights chief warned of the effect on civilians"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · World reacts · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran"
+                    },
+                    {
+                      "label": "Al Jazeera · Turkey offers to help · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes"
+                    },
+                    {
+                      "label": "DW · Iran live · Jan 2",
+                      "href": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504"
+                    },
+                    {
+                      "label": "Guardian · World leaders urge diplomacy · Jan 2",
+                      "href": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals"
+                    },
+                    {
+                      "label": "BBC · Burnham on Iran strikes · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/ck0557qgqrppo"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "US politics"
+              },
+              "title": "Republicans slow to back Iran strikes as Democrats prepare to take Congress",
+              "meta": "Al Jazeera · BBC · Guardian · Jan 2",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26314824504785-1798905797.jpg?resize=1920%2C1440",
+                  "alt": "Senator John Thune speaks at a news conference on Capitol Hill in Washington as Senator Tom Cotton listens.",
+                  "caption": "Al Jazeera / AP Photo/Mariam Zuhaib · Jan 2"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Only a limited number of Republican lawmakers defended Trump's decision to restart strikes in the hours after the operation began. Senate Majority Leader John Thune said he supported the president's commitment to protecting the country, and Senator Tom Cotton said Iran could never be allowed to develop nuclear, chemical or biological weapons. Representative Jim Jordan, who will lead Republicans in the House minority, said the party would not waver in defending the nation."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Other conservatives criticised the campaign. Former representative Marjorie Taylor Greene wrote that Americans had voted to end war in 2024 and 2026 and questioned the timing two days before the new Congress. Joe Kent, who resigned as director of the National Counterterrorism Center in March over the war, accused the administration of relying on unverified Israeli intelligence and said Trump should be removed from office."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Democrats take control of Congress on Sunday. Senator Chuck Schumer, who will become majority leader, said Democrats would use every constitutional tool, war powers and control over military funding to challenge the campaign. Representative Ro Khanna said he was working with a fellow Democrat to introduce articles of impeachment on Sunday. At his news conference, Trump said congressional committees would be briefed and called the Democrats Iran's 'best weapon'."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Senate Majority Leader John Thune and Senator Tom Cotton backed the strikes**, while other Republicans stayed silent or criticised the timing",
+                    "**Marjorie Taylor Greene and former counterterrorism chief Joe Kent condemned the campaign**; Kent called for Trump's removal",
+                    "**Democrats take control of Congress on Sunday**, and Chuck Schumer said they would use war powers and funding authority to challenge Trump",
+                    "**Ro Khanna said he was working with another Democrat to introduce articles of impeachment on Sunday**"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "Al Jazeera · Republicans and Congress · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress"
+                    },
+                    {
+                      "label": "Al Jazeera · Democrats pledge push · Jan 2",
+                      "href": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+                    },
+                    {
+                      "label": "BBC · Analysis: Trump and Congress · Jan 2",
+                      "href": "https://www.bbc.com/news/articles/cmkggry0lkxgo"
+                    },
+                    {
+                      "label": "Guardian · Iran war live · Jan 2",
+                      "href": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Ukraine truce"
+              },
+              "title": "Ukraine reports six civilians killed during New Year ceasefire as truce ends",
+              "meta": "BBC · Guardian · Al Jazeera · Jan 1",
+              "blocks": [
+                {
+                  "type": "image",
+                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
+                  "alt": "Members of Ukraine's Armed Forces near the frontline town of Orikhiv on New Year's Eve.",
+                  "caption": "BBC · Jan 1"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Six civilians were killed and 15 wounded in Russian attacks during the 48-hour New Year ceasefire, Ukraine's military said. Each side accused the other of violating the truce thousands of times, though no major air strikes were reported. Ukraine said Russian forces mounted more than 4,600 drone attacks and 990 cases of shelling; Moscow accused Kyiv of more than 4,000 violations. Both sides said they had observed the truce. The ceasefire began at 21:00 GMT on Wednesday and ended on Friday. Air raid sirens sounded in Kyiv minutes after it expired. The mayor of Kharkiv said a 16-year-old boy was killed and two other people injured in a drone attack."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The truce was the second of three US-brokered two-day pauses agreed for the festive period. A third is due to begin on Jan 6 to mark Orthodox Christmas. Halfway through, Ukrainian military officials had reported three deaths and 11 injuries, but Kyiv had two nights without sirens and some people celebrated New Year's Eve on the streets. Electricity had been restored to many homes after widespread cuts, though scheduled limits remained. The Institute for the Study of War said Russia had failed to seize Donetsk and Luhansk oblasts in 2026 and the front line ended largely static. President Volodymyr Zelensky called Ukraine a 'wounded lioness' that was 'biting back' in his New Year address, and praised the release of 700 prisoners of war on Thursday, completing the largest exchange of the war. Putin and Trump discussed a new round of talks in Abu Dhabi in January, but Russia rejected extending the ceasefires."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Ukraine's military said six civilians were killed and 15 wounded** during the 48-hour New Year ceasefire",
+                    "**Ukraine reported more than 4,600 drone attacks and 990 cases of shelling**; Moscow accused Kyiv of more than 4,000 violations",
+                    "**The truce ended on Friday evening and air raid sirens sounded in Kyiv minutes later**; a third ceasefire is due on Jan 6",
+                    "**Russia and Ukraine exchanged another 700 prisoners of war on Thursday**, completing the largest swap of the war"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "BBC · Ukraine ceasefire · Jan 1",
+                      "href": "https://www.bbc.com/news/articles/ckq6692g1yg4o"
+                    },
+                    {
+                      "label": "Guardian · Ukraine ceasefire · Jan 1",
+                      "href": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+                    },
+                    {
+                      "label": "Al Jazeera · Ukraine ceasefire · Jan 1",
+                      "href": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
                     }
                   ]
                 }
@@ -2310,35 +2779,43 @@
               "kicker": {
                 "text": "California storm"
               },
-              "title": "Rose Bowl postponed for first time as tornado and heavy rain hit Los Angeles",
-              "meta": "BBC · Guardian · Jan 1",
+              "title": "California storm washes away roads and floods homes as river levees fail",
+              "meta": "Guardian · BBC · Jan 2",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://ichef.bbci.co.uk/news/1024/branded_news/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
-                  "alt": "Crews look at a home that was swept away in flooding in southern California.",
-                  "caption": "BBC · Jan 1"
+                  "src": "https://i.guim.co.uk/img/media/3941a63722a810f143a631908d7fa7a081652fce/0_0_7198_5760/master/7198.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=488b7b9cc5a66b61af0ddd2af9c3e03e",
+                  "alt": "A damaged home is overwhelmed by flood waters in California.",
+                  "caption": "Guardian / Mario Tama via Getty Images · Jan 2"
                 },
                 {
                   "type": "paragraph",
-                  "text": "The Rose Bowl was postponed for the first time in its more than 100-year history and moved to Saturday, Jan 2, because of the storm hitting Los Angeles. Organisers also moved the Rose Parade, which had already been postponed for the first time in its 137-year history. The National Weather Service issued a tornado warning for Los Angeles County on Friday, a day after confirming that an F0 tornado hit Altadena, about 15 miles northeast of Los Angeles, at speeds of at least 75 mph. Such tornadoes are unusual in the Los Angeles metropolitan area. Officials warned that a second tornado was possible."
+                  "text": "Levees failed along the Mojave River in San Bernardino County on Friday, washing away roads and flooding homes in Victorville, about 80 miles northeast of Los Angeles. Sheriff's officials urged residents in neighbouring Hesperia to shelter in place as water rose, and the National Weather Service kept a flood watch in place until at least 8pm local time on Saturday. Crews rescued dozens of people, including residents of a mobile home park who climbed onto boats or were airlifted."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Evacuation orders were in place in several neighbourhoods north of Los Angeles, including Topanga and Malibu. Flash floods, thunderstorms and severe weather threatened an area stretching about 140 miles south to San Diego. Parts of Los Angeles County received significant overnight rain, causing flooding and debris flows, Mayor Nithya Raman said. More than 7 ft (2 m) of snow had fallen in the Sierra Nevada in a week, and the weather service forecast up to 8 in (20 cm) of rain on the coasts and valleys and up to 16 in in the foothills and mountains between Wednesday and Saturday. The storm had already caused evacuations, water rescues, the collapse of a beach pier and the cancellation of New Year celebrations."
+                  "text": "The San Bernardino sheriff's office was searching for at least one person, a Victorville man swept away while driving in flood water in Apple Valley on New Year's Day. The National Weather Service confirmed a tornado with winds up to 70mph touched down briefly in Oxnard early on Friday, with no injuries, and was investigating damage near Lompoc. A day earlier a tornado hit Altadena, destroying a mobile home and fences."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The storm forced the first postponement of the Rose Bowl in more than a century and moved the game and the Rose Parade to Saturday. Experts said an especially strong El Nino, which began in 2026, had contributed to the stormy weather across California. The state had already endured its wettest Christmas holiday in recent memory, the Guardian reported."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**The Rose Bowl and Rose Parade were moved to Saturday, Jan 2**, the first weather postponements in their long histories",
-                    "**An F0 tornado hit Altadena on Thursday at speeds of at least 75 mph**, and the weather service issued a tornado warning for Los Angeles County on Friday",
-                    "**Evacuation orders covered neighbourhoods including Topanga and Malibu**, with flash flooding and debris flows reported",
-                    "**More than 7 ft of snow fell in the Sierra Nevada in a week**, and up to 16 in of rain was forecast for foothills and mountains"
+                    "**Levees failed along the Mojave River, flooding Victorville and washing away roads**, and officials told Hesperia residents to shelter in place",
+                    "**A flood watch was in place until at least 8pm Saturday**, and crews rescued dozens of people, some by boat and some by air",
+                    "**A Victorville man was swept away while driving in flood water in Apple Valley**, and authorities were searching for him",
+                    "**The storm forced the Rose Bowl's first postponement in more than a century**, moving the game and Rose Parade to Saturday"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
+                    {
+                      "label": "Guardian · California storm · Jan 2",
+                      "href": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding"
+                    },
                     {
                       "label": "BBC · Rose Bowl postponed · Jan 1",
                       "href": "https://www.bbc.com/news/articles/cw622g1xkmn2o"
@@ -2688,52 +3165,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "card",
-              "classes": [
-                "verified-card",
-                "compact-card"
-              ],
-              "kicker": {
-                "text": "UK tobacco ban"
-              },
-              "title": "UK bans tobacco sales to anyone born after 2008",
-              "meta": "Guardian · Jan 1",
-              "blocks": [
-                {
-                  "type": "image",
-                  "src": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=1200&dpr=1&s=none&crop=none",
-                  "alt": "Young person smoking.",
-                  "caption": "Guardian · Jan 1"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "The UK permanently banned the sale or supply of cigarettes to anyone born after 2008 on Friday, becoming the second country in the world to launch a generational ban on tobacco sales after the Maldives in 2025, the Guardian reported. It is now illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after Jan 1, 2009. The measure applies in England, Scotland, Wales and Northern Ireland, with breaches carrying fines of up to £2,500."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Parliament approved the law in April 2026. Five million people aged 18 or over still smoke in the UK, about 10% of adults, and smoking is responsible for about 75,000 deaths a year. Chief medical officer Prof Sir Chris Whitty said the law marked the start of a smoke-free generation. Health secretary Yvette Cooper said it would stop addiction before it starts, and Cancer Research UK chief executive Michelle Mitchell said 14 million children would be protected from tobacco harm."
-                },
-                {
-                  "type": "fact_chips",
-                  "items": [
-                    "**The UK banned tobacco sales to anyone born on or after Jan 1, 2009** from Friday",
-                    "**The ban covers England, Scotland, Wales and Northern Ireland**, with fines of up to £2,500 for breaches",
-                    "**About 5 million adults in the UK still smoke**, and smoking is linked to about 75,000 deaths a year",
-                    "**The UK is the second country after the Maldives to launch a generational tobacco sales ban**"
-                  ]
-                },
-                {
-                  "type": "source_row",
-                  "links": [
-                    {
-                      "label": "Guardian · UK tobacco ban · Jan 1",
-                      "href": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
-                    }
-                  ]
-                }
-              ]
             }
           ]
         }
@@ -2752,7 +3183,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Spaceflight, space science and fusion reporting checked at 14:15 CET on Jan 2. Agency and company statements are attributed to them. Company targets, projected thresholds and model-based results are labelled as claims, projections or simulations, not measured outcomes. Dated reporting from the last seven days is included where it remains useful context.",
+          "text": "Spaceflight, space science and fusion reporting checked at 18:15 CET on Jan 2. Agency and company statements are attributed to them. Company targets, projected thresholds and model-based results are labelled as claims, projections or simulations, not measured outcomes. Dated reporting from the last seven days is included where it remains useful context.",
           "variant": "topic-note"
         },
         {
@@ -3262,7 +3693,7 @@
         },
         {
           "type": "paragraph",
-          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 14:15 CET on Jan 2. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee that it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
+          "text": "brechas.es is the leading Spanish public breach registry and the starting point for Spanish incidents below, checked at 18:15 CET on Jan 2. Its dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee that it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed facts. AEPD notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations.",
           "variant": "topic-note"
         },
         {
@@ -3270,8 +3701,8 @@
           "aria_label": "Cybersecurity snapshot",
           "items": [
             {
-              "value": "666",
-              "label": "Documented breaches on brechas.es at its Jan 2 update, including 468 companies and 130 institutions. Its risk estimates were 71 very high, 313 high, 275 medium and 7 low, with 359 entries dated 2026 and nine dated 2027. The registry says it cannot guarantee it lists every incident. ([brechas.es · registry](https://brechas.es/))",
+              "value": "667",
+              "label": "Documented breaches on brechas.es at its Jan 2 update, including 469 companies and 130 institutions. Its risk estimates were 71 very high, 314 high, 275 medium and 7 low, with 360 entries dated 2026 and nine dated 2027. The registry says it cannot guarantee it lists every incident. ([brechas.es · registry](https://brechas.es/))",
               "tone": "warn"
             },
             {
@@ -3281,12 +3712,12 @@
             },
             {
               "value": "1,883",
-              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog in its 2026.12.31 release, with HaloPSA CVE-2026-160777 added Dec 31 and eight flaws added Dec 30 in Trellix HX, VMware vCenter and PaperCut NG/MF. ([CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [The Hacker News · Dec 31](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html))",
+              "label": "Entries in CISA's Known Exploited Vulnerabilities catalog, with HaloPSA CVE-2026-160777 added Dec 31 and eight flaws added Dec 30 in Trellix HX, VMware vCenter and PaperCut NG/MF. ([CISA · KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog))",
               "tone": "warn"
             },
             {
-              "value": "8.9m",
-              "label": "Unique email addresses found in Vail Resorts data published by the Inception extortion gang, according to Have I Been Pwned; 22% had not appeared in any previous breach. The data also included names, contact details, dates of birth and partial card details. ([BleepingComputer · Vail Resorts · Dec 31](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/))",
+              "value": "11,000",
+              "label": "Customer organisations whose sign-on configuration may have been accessed in the Foxit Admin Console breach, Foxit said. About 4,500 to 5,000 may have had identity provider credentials exposed, and 114 organisations reported actual or attempted misuse. Foxit said the incident was not yet fully contained. ([The Hacker News · Foxit · Jan 2](https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html))",
               "tone": "down"
             }
           ]
@@ -3304,12 +3735,12 @@
               "kicker": {
                 "text": "Brechas.es"
               },
-              "title": "Spanish breach registry reaches 666 entries with nine notices dated 2027",
+              "title": "Spanish breach registry reaches 667 entries with nine notices dated 2027",
               "meta": "brechas.es · Jan 2",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "brechas.es listed 666 documented breaches at its Jan 2 update, including 468 companies and 130 institutions. Its risk estimates were 71 very high, 313 high, 275 medium and 7 low. Of the total, 359 entries were dated 2026 and nine were dated 2027: Centro Dramático Nacional, Mysterium VPN, Michelin, Costa Serra, Allianz, ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez. Entries dated Dec 31 included Plaud, Foxit, Skello and others. The registry says its dates are notice or publication dates, its risk levels are its own estimates and it cannot guarantee that it lists every incident."
+                  "text": "brechas.es listed 667 documented breaches at its Jan 2 update, including 469 companies and 130 institutions. Its risk estimates were 71 very high, 314 high, 275 medium and 7 low. Of the total, 360 entries were dated 2026 and nine were dated 2027: Centro Dramático Nacional, Mysterium VPN, Michelin, Costa Serra, Allianz, ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez. Entries dated Dec 31 included Plaud, Foxit, Skello and others. The registry says its dates are notice or publication dates, its risk levels are its own estimates and it cannot guarantee that it lists every incident."
                 },
                 {
                   "type": "paragraph",
@@ -3318,8 +3749,8 @@
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**brechas.es listed 666 documented breaches on Jan 2**, including 468 companies and 130 institutions",
-                    "**Its risk estimates were 71 very high, 313 high, 275 medium and 7 low**, with 359 entries dated 2026 and nine dated 2027",
+                    "**brechas.es listed 667 documented breaches on Jan 2**, including 469 companies and 130 institutions",
+                    "**Its risk estimates were 71 very high, 314 high, 275 medium and 7 low**, with 360 entries dated 2026 and nine dated 2027",
                     "**The nine notices dated 2027 were Centro Dramático Nacional, Mysterium VPN, Michelin, Costa Serra, Allianz, ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez**",
                     "**brechas.es says its dates are notice or publication dates and its risk levels are its own estimates**"
                   ]
@@ -3352,48 +3783,64 @@
               "kicker": {
                 "text": "Registry notices"
               },
-              "title": "New brechas.es notices cover ThingsBoard, QDivZero, Sicnova, Joyerías Sánchez and the Centro Dramático Nacional",
-              "meta": "brechas.es · Jan 1–2",
+              "title": "New brechas.es notices cover Windguru, Ebury, Castilla Termal, Exalate, Gorgias and Mazda",
+              "meta": "brechas.es · Jan 2",
               "blocks": [
                 {
                   "type": "paragraph",
-                  "text": "ThingsBoard, a platform for managing connected devices and sensors, said an unauthorised party entered its US cloud region on Dec 31, 2026 and took customer data. The company said it detected the access and cut it off the same day, disabled the attacker's accounts and changed internal passwords and keys. brechas.es rated the notice high risk and marked the scope 'Alcance por confirmar'. Stored keys to other services, names, email addresses, encrypted passwords, two-factor settings, API keys and device data could have been exposed. The company said its European region was not taken and that self-hosted installations were not affected. It did not say how many customers were affected or whether it notified a data protection authority."
+                  "text": "Brechas.es updated its feed at 16:45 GMT on Jan 2 with newer entries. Windguru, a Czech wind and weather forecasting site, said an attacker used a fault on its website on Oct 30 to copy email addresses and password hashes. It found the access on Dec 30 and fixed the fault the same day. It did not say how many users were affected; brechas.es rated the notice high risk."
                 },
                 {
                   "type": "paragraph",
-                  "text": "QDivZero, an AI coding service owned by Spain's Valendra Tech, said someone entered its internal systems and downloaded encrypted backups and account lists. It said the lists did not contain passwords or banking data and that it had notified the AEPD and INCIBE. Sicnova, a 3D printer and scanner distributor based in Linares, said its online shop was accessed and that names, postal addresses and email addresses may have been exposed; it did not say whether it had notified the AEPD. Joyerías Sánchez said an attacker used a flaw in one of its online shop's components to reach customer account information between Nov 9 and Nov 24, 2026; possible exposed data included names, emails, phone numbers, addresses, order histories and encrypted passwords. The jewellery chain said it notified the AEPD, INCIBE and the Policía Nacional. The Centro Dramático Nacional suspended ticket sales in all channels after an incident at the company that provides its ticketing service and said it did not know whether buyers' personal data had been affected."
+                  "text": "Ebury, an international payments company that operates in Spain, said an unauthorised person accessed an old test environment on Nov 28 and 29 and downloaded backups. Possible data included client company accounts, payments and third-party bank account details, plus names, emails, addresses and password information for some people. Ebury said it found no sign that customer accounts or money were accessed and reported the incident to the UK's ICO and FCA; the text brechas.es saw did not mention the AEPD."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Castilla Termal, a Spanish hotel and spa chain, warned customers on Dec 30 of a breach at an external technology provider. Names, contact details, reservation data and stay dates may have been exposed; the provider, incident date and number of people affected were not disclosed. Exalate said an unauthorised third party accessed part of its Exalate Cloud hosting on Dec 16 and reached databases and stored credentials; it treats customer data as copied and the registry marks the scope as 'Alcance por confirmar'. The notice carries a Dec 19 date."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Gorgias, a customer service platform for online shops, said an attacker accessed internal systems and data from some merchant accounts between Oct 27 and Nov 2, through a flaw in a third-party platform and one of its own interfaces. Possible exposed data included customer conversations, contact details, attachments and connected service keys, depending on the merchant. brechas.es rated the notice high risk. All of these entries use the registry's own risk levels, which are estimates, not official findings."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mazda said a third party exploited a flaw to enter a server in its internal authentication system between Dec 24 and 25. Up to 10,831 work account records, including duplicates, may have been exposed for employees, distributors, partners and contractors. Mazda said no customer data was involved, reset affected passwords and notified Japan's data protection authority on Dec 29; brechas.es said no notice to the AEPD was recorded."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**ThingsBoard said an intruder took data from its US cloud region on Dec 31**, including stored keys, and that its European region was not affected",
-                    "**QDivZero said encrypted backups and account lists were accessed** and that it notified the AEPD and INCIBE",
-                    "**Sicnova said names, postal addresses and emails may have been exposed** in its online shop",
-                    "**Joyerías Sánchez reported access to customer accounts between Nov 9 and Nov 24, 2026**, and said it notified the AEPD, INCIBE and the Policía Nacional"
+                    "**Windguru said emails and password hashes were copied** after an attacker exploited a website fault on Oct 30; it detected and fixed the issue on Dec 30",
+                    "**Ebury said backups were downloaded from an old test environment** between Nov 28 and 29; it reported the incident to the UK's ICO and FCA",
+                    "**Castilla Termal warned of a breach at a technology provider** affecting names, contact details and reservation data",
+                    "**Mazda said up to 10,831 work account records may have been exposed**; it said no customer data was involved"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "brechas.es · ThingsBoard · Jan 1",
-                      "href": "https://brechas.es/brecha/thingsboard-2027-01-01/"
+                      "label": "brechas.es · Windguru · Dec 31",
+                      "href": "https://brechas.es/brecha/windguru-2026-12-31/"
                     },
                     {
-                      "label": "brechas.es · QDivZero · Jan 1",
-                      "href": "https://brechas.es/brecha/qdivzero-2027-01-01/"
+                      "label": "brechas.es · Ebury · Dec 31",
+                      "href": "https://brechas.es/brecha/ebury-2026-12-31/"
                     },
                     {
-                      "label": "brechas.es · Sicnova · Jan 1",
-                      "href": "https://brechas.es/brecha/sicnova-2027-01-01/"
+                      "label": "brechas.es · Castilla Termal · Dec 30",
+                      "href": "https://brechas.es/brecha/castillatermal-2026-12-30/"
                     },
                     {
-                      "label": "brechas.es · Joyerías Sánchez · Jan 1",
-                      "href": "https://brechas.es/brecha/joyeriassanchez-2027-01-01/"
+                      "label": "brechas.es · Exalate · Dec 19",
+                      "href": "https://brechas.es/brecha/exalate-2026-12-19/"
                     },
                     {
-                      "label": "brechas.es · Centro Dramático Nacional · Jan 1",
-                      "href": "https://brechas.es/brecha/centrodramaticonacional-2027-01-01/"
+                      "label": "brechas.es · Gorgias · Nov 6",
+                      "href": "https://brechas.es/brecha/gorgias-2026-11-06/"
+                    },
+                    {
+                      "label": "brechas.es · Mazda · Dec 30",
+                      "href": "https://brechas.es/brecha/mazda-2026-12-30/"
                     }
                   ]
                 }
@@ -3688,41 +4135,146 @@
               "kicker": {
                 "text": "Foxit breach"
               },
-              "title": "Foxit confirms Admin Console breach and tells Microsoft Entra users to revoke app secrets",
-              "meta": "The Hacker News · Jan 1",
+              "title": "Foxit says breach may have reached 11,000 organisations and is not yet fully contained",
+              "meta": "The Hacker News · Foxit · Jan 2",
               "blocks": [
                 {
                   "type": "image",
-                  "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1700-nu-rw-lo-l85-e365/1000136494.png",
+                  "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1700-nu-rw-lo-l85-e365/foxit.png",
                   "alt": "Graphic for The Hacker News report on the Foxit Admin Console breach.",
-                  "caption": "The Hacker News · Jan 1"
+                  "caption": "The Hacker News · Jan 2"
                 },
                 {
                   "type": "paragraph",
-                  "text": "Foxit disclosed that it was targeted in a coordinated cyberattack affecting its systems, including Foxit Admin Console. The company said attackers exploited a cross-tenant authorisation vulnerability in the console and accessed some customer integration settings and credentials. It released an emergency hotfix but warned that the fix does not revoke existing credentials."
+                  "text": "Foxit said sign-on configuration information for about 11,000 customer organisations may have been accessed in the breach of its Admin Console, and that roughly 4,500 to 5,000 of them may have had identity provider credentials exposed. Its investigation now also covers Foxit eSign, where 920 accounts were accessed and about 889 of those were trial accounts, Foxit Account, and some internal systems."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Foxit told Admin Console customers to check for unauthorised sign-ins from IP address 149.88.98.71, revoke client secrets on app registrations used for Foxit single sign-on or directory synchronisation, pause directory sync, review application permissions and preserve audit logs. Huntress said it saw 400 attempts and 237 successful logins across 100 tenants on Dec 31 between 07:18 and 07:34 UTC. Foxit said it was still investigating which customers and data were affected."
+                  "text": "The company confirmed 52 unauthorised document downloads from internal Foxit test accounts and said none involved customer information. It also reported unauthorised access to customer email addresses and some sign-in tokens, which it is working to invalidate, and to internal systems holding employee information and authentication credentials. At least 114 organisations have reported actual or attempted misuse of credentials. Foxit said the investigation remained active and the incident 'has not yet been fully contained'."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Attackers exploited a cross-tenant authorisation vulnerability in Admin Console, which Foxit patched with an emergency hotfix on Dec 30. The hotfix does not revoke credentials already exposed. Foxit told customers to delete client secrets used for directory sync, rotate keys and tokens, check for sign-ins from 149.88.98.71 and other unrecognised addresses, and change their Foxit Account passwords. brechas.es lists the case with a Dec 31 notice, high risk and scope marked 'Alcance por confirmar'."
                 },
                 {
                   "type": "fact_chips",
                   "items": [
-                    "**Foxit said attackers exploited a cross-tenant authorisation flaw in Admin Console** and accessed customer integration settings and credentials",
-                    "**Its emergency hotfix does not revoke existing credentials**, so customers must rotate app secrets and pause directory sync",
-                    "**Huntress reported 237 successful logins across 100 tenants** from one IP address on Dec 31"
+                    "**Foxit said sign-on configuration for about 11,000 organisations may have been accessed**, with identity provider credentials possibly exposed for 4,500 to 5,000",
+                    "**The investigation now covers Foxit eSign, Foxit Account and internal systems**, and Foxit said the incident is not yet fully contained",
+                    "**At least 114 organisations reported actual or attempted misuse of credentials**, and Foxit is invalidating affected sign-in tokens",
+                    "**The emergency hotfix does not revoke existing credentials**, so customers must rotate secrets, tokens and API keys"
                   ]
                 },
                 {
                   "type": "source_row",
                   "links": [
                     {
-                      "label": "The Hacker News · Foxit · Jan 1",
-                      "href": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+                      "label": "The Hacker News · Foxit · Jan 2",
+                      "href": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html"
                     },
                     {
                       "label": "Foxit · security advisories",
                       "href": "https://www.foxit.com/support/security-advisories/"
+                    },
+                    {
+                      "label": "brechas.es · Foxit · Dec 31",
+                      "href": "https://brechas.es/brecha/foxit-2026-12-31/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "Alby breach"
+              },
+              "title": "Alby confirms bitcoin theft from cloud wallets and tells linked self-hosted hubs to shut down",
+              "meta": "The Hacker News · Jan 2",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Attackers broke into systems at Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and drained funds from some customers of its Alby Cloud hosting service, the company said on Jan 2. Alby took its services offline while it investigated and urged anyone running Alby Hub on their own hardware with a linked Alby account to shut the wallet down for now."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Alby has not said how attackers got in, how many customers lost money, how much bitcoin was taken or whether any wallet outside its cloud was affected. Its first incident notice was posted at 03:40 UTC, and the theft was confirmed in a follow-up post at 10:55 UTC. Galaxy research head Alex Thorn said in an on-chain analysis that an address had received about 3.23 BTC, around $152,000, across 449 payments; Alby has not tied that address to the breach."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "No fix has been published. Alby asked Alby Cloud customers to contact support and warned users never to share a seed phrase or password. Node vendor myNode told self-hosters to turn the wallet off and check recent Lightning and on-chain payments. Self-hosters with a linked account were told to shut the running wallet down, not to close channels or delete data."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**Alby said attackers gained access to some systems and funds were drained from some Alby Cloud wallets**",
+                    "**It urged self-hosters with a linked Alby account to shut down their Hub** while it investigates",
+                    "**Alby has not said how many customers lost funds or how much bitcoin was taken**, and no fix has been published",
+                    "**Galaxy's Alex Thorn counted about 3.23 BTC received by one address**, which Alby has not tied to the breach"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "The Hacker News · Alby · Jan 2",
+                      "href": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+                    },
+                    {
+                      "label": "Alby · status page",
+                      "href": "https://status.getalby.com/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "card",
+              "classes": [
+                "verified-card",
+                "compact-card"
+              ],
+              "kicker": {
+                "text": "AlmaLinux breach"
+              },
+              "title": "AlmaLinux resets bug tracker passwords after suspected MantisBT zero-day",
+              "meta": "The Hacker News · Jan 2",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "AlmaLinux reset the passwords of every account that had ever signed in to its public bug tracker after attackers compromised the site through a flaw in MantisBT, the software the tracker runs on. The project said on Jan 1 that users must set a new password before signing in to their central AlmaLinux account again. None of the tracker's user accounts showed signs of compromise, and the attackers did not appear to have moved beyond that server."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anthropic contacted AlmaLinux's security team with evidence of the breach, including details of attempts to compromise more systems from the server, according to the project. AlmaLinux temporarily blocked public access to four systems while it reviewed them. The tracker was to stay offline until it was rebuilt the next week. Git was cleared and back online, while the build system stayed offline for patching and openQA remained offline pending checks."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "AlmaLinux said it believed the MantisBT flaw was used as a zero-day and had privately reported it to the MantisBT team. The project did not describe how the attack worked and said it would wait until a patch was released; no CVE had been assigned. The breach affected project infrastructure, not the AlmaLinux operating system, and users who never signed in to the tracker were not asked to act."
+                },
+                {
+                  "type": "fact_chips",
+                  "items": [
+                    "**AlmaLinux reset passwords for every account that had ever signed in to bugs.almalinux.org**",
+                    "**The project said attackers exploited a suspected zero-day in MantisBT**, which it reported privately to the maintainers",
+                    "**Anthropic alerted AlmaLinux to the breach**, and four project systems were taken offline for review",
+                    "**AlmaLinux said the breach affected project infrastructure, not the operating system**, and no CVE has been assigned"
+                  ]
+                },
+                {
+                  "type": "source_row",
+                  "links": [
+                    {
+                      "label": "The Hacker News · AlmaLinux · Jan 2",
+                      "href": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+                    },
+                    {
+                      "label": "AlmaLinux · status update · Jan 1",
+                      "href": "https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d"
                     }
                   ]
                 }
@@ -3929,42 +4481,42 @@
       "id": "world-deep",
       "title_id": "world-deep-title",
       "title": "Big picture",
-      "intro": "At 14:15 CET on Saturday, Jan 2, Iran's health ministry counted 97 people killed and 389 injured after US and Israeli strikes on Iranian leaders and nuclear sites, while Iranian missiles and drones set off air alerts and interception fire across the Gulf. Israel said it was striking the Natanz enrichment site and confirmed it had targeted Supreme Leader Mojtaba Khamenei in Mashhad, whose status remained unknown. Kuwait said three Egyptian nationals were killed and Dubai said an Indian national died; US embassies in Doha and Riyadh were hit by drones. QatarEnergy suspended port operations, and oil analysts told CNBC that Brent could quickly reach $100 if energy infrastructure is damaged. Storm Eric left more than 550,000 French homes without power, California moved the Rose Bowl, Perth passed 44C and Kashmir's avalanche toll stood at 72 dead with 10 missing. Ukraine's New Year ceasefire had expired, Gaza's medics reported 20 deaths on Jan 1, and DR Congo's government and rebels had begun a one-month humanitarian pause. New York's RAISE Act took effect, researchers tracked an active iOS 27 exploit kit, brechas.es listed 666 breaches, and SpaceX's first launch attempt of 2027 was due later on Jan 2.",
+      "intro": "At 18:15 CET on Saturday, Jan 2, Iran's emergency services counted at least 161 people killed and 765 wounded after US and Israeli strikes on Iranian leaders and nuclear sites, while Iranian missiles and drones set off air defences across the Gulf. President Trump told a Mar-a-Lago news conference that the campaign would continue until 'all military objectives are completed' and 'total victory', and Israel's prime minister said this was 'only the beginning'. Iraq said attacks across 10 provinces killed 42 people and wounded 165, and US embassies in Riyadh, Baghdad, Doha and Bahrain were targeted. A tanker was struck off Oman, Qatar and Oman paused loadings, and oil analysts said Brent could return towards $100 when markets reopen. Kashmir's avalanche toll stood at 72 dead with 10 missing, Storm Eric left more than 550,000 French homes without power, California's Mojave River levees failed, and Gaza's medics reported 20 deaths on Jan 1. SpaceX's first launch attempt of 2027 was due later on Jan 2, brechas.es listed 667 breaches, and Foxit said its breach may have reached 11,000 organisations.",
       "takeaways": [
         {
           "num": "1",
-          "title": "Iran war widens into a Gulf exchange of fire",
+          "title": "Trump promises total victory as Iran's toll reaches 161 and the war spreads to the Gulf",
           "tag": "Iran & Gulf",
-          "text": "US and Israeli forces struck Iran late on Jan 1 and early on Jan 2, targeting commanders, missile sites and air defences and, according to Israel, the Natanz enrichment site. Iran said Fordow was attacked and the IAEA said Isfahan was hit; neither report cited a rise in off-site radiation. Iran's health ministry said 97 people were killed and 389 injured. Israel confirmed it targeted Supreme Leader Mojtaba Khamenei in Mashhad, and Trump told The New York Times there was a '50-50, maybe 70-30' chance Khamenei and IRGC chief Ahmad Vahidi had been killed; Khamenei's status was unknown. Iran confirmed Saeed Jalili and his son were killed, and Fars said Ali Bagheri Kani died. Iran's Revolutionary Guards said they hit US bases and a radar site in four Gulf countries and claimed to have destroyed Israel's Defence Ministry and two bases. Kuwait said three Egyptian nationals were killed, Dubai said an Indian national died and 12 people were wounded, and US embassies in Doha and Riyadh reported drone damage. QatarEnergy suspended port operations and the IRGC said tankers would be barred from Gulf terminals from 1330 GMT. Analysts told CNBC Brent could reach $100 very quickly if energy infrastructure is damaged. [BBC · Iran live · Jan 2](https://www.bbc.com/news/live/cm9wwgg2vnk9t) · [Al Jazeera · Gulf attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes) · [CNBC · oil · Jan 2](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html)"
+          "text": "US and Israeli forces struck Iran late on Jan 1 and early on Jan 2, hitting more than 1,000 targets in the first two waves, according to the chairman of the US Joint Chiefs of Staff. Trump said operations would continue until 'all military objectives are completed' and 'total victory'; Defense Secretary Pete Hegseth listed four objectives and CIA Director John Ratcliffe made intelligence claims about Iranian nuclear, chemical and missile programmes that Iran denied. Iran's emergency services said at least 161 people were killed and 765 wounded, up from the health ministry's earlier count of 97 dead and 389 injured. Israel targeted Supreme Leader Mojtaba Khamenei in Mashhad; Iran's foreign minister said he was alive, and Israel did not confirm his death. Israel struck Natanz, and the IAEA said Iran reported Fordo and Isfahan hit with no rise in off-site radiation. Iran's Revolutionary Guards said they attacked US bases in four Gulf countries and claimed, through Fars, to have hit the USS Paul Hamilton. Iraq said 42 people were killed and 165 wounded across 10 provinces; Saudi Civil Defence said debris from intercepted missiles killed 12 and wounded 13 near Riyadh; US embassies in Riyadh, Baghdad, Doha and Bahrain were targeted. QatarEnergy suspended port operations, Qatar halted oil and gas loadings and Oman told vessels to leave, while a tanker was hit off Oman and WTI traded nearly 8% higher on IG's weekend platform. [BBC · Iran live · Jan 2](https://www.bbc.com/news/live/cm9wwgg2vnk9t) · [Al Jazeera · Trump news conference · Jan 2](https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference) · [Al Jazeera · Iraq attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes) · [Reuters via Yahoo Finance · oil · Jan 2](https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html)"
         },
         {
           "num": "2",
-          "title": "Winter disasters stretch from Kashmir to California and Perth",
-          "tag": "Weather & disaster",
-          "text": "Police in Indian-administered Kashmir said at least 72 people died and 10 were missing after avalanches in the Gurez valley, including 47 in Gund Gul Sheikh and 13 in Abdulahan. Deep snow, blocked roads and a communications outage delayed the rescue, and more snow was forecast. Storm Eric left more than 550,000 French households without electricity on Friday evening and injured three people, two seriously; Landes and Gironde were under red rain and flood warnings until Saturday morning. In the UK, yellow ice warnings were due to end at 11:00 GMT on Saturday after temperatures fell to -5C or -6C in rural northern England and Scotland, with cold health alerts running until Monday. In California, an F0 tornado hit Altadena and heavy rain forced the first weather postponements of the Rose Bowl and Rose Parade, both moved to Saturday. Perth recorded 44.2C, its hottest day of the summer so far, while tropical low 05U threatened flash flooding in northern Queensland. [BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o) · [Al Jazeera · Storm Eric · Jan 2](https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power) · [Guardian · Perth · Jan 2](https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia) · [BBC · California · Jan 1](https://www.bbc.com/news/articles/cw622g1xkmn2o)"
+          "title": "Iraq, Gulf states and shipping lanes absorb Iran's retaliation",
+          "tag": "Regional fallout",
+          "text": "Iraq's military said attacks across 10 provinces killed at least 42 people and wounded 165, including strikes on Popular Mobilisation Forces positions and a strike in Karbala that killed Al-Furat television cameraman Mohammed Majid Habib. Iraq closed its airspace for 24 hours and said the US embassy in Baghdad's Green Zone came under five drone attacks. Saudi Arabia said two drones hit its embassy in Riyadh and its air defences intercepted five missiles fired towards Al Kharj; Saudi Civil Defence said debris from two intercepted missiles killed 12 people and wounded 13 near Riyadh. Qatar's interior ministry reported a drone hit on the US embassy in Doha, and Qatar condemned drone attacks on the Awsaj Academy school and a logistics facility. Al Jazeera's roundup of official figures put Kuwait's toll at three dead and six injured and the UAE's at one dead and 13 injured. In Cyprus, two projectiles were intercepted over the RAF Akrotiri area and a third fell into the sea. UKMTO said two projectiles hit a tanker 44 nautical miles northwest of Mina Al Fahal at 1000 GMT; all crew were safe and the damage was still being assessed. [Al Jazeera · Iraq attacks · Jan 2](https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes) · [Al Jazeera · US embassies · Jan 2](https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks) · [Al Jazeera · Qatar school · Jan 2](https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha) · [Xinhua · tanker · Jan 2](https://english.news.cn/20270102/38c5b42ed3a940e780c00e7a4853c739/c.html)"
         },
         {
           "num": "3",
-          "title": "Ceasefires under strain in Ukraine, Gaza and eastern Congo",
-          "tag": "Conflict & ceasefires",
-          "text": "Ukraine's military said six civilians were killed and 15 wounded during the 48-hour New Year ceasefire, and each side accused the other of thousands of violations before the truce expired on Friday evening. Air raid sirens sounded in Kyiv minutes later. A third US-brokered truce is due on Jan 6 for Orthodox Christmas. In Gaza, medical sources said 20 Palestinians were killed on Jan 1, including seven members of one family in Gaza City; the territory's health ministry says more than 75,000 people have been killed in the war, including more than 1,800 since the October ceasefire. In eastern DR Congo, the government and the FRN rebel alliance began a one-month humanitarian pause in North Kivu and South Kivu, where conflict has hampered the response to an Ebola outbreak with 14,324 confirmed cases and more than 7,000 deaths since May. UNIFIL began a phased withdrawal from Lebanon after its mandate ended, as Israeli strikes on southern Lebanon continued. [BBC · Ukraine · Jan 1](https://www.bbc.com/news/articles/ckq6692g1yg4o) · [BBC · Gaza · Jan 1](https://www.bbc.com/news/articles/cmzxx0gyj8k0o) · [Guardian · DR Congo · Jan 1](https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups) · [Al Jazeera · UNIFIL · Jan 1](https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends)"
+          "title": "Avalanches, storms and fragile ceasefires frame the start of 2027",
+          "tag": "Weather & conflict",
+          "text": "Police in Indian-administered Kashmir said at least 72 people died and 10 were missing after avalanches in the Gurez valley, with 47 killed in Gund Gul Sheikh and 13 in Abdulahan. Villagers told the BBC they dug for survivors for days before help arrived, as roads were blocked and mobile networks were down. Storm Eric left more than 550,000 French households without electricity on Friday evening and injured three people, two seriously; in the UK, yellow ice warnings were due to end at 11:00 GMT on Saturday with cold health alerts running until Monday. In California, levees failed along the Mojave River, flooding Victorville and Hesperia, and the Rose Bowl and Rose Parade were moved to Saturday for the first time in their long histories. Perth reached 44.2C, its hottest day of the summer so far. Gaza's medics reported 20 deaths on Jan 1, Ukraine's 48-hour New Year ceasefire ended with six civilians reported killed, a third truce is due on Jan 6, and DR Congo's government and rebels began a one-month humanitarian pause. [BBC · Kashmir · Jan 1](https://www.bbc.com/news/articles/cw0778394981o) · [Al Jazeera · Storm Eric · Jan 2](https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power) · [Guardian · California storm · Jan 2](https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding) · [BBC · Ukraine ceasefire · Jan 1](https://www.bbc.com/news/articles/ckq6692g1yg4o)"
         },
         {
           "num": "4",
-          "title": "AI rules and privacy promises face a test week",
-          "tag": "AI & cyber",
-          "text": "New York's RAISE Act took effect on Jan 1, requiring six registered developers, Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, to report critical safety incidents within 72 hours. Illinois also began enforcing a law that adds third-party audits and risk-mitigation plans by 2028. Anthropic said it had unintentionally sent Claude chat, project and artifact titles, and in some cases mobile location data, to fraud-prevention vendor Sift for more than two years. OpenAI confirmed that its Codex desktop app had sent raw Git diffs, including uncommitted and untracked files, even with analytics off, and said it had disabled the feature and was deleting the data. Researchers reported an active iOS 27 exploit kit called d0wnp0ur that uses a WebKit flaw patched in iOS 27.3. Plaud said an unauthorised actor accessed recordings and AI summaries of some users of its AI voice recorders. In Spain, brechas.es listed 666 documented breaches at its Jan 2 update, with nine notices dated 2027, and CISA's KEV catalog stood at 1,883 entries with a Jan 3 federal deadline for HaloPSA. [CNBC · RAISE Act · Jan 1](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) · [The Verge · Anthropic · Jan 1](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) · [The Verge · Plaud · Jan 1](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) · [The Hacker News · d0wnp0ur · Jan 2](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) · [brechas.es · Jan 2](https://brechas.es/)"
+          "title": "Oil, rates and digital security risks pile up for the new year",
+          "tag": "Markets, AI & cyber",
+          "text": "Brent settled 2026 at $90.33 and WTI at $80.87, their biggest annual gains since 2021. After the strikes, WTI traded nearly 8% higher on IG's weekend platform and analysts told Reuters and CNBC that Brent could reach $100 or higher when exchange-traded futures reopen on Sunday evening New York time. US stock and bond markets reopen on Monday, Jan 4, and the Federal Reserve meets on Jan 26-27 after December minutes pointed to further rate increases. In Northern Ireland, some suppliers quoted around £330 for 300 litres of heating oil on Saturday, up from just under £275 on New Year's Eve. In AI, New York's RAISE Act took effect, Anthropic disclosed that Claude chat titles went to Sift for more than two years, and OpenAI confirmed its Codex desktop app sent local Git diffs even with analytics off. Arcee released two open-weight base models. In cybersecurity, brechas.es listed 667 breaches, Foxit said its breach may have reached 11,000 organisations, researchers tracked the d0wnp0ur iOS exploit kit, Alby confirmed bitcoin theft from cloud wallets and AlmaLinux reset bug tracker passwords after a suspected MantisBT zero-day. [Reuters via Yahoo Finance · oil · Jan 2](https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html) · [CNBC · oil · Jan 2](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html) · [BBC · heating oil · Jan 2](https://www.bbc.com/news/articles/cmqll2xvedgno) · [The Hacker News · Foxit · Jan 2](https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html) · [brechas.es · Jan 2](https://brechas.es/)"
         }
       ],
       "watch_next": {
         "type": "watch_next",
         "title": "What to watch next",
         "items": [
-          "**Jan 2:** Trump scheduled a Mar-a-Lago news conference at 09:00 EST (14:00 GMT, 15:00 CET) on the strikes on Iran. Iran's Revolutionary Guards said tankers would be barred from Gulf and Gulf of Oman oil terminals from 1330 GMT. QatarEnergy suspended port operations at Ras Laffan and Mesaieed. SpaceX targets 17:38 UTC (09:38 PT) for a Falcon 9 launch of 27 Starlink satellites from Vandenberg, with a window to 21:38 UTC.",
-          "**Jan 3:** Saudia's suspension of flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain was due to end at 08:00 GMT. Iran was preparing to host the foreign ministers of Pakistan, Saudi Arabia, Turkey, Egypt and Qatar, according to Pakistan's deputy PM spokesperson. CISA's federal patch deadline for HaloPSA CVE-2026-160777, known as Halo2Shell. SpaceX's USSF-494 mission was targeted for 17:20 PT (0120 UTC Jan 4) from Vandenberg. Democrats are due to take control of Congress.",
-          "**Jan 4:** US stock, bond and commodities markets reopen for the first full trading session of 2027 after oil futures reopen on Sunday evening New York time. Traders will be watching the first Brent and WTI exchange prices since the strikes and whether Iran follows through on its warning to shipping. UK cold health alerts end on Monday.",
-          "**Jan 6:** A third US-brokered Ukraine ceasefire is due to begin around Orthodox Christmas. NASA targets no earlier than Jan 6 for the Artemis III SLS short-stack tanking test at Launch Pad 39B, with a news conference planned for Jan 7.",
-          "**Jan 23:** Venezuelan opposition leader Maria Corina Machado called for protests in Venezuela and abroad to demand a date for a 2027 presidential election.",
+          "**Jan 2:** SpaceX's four-hour Falcon 9 launch window for 27 Starlink satellites from Vandenberg runs from 17:38 to 21:38 UTC. Iran's Revolutionary Guards set a 1330 GMT deadline for tankers to leave Gulf and Gulf of Oman terminals. US Central Command had not confirmed the IRGC's claim to have hit the USS Paul Hamilton.",
+          "**Jan 3:** Democrats take control of Congress, with Ro Khanna saying he will introduce articles of impeachment against Trump. CISA's federal patch deadline for HaloPSA CVE-2026-160777, known as Halo2Shell. Saudia's suspension of flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain was due to end at 08:00 GMT.",
+          "**Jan 4:** US stock, bond and commodities markets reopen for the first full trading session of 2027 after oil futures reopen on Sunday evening New York time. Traders will watch the first Brent and WTI exchange prices since the strikes and whether Iran enforces its warning to shipping. UK cold health alerts end on Monday. SpaceX's USSF-494 mission was targeted for 0120 UTC on Jan 4 from Vandenberg.",
+          "**Jan 6:** A third US-brokered Ukraine ceasefire is due to begin around Orthodox Christmas. NASA targets no earlier than Jan 6 for the Artemis III SLS short-stack tanking test at Launch Pad 39B.",
+          "**Jan 21-23:** Tesla holds its fourth-quarter earnings call on Jan 21. Venezuelan opposition leader Maria Corina Machado called for protests on Jan 23 to demand a date for a 2027 presidential election.",
           "**Jan 26-27:** The Federal Reserve's next policy meeting. Minutes of the December meeting pointed to further rate increases in 2027, with the median projection at two quarter-point hikes."
         ]
       }
@@ -3973,14 +4525,14 @@
       "type": "note",
       "id": "world-sources",
       "paragraphs": [
-        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters via linked outlets, AP via linked outlets, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg via linked outlets, Financial Times via linked outlets, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, Anthropic, NASA, Space.com, Spaceflight Now, Nuclear Newswire, Xinhua and others linked on each card. This edition was compiled at 14:15 CET on Jan 2, 2027. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and article artwork on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
-        "Iran details come from the BBC's Jan 2 live page and explainer, Al Jazeera's Jan 2 reports on Gulf retaliation, the Pezeshkian statement and the conflict explainer, CNBC's Jan 1-2 live coverage, and the Guardian's Jan 2 explainer. The toll of 97 dead, 389 injured and 215 in hospital is attributed to Iran's health ministry as reported by the BBC. The strikes on Natanz, Fordow and Isfahan, the IAEA's statement on radiation levels, the targeting of Mojtaba Khamenei, the deaths of Saeed Jalili and Ali Bagheri Kani, and the Iranian claims about targets in Israel and the Gulf are attributed to the Israeli military, Iranian officials, state media and the IAEA as reported by those outlets. Trump's '50-50, maybe 70-30' remark was reported by The New York Times via Al Jazeera and the BBC. Regional interception, embassy and casualty details come from Al Jazeera and the BBC, including Dubai's media office, Kuwait's armed forces and defence ministry, Saudi Arabia's defence ministry, Qatar's interior ministry, Jordan's armed forces and Iraq's Popular Mobilisation Forces. Flight disruption details come from CNBC and Al Jazeera, citing airline and airport statements and Iraq's Civil Aviation Authority. Oil analyst comments and the QatarEnergy statement come from CNBC's Jan 2 report; the IG weekend quote is from Reuters via Yahoo Finance and is a broker market, not an exchange settlement.",
-        "Kashmir details come from the BBC, Guardian and Al Jazeera. The toll of at least 72 dead and 10 missing is attributed to Jammu and Kashmir police; the 47 deaths in Gund Gul Sheikh and 13 in Abdulahan are from police via the BBC and Reuters via the Guardian; the evacuation figures are from the BBC and the Guardian's account of an army official; Omar Abdullah's 'heaviest snowfall since 1990' remark is from the BBC. Storm Eric details for France come from Al Jazeera's Jan 2 report citing Enedis, Prime Minister Sébastien Lecornu, Météo-France and local authorities; UK snow, ice and health-alert details come from the BBC's Jan 2 report citing the Met Office and UKHSA. Market levels, yields, copper, BYD, El Niño and Iran-analysis figures come from CNBC reports on Dec 31 and Jan 1, with capture times noted in the copy. Oil price and analyst details are from Reuters' Jan 2 report via Yahoo Finance and CNBC's Jan 2 report; the IG weekend quote is a broker market, not an exchange settlement. Market information is not investment advice.",
-        "Gaza details come from the BBC's Jan 1 report, Al Jazeera's Jan 1 report and the Guardian's Jan 1 report, with casualty figures attributed to medical sources, witnesses, al-Shifa Hospital and the Hamas-run health ministry; the BBC and Al Jazeera reported 20 deaths. Ukraine details come from the BBC, Guardian and Al Jazeera reports on Jan 1, including Ukrainian and Russian military statements and the Institute for the Study of War's analysis. California storm and Rose Bowl details come from the BBC's Jan 1 report and the Guardian's Jan 1 report, including the National Weather Service, Pasadena organisers and Los Angeles Mayor Nithya Raman. Perth details come from the Guardian's Jan 2 report citing the Bureau of Meteorology, WA emergency services and race organisers. DR Congo details are from the Guardian's Jan 1 report citing the ceasefire statement, US CDC figures and a UN expert report. UNIFIL details are from Al Jazeera's Jan 1 report citing the UNIFIL statement and Lebanese media. UK migration figures are from Al Jazeera's Jan 1 report citing Home Office data; Venezuela details are from Al Jazeera's Jan 1 report on Machado's video message; Cuba details are from the BBC's Jan 1 report and CNBC's Jan 1 report on the declassified US intelligence assessment. UK tobacco ban details are from the Guardian's Jan 1 report.",
-        "AI coverage draws on CNBC's report on New York's RAISE Act and Illinois law, The Hacker News and The Verge on Anthropic's sharing of Claude chat titles and location data with Sift, and Anthropic's support notice. The OpenAI Codex report is based on GitHub issue 71902, GitHub issue 71941 and OpenAI Codex lead Thibault Sottiaux's public statements; OpenAI confirmed the bug and said the feature was disabled and data was being deleted, while the technical measurements of payload size, file types and affected modes came from outside researchers and were not independently verified by this report. China AI law details are from the Guardian and The Verge; Grok 5 benchmark and pricing claims are from SpaceX Super Intelligence and were not independently verified; the AI maths report is attributed to TechCrunch's account of a New York Times article; data-center and 2027 forecast details are attributed to The Verge and Al Jazeera as cited in each card.",
-        "Software coverage draws on InfoQ, The Hacker News, JFrog, StepSecurity, SafeDep and GitHub statements. Rune details are from InfoQ's Jan 2 report on Unstable Build's open-source announcement, including the company's caveat that its vtebench results measure terminal workloads rather than general language performance. PayPal's Chargehound rewrite is attributed to InfoQ's Dec 31 report on PayPal engineer Padam Sandhu's account; the timeline, agent roles and validation estimates are PayPal's own figures and were not independently verified. ProjectDiscovery's Nuclei templates incident is attributed to the company's posts and reporting by The Hacker News, StepSecurity, SafeDep and Wiz. LeaderboardCoup figures and remediation advice are from InfoQ's report on JFrog's research. Mooncrack details are from InfoQ's report on Symantec's findings. Nuxt 4.7, ATIF v2.0, TestMu Embody, DBTrail and the AI engineering analysis are from InfoQ's reports. GitHub's disclosure is attributed to CTO Vladimir Fedorov; GitHub gave no technical details and promised a later report.",
-        "Space and fusion coverage draws on SpaceX, NASA, Al Jazeera, MIT News, PR Newswire, TechCrunch, Xinhua, The Register and Spaceflight Now. The Starlink launch time, payload and booster flight count are from SpaceX's launch page and remain subject to weather and technical checks; the mission had not launched at the time of this edition. Artemis III dates and procedures are NASA's plans, subject to change; the tanking test is not a launch. Starcloud's FCC approval is a regulatory decision; deployment timing and the American Astronomical Society's warnings are attributed to the company and the society as reported by Al Jazeera. NovaFusionX's first-plasma announcement, funding, efficiency claims, cost projections and 2027-2030s targets are company statements from its press release, not independently verified results; no measured fusion gain or temperature milestone was reported. The MIT magnet work was published in Newton on Dec 31; its current-density gains are simulation results that have not been tested experimentally. Fusion startup plans and the 250 MW target are company projections as reported by TechCrunch. SWORD's flux figure is attributed to the Hefei Institutes of Physical Science via Xinhua. Voyager 1 status is from NASA's Dec 22 update and The Register's Dec 31 report; ISS repair details are from Spaceflight Now; USSF-494 details are from Spaceflight Now.",
-        "Cybersecurity coverage is led by brechas.es and cross-checked against company notices, regulators and specialist reporting including CISA, SecurityWeek, BleepingComputer, The Hacker News and The Record. Brechas.es dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed. Allianz, Costa Serra, Michelin and Mysterium VPN details are from the notices summarised by brechas.es; Costa Serra's official security notice and Michelin's company statement are linked where available. The additional registry notices for Centro Dramático Nacional, ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez come from their individual brechas.es pages, which summarise company emails or statements; the registry's risk ratings are its estimates. Plaud details come from The Verge's Jan 1 report and the company's support notice, with brechas.es listing the incident under a Dec 31 notice. Foxit, Zapier, HaloPSA, Vail Resorts and Chemist Warehouse details are from the company notices and reports cited in each card. AEPD statistics are from brechas.es's summary of the AEPD November 2026 report; notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. CISA KEV counts are from the catalog dated Dec 31, 2026. The d0wnp0ur report is from The Hacker News citing iVerify and Report URI; the attribution to Turkish-speaking attackers was described by researchers as moderate confidence, and the researchers said the exploit was unreliable in its current form."
+        "**Sources & method.** This page is generated by the \"World news digest — three times a day\" automation, and each run replaces the report with a fresh edition covering the previous 24 hours and verified context from the last seven days. Priority goes to regulators, central banks, government releases, company announcements, official filings and established newsrooms: BBC, Reuters via linked outlets, AP via linked outlets, Guardian, DW, Al Jazeera, CNN, CNBC, Bloomberg via linked outlets, Financial Times via linked outlets, SecurityWeek, BleepingComputer, The Hacker News, The Record, TechCrunch, InfoQ, GitHub, OpenAI, Anthropic, NASA, Space.com, Spaceflight Now, Nuclear Newswire, Xinhua and others linked on each card. This edition was compiled at 18:15 CET on Jan 2, 2027. Rumours, anonymous leaks, social-only claims, content farms, clickbait, fake-news patterns and speculation presented as fact are excluded. No video is embedded because no YouTube watch page or embed metadata was verified for this run. Lead photos and article artwork on cards and summary tiles come from each linked source page's own image metadata or article artwork and are credited in their captions.",
+        "Iran details come from the BBC's Jan 2 live page and explainer, Al Jazeera's Jan 2 reports on the Mar-a-Lago news conference, Iraq attacks, US embassy attacks, the Qatar school strike and the conflict explainer, DW's Jan 2 live coverage, CNBC's Jan 2 oil report and the Guardian's Jan 2 live coverage. The toll of at least 161 dead and 765 wounded is attributed to the head of Iran's emergency services as reported by Al Jazeera and the BBC, which note the health ministry's earlier figures of 97 dead and 389 injured. The targets, the IAEA statements on Fordo and Isfahan, the Natanz strike, the reported deaths of Saeed Jalili, Ali Bagheri Kani and Ahmad Abdollahzadeh, and the Iranian claims about targets in Israel and the Gulf are attributed to the Israeli military, Iranian officials, state media and the IAEA as reported by those outlets. Trump's '50-50, maybe 70-30' remark was reported by The New York Times via Al Jazeera and the BBC. The claim about the USS Paul Hamilton came from the IRGC-affiliated Fars news agency and had no US confirmation. Regional interception, embassy and casualty details come from Al Jazeera, the BBC and DW, including statements from Saudi Arabia's defence ministry and Civil Defence, Qatar's interior and foreign ministries, Iraq's military, Kuwait and the UAE figures cited by Al Jazeera, Jordan's armed forces, Cyprus's government spokesman and the UK Ministry of Defence. Flight disruption details come from CNBC, Al Jazeera and the BBC, citing airline and airport statements, Iraq's Civil Aviation Authority and the UK Foreign Office. Oil analyst comments and the QatarEnergy statement come from CNBC's and Reuters' Jan 2 reports; the IG weekend quote is a broker market, not an exchange settlement. Market information is not investment advice.",
+        "Kashmir details come from the BBC, Guardian and Al Jazeera. The toll of at least 72 dead and 10 missing is attributed to Jammu and Kashmir police; the 47 deaths in Gund Gul Sheikh and 13 in Abdulahan are from police via the BBC and Reuters via the Guardian; the evacuation figures are from the BBC and the Guardian's account of an army official; Omar Abdullah's 'heaviest snowfall since 1990' remark is from the BBC; the villagers' account is from the BBC's Jan 2 report. Storm Eric details for France come from Al Jazeera's Jan 2 report citing Enedis, Prime Minister Sébastien Lecornu, Météo-France and local authorities; UK snow, ice and health-alert details come from the BBC's Jan 2 report citing the Met Office and UKHSA. Market levels, yields, copper, BYD, El Niño and Iran-analysis figures come from CNBC reports on Dec 31 and Jan 1, with capture times noted in the copy. Oil price, tanker and analyst details are from Reuters' Jan 2 report via Yahoo Finance, CNBC's Jan 2 report and Xinhua's report on the UKMTO warning; the IG weekend quote is a broker market, not an exchange settlement. Northern Ireland heating oil details come from the BBC's Jan 2 report citing the NI Consumer Council and the Competition and Markets Authority; the BBC economics editor's comments on UK energy bills are from the BBC's Jan 2 live coverage. Tesla figures come from CNBC's Jan 2 report and Tesla's deliveries release. Market information is not investment advice.",
+        "Gaza details come from the BBC's Jan 1 report, Al Jazeera's Jan 1 report and the Guardian's Jan 1 report, with casualty figures attributed to medical sources, witnesses, al-Shifa Hospital and the Hamas-run health ministry; the BBC and Al Jazeera reported 20 deaths. Ukraine details come from the BBC, Guardian and Al Jazeera reports on Jan 1, including Ukrainian and Russian military statements and the Institute for the Study of War's analysis. California storm details come from the Guardian's Jan 2 report and the BBC's Jan 1 report, including the National Weather Service, San Bernardino sheriff's office, Pasadena organisers and local officials; the Guardian's photo is credited to Mario Tama via Getty Images. Perth details come from the Guardian's Jan 2 report citing the Bureau of Meteorology, WA emergency services and race organisers. DR Congo details are from the Guardian's Jan 1 report citing the ceasefire statement, US CDC figures and a UN expert report. UNIFIL details are from Al Jazeera's Jan 1 report citing the UNIFIL statement and Lebanese media. UK migration figures are from Al Jazeera's Jan 1 report citing Home Office data; Venezuela details are from Al Jazeera's Jan 1 report on Machado's video message; Cuba details are from the BBC's Jan 1 report and CNBC's Jan 1 report on the declassified US intelligence assessment. World reaction details are from Al Jazeera's Jan 2 roundup, Al Jazeera's report on Turkey's offer, DW's live coverage, the Guardian's Jan 2 report on calls for diplomacy and the BBC's Jan 2 report on UK Prime Minister Andy Burnham's remarks. US politics details are from Al Jazeera's Jan 2 report on Republican and Democratic reactions, the BBC's Jan 2 analysis and the Guardian's live coverage.",
+        "AI coverage draws on CNBC's report on New York's RAISE Act and Illinois law, The Hacker News and The Verge on Anthropic's sharing of Claude chat titles and location data with Sift, and Anthropic's support notice. The OpenAI Codex report is based on GitHub issue 71902, GitHub issue 71941 and OpenAI Codex lead Thibault Sottiaux's public statements; OpenAI confirmed the bug and said the feature was disabled and data was being deleted, while the technical measurements of payload size, file types and affected modes came from outside researchers and were not independently verified by this report. China AI law details are from the Guardian and The Verge; Grok 5 benchmark and pricing claims are from SpaceX Super Intelligence and were not independently verified; the AI maths report is attributed to TechCrunch's account of a New York Times article; data-center and 2027 forecast details are attributed to The Verge and Al Jazeera as cited in each card. Arcee details come from the company's Jan 1 blog post and its Hugging Face model pages; the parameter counts, training run details and benchmark comparisons are Arcee's own figures and were not independently verified by this report.",
+        "Software coverage draws on InfoQ, The Hacker News, JFrog, StepSecurity, SafeDep and GitHub statements. Rune details are from InfoQ's Jan 2 report on Unstable Build's open-source announcement, including the company's caveat that its vtebench results measure terminal workloads rather than general language performance. Qwen Code details come from the GitHub release page for v0.36.1 and its listed pull requests; the release notes say there are no known breaking changes. PayPal's Chargehound rewrite is attributed to InfoQ's Dec 31 report on PayPal engineer Padam Sandhu's account; the timeline, agent roles and validation estimates are PayPal's own figures and were not independently verified. ProjectDiscovery's Nuclei templates incident is attributed to the company's posts and reporting by The Hacker News, StepSecurity, SafeDep and Wiz. LeaderboardCoup figures and remediation advice are from InfoQ's report on JFrog's research. Mooncrack details are from InfoQ's report on Symantec's findings. Nuxt 4.7, ATIF v2.0, TestMu Embody, DBTrail and the AI engineering analysis are from InfoQ's reports. GitHub's disclosure is attributed to CTO Vladimir Fedorov; GitHub gave no technical details and promised a later report.",
+        "Space and fusion coverage draws on SpaceX, NASA, Al Jazeera, MIT News, PR Newswire, TechCrunch, Xinhua, The Register and Spaceflight Now. The Starlink launch time, payload and booster details are from SpaceX's launch page and remain subject to weather and technical checks; the mission had not launched at the time of this edition. Artemis III dates and procedures are NASA's plans, subject to change; the tanking test is not a launch. Starcloud's FCC approval is a regulatory decision; deployment timing and the American Astronomical Society's warnings are attributed to the company and the society as reported by Al Jazeera. NovaFusionX's first-plasma announcement, funding, efficiency claims, cost projections and 2027-2030s targets are company statements from its press release, not independently verified results; no measured fusion gain or temperature milestone was reported. The MIT magnet work was published in Newton on Dec 31; its current-density gains are simulation results that have not been tested experimentally. Fusion startup plans and the 250 MW target are company projections as reported by TechCrunch. SWORD's flux figure is attributed to the Hefei Institutes of Physical Science via Xinhua. Voyager 1 status is from NASA's Dec 22 update and The Register's Dec 31 report; ISS repair details are from Spaceflight Now; USSF-494 details are from Spaceflight Now.",
+        "Cybersecurity coverage is led by brechas.es and cross-checked against company notices, regulators and specialist reporting including CISA, SecurityWeek, BleepingComputer, The Hacker News and The Record. Brechas.es dates are notice or publication dates and its risk levels are its own estimates; it states it cannot guarantee it lists every incident. Entries marked 'Alcance por confirmar' or 'Datos sin confirmar' are not treated as confirmed. The newer brechas.es notices for Windguru, Ebury, Castilla Termal, Exalate, Gorgias and Mazda come from their individual brechas.es pages, which summarise company emails or statements and may not match an original notice in every detail; the registry's risk ratings are its estimates. Allianz, Costa Serra, Michelin and Mysterium VPN details are from the notices summarised by brechas.es; Costa Serra's official security notice and Michelin's company statement are linked where available. The earlier registry notices for Centro Dramático Nacional, ThingsBoard, Sicnova, QDivZero and Joyerías Sánchez come from their individual brechas.es pages. Plaud details come from The Verge's Jan 1 report and the company's support notice, with brechas.es listing the incident under a Dec 31 notice. Foxit details are from the company's advisory and The Hacker News's Jan 2 report; the figures of about 11,000 organisations, 4,500 to 5,000 possible credential exposures, 920 eSign accounts and 114 organisations reporting misuse are attributed to Foxit. Alby details come from The Hacker News's Jan 2 report citing Alby's incident notices, and the on-chain figures are attributed to Galaxy's Alex Thorn; Alby has not tied the address to the breach. AlmaLinux details come from The Hacker News's Jan 2 report citing the project's status update. Zapier, HaloPSA, Vail Resorts and Chemist Warehouse details are from the company notices and reports cited in each card. AEPD statistics are from brechas.es's summary of the AEPD November 2026 report; notification counts reflect reporting and compliance as well as incidents, and one supplier failure can produce notices from many organisations. CISA KEV counts are from the catalog dated Jan 2, 2027. The d0wnp0ur report is from The Hacker News citing iVerify and Report URI; the attribution to Turkish-speaking attackers was described by researchers as moderate confidence, and the researchers said the exploit was unreliable in its current form."
       ]
     }
   ]
